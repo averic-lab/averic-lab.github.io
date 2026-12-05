@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Trên thẻ của người thân hiện <b>“@guardian_steps_private”</b> thay cho số bước, và thông báo cũng không có số bước.",
+          "a": [
+            "Điều này nghĩa là người gửi đã <strong>chọn không hiển thị số bước</strong>. Đây không phải lỗi quyền, nên cũng không có thông báo màu đỏ. Thay cho số bước, gia đình chỉ thấy mức hoạt động như <b>“@guardian_activity_active”</b>.",
+            "Khi mới bắt đầu dùng ứng dụng, số bước chưa được chia sẻ. Để hiển thị số bước, trên điện thoại của người gửi hãy chạm <b>[@schedule_row_subtitle]</b> rồi bật <b>“@share_steps_title”</b>. Không thể thay đổi từ điện thoại của gia đình."
+          ]
+        },
+        {
           "q": "Không thấy số bước của người thân. Thông báo “Hôm nay đã đi N bước” cũng không đến.",
           "a": [
             "Tin bình an mỗi ngày được gửi kèm <strong>số bước của ngày hôm đó</strong> để gia đình biết đã vận động bao nhiêu. Nếu quyền bị tắt trên điện thoại của người gửi, <strong>tin bình an vẫn đến bình thường, chỉ thiếu số bước.</strong>",

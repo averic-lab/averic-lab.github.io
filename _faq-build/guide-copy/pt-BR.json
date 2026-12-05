@@ -50,7 +50,10 @@
       "h": "Informe um telefone (opcional)",
       "d": "É assim que o cartão dessa pessoa aparece na tela inicial da família. O número é <b>opcional</b> e, mesmo preenchido, não chega ao nosso servidor: fica <b>apenas no telefone da família</b>.",
       "illus": "cards",
-      "d_after": "Depois de ligar e confirmar pessoalmente que está tudo bem, toque em <b>[@guardian_confirm_safety]</b>. O alerta é encerrado, o estado volta ao normal e <b>os outros cuidadores</b> recebem um aviso de confirmação."
+      "d_after": [
+        "O gráfico de passos só aparece se quem envia tiver escolhido compartilhar os passos. No início isso fica desativado, então, em vez do gráfico, aparece apenas o nível de atividade; você pode mudar a qualquer momento no botão <b>[@schedule_row_subtitle]</b> do seu celular.",
+        "Depois de ligar e confirmar pessoalmente que está tudo bem, toque em <b>[@guardian_confirm_safety]</b>. O alerta é encerrado, o estado volta ao normal e <b>os outros cuidadores</b> recebem um aviso de confirmação."
+      ]
     },
     {
       "h": "Toque em [@add_subject_connect] e pronto",

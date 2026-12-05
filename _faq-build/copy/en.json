@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "My family member's card shows <b>“@guardian_steps_private”</b> instead of a step count, and the notifications don't include steps either.",
+          "a": [
+            "This means the sender has <strong>chosen not to show their step count</strong>. It is not a permission problem, so no red notice appears. Instead of steps, family sees only an activity level such as <b>“@guardian_activity_active”</b>.",
+            "When someone starts using the app for the first time, step sharing is off. To show steps, open the app on the sender's phone, tap <b>[@schedule_row_subtitle]</b> and turn on <b>“@share_steps_title”</b>. It can't be changed from the family's phone."
+          ]
+        },
+        {
           "q": "My family member's step count isn't showing. The “They walked N steps today” notification never arrives.",
           "a": [
             "Each day's wellness check carries <strong>that day's step count</strong>, so family can see how much they moved. If the step permission is off on the sender's phone, <strong>the wellness check still goes through, but the step count is left out.</strong>",

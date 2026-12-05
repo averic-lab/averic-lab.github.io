@@ -23,7 +23,7 @@
 **단일 출처**
 - 언어 목록·hreflang 코드: `i18n/build.py`의 `ORDER`/`META`/`FLAG`, `LANG_TO_STRINGS`도 `build.py`(반대 방향 import는 순환). 다른 곳에 다시 정의하지 말 것
 - 영어 폴백은 `translations.json['en']`이 아니라 `i18n/strings.en.json` — 새 키는 반드시 거기에도. `translations.json`은 `indent=1` 형식 유지(안 그러면 diff 2600줄)
-- 앱 화면 문구는 앱 번역 파일에서 추출(`app-strings.json`, 앱 저장소와 101개 키 계약 — `extract_strings.py`의 `KEYS`). 카피에서 앱 문구는 `@키`로 인용하고 번역하지 않는다. 조합 규칙(`app_sep()`·`app_num()`)도 앱과 같게 — 템플릿에 `: 1`·`6,240`을 직접 쓰지 말 것
+- 앱 화면 문구는 앱 번역 파일에서 추출(`app-strings.json`, 앱 저장소와 104개 키 계약 — `extract_strings.py`의 `KEYS`). 카피에서 앱 문구는 `@키`로 인용하고 번역하지 않는다. 조합 규칙(`app_sep()`·`app_num()`)도 앱과 같게 — 템플릿에 `: 1`·`6,240`을 직접 쓰지 말 것
 - 쇼츠 목록: `_shorts-build/shorts.json`(`home:true`만 홈). 파일명은 한국어만 `<편id>`, 나머지 `<편id>-<언어코드>`(`media_name()`)
 
 **SEO**

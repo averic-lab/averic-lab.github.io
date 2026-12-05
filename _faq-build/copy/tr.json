@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Yakınımın kartında adım sayısı yerine <b>“@guardian_steps_private”</b> yazıyor; bildirimlerde de adım yok.",
+          "a": [
+            "Bu, haber gönderen kişinin <strong>adım sayısını göstermemeyi seçtiği</strong> anlamına gelir. Bu bir izin sorunu değildir, bu yüzden kırmızı uyarı da çıkmaz. Aile adım sayısı yerine yalnızca <b>“@guardian_activity_active”</b> gibi bir etkinlik düzeyi görür.",
+            "Uygulamayı ilk kez kullanmaya başlayınca adımlar paylaşılmaz. Adımları göstermek için gönderen kişinin telefonunda <b>[@schedule_row_subtitle]</b> düğmesine dokunup <b>“@share_steps_title”</b> seçeneğini açın. Ailenin telefonundan değiştirilemez."
+          ]
+        },
+        {
           "q": "Yakınımın adım sayısı görünmüyor. “Bugün N adım yürüdünüz” bildirimi hiç gelmiyor.",
           "a": [
             "Her günkü haber, <strong>o günün adım sayısını</strong> da taşır; böylece aile ne kadar hareket edildiğini görebilir. Gönderen kişinin telefonunda izin kapalıysa <strong>haber yine ulaşır, yalnızca adım sayısı eksik kalır.</strong>",

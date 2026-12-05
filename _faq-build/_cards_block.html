@@ -24,7 +24,7 @@
   <p class="last" data-last-check></p>
 </div>
 
-<!-- 정상 카드 — 배터리 + 활동량 라벨 + 7일 걸음수 막대. 오늘 막대만 주황(#FB8C00),
+<!-- 정상 카드(걸음수 공개 대상자) — 배터리 + 활동량 라벨 + "?" + 7일 걸음수 막대. 오늘 막대만 주황(#FB8C00),
      최댓값 막대 위에만 걸음수 라벨이 붙는다(_StepsBarChart). -->
 <div class="scard" style="background:rgba(232,245,233,.5);border-left-color:#00685E">
   <div class="top">
@@ -38,6 +38,7 @@
   </div>
   <div class="actrow">
     <span class="act" data-activity></span>
+    <svg class="help" viewBox="0 0 24 24"><path d="M11 18h2v-2h-2v2zm1-16C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-2.21 0-4 1.79-4 4h2c0-1.1.9-2 2-2s2 .9 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5 0-2.21-1.79-4-4-4z"/></svg>
     <span class="cal"><svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 18H5V9h14v12z"/></svg><b>30</b></span>
   </div>
   <div class="chart">

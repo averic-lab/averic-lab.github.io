@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "En la tarjeta de mi familiar aparece <b>«@guardian_steps_private»</b> en lugar de los pasos, y las notificaciones tampoco muestran los pasos.",
+          "a": [
+            "Significa que quien envía ha <strong>decidido no mostrar sus pasos</strong>. No es un problema de permisos, por eso tampoco aparece ningún aviso rojo. En lugar de los pasos, la familia solo ve un nivel de actividad como <b>«@guardian_activity_active»</b>.",
+            "Al empezar a usar la aplicación, los pasos no se comparten. Para mostrarlos, en el teléfono de quien envía, pulse <b>[@schedule_row_subtitle]</b> y active <b>«@share_steps_title»</b>. No se puede cambiar desde el teléfono de la familia."
+          ]
+        },
+        {
           "q": "No se ven los pasos de mi familiar. La notificación «Hoy ha caminado N pasos» nunca llega.",
           "a": [
             "El aviso diario lleva <strong>los pasos de ese día</strong>, para que la familia vea cuánto se ha movido. Si el permiso está desactivado en el teléfono de quien envía, <strong>el aviso sigue llegando, pero faltan los pasos.</strong>",

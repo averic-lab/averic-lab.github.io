@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Kartu anggota keluarga saya menampilkan <b>“@guardian_steps_private”</b> sebagai ganti jumlah langkah, dan notifikasinya juga tidak berisi langkah.",
+          "a": [
+            "Artinya pengirim <strong>memilih untuk tidak menampilkan jumlah langkah</strong>. Ini bukan masalah izin, jadi tidak ada pemberitahuan merah. Sebagai ganti langkah, keluarga hanya melihat tingkat aktivitas seperti <b>“@guardian_activity_active”</b>.",
+            "Saat pertama kali memakai aplikasi, langkah belum dibagikan. Untuk menampilkannya, di ponsel pengirim ketuk <b>[@schedule_row_subtitle]</b> lalu aktifkan <b>“@share_steps_title”</b>. Ini tidak bisa diubah dari ponsel keluarga."
+          ]
+        },
+        {
           "q": "Jumlah langkah anggota keluarga saya tidak muncul. Notifikasi “Hari ini berjalan N langkah” juga tidak pernah datang.",
           "a": [
             "Kabar harian dikirim bersama <strong>jumlah langkah hari itu</strong> agar keluarga tahu seberapa banyak bergerak. Jika izin dimatikan di ponsel pengirim, <strong>kabar tetap sampai, hanya jumlah langkahnya yang hilang.</strong>",

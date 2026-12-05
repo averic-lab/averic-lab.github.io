@@ -50,7 +50,10 @@
       "h": "Telefonnummer eintragen (optional)",
       "d": "So sieht die Karte dieser Person auf dem Startbildschirm der Familie aus. Die Nummer ist <b>freiwillig</b> — und selbst wenn sie eingetragen wird, gelangt sie nicht auf unseren Server, sondern bleibt <b>nur auf dem Telefon der Familie</b>.",
       "illus": "cards",
-      "d_after": "Wenn Sie angerufen und sich selbst vergewissert haben, dass alles in Ordnung ist, tippen Sie auf <b>[@guardian_confirm_safety]</b>. Die Warnung wird aufgehoben, die Karte zeigt wieder „Normal“, und <b>die anderen Kontaktpersonen, die ebenfalls nach dieser Person sehen,</b> werden benachrichtigt, dass alles in Ordnung ist."
+      "d_after": [
+        "Das Schrittdiagramm erscheint nur, wenn die sendende Person ihre Schritte teilt. Anfangs ist das ausgeschaltet, daher sieht man statt des Diagramms nur die Aktivitätsstufe; ändern lässt es sich jederzeit über die Schaltfläche <b>[@schedule_row_subtitle]</b> auf Ihrem Telefon.",
+        "Wenn Sie angerufen und sich selbst vergewissert haben, dass alles in Ordnung ist, tippen Sie auf <b>[@guardian_confirm_safety]</b>. Die Warnung wird aufgehoben, die Karte zeigt wieder „Normal“, und <b>die anderen Kontaktpersonen, die ebenfalls nach dieser Person sehen,</b> werden benachrichtigt, dass alles in Ordnung ist."
+      ]
     },
     {
       "h": "Auf [@add_subject_connect] tippen — fertig",

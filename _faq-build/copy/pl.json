@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Na karcie bliskiej osoby zamiast liczby kroków widnieje <b>„@guardian_steps_private”</b>, a w powiadomieniach też nie ma kroków.",
+          "a": [
+            "Oznacza to, że osoba wysyłająca <strong>postanowiła nie pokazywać swoich kroków</strong>. To nie jest problem z uprawnieniami, dlatego nie pojawia się też czerwony komunikat. Zamiast kroków rodzina widzi tylko poziom aktywności, na przykład <b>„@guardian_activity_active”</b>.",
+            "Po pierwszym uruchomieniu aplikacji kroki nie są udostępniane. Aby je pokazać, na telefonie osoby wysyłającej dotknij <b>[@schedule_row_subtitle]</b> i włącz <b>„@share_steps_title”</b>. Nie da się tego zmienić z telefonu rodziny."
+          ]
+        },
+        {
           "q": "Nie widzę liczby kroków bliskiej osoby. Powiadomienie „Dziś przeszedłeś N kroków” w ogóle nie przychodzi.",
           "a": [
             "Razem ze znakiem życia Anbu przesyła <strong>liczbę kroków z danego dnia</strong>, aby rodzina widziała, ile ruchu było. Jeśli na telefonie osoby wysyłającej uprawnienie jest wyłączone, <strong>znak życia nadal dociera, brakuje jedynie kroków.</strong>",

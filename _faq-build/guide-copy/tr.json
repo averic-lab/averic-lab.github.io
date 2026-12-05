@@ -50,7 +50,10 @@
       "h": "Telefon numarası ekleyin (isteğe bağlı)",
       "d": "Bu kişinin kartı ailenin ana ekranında böyle görünür. Numara <b>isteğe bağlıdır</b>; girilse bile sunucumuza ulaşmaz, <b>yalnızca ailenin telefonunda</b> kalır.",
       "illus": "cards",
-      "d_after": "Arayıp iyi olduğunu bizzat doğruladıysanız <b>[@guardian_confirm_safety]</b> düğmesine dokunun. Uyarı kalkar, durum yeniden normale döner ve <b>diğer koruyuculara</b> doğrulama bildirimi gider."
+      "d_after": [
+        "Adım grafiği yalnızca haber gönderen kişi adımlarını paylaşmayı seçtiğinde görünür. Başta paylaşım kapalıdır; bu yüzden grafik yerine yalnızca etkinlik düzeyi görünür. Bunu telefonunuzdaki <b>[@schedule_row_subtitle]</b> düğmesinden istediğiniz zaman değiştirebilirsiniz.",
+        "Arayıp iyi olduğunu bizzat doğruladıysanız <b>[@guardian_confirm_safety]</b> düğmesine dokunun. Uyarı kalkar, durum yeniden normale döner ve <b>diğer koruyuculara</b> doğrulama bildirimi gider."
+      ]
     },
     {
       "h": "[@add_subject_connect] düğmesine dokunun, işlem tamam",

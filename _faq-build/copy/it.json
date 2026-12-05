@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Sulla scheda del mio familiare compare <b>«@guardian_steps_private»</b> al posto dei passi, e anche le notifiche non riportano i passi.",
+          "a": [
+            "Significa che chi invia ha <strong>scelto di non mostrare i propri passi</strong>. Non è un problema di autorizzazioni, per questo non compare nessun avviso rosso. Al posto dei passi la famiglia vede solo un livello di attività, ad esempio <b>«@guardian_activity_active»</b>.",
+            "Al primo utilizzo dell'app la condivisione dei passi è disattivata. Per mostrarli, sul telefono di chi invia tocchi <b>[@schedule_row_subtitle]</b> e attivi <b>«@share_steps_title»</b>. Non si può cambiare dal telefono della famiglia."
+          ]
+        },
+        {
           "q": "I passi del mio familiare non vengono visualizzati. La notifica «Oggi ha camminato N passi» non arriva mai.",
           "a": [
             "Il check-in di ogni giorno porta con sé <strong>i passi della giornata</strong>, perché la famiglia veda quanto ci si è mossi. Se sul telefono di chi invia l'autorizzazione è disattivata, <strong>il check-in continua ad arrivare, ma i passi mancano.</strong>",

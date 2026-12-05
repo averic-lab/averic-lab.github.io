@@ -55,6 +55,13 @@
       },
       "items": [
         {
+          "q": "Auf der Karte meines Familienmitglieds steht statt der Schrittzahl <b>„@guardian_steps_private“</b>, und auch die Benachrichtigungen enthalten keine Schritte.",
+          "a": [
+            "Die sendende Person hat <strong>entschieden, ihre Schrittzahl nicht zu zeigen</strong>. Das ist kein Berechtigungsproblem, deshalb erscheint auch kein roter Hinweis. Statt der Schritte sieht die Familie nur eine Aktivitätsstufe wie <b>„@guardian_activity_active“</b>.",
+            "Wer die App neu einrichtet, startet mit nicht geteilten Schritten. Um die Schritte zu zeigen, tippen Sie auf dem Telefon der sendenden Person auf <b>[@schedule_row_subtitle]</b> und schalten <b>„@share_steps_title“</b> ein. Vom Telefon der Familie aus lässt sich das nicht ändern."
+          ]
+        },
+        {
           "q": "Die Schrittzahl meines Familienmitglieds wird nicht angezeigt. Die Benachrichtigung „Heute N Schritte gegangen.“ kommt nicht an.",
           "a": [
             "Mit jedem täglichen Lebenszeichen wird auch <strong>die Schrittzahl des Tages</strong> übermittelt, sodass die Familie sieht, wie viel Bewegung es gab. Ist die Schrittzählung auf dem Telefon der sendenden Person nicht erlaubt, <strong>kommt das Lebenszeichen trotzdem an, nur die Schrittzahl fehlt.</strong>",

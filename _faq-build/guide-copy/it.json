@@ -50,7 +50,10 @@
       "h": "Aggiunga un numero (facoltativo)",
       "d": "Ecco come appare la scheda di questa persona nella schermata iniziale della famiglia. Il numero è <b>facoltativo</b> e, anche se inserito, non arriva sul nostro server: resta <b>solo sul telefono della famiglia</b>.",
       "illus": "cards",
-      "d_after": "Dopo aver chiamato e verificato di persona che va tutto bene, tocchi <b>[@guardian_confirm_safety]</b>. L'avviso viene revocato, lo stato torna normale e <b>gli altri caregiver</b> ricevono una conferma."
+      "d_after": [
+        "Il grafico dei passi compare solo se chi invia ha scelto di condividere i propri passi. All'inizio la condivisione è disattivata, quindi al posto del grafico si vede solo il livello di attività; può cambiarlo in qualsiasi momento con il pulsante <b>[@schedule_row_subtitle]</b> sul Suo telefono.",
+        "Dopo aver chiamato e verificato di persona che va tutto bene, tocchi <b>[@guardian_confirm_safety]</b>. L'avviso viene revocato, lo stato torna normale e <b>gli altri caregiver</b> ricevono una conferma."
+      ]
     },
     {
       "h": "Tocchi [@add_subject_connect] ed è fatta",

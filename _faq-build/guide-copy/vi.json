@@ -50,7 +50,10 @@
       "h": "Nhập số điện thoại (tùy chọn)",
       "d": "Thẻ của người này trên màn hình chính của gia đình trông như thế này. Số điện thoại là <b>tùy chọn</b>, và dù có nhập thì nó cũng không được gửi lên máy chủ mà chỉ nằm <b>trong máy của gia đình</b>.",
       "illus": "cards",
-      "d_after": "Sau khi gọi và tự mình xác nhận mọi việc vẫn ổn, hãy chạm <b>[@guardian_confirm_safety]</b>. Cảnh báo được gỡ, trạng thái trở lại bình thường, và <b>những người chăm sóc khác</b> sẽ nhận được thông báo xác nhận."
+      "d_after": [
+        "Biểu đồ số bước chỉ hiện khi người gửi chọn chia sẻ số bước. Ban đầu chế độ này tắt, nên thay cho biểu đồ chỉ thấy mức hoạt động; bạn có thể đổi bất cứ lúc nào bằng nút <b>[@schedule_row_subtitle]</b> trên điện thoại của mình.",
+        "Sau khi gọi và tự mình xác nhận mọi việc vẫn ổn, hãy chạm <b>[@guardian_confirm_safety]</b>. Cảnh báo được gỡ, trạng thái trở lại bình thường, và <b>những người chăm sóc khác</b> sẽ nhận được thông báo xác nhận."
+      ]
     },
     {
       "h": "Chạm [@add_subject_connect] là xong",

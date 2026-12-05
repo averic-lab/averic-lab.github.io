@@ -276,8 +276,9 @@ def app_tokens(code, app_all, nick1):
         # 않는다 — 홈은 빌드 시각에 문자열이 박혀서 날짜를 넣으면 저절로 낡는다.
         "APP_CHECK_TITLE": a["subject_home_check_title_last"],
         "APP_CHECK_BODY": a["subject_home_check_body_reported"].replace("@time", "18:00"),
-        "APP_SCHED_LBL": a["heartbeat_schedule_change"],
-        "APP_SCHED_DSC": a["heartbeat_daily_time"].replace("@time", "18:00"),
+        # 1.3.8 시간 버튼: 시각이 위, 아래 줄은 그 버튼이 여는 설정 두 가지(앱 schedule_row_button.dart)
+        "APP_SCHED_LBL": a["heartbeat_daily_time"].replace("@time", "18:00"),
+        "APP_SCHED_DSC": a["schedule_row_subtitle"],
         "APP_REPORT_DESC": a["subject_home_report_desc"],
         # "최대 5명" 섹션 — 연결관리 → 대상자 추가 → 대시보드 반영
         # 카운터는 등록 전/후 두 값이 다 필요해서 토큰을 둘로 나눠 둔다.

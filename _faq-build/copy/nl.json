@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "Op de kaart van mijn familielid staat <b>“@guardian_steps_private”</b> in plaats van het aantal stappen, en ook in de meldingen staan geen stappen.",
+          "a": [
+            "De verzender heeft dan <strong>gekozen de stappen niet te tonen</strong>. Dit is geen probleem met toestemmingen, daarom verschijnt er ook geen rode melding. In plaats van de stappen ziet de familie alleen een activiteitsniveau, zoals <b>“@guardian_activity_active”</b>.",
+            "Wie de app voor het eerst gebruikt, begint zonder dat de stappen gedeeld worden. Om de stappen te tonen, tikt u op de telefoon van de verzender op <b>[@schedule_row_subtitle]</b> en zet u <b>“@share_steps_title”</b> aan. Vanaf de telefoon van de familie kan dit niet worden gewijzigd."
+          ]
+        },
+        {
           "q": "De stappen van mijn familielid worden niet getoond. De melding “Vandaag N stappen gelopen” komt nooit binnen.",
           "a": [
             "De dagelijkse check-in brengt <strong>het aantal stappen van die dag</strong> mee, zodat de familie ziet hoeveel er bewogen is. Staat de toestemming uit op de telefoon van de verzender, dan <strong>komt de check-in nog steeds aan, maar ontbreken de stappen.</strong>",

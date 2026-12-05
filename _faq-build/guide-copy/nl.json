@@ -50,7 +50,10 @@
       "h": "Vul een telefoonnummer in (optioneel)",
       "d": "Zo ziet de kaart van deze persoon eruit op het beginscherm van de familie. Het nummer is <b>optioneel</b> en komt zelfs ingevuld niet op onze server terecht: het blijft <b>alleen op de telefoon van de familie</b>.",
       "illus": "cards",
-      "d_after": "Hebt u gebeld en zelf vastgesteld dat alles in orde is, tik dan op <b>[@guardian_confirm_safety]</b>. De waarschuwing vervalt, de weergave staat weer op normaal en <b>de andere contactpersonen</b> krijgen een bevestiging."
+      "d_after": [
+        "De stappengrafiek verschijnt alleen als de verzender ervoor kiest de stappen te delen. In het begin staat dit uit, dus ziet men in plaats van de grafiek alleen het activiteitsniveau; u kunt dit altijd wijzigen met de knop <b>[@schedule_row_subtitle]</b> op uw telefoon.",
+        "Hebt u gebeld en zelf vastgesteld dat alles in orde is, tik dan op <b>[@guardian_confirm_safety]</b>. De waarschuwing vervalt, de weergave staat weer op normaal en <b>de andere contactpersonen</b> krijgen een bevestiging."
+      ]
     },
     {
       "h": "Tik op [@add_subject_connect] en klaar",

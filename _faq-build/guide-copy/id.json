@@ -50,7 +50,10 @@
       "h": "Isi nomor telepon (opsional)",
       "d": "Beginilah kartu orang ini terlihat di layar utama keluarga. Nomor ini <b>opsional</b>, dan sekalipun diisi tidak dikirim ke server kami — hanya tersimpan <b>di ponsel keluarga</b>.",
       "illus": "cards",
-      "d_after": "Setelah menelepon dan memastikan sendiri bahwa semuanya baik, ketuk <b>[@guardian_confirm_safety]</b>. Peringatan dicabut, status kembali normal, dan <b>pendamping lain</b> menerima pemberitahuan konfirmasi."
+      "d_after": [
+        "Grafik langkah hanya muncul jika pengirim memilih membagikan jumlah langkah. Awalnya ini nonaktif, jadi yang terlihat hanya tingkat aktivitas sebagai ganti grafik; Anda dapat mengubahnya kapan saja lewat tombol <b>[@schedule_row_subtitle]</b> di ponsel Anda.",
+        "Setelah menelepon dan memastikan sendiri bahwa semuanya baik, ketuk <b>[@guardian_confirm_safety]</b>. Peringatan dicabut, status kembali normal, dan <b>pendamping lain</b> menerima pemberitahuan konfirmasi."
+      ]
     },
     {
       "h": "Ketuk [@add_subject_connect], selesai",

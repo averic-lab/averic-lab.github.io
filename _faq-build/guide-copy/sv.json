@@ -50,7 +50,10 @@
       "h": "Fyll i ett telefonnummer (valfritt)",
       "d": "Så här ser personens kort ut på familjens startskärm. Numret är <b>valfritt</b>, och även ifyllt når det aldrig vår server — det stannar <b>bara i familjens telefon</b>.",
       "illus": "cards",
-      "d_after": "När du har ringt och själv förvissat dig om att allt står rätt till, tryck på <b>[@guardian_confirm_safety]</b>. Varningen hävs, läget återgår till normalt och <b>de övriga kontaktpersonerna</b> får en bekräftelse."
+      "d_after": [
+        "Stegdiagrammet visas bara om avsändaren har valt att dela sina steg. Från början är det avstängt, så i stället för diagrammet syns bara aktivitetsnivån; du kan ändra det när som helst med knappen <b>[@schedule_row_subtitle]</b> i din telefon.",
+        "När du har ringt och själv förvissat dig om att allt står rätt till, tryck på <b>[@guardian_confirm_safety]</b>. Varningen hävs, läget återgår till normalt och <b>de övriga kontaktpersonerna</b> får en bekräftelse."
+      ]
     },
     {
       "h": "Tryck på [@add_subject_connect] så är det klart",

@@ -59,6 +59,13 @@
       },
       "items": [
         {
+          "q": "På min anhörigas kort står <b>”@guardian_steps_private”</b> i stället för antal steg, och aviseringarna visar inte heller några steg.",
+          "a": [
+            "Det betyder att avsändaren har <strong>valt att inte visa sina steg</strong>. Det är inget behörighetsproblem, därför visas inte heller något rött meddelande. I stället för steg ser familjen bara en aktivitetsnivå, till exempel <b>”@guardian_activity_active”</b>.",
+            "När man börjar använda appen delas stegen inte. Om du vill visa dem trycker du på <b>[@schedule_row_subtitle]</b> i avsändarens telefon och slår på <b>”@share_steps_title”</b>. Det går inte att ändra från familjens telefon."
+          ]
+        },
+        {
           "q": "Min anhörigas steg visas inte. Aviseringen ”Du gick N steg i dag” kommer aldrig.",
           "a": [
             "Dagens incheckning har <strong>dagens antal steg</strong> med sig, så att familjen ser hur mycket rörelse det blivit. Är behörigheten avstängd i avsändarens telefon <strong>kommer incheckningen fram som vanligt, men stegen saknas.</strong>",

@@ -117,8 +117,10 @@ def extra(st, app, w):
     """단계 설명 아래에 붙는 그림 + 이어지는 설명."""
     if st.get("illus") != "cards" and not st.get("d_after"):
         return ""
-    after = (f'<p class="d">{fill(st["d_after"], app, w)}</p>'
-             if st.get("d_after") else "")
+    da = st.get("d_after")
+    if isinstance(da, str):
+        da = [da]
+    after = "".join(f'<p class="d">{fill(x, app, w)}</p>' for x in (da or []))
     cards = render_cards(app) if st.get("illus") == "cards" else ""
     return f'<div class="extra">{cards}{after}</div>'
 

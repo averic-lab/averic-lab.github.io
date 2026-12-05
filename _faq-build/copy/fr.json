@@ -55,6 +55,13 @@
       },
       "items": [
         {
+          "q": "La carte de mon proche affiche <b>« @guardian_steps_private »</b> au lieu du nombre de pas, et les notifications n’indiquent pas non plus les pas.",
+          "a": [
+            "La personne qui donne de ses nouvelles a <strong>choisi de ne pas montrer son nombre de pas</strong>. Ce n’est pas un problème d’autorisation : aucun message rouge n’apparaît. À la place des pas, la famille ne voit qu’un niveau d’activité, par exemple <b>« @guardian_activity_active »</b>.",
+            "À la première utilisation de l’application, le partage des pas est désactivé. Pour montrer les pas, sur le téléphone de la personne qui donne de ses nouvelles, appuyez sur <b>[@schedule_row_subtitle]</b> puis activez <b>« @share_steps_title »</b>. Ce réglage ne peut pas être modifié depuis le téléphone de la famille."
+          ]
+        },
+        {
           "q": "Le nombre de pas de mon proche ne s’affiche pas. La notification « N pas aujourd’hui » n’arrive jamais.",
           "a": [
             "Chaque jour, les nouvelles transmettent aussi <strong>le nombre de pas de la journée</strong>, pour que la famille voie combien la personne a bougé. Si l’autorisation de comptage des pas est désactivée sur le téléphone de la personne qui donne de ses nouvelles, <strong>les nouvelles arrivent toujours, mais sans le nombre de pas.</strong>",

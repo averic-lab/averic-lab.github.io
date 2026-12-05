@@ -50,7 +50,10 @@
       "h": "Ajoutez un numéro (facultatif)",
       "d": "Voici la fiche de cette personne sur l'écran d'accueil de la famille. Le numéro est <b>facultatif</b> : même renseigné, il n'arrive jamais sur notre serveur et reste <b>uniquement sur le téléphone de la famille</b>.",
       "illus": "cards",
-      "d_after": "Après avoir appelé et constaté que tout va bien, appuyez sur <b>[@guardian_confirm_safety]</b>. L’alerte est levée, l’affichage revient à la normale, et <b>les autres aidants qui veillent avec vous</b> reçoivent une notification de confirmation."
+      "d_after": [
+        "Le graphique des pas n’apparaît que si la personne qui donne de ses nouvelles a choisi de partager ses pas. Ce partage est désactivé au départ : seul le niveau d’activité s’affiche alors à la place du graphique. Vous pouvez le modifier à tout moment avec le bouton <b>[@schedule_row_subtitle]</b> de votre téléphone.",
+        "Après avoir appelé et constaté que tout va bien, appuyez sur <b>[@guardian_confirm_safety]</b>. L’alerte est levée, l’affichage revient à la normale, et <b>les autres aidants qui veillent avec vous</b> reçoivent une notification de confirmation."
+      ]
     },
     {
       "h": "Appuyez sur [@add_subject_connect], c'est terminé",

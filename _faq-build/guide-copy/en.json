@@ -50,7 +50,10 @@
       "h": "Add a phone number (optional)",
       "d": "This is how the person's card looks on your family's home screen. The number is <b>optional</b>, and even when it is filled in it never reaches our server — it stays <b>only on the family's phone</b>.",
       "illus": "cards",
-      "d_after": "Once you have called and confirmed that everything is fine, tap <b>[@guardian_confirm_safety]</b>. The alert clears, the status returns to normal, and <b>the other guardians watching along</b> receive a confirmation notice."
+      "d_after": [
+        "The step chart appears only if the sender has chosen to share their step count. Sharing starts off, so at first only the activity level shows instead of the chart; you can change it at any time with the <b>[@schedule_row_subtitle]</b> button on your phone.",
+        "Once you have called and confirmed that everything is fine, tap <b>[@guardian_confirm_safety]</b>. The alert clears, the status returns to normal, and <b>the other guardians watching along</b> receive a confirmation notice."
+      ]
     },
     {
       "h": "Tap [@add_subject_connect] and you are done",

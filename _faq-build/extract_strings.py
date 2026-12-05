@@ -48,8 +48,9 @@ KEYS = [
     "subject_home_share_title",
     "subject_home_check_title_last",
     "subject_home_check_body_reported",
-    "heartbeat_schedule_change",
+    "heartbeat_schedule_change",   # 1.3.8부터 목업에서는 안 쓰지만 웹 계약 키로 남긴다
     "heartbeat_daily_time",
+    "schedule_row_subtitle",       # 1.3.8 시간 버튼 아랫줄 "안부 시간 · 걸음수 공개"
     "subject_home_report_button",
     "subject_home_report_desc",
     "subject_home_emergency_button",
@@ -125,6 +126,8 @@ KEYS = [
     "guardian_last_check_hours",
     "guardian_activity_prefix",
     "guardian_activity_active",
+    "guardian_steps_private",      # 1.3.8 걸음수 비공개 카드 표시 — FAQ 인용
+    "share_steps_title",           # 1.3.8 걸음수 공개 스위치 이름 — FAQ·사용설명 인용
     "guardian_chart_y_axis_steps",
     "guardian_chart_x_axis_last_7_days",
     # 홈 "도움이 필요해요" 섹션 — 긴급 요청 흐름 목업 (i18n/build.py 가 쓴다)

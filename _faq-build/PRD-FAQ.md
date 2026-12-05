@@ -51,6 +51,19 @@ safety_home 화면의 권한 관련 안내 3가지. **이 범위를 넓히지 �
 `permission_hibernation_go_to_settings`는 배터리 다이얼로그 버튼([설정 열기])으로 여전히 쓰이고,
 나머지 셋은 앱 저장소가 "웹 계약 키"로 보존하고 있어 지금 빼면 두 저장소 문서가 어긋난다.
 
+### 걸음 수 비공개 항목 — 권한과 무관한데 ② 섹션에 둔다 (2026-12-05, 앱 1.3.8)
+
+앱 1.3.8부터 안부를 보내는 분이 **걸음 수를 가족에게 보여 줄지 고른다**(새로 시작한 분은 비공개, 서버
+`users.share_steps`). 비공개면 가족 카드에 그래프 대신 `@guardian_steps_private`와 활동량만 보이고, 정상 안부
+푸시에도 걸음 수 대신 활동량이 붙는다. 사용자가 겪는 증상("걸음 수가 안 보여요")이 ② 걸음수 권한과 같아서
+**② 섹션 맨 앞 질문**으로 넣었다(§2 "범위를 넓히지 말 것"의 의도된 예외 — 새 경고·스포트라이트는 추가하지 않음).
+- ⚠️ ② 섹션의 [화면에서 어디에 있는지 보기]는 **빨간 권한 안내**를 비춘다. 이 항목 답변은 그래서 "권한 문제가
+  아니며 빨간 안내도 뜨지 않는다"를 반드시 말한다 — 빼면 비공개를 권한 문제로 읽게 된다.
+- 스위치 이름은 `@share_steps_title`, 여는 버튼은 `@schedule_row_subtitle`로 인용한다(번역하지 않는다).
+- 사용설명 8단계 카드는 **공개 대상자** 모습이다(그래프·30 달력). 그 아래 `d_after` 첫 문단이 "공개했을 때만
+  그래프가 보이고 처음에는 비공개"라고 알린다 — G+S로 새로 켜는 사람이 정확히 비공개로 시작하는 경우라서다.
+  비공개 카드의 활동량 애니메이션은 CSS로 옮기지 않는다. `d_after`는 문자열 또는 문단 목록이다.
+
 ### 해외여행 섹션 — safety_home과 무관한 별도 블록 (2026-09-25)
 
 앱이 기기 시간대를 서버에 계속 갱신하게 되면서(앱 저장소 `PRD-FrontEnd.md` §2.2.3) 생긴
@@ -133,7 +146,7 @@ safety_home 화면의 권한 관련 안내 3가지. **이 범위를 넓히지 �
 | --- | --- |
 | 경고 3종 | `stability_battery_warning_short`, `gs_activity_permission_denied_warning`, `location_permission_warning` |
 | 다이얼로그 버튼 | `permission_hibernation_go_to_settings`(배터리 [설정 열기]), `common_later` — `permission_hibernation_title`·`_highlight`·`_message`는 FAQ에서 더 이상 쓰지 않지만 §2의 이유로 `KEYS`에 남아 있다 |
-| 화면 맥락 | `app_name`, `subject_home_share_title`, `subject_home_check_title_last`, `subject_home_check_body_reported`, `heartbeat_schedule_change`, `heartbeat_daily_time`, `subject_home_report_button`, `_desc`, `subject_home_emergency_button`, `_desc` |
+| 화면 맥락 | `app_name`, `subject_home_share_title`, `subject_home_check_title_last`, `subject_home_check_body_reported`, `heartbeat_schedule_change`(1.3.8부터 목업 미사용·계약 키로 유지), `heartbeat_daily_time`, `schedule_row_subtitle`, `subject_home_report_button`, `_desc`, `subject_home_emergency_button`, `_desc` |
 
 ### 실행
 ```bash
@@ -182,6 +195,7 @@ git diff app-strings.json                     # 무엇이 바뀌었는지 확인
 ### 화면 맥락 (경고 위치를 보여주기 위한 배경)
 `app bar(☰ + 앱이름)` → 헤더 → ① → 안전코드 카드 → ② → 상태 카드 → 시각 변경 → 안전 보고 → 긴급 → ③
 
+- 시간 버튼(1.3.8, 앱 `schedule_row_button.dart`): **위 줄이 시각**(`heartbeat_daily_time`, 18 w700), **아래 줄이 그 버튼이 여는 설정 두 가지**(`schedule_row_subtitle` "안부 시간 · 걸음수 공개", 12 w600). 이전의 "안부 시간 변경 / 매일 18:00" 순서로 되돌리지 말 것 — 홈(`i18n/build.py` `APP_SCHED_*`)·FAQ·사용설명 세 곳이 같다
 - 안전코드 카드: `linear-gradient(135deg, #123C63, #1D6FA5)` + 흰 원 2개(7%·5%) + 코드 `42px w800 letter-spacing 3`
 - 상태 카드: 흰 배경 + 좌측 5px 바 `#00685E` + 28px 원형 배지 `#FDECEC`
 - 시각 변경 / 안전 보고: `#E0F2F1` 채움 + 40px 배지 + 라벨 `18 w700` + 설명 `12 w600`
