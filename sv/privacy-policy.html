@@ -57,7 +57,7 @@
 <body>
 
 <h1>Integritetspolicy</h1>
-<p class="date">Ikrafttr&auml;dande: 27 april 2026 | Senast uppdaterad: 24 oktober 2026</p>
+<p class="date">Ikrafttr&auml;dande: 27 april 2026 | Senast uppdaterad: 5 december 2026</p>
 
 <p>Anbu ("vi", "oss" eller "v&aring;r") &auml;r engagerade i att skydda din integritet. Denna integritetspolicy f&ouml;rklarar hur vi samlar in, anv&auml;nder, lagrar och skyddar information n&auml;r du anv&auml;nder mobilapplikationen Anbu ("Tj&auml;nsten"). Genom att anv&auml;nda Tj&auml;nsten godk&auml;nner du de rutiner som beskrivs i denna policy.</p>
 
@@ -139,10 +139,15 @@
   <li><strong>Smeknamn:</strong> Smeknamnet som en kontaktperson ger en ansluten person (t.ex. ”Mamma”) sparas på vår server så att pushnotiser kan visa vems notis det är. Det raderas när anslutningen tas bort eller kontot raderas.</li>
   <li><strong>Nödmeddelande:</strong> När personen trycker på ”Jag behöver hjälp” kan ett kort meddelande (högst 100 tecken) läggas till. Det levereras till anslutna kontaktpersoner och raderas tillsammans med nödplatsen vid midnatt i personens tidszon (inom 24 timmar).</li>
   <li><strong>Aktivitetssignal:</strong> För att undvika falsklarm kontrollerar appen när en incheckning skickas om det finns tecken på aktivitet: dagens steg, om telefonen används just då (skärmen på i Android; upplåst i iOS) och i iOS om Anbu-appen har öppnats den dagen. Endast ett enda ja/nej-resultat skickas. Upplåsnings- eller skärmhistorik, hur ofta telefonen används och användning av andra appar registreras inte.</li>
-  <li><strong>Antal steg:</strong> Dagens totala antal steg (från midnatt) skickas med varje incheckning, tillsammans med föregående dags summa om den inte kunde skickas. Anslutna kontaktpersoner kan se det dagliga antalet steg.</li>
   <li><strong>Plats:</strong> Plats samlas in endast när personen trycker på ”Jag behöver hjälp” – aldrig vid vanliga incheckningar eller i bakgrunden.</li>
   <li><strong>Språkinställning:</strong> Sparas så att notiser skickas på ditt språk.</li>
   <li><strong>Enhets-ID i iOS:</strong> I iOS sparas ett slumpmässigt genererat enhets-ID i nyckelringen så att samma enhet kan kännas igen efter att appen installerats om. Det innehåller inga personuppgifter och används inte för spårning.</li>
+</ul>
+
+<h3>Ytterligare information (5 december 2026)</h3>
+<ul>
+  <li><strong>Antal steg:</strong> Dagens totala antal steg (från midnatt) skickas med varje incheckning; summor för tidigare dagar (upp till 9) som inte kunde skickas skickas senare. Det är den närstående som bestämmer om kontaktpersonerna ser det dagliga antalet steg (dolt som standard för nya användare). Om stegen är dolda ser kontaktpersonerna bara en aktivitetsnivå (Mycket aktiv, Aktiv, Låg aktivitet) i stället för stegen; stegen sparas fortfarande på servern för att bestämma nivån.</li>
+  <li><strong>Enhetens status (Android):</strong> För att kontrollera att incheckningar kommer fram i tid skickar appen i Android med varje incheckning några uppgifter om enhetens status: Android-version, om bakgrundsaktivitet är begränsad, appens vilolägesgrupp, om appen är undantagen från batterioptimering, om enheten är i viloläge (Doze), om notiser är tillåtna, samt vägen som incheckningen skickades och uppgifter om hanteringen av push-notisen. Uppgifterna raderas automatiskt efter 30 dagar tillsammans med incheckningshistoriken och används inte för att bedöma statusen eller för reklam.</li>
 </ul>
 
 <h2>2. Hur vi anv&auml;nder din information</h2>
@@ -198,7 +203,7 @@
 <h2>4. Delning av data</h2>
 <p>Vi s&auml;ljer, byter eller hyr inte ut din information till tredje part. Vi delar information endast under f&ouml;ljande begr&auml;nsade omst&auml;ndigheter:</p>
 <ol>
-  <li><strong>Koppling mellan kontaktperson och n&auml;rst&aring;ende:</strong> N&auml;r en n&auml;rst&aring;ende delar sin inbjudningskod med en kontaktperson f&aring;r kontaktpersonen den n&auml;rst&aring;endes h&auml;lsostatus (heartbeat mottaget/uteblivet, batteriniv&aring;). Inga personuppgifter delas &mdash; bara h&auml;lsodata p&aring; enhetsniv&aring;.</li>
+  <li><strong>Koppling mellan kontaktperson och n&auml;rst&aring;ende:</strong> N&auml;r en n&auml;rst&aring;ende delar sin inbjudningskod med en kontaktperson f&aring;r kontaktpersonen den n&auml;rst&aring;endes h&auml;lsostatus (heartbeat mottaget/uteblivet, batteriniv&aring;, antal steg &ndash; eller bara en aktivitetsniv&aring; om den n&auml;rst&aring;ende d&ouml;ljer stegen). Inga personuppgifter delas &mdash; bara h&auml;lsodata p&aring; enhetsniv&aring;.</li>
   <li><strong>Delning av plats vid n&ouml;dhj&auml;lpsbeg&auml;ran:</strong> N&auml;r den n&auml;rst&aring;ende sj&auml;lv trycker p&aring; knappen [🚨 Jag beh&ouml;ver hj&auml;lp] i appen och har samtyckt till att dela platsdata, delas den aktuella positionen (latitud, longitud och noggrannhet) en g&aring;ng med samtliga anslutna kontaktpersoner. Om platsbeh&ouml;righeten nekas eller om GPS-position inte kan fastst&auml;llas skickas n&ouml;daviseringen utan platsdata.</li>
   <li><strong>R&auml;ttsliga krav:</strong> N&auml;r det kr&auml;vs enligt till&auml;mplig lag, f&ouml;rordning eller giltigt r&auml;ttsligt f&ouml;rfarande.</li>
 </ol>

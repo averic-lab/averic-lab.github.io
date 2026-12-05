@@ -57,7 +57,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="date">Effective Date: April 27, 2026 | Last Updated: October 24, 2026</p>
+<p class="date">Effective Date: April 27, 2026 | Last Updated: December 5, 2026</p>
 
 <p>Anbu ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you use the Anbu mobile application (the "Service"). By using the Service, you agree to the practices described in this policy.</p>
 
@@ -107,8 +107,13 @@
   <tbody>
     <tr>
       <td>Step Count (Subject)</td>
-      <td>Total steps for the current day (from midnight), and the previous day's total if it could not be sent</td>
-      <td>Activity verification (not collected if permission is denied)</td>
+      <td>Total steps for the current day (from midnight), and totals for past days (up to 9) that could not be sent earlier</td>
+      <td>Activity verification and, if the subject chooses to share steps, display to connected guardians. If the subject keeps steps hidden (the default for new subjects), guardians see only an activity level (Very active, Active, Could move more); steps are still stored to determine it. Not collected if permission is denied.</td>
+    </tr>
+    <tr>
+      <td>Device State (Subject, Android)</td>
+      <td>Android version, whether background activity is restricted, app standby bucket, whether the app is exempt from battery optimization, whether the device is in Doze, whether notifications are allowed, and how the wellness check was sent (with push processing details)</td>
+      <td>Checking that wellness checks arrive on time. Deleted together with wellness check logs after 30 days; not used to judge wellness status or for advertising.</td>
     </tr>
     <tr>
       <td>Location Data (Subject, Optional)</td>
@@ -206,7 +211,7 @@
 <h2>4. Data Sharing</h2>
 <p>We do not sell, trade, or rent your information to third parties. We share information only in the following limited circumstances:</p>
 <ol>
-  <li><strong>Guardian-Subject Connection:</strong> When a subject shares their invite code with a guardian, the guardian receives the subject's wellness status (heartbeat received/missed, battery level, daily step count). No personal information is shared — only device-level wellness data.</li>
+  <li><strong>Guardian-Subject Connection:</strong> When a subject shares their invite code with a guardian, the guardian receives the subject's wellness status (heartbeat received/missed, battery level, daily step count, or only an activity level if the subject keeps steps hidden). No personal information is shared — only device-level wellness data.</li>
   <li><strong>Location Sharing During Emergency Help Requests:</strong> When the subject directly taps the [🚨] emergency help button in the app and consents to location sharing, the current location (latitude, longitude, and accuracy) is provided one time to all connected guardians. If location permission is denied or a GPS signal is unavailable, only the emergency alert is delivered without any location data.</li>
   <li><strong>Advertising:</strong> The Google Mobile Ads SDK collects the advertising data described in Section 1.1 to show ads. We do not share wellness data (steps, check-ins, location, nicknames or emergency messages) with advertising networks.</li>
   <li><strong>Legal Requirements:</strong> When required by applicable law, regulation, or valid legal process.</li>

@@ -57,7 +57,7 @@
 <body>
 
 <h1>Kebijakan Privasi</h1>
-<p class="date">Tanggal berlaku: 27 April 2026 | Pembaruan terakhir: 24 Oktober 2026</p>
+<p class="date">Tanggal berlaku: 27 April 2026 | Pembaruan terakhir: 5 Desember 2026</p>
 
 <p>Anbu ("kami") berkomitmen untuk melindungi privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, menyimpan, dan melindungi informasi saat Anda menggunakan aplikasi seluler Anbu ("Layanan"). Dengan menggunakan Layanan, Anda menyetujui praktik yang dijelaskan dalam kebijakan ini.</p>
 
@@ -133,10 +133,15 @@
   <li><strong>Nama panggilan:</strong> Nama panggilan yang diberikan pendamping kepada orang tersayang yang terhubung (mis. "Ibu") disimpan di server kami agar notifikasi push dapat menunjukkan milik siapa notifikasi tersebut. Nama ini dihapus saat koneksi dilepas atau akun dihapus.</li>
   <li><strong>Pesan darurat:</strong> Saat mengetuk "Saya butuh bantuan", pengguna dapat menambahkan pesan singkat (hingga 100 karakter). Pesan dikirim ke pendamping yang terhubung dan dihapus bersama lokasi darurat pada tengah malam sesuai zona waktu orang tersebut (dalam 24 jam).</li>
   <li><strong>Sinyal aktivitas:</strong> Untuk menghindari peringatan palsu, saat mengirim kabar aplikasi memeriksa apakah ada tanda aktivitas: langkah hari ini, apakah ponsel sedang digunakan saat itu (layar menyala di Android; tidak terkunci di iOS), dan di iOS apakah aplikasi Anbu dibuka pada hari itu. Hanya satu hasil ya/tidak yang dikirim. Riwayat buka kunci atau layar, seberapa sering ponsel digunakan, dan penggunaan aplikasi lain tidak dicatat.</li>
-  <li><strong>Jumlah langkah:</strong> Total langkah hari itu (sejak tengah malam) dikirim bersama setiap kabar, beserta total hari sebelumnya jika belum dapat dikirim. Pendamping yang terhubung dapat melihat jumlah langkah harian.</li>
   <li><strong>Lokasi:</strong> Lokasi hanya dikumpulkan saat mengetuk "Saya butuh bantuan" — tidak pernah selama kabar harian atau di latar belakang.</li>
   <li><strong>Pengaturan bahasa:</strong> Disimpan untuk mengirim notifikasi dalam bahasa Anda.</li>
   <li><strong>ID perangkat di iOS:</strong> Di iOS, ID perangkat yang dibuat secara acak disimpan di Rantai Kunci agar perangkat yang sama dapat dikenali setelah aplikasi dipasang ulang. ID ini tidak berisi informasi pribadi dan tidak digunakan untuk pelacakan.</li>
+</ul>
+
+<h3>Informasi Tambahan (5 Desember 2026)</h3>
+<ul>
+  <li><strong>Jumlah langkah:</strong> Total langkah hari itu (sejak tengah malam) dikirim bersama setiap kabar; total hari-hari sebelumnya (hingga 9 hari) yang belum terkirim akan dikirim kemudian. Orang tersayang yang menentukan apakah pendamping dapat melihat jumlah langkah harian (disembunyikan secara bawaan untuk pengguna baru). Jika disembunyikan, pendamping hanya melihat tingkat aktivitas (Sangat aktif, Aktif, Kurang gerak) sebagai ganti jumlah langkah; langkah tetap disimpan di server untuk menentukan tingkat ini.</li>
+  <li><strong>Status perangkat (Android):</strong> Untuk memeriksa apakah kabar sampai tepat waktu, di Android aplikasi mengirim beberapa informasi status perangkat bersama setiap kabar: versi Android, apakah aktivitas latar belakang dibatasi, grup siaga aplikasi, apakah aplikasi dikecualikan dari pengoptimalan baterai, apakah perangkat dalam mode istirahat (Doze), apakah notifikasi diizinkan, serta jalur pengiriman kabar dan data pemrosesan notifikasi push. Data ini otomatis dihapus setelah 30 hari bersama riwayat kabar dan tidak digunakan untuk menilai status maupun untuk iklan.</li>
 </ul>
 
 <h2>2. Bagaimana Kami Menggunakan Informasi Anda</h2>
@@ -192,7 +197,7 @@
 <h2>4. Berbagi Data</h2>
 <p>Kami tidak menjual, memperdagangkan, atau menyewakan informasi Anda kepada pihak ketiga. Kami membagikan informasi hanya dalam keadaan terbatas berikut:</p>
 <ol>
-  <li><strong>Koneksi Pendamping-Orang Tersayang:</strong> Ketika Orang Tersayang membagikan Kode Undangan mereka kepada Pendamping, Pendamping menerima status kesejahteraan Orang Tersayang (heartbeat diterima/tidak diterima, level baterai). Tidak ada informasi pribadi yang dibagikan &mdash; hanya data kesejahteraan tingkat perangkat.</li>
+  <li><strong>Koneksi Pendamping-Orang Tersayang:</strong> Ketika Orang Tersayang membagikan Kode Undangan mereka kepada Pendamping, Pendamping menerima status kesejahteraan Orang Tersayang (heartbeat diterima/tidak diterima, level baterai, jumlah langkah &mdash; atau hanya tingkat aktivitas jika Orang Tersayang menyembunyikan langkahnya). Tidak ada informasi pribadi yang dibagikan &mdash; hanya data kesejahteraan tingkat perangkat.</li>
   <li><strong>Pengiriman lokasi saat permintaan bantuan darurat:</strong> Hanya ketika Orang Tersayang menekan sendiri tombol [🚨 Saya butuh bantuan] di dalam aplikasi dan menyetujui pembagian informasi lokasi, lokasi saat ini (garis lintang, garis bujur, akurasi) akan dikirimkan satu kali kepada seluruh Pendamping yang terhubung. Jika izin lokasi ditolak atau perangkat tidak menerima sinyal GPS, hanya notifikasi darurat yang dikirim tanpa lokasi.</li>
   <li><strong>Persyaratan Hukum:</strong> Ketika diwajibkan oleh hukum, peraturan, atau proses hukum yang berlaku.</li>
 </ol>
