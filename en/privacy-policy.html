@@ -57,11 +57,11 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="date">Effective Date: April 27, 2026 | Last Updated: December 5, 2026</p>
+<p class="date">Effective Date: April 27, 2026 | Last Updated: December 8, 2026</p>
 
 <p>Anbu ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you use the Anbu mobile application (the "Service"). By using the Service, you agree to the practices described in this policy.</p>
 
-<p>We designed Anbu with a <strong>privacy-first approach</strong>. We do not collect personal information such as your name, phone number, or email address. Location is collected only when the subject taps the emergency help button, as described below. The Service operates using device-level identifiers and minimal activity data (such as step count) necessary for wellness check functionality.</p>
+<p>We designed Anbu with a <strong>privacy-first approach</strong>. We do not collect personal information such as your name, phone number, or email address. Location is collected only when the subject taps the emergency help button or taps one of their own wellness-check notifications to share it, as described below. The Service operates using device-level identifiers and minimal activity data (such as step count) necessary for wellness check functionality.</p>
 
 <h2>1. Information We Collect</h2>
 
@@ -118,7 +118,7 @@
     <tr>
       <td>Location Data (Subject, Optional)</td>
       <td>Latitude, longitude, accuracy radius, and timestamp</td>
-      <td>Provided one time to connected guardians only when the subject directly taps the [🚨] emergency help button. Not collected during routine wellness checks. If location permission is denied or GPS is unavailable, the emergency notification is still delivered without location data.</td>
+      <td>Provided one time to connected guardians only when the subject directly taps the [🚨] emergency help button, or taps one of their own wellness-check notifications to share their location (tapping today’s notification saying the wellness check was delivered sends it right away, as the notification states; tapping any other wellness-check notification asks first). Not collected during routine wellness checks or in the background. If location permission is denied or GPS is unavailable, the emergency notification is still delivered without location data, and a location share is not sent.</td>
     </tr>
     <tr>
       <td>Subscription (Guardian)</td>
@@ -158,6 +158,7 @@
   <li><strong>Wellness Check Service:</strong> Collecting heartbeat signals from the subject's device and notifying guardians of wellness status.</li>
   <li><strong>Alert Notifications:</strong> Sending step-by-step alerts (Caution → Warning → Urgent) to guardians when a subject's heartbeat is not received.</li>
   <li><strong>Emergency Help Request Handling:</strong> When the subject directly taps the emergency help button, an immediate notification is sent to all connected guardians. If the user consents to location sharing, the current location (latitude, longitude, and accuracy) is included with the alert.</li>
+  <li><strong>Location Sharing from Wellness-Check Notifications:</strong> When the subject taps one of their own wellness-check notifications to share their location, the current location (latitude, longitude, and accuracy) is sent to all connected guardians.</li>
   <li><strong>Device Status Monitoring:</strong> Informing guardians of low battery, app termination, or other conditions that may affect wellness checks.</li>
   <li><strong>Advertising:</strong> Showing banner ads through Google AdMob to users without a paid subscription. Wellness data is never used for advertising.</li>
   <li><strong>Subscription Management:</strong> Verifying in-app purchase receipts and managing guardian service access.</li>
@@ -191,7 +192,7 @@
       <td>Deleted together with the guardian-subject connection</td>
     </tr>
     <tr>
-      <td>Emergency help request location data and message</td>
+      <td>Emergency help request location data and message, and location shared from wellness-check notifications</td>
       <td>Up to 24 hours</td>
       <td>Automatically deleted along with notification records at midnight in the subject's device timezone</td>
     </tr>
@@ -213,6 +214,7 @@
 <ol>
   <li><strong>Guardian-Subject Connection:</strong> When a subject shares their invite code with a guardian, the guardian receives the subject's wellness status (heartbeat received/missed, battery level, daily step count, or only an activity level if the subject keeps steps hidden). No personal information is shared — only device-level wellness data.</li>
   <li><strong>Location Sharing During Emergency Help Requests:</strong> When the subject directly taps the [🚨] emergency help button in the app and consents to location sharing, the current location (latitude, longitude, and accuracy) is provided one time to all connected guardians. If location permission is denied or a GPS signal is unavailable, only the emergency alert is delivered without any location data.</li>
+  <li><strong>Location Sharing from Wellness-Check Notifications:</strong> When the subject taps one of their own wellness-check notifications to share their location, the current location (latitude, longitude, and accuracy) is provided one time to all connected guardians. Tapping today’s notification saying the wellness check was delivered sends it right away, as the notification states; tapping any other wellness-check notification (for example, one saying the check-in has not been sent yet, or a notification from an earlier day) asks first. The location is obtained once, only while the app is open, and nothing is sent if it cannot be obtained.</li>
   <li><strong>Advertising:</strong> The Google Mobile Ads SDK collects the advertising data described in Section 1.1 to show ads. We do not share wellness data (steps, check-ins, location, nicknames or emergency messages) with advertising networks.</li>
   <li><strong>Legal Requirements:</strong> When required by applicable law, regulation, or valid legal process.</li>
 </ol>

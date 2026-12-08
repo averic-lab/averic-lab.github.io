@@ -57,11 +57,11 @@
 <body>
 
 <h1>Datenschutzrichtlinie</h1>
-<p class="date">Gültig ab: 27. April 2026 | Letzte Aktualisierung: 5. Dezember 2026</p>
+<p class="date">Gültig ab: 27. April 2026 | Letzte Aktualisierung: 8. Dezember 2026</p>
 
 <p>Anbu ("wir", "uns" oder "unser") verpflichtet sich zum Schutz Ihrer Privatsphäre. Diese Datenschutzrichtlinie erläutert, wie wir Informationen erheben, verwenden, speichern und schützen, wenn Sie die mobile Anwendung Anbu (den "Dienst") nutzen. Durch die Nutzung des Dienstes stimmen Sie den in dieser Richtlinie beschriebenen Verfahren zu.</p>
 
-<p>Wir haben Anbu nach dem Grundsatz <strong>"Datenschutz durch Technikgestaltung" (Privacy by Design)</strong> entwickelt. Wir erheben keine personenbezogenen Daten wie Ihren Namen, Ihre Telefonnummer oder E-Mail-Adresse. Den Standort erheben wir nur, wenn die verbundene Person die Notfall-Schaltfläche antippt (siehe unten). Der Dienst arbeitet ausschließlich mit gerätebezogenen Kennungen und den für die Funktion des täglichen Lebenszeichens erforderlichen minimalen Aktivitätsdaten (z. B. Schrittzahl).</p>
+<p>Wir haben Anbu nach dem Grundsatz <strong>"Datenschutz durch Technikgestaltung" (Privacy by Design)</strong> entwickelt. Wir erheben keine personenbezogenen Daten wie Ihren Namen, Ihre Telefonnummer oder E-Mail-Adresse. Den Standort erheben wir nur, wenn die verbundene Person die Notfall-Schaltfläche antippt oder eine ihrer eigenen Lebenszeichen-Benachrichtigungen antippt, um ihn zu teilen (siehe unten). Der Dienst arbeitet ausschließlich mit gerätebezogenen Kennungen und den für die Funktion des täglichen Lebenszeichens erforderlichen minimalen Aktivitätsdaten (z. B. Schrittzahl).</p>
 
 <h2>1. Von uns erhobene Daten</h2>
 
@@ -139,7 +139,6 @@
   <li><strong>Spitznamen:</strong> Der Spitzname, den eine Kontaktperson einer verbundenen Person gibt (z. B. „Mama“), wird auf unserem Server gespeichert, damit Push-Benachrichtigungen zeigen können, von wem sie stammen. Er wird gelöscht, wenn die Verbindung aufgehoben oder das Konto gelöscht wird.</li>
   <li><strong>Notfallnachricht:</strong> Beim Antippen von „Ich brauche Hilfe“ kann eine kurze Nachricht (bis zu 100 Zeichen) hinzugefügt werden. Sie wird an die verbundenen Kontaktpersonen übermittelt und zusammen mit dem Notfallstandort um Mitternacht in der Zeitzone der Person gelöscht (innerhalb von 24 Stunden).</li>
   <li><strong>Aktivitätssignal:</strong> Um Fehlalarme zu vermeiden, prüft die App beim Senden eines Lebenszeichens, ob es Anzeichen von Aktivität gibt: die heutigen Schritte, ob das Telefon in diesem Moment genutzt wird (unter Android: Bildschirm an; unter iOS: entsperrt) und unter iOS, ob die Anbu-App an diesem Tag geöffnet wurde. Übermittelt wird nur ein einziges Ja/Nein-Ergebnis. Entsperr- oder Bildschirmverläufe, die Nutzungshäufigkeit des Telefons und die Nutzung anderer Apps werden nicht erfasst.</li>
-  <li><strong>Standort:</strong> Der Standort wird nur erhoben, wenn „Ich brauche Hilfe“ angetippt wird – niemals bei regulären Lebenszeichen oder im Hintergrund.</li>
   <li><strong>Spracheinstellung:</strong> Wird gespeichert, damit Benachrichtigungen in Ihrer Sprache gesendet werden.</li>
   <li><strong>Gerätekennung unter iOS:</strong> Unter iOS wird eine zufällig erzeugte Gerätekennung im Schlüsselbund gespeichert, damit dasselbe Gerät nach einer Neuinstallation der App wiedererkannt wird. Sie enthält keine personenbezogenen Daten und wird nicht für Tracking verwendet.</li>
 </ul>
@@ -148,6 +147,11 @@
 <ul>
   <li><strong>Schrittzahl:</strong> Mit jedem Lebenszeichen wird die Schrittzahl des Tages (ab Mitternacht) gesendet; Summen vergangener Tage (bis zu 9), die nicht gesendet werden konnten, werden später nachgereicht. Ob Kontaktpersonen die täglichen Schrittzahlen sehen, entscheidet die verbundene Person (bei neuen Nutzern standardmäßig verborgen). Sind sie verborgen, sehen Kontaktpersonen statt der Schritte nur eine Aktivitätsstufe (Sehr aktiv, Aktiv, Mehr Bewegung wäre gut); die Schritte werden zur Bestimmung dieser Stufe weiterhin auf dem Server gespeichert.</li>
   <li><strong>Gerätestatus (Android):</strong> Um zu prüfen, ob Lebenszeichen rechtzeitig ankommen, sendet die App unter Android einige Gerätezustände mit dem Lebenszeichen: Android-Version, ob die Hintergrundnutzung eingeschränkt ist, die App-Standby-Gruppe, ob die App von der Akkuoptimierung ausgenommen ist, ob sich das Gerät im Ruhemodus (Doze) befindet, ob Benachrichtigungen erlaubt sind, sowie den Weg, über den das Lebenszeichen gesendet wurde, und Angaben zur Push-Verarbeitung. Diese Daten werden zusammen mit dem Lebenszeichen-Protokoll nach 30 Tagen automatisch gelöscht und weder zur Beurteilung des Status noch für Werbung verwendet.</li>
+</ul>
+
+<h3>Ergänzende Informationen (8. Dezember 2026)</h3>
+<ul>
+  <li><strong>Standort teilen über Lebenszeichen-Benachrichtigungen:</strong> Die verbundene Person kann ihren aktuellen Standort (Breitengrad, Längengrad und Genauigkeit) auch an ihre Kontaktpersonen senden, indem sie eine ihrer eigenen Lebenszeichen-Benachrichtigungen antippt. Tippt sie die heutige Benachrichtigung an, dass das Lebenszeichen übermittelt wurde, wird der Standort sofort gesendet – darauf weist die Benachrichtigung selbst hin. Bei jeder anderen Lebenszeichen-Benachrichtigung (etwa dem Hinweis, dass das Lebenszeichen noch nicht übermittelt wurde, oder einer Benachrichtigung von einem früheren Tag) wird zuerst gefragt, ob er gesendet werden soll. Der Standort wird einmalig und nur bei geöffneter App ermittelt; kann er nicht ermittelt werden, wird nichts gesendet. Bei regulären Lebenszeichen oder im Hintergrund wird er nie erhoben. Auf diese Weise geteilte Standortdaten werden ebenso gespeichert, gelöscht und übermittelt wie die in dieser Richtlinie beschriebenen Standortdaten aus Notfallhilfeersuchen. Wo diese Richtlinie angibt, dass der Standort nur bei Notfallhilfeersuchen erhoben wird, ist dieser Fall eingeschlossen.</li>
 </ul>
 
 <h2>2. Verwendung Ihrer Daten</h2>
