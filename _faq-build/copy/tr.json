@@ -113,7 +113,7 @@
         {
           "q": "Konumum sürekli takip ediliyor mu?",
           "a": [
-            "Hayır. Normal koşullarda hiçbir konum toplamıyoruz. Yalnızca [@subject_home_emergency_button] düğmesine basıldığında <strong>o anki konum bir kez</strong> alınır ve aileye iletilir; bu konum o günün gece yarısı silinir."
+            "Hayır. Normal koşullarda hiçbir konum toplamıyoruz. Yalnızca [@subject_home_emergency_button] düğmesine basıldığında ya da kişi konumunu kendisi göndermek için bir haber bildirimine dokunduğunda <strong>o anki konum bir kez</strong> alınır ve aileye iletilir; bu konum o günün gece yarısı sunucumuzdan silinir. Aile haritada [@saved_location_save_button] düğmesine dokunursa yalnızca bu son konum ailenin telefonunda kalır."
           ]
         }
       ]

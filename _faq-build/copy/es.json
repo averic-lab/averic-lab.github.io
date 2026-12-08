@@ -113,7 +113,7 @@
         {
           "q": "¿Se está siguiendo mi ubicación en todo momento?",
           "a": [
-            "No. En condiciones normales no recopilamos ninguna ubicación. Solo al pulsar [@subject_home_emergency_button] se toma <strong>una única lectura de ese momento</strong> y se transmite a la familia; esa ubicación se borra a medianoche de ese mismo día."
+            "No. En condiciones normales no recopilamos ninguna ubicación. Solo al pulsar [@subject_home_emergency_button], o al tocar una notificación de aviso para enviarla uno mismo, se toma <strong>una única lectura de ese momento</strong> y se transmite a la familia; esa ubicación se borra de nuestro servidor a medianoche de ese mismo día. Si la familia toca [@saved_location_save_button] en el mapa, solo esa última ubicación queda guardada en su teléfono."
           ]
         }
       ]

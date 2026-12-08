@@ -113,7 +113,7 @@
         {
           "q": "Are you tracking my location all the time?",
           "a": [
-            "No. We collect no location at all under normal circumstances. Only when [@subject_home_emergency_button] is pressed do we take <strong>a single reading at that moment</strong> and pass it to family, and that location is erased at midnight that day."
+            "No. We collect no location at all under normal circumstances. Only when [@subject_home_emergency_button] is pressed, or when they tap a wellness check notification to send it themselves, do we take <strong>a single reading at that moment</strong> and pass it to family; that location is erased from our server at midnight that day. If family taps [@saved_location_save_button] on the map, only that last location stays on the family member’s phone."
           ]
         }
       ]

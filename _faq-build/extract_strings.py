@@ -55,6 +55,7 @@ KEYS = [
     "subject_home_report_desc",
     "subject_home_emergency_button",
     "subject_home_emergency_desc",
+    "saved_location_save_button",  # 1.3.9 보호자 지도 "이 위치 저장" — FAQ 위치 답변이 @키로 인용
     # 보호자가 받는 미수신 경고 (안부 예약시각 +2h) — 카피에서 @키로 인용한다
     "notifications_level_caution",
     "noti_caution_missing_body",

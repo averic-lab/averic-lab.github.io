@@ -100,7 +100,7 @@
         {
           "q": "平时也在查看我的位置吗？",
           "a": [
-            "不会。平时完全不收集位置信息。只有在按下 [@subject_home_emergency_button] 时，才会<strong>获取那一刻的位置一次</strong>并转达给家人，这个位置会在当天午夜删除。"
+            "不会。平时完全不收集位置信息。只有在按下 [@subject_home_emergency_button]，或点按报平安通知亲自发送位置时，才会<strong>获取那一刻的位置一次</strong>并转达给家人，这个位置会在当天午夜从服务器删除。家人在地图上点按 [@saved_location_save_button] 后，只有最后一个位置会保留在家人的手机上。"
           ]
         }
       ]

@@ -113,7 +113,7 @@
         {
           "q": "Bình thường có theo dõi vị trí của tôi không?",
           "a": [
-            "Không. Bình thường chúng tôi hoàn toàn không thu thập vị trí. Chỉ khi nhấn [@subject_home_emergency_button], vị trí <strong>tại đúng thời điểm đó được lấy một lần</strong> và chuyển đến gia đình; vị trí này sẽ bị xóa vào nửa đêm của ngày hôm đó."
+            "Không. Bình thường chúng tôi hoàn toàn không thu thập vị trí. Chỉ khi nhấn [@subject_home_emergency_button], hoặc khi tự chạm vào thông báo báo bình an để gửi vị trí, vị trí <strong>tại đúng thời điểm đó được lấy một lần</strong> và chuyển đến gia đình; vị trí này sẽ bị xóa khỏi máy chủ vào nửa đêm của ngày hôm đó. Nếu gia đình chạm [@saved_location_save_button] trên bản đồ, chỉ vị trí cuối cùng đó được giữ lại trên điện thoại của họ."
           ]
         }
       ]

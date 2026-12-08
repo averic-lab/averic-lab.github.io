@@ -100,7 +100,7 @@
         {
           "q": "Wird mein Standort auch sonst verfolgt?",
           "a": [
-            "Nein. Im Normalbetrieb erfassen wir überhaupt keinen Standort. Nur beim Drücken von [@subject_home_emergency_button] wird <strong>einmalig der Standort dieses Moments</strong> ermittelt und an die Familie weitergegeben; dieser Standort wird um Mitternacht desselben Tages gelöscht."
+            "Nein. Im Normalbetrieb erfassen wir überhaupt keinen Standort. Nur beim Drücken von [@subject_home_emergency_button] oder wenn die Person auf eine Lebenszeichen-Benachrichtigung tippt, um ihn selbst zu senden, wird <strong>einmalig der Standort dieses Moments</strong> ermittelt und an die Familie weitergegeben; dieser Standort wird um Mitternacht desselben Tages von unserem Server gelöscht. Tippt die Familie auf der Karte auf [@saved_location_save_button], bleibt nur dieser letzte Standort auf ihrem Handy gespeichert."
           ]
         }
       ]

@@ -113,7 +113,7 @@
         {
           "q": "Wordt mijn locatie voortdurend gevolgd?",
           "a": [
-            "Nee. In gewone omstandigheden verzamelen we helemaal geen locatie. Alleen bij het indrukken van [@subject_home_emergency_button] wordt <strong>eenmalig de locatie van dat moment</strong> opgehaald en aan de familie doorgegeven; die locatie wordt om middernacht van diezelfde dag gewist."
+            "Nee. In gewone omstandigheden verzamelen we helemaal geen locatie. Alleen bij het indrukken van [@subject_home_emergency_button], of als iemand op een check-inmelding tikt om de locatie zelf te sturen, wordt <strong>eenmalig de locatie van dat moment</strong> opgehaald en aan de familie doorgegeven; die locatie wordt om middernacht van diezelfde dag van onze server gewist. Tikt de familie op de kaart op [@saved_location_save_button], dan blijft alleen die laatste locatie op hun telefoon bewaard."
           ]
         }
       ]

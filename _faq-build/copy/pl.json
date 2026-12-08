@@ -113,7 +113,7 @@
         {
           "q": "Czy moja lokalizacja jest śledzona przez cały czas?",
           "a": [
-            "Nie. Na co dzień nie zbieramy żadnej lokalizacji. Dopiero po naciśnięciu [@subject_home_emergency_button] pobieramy <strong>jednorazowo lokalizację z tej chwili</strong> i przekazujemy ją rodzinie; ta lokalizacja jest usuwana o północy tego samego dnia."
+            "Nie. Na co dzień nie zbieramy żadnej lokalizacji. Dopiero po naciśnięciu [@subject_home_emergency_button] albo po dotknięciu powiadomienia o znaku życia, by samemu ją wysłać, pobieramy <strong>jednorazowo lokalizację z tej chwili</strong> i przekazujemy ją rodzinie; ta lokalizacja jest usuwana z naszego serwera o północy tego samego dnia. Jeśli rodzina dotknie na mapie [@saved_location_save_button], na jej telefonie zostanie tylko ta ostatnia lokalizacja."
           ]
         }
       ]

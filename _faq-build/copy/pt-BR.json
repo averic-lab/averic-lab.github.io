@@ -113,7 +113,7 @@
         {
           "q": "Vocês acompanham minha localização o tempo todo?",
           "a": [
-            "Não. No dia a dia não coletamos localização nenhuma. Apenas ao pressionar [@subject_home_emergency_button] é feita <strong>uma única leitura naquele instante</strong>, repassada à família; essa localização é apagada à meia-noite desse mesmo dia."
+            "Não. No dia a dia não coletamos localização nenhuma. Apenas ao pressionar [@subject_home_emergency_button], ou ao tocar em uma notificação de check-in para enviá-la por conta própria, é feita <strong>uma única leitura naquele instante</strong>, repassada à família; essa localização é apagada do nosso servidor à meia-noite desse mesmo dia. Se a família tocar em [@saved_location_save_button] no mapa, só essa última localização fica salva no celular dela."
           ]
         }
       ]

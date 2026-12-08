@@ -100,7 +100,7 @@
         {
           "q": "Suivez-vous ma position en permanence ?",
           "a": [
-            "Non. En temps normal, nous ne collectons aucune position. Seulement lorsque l’on appuie sur [@subject_home_emergency_button], <strong>la position de cet instant est relevée une seule fois</strong> et transmise à la famille ; cette position est effacée à minuit le jour même."
+            "Non. En temps normal, nous ne collectons aucune position. Seulement lorsque l’on appuie sur [@subject_home_emergency_button], ou que l’on touche une notification de nouvelles pour l’envoyer soi-même, <strong>la position de cet instant est relevée une seule fois</strong> et transmise à la famille ; cette position est effacée de notre serveur à minuit le jour même. Si la famille touche [@saved_location_save_button] sur la carte, seule cette dernière position reste sur son téléphone."
           ]
         }
       ]

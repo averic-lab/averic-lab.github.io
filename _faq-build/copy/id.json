@@ -113,7 +113,7 @@
         {
           "q": "Apakah lokasi saya dipantau sepanjang waktu?",
           "a": [
-            "Tidak. Dalam keadaan biasa kami sama sekali tidak mengumpulkan lokasi. Hanya ketika [@subject_home_emergency_button] ditekan, lokasi <strong>pada saat itu diambil satu kali</strong> lalu diteruskan ke keluarga; lokasi tersebut dihapus pada tengah malam hari itu."
+            "Tidak. Dalam keadaan biasa kami sama sekali tidak mengumpulkan lokasi. Hanya ketika [@subject_home_emergency_button] ditekan, atau ketika notifikasi kabar diketuk untuk mengirim lokasi sendiri, lokasi <strong>pada saat itu diambil satu kali</strong> lalu diteruskan ke keluarga; lokasi tersebut dihapus dari server kami pada tengah malam hari itu. Jika keluarga mengetuk [@saved_location_save_button] di peta, hanya lokasi terakhir itu yang tersimpan di ponsel mereka."
           ]
         }
       ]

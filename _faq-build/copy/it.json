@@ -113,7 +113,7 @@
         {
           "q": "La mia posizione viene seguita sempre?",
           "a": [
-            "No. In condizioni normali non raccogliamo alcuna posizione. Solo quando si preme [@subject_home_emergency_button] viene rilevata <strong>una sola volta la posizione di quel momento</strong> e trasmessa alla famiglia; quella posizione viene cancellata a mezzanotte dello stesso giorno."
+            "No. In condizioni normali non raccogliamo alcuna posizione. Solo quando si preme [@subject_home_emergency_button], o si tocca una notifica di check-in per inviarla di persona, viene rilevata <strong>una sola volta la posizione di quel momento</strong> e trasmessa alla famiglia; quella posizione viene cancellata dal nostro server a mezzanotte dello stesso giorno. Se la famiglia tocca [@saved_location_save_button] sulla mappa, sul suo telefono resta solo quest’ultima posizione."
           ]
         }
       ]
