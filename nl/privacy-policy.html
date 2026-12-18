@@ -57,7 +57,7 @@
 <body>
 
 <h1>Privacybeleid</h1>
-<p class="date">Ingangsdatum: 27 april 2026 | Laatst bijgewerkt: 8 december 2026</p>
+<p class="date">Ingangsdatum: 27 april 2026 | Laatst bijgewerkt: 18 december 2026</p>
 
 <p>Anbu ("wij", "ons" of "onze") hecht groot belang aan de bescherming van uw privacy. Dit Privacybeleid legt uit hoe wij gegevens verzamelen, gebruiken, opslaan en beschermen wanneer u de mobiele applicatie Anbu (de "Dienst") gebruikt. Door de Dienst te gebruiken, stemt u in met de praktijken zoals beschreven in dit beleid.</p>
 
@@ -110,6 +110,16 @@
       <td>In-app aankoop-ontvangstbewijs (Apple/Google)</td>
       <td>Abonnementsverificatie en toegang tot de Dienst</td>
     </tr>
+    <tr>
+      <td>Dienst Anbu voor mij (optioneel)</td>
+      <td>Uw e-mailadres, een bijnaam (hoeft niet uw echte naam te zijn), uw bericht, de e-mailadressen van maximaal 5 te benaderen personen en het tijdstip van uw toestemming</td>
+      <td>Door u ingevoerd bij het starten van de dienst; uw e-mailadres wordt met een code bevestigd. Als uw check-in niet wordt bevestigd gedurende het aantal dagen dat u kiest (2–90), vragen we het u via een pushmelding en daarna per e-mail; blijft het onbevestigd, dan e-mailen we uw bijnaam, uw bericht en uw laatste locatie naar de personen die u hebt gekozen. Voegt u niemand toe, dan ontvangt u alleen de dagelijkse pushmelding.</td>
+    </tr>
+    <tr>
+      <td>Laatste locatie (dienst Anbu voor mij)</td>
+      <td>Breedtegraad, lengtegraad, nauwkeurigheid en tijdstip van de laatste locatie die u hebt verstuurd</td>
+      <td>Alleen de laatste locatie die u zelf hebt verstuurd met [Ik heb hulp nodig] of door uw locatie te delen, wordt bewaard, om op te nemen in de e-mail aan de gekozen personen. Een nieuwe locatie vervangt deze, en na afloop van uw abonnement wordt er geen meer opgeslagen.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -120,7 +130,7 @@
 
 <h3>1.3 Gegevens die wij NIET verzamelen</h3>
 <ul>
-  <li>Naam, telefoonnummer, e-mailadres of andere persoonlijk identificeerbare informatie</li>
+  <li>Naam, telefoonnummer, e-mailadres of andere persoonlijk identificeerbare informatie — behalve de e-mailadressen, de bijnaam en het bericht die u invoert voor de dienst Anbu voor mij (zie 1.2)</li>
   <li>Locatiegegevens tijdens de reguliere welzijnscontrole (heartbeat); wij voeren op geen enkel moment locatietracking op de achtergrond uit</li>
   <li>Foto's, contacten of andere gegevens die op uw apparaat zijn opgeslagen</li>
   <li>Oproeplogboeken, sms-berichten of browsegeschiedenis</li>
@@ -165,6 +175,7 @@
   <li><strong>Apparaatstatuscontrole:</strong> Het informeren van contactpersonen over een lage batterij, het afsluiten van de app of andere omstandigheden die welzijnscontroles kunnen beinvloeden.</li>
   <li><strong>Abonnementsbeheer:</strong> Het verifieren van in-app aankoop-ontvangstbewijzen en het beheren van de toegang van contactpersonen tot de Dienst.</li>
   <li><strong>Verbetering van de Dienst:</strong> Het diagnosticeren van fouten en het verbeteren van de betrouwbaarheid van de Dienst.</li>
+  <li><strong>Dienst Anbu voor mij:</strong> als uw check-in niet wordt bevestigd gedurende het gekozen aantal dagen, eerst u vragen en daarna uw bijnaam, uw bericht en uw laatste locatie e-mailen naar de gekozen personen; hetzelfde gebeurt als u zelf op [Bewaard bericht sturen] of [Ik heb hulp nodig] tikt.</li>
 </ol>
 
 <h2>3. Bewaartermijnen</h2>
@@ -203,6 +214,26 @@
       <td>Wordt ook na accountverwijdering bewaard</td>
       <td>Om herhaald verstrekken van gratis proefperiodes te voorkomen. Alleen een eenrichtingshash (SHA-256) van de apparaat-ID en de vervaldatum van de proefperiode worden bewaard; personen kunnen hiermee niet worden ge&iuml;dentificeerd.</td>
     </tr>
+    <tr>
+      <td>Gegevens van de dienst Anbu voor mij (e-mail, bijnaam, bericht, e-mailadressen van te benaderen personen)</td>
+      <td>Tot u de dienst stopt of uw account verwijdert</td>
+      <td>Direct verwijderd; versleuteld opgeslagen op onze server</td>
+    </tr>
+    <tr>
+      <td>Laatste locatie voor de dienst Anbu voor mij</td>
+      <td>30 dagen na opslag</td>
+      <td>Zolang dagen zonder check-in worden geteld, bewaard tot de gekozen personen zijn benaderd</td>
+    </tr>
+    <tr>
+      <td>Verzendgegevens van e-mails</td>
+      <td>120 dagen</td>
+      <td>Adressen van ontvangers worden alleen als hash bewaard. Gegevens van e-mails met een verificatiecode worden 2 dagen bewaard. E-mails die nog verzonden moeten worden, worden versleuteld opgeslagen en de inhoud wordt na verzending verwijderd.</td>
+    </tr>
+    <tr>
+      <td>Adressen die geen e-mails meer willen ontvangen</td>
+      <td>Tot u uw account verwijdert</td>
+      <td>Alleen een hash van het adres wordt bewaard, zodat het nooit meer wordt gemaild, ook niet als u de dienst stopt en opnieuw start</td>
+    </tr>
   </tbody>
 </table>
 
@@ -211,6 +242,7 @@
 <ol>
   <li><strong>Verbinding tussen contactpersoon en naaste:</strong> Wanneer een naaste zijn of haar uitnodigingscode deelt met een contactpersoon, ontvangt de contactpersoon de welzijnsstatus van de naaste (heartbeat ontvangen/gemist, batterijniveau, stappen — of alleen een activiteitsniveau als de naaste de stappen verbergt). Er wordt geen persoonlijke informatie gedeeld — uitsluitend welzijnsgegevens op apparaatniveau.</li>
   <li><strong>Locatiedeling bij noodhulpverzoeken:</strong> Wanneer de naaste de knop [🚨 Ik heb hulp nodig] in de app zelf indrukt en toestemming heeft gegeven voor het delen van locatiegegevens, wordt de huidige locatie (breedtegraad, lengtegraad en nauwkeurigheid) eenmalig gedeeld met alle verbonden contactpersonen. Wanneer de locatiemachtiging wordt geweigerd of er geen GPS-fix beschikbaar is, wordt de noodmelding zonder locatiegegevens verzonden.</li>
+  <li><strong>E-mails van de dienst Anbu voor mij:</strong> als uw check-in niet wordt bevestigd gedurende het gekozen aantal dagen, of als u zelf op [Bewaard bericht sturen] of [Ik heb hulp nodig] tikt, worden uw bijnaam, uw bericht (of noodbericht) en uw laatste locatie (tenzij u het meesturen van de locatie hebt uitgeschakeld) gemaild naar de gekozen personen. Zij kunnen deze e-mails altijd stopzetten met [Deze e-mails niet meer ontvangen] onderaan de e-mail.</li>
   <li><strong>Wettelijke vereisten:</strong> Wanneer dit vereist is op grond van toepasselijk recht, regelgeving of een geldige juridische procedure.</li>
 </ol>
 
@@ -242,6 +274,11 @@
       <td>Banneradvertenties</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">Hoe Google gegevens uit apps gebruikt</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., VS)</td>
+      <td>Verzending van e-mails voor de dienst Anbu voor mij (verificatiecodes, e-mails aan u, e-mails aan de gekozen personen)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Privacybeleid van Resend</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -251,6 +288,7 @@
   <li><strong>Account verwijderen:</strong> U kunt uw account en alle bijbehorende gegevens op elk moment verwijderen via de optie "Account verwijderen" in de app-instellingen. Verwijdering is onmiddellijk en onomkeerbaar.</li>
   <li><strong>Toestemmingen intrekken:</strong> U kunt toestemmingen voor meldingen of bewegingssensoren op elk moment intrekken via de instellingen van uw apparaat.</li>
   <li><strong>Toegang tot gegevens opvragen:</strong> U kunt informatie opvragen over de gegevens die wij over u bewaren door contact met ons op te nemen via het onderstaande e-mailadres.</li>
+  <li><strong>De dienst Anbu voor mij stoppen:</strong> als u de dienst in de app stopt, worden de gegevens ervan direct verwijderd (alleen hashes van adressen die geen e-mails meer willen ontvangen blijven bewaard).</li>
 </ol>
 
 <h3>Voor gebruikers in de Europese Economische Ruimte (EER)</h3>
@@ -284,6 +322,7 @@
     <li>Abonnementsgegevens</li>
     <li>Waarschuwingsmeldingen</li>
     <li>Meldingsinstellingen</li>
+    <li>Gegevens van de dienst Anbu voor mij (e-mail, bijnaam, bericht, te benaderen personen, laatste locatie en hashes van adressen die geen e-mails meer willen ontvangen)</li>
   </ul>
 </div>
 <p>Om te voorkomen dat de gratis proefperiode herhaaldelijk wordt verstrekt, worden een eenrichtingshash (SHA-256) van de apparaat-ID en de vervaldatum van de gratis proefperiode echter ook na accountverwijdering bewaard. Deze waarden kunnen geen persoon identificeren en worden niet voor andere doeleinden gebruikt.</p>
@@ -295,6 +334,7 @@
   <li><strong>Toegangscontrole:</strong> Authenticatie op basis van een apparaat-token waarborgt dat u uitsluitend toegang hebt tot uw eigen gegevens.</li>
   <li><strong>Dataminimalisatie:</strong> Wij verzamelen uitsluitend de minimale gegevens die noodzakelijk zijn om de Dienst te leveren.</li>
   <li><strong>Automatische verwijdering:</strong> Gegevens waarvan de bewaartermijn is verstreken, worden automatisch verwijderd.</li>
+  <li><strong>Versleuteling bij opslag:</strong> voor de dienst Anbu voor mij worden uw e-mailadres, bijnaam, bericht, de e-mailadressen van de te benaderen personen en uw laatste locatie versleuteld opgeslagen op onze server.</li>
 </ol>
 
 <h2>8. Lokale opslag</h2>
@@ -312,6 +352,7 @@
 
 <h2>9. Internationale gegevensoverdrachten</h2>
 <p>Onze servers bevinden zich mogelijk buiten uw land van verblijf. Door de Dienst te gebruiken, stemt u in met de overdracht van uw gegevens naar servers in andere rechtsgebieden. Wij waarborgen dat passende beveiligingsmaatregelen worden getroffen om uw gegevens te beschermen in overeenstemming met dit Privacybeleid.</p>
+<p>E-mails voor de dienst Anbu voor mij worden verzonden via Resend (Plus Five Five, Inc., VS; support@resend.com). Bij elke verzending worden het adres van de ontvanger en het onderwerp en de tekst van de e-mail (uw bijnaam, uw bericht en een kaartlink naar uw locatie) via een versleutelde verbinding naar de Verenigde Staten doorgegeven. Resend bewaart verzendgegevens 30 dagen. Er wordt niets doorgegeven als u de dienst Anbu voor mij niet gebruikt; wilt u deze doorgifte niet, dan kunt u de dienst stoppen, maar dan kunnen er geen e-mails worden verzonden.</p>
 
 <h2>10. Wijzigingen in dit beleid</h2>
 <p>Wij kunnen dit Privacybeleid van tijd tot tijd bijwerken om wijzigingen in onze praktijken of toepasselijk recht weer te geven. Wij stellen u op de hoogte van belangrijke wijzigingen via de app of deze pagina. Uw voortgezet gebruik van de Dienst na het publiceren van wijzigingen houdt in dat u het bijgewerkte beleid aanvaardt.</p>

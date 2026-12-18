@@ -57,7 +57,7 @@
 <body>
 
 <h1>Política de Privacidade</h1>
-<p class="date">Data de vigência: 27 de abril de 2026 | Última atualização: 8 de dezembro de 2026</p>
+<p class="date">Data de vigência: 27 de abril de 2026 | Última atualização: 18 de dezembro de 2026</p>
 
 <p>O Anbu ("nós", "nosso" ou "nossa") tem o compromisso de proteger sua privacidade. Esta Política de Privacidade explica como coletamos, usamos, armazenamos e protegemos informações quando você utiliza o aplicativo móvel Anbu (o "Serviço"). Ao utilizar o Serviço, você concorda com as práticas descritas nesta política.</p>
 
@@ -110,6 +110,16 @@
       <td>Comprovante de compra no aplicativo (Apple/Google)</td>
       <td>Verificação de assinatura e acesso ao serviço</td>
     </tr>
+    <tr>
+      <td>Serviço Anbu para mim (opcional)</td>
+      <td>Seu e-mail, um apelido (não precisa ser seu nome real), sua mensagem, os e-mails de até 5 pessoas a serem avisadas e o horário do seu consentimento</td>
+      <td>Informados por você ao iniciar o serviço; seu e-mail é confirmado com um código. Se o seu check-in não for confirmado pelo número de dias que você escolher (2–90), perguntamos a você por notificação push e depois por e-mail; se ainda não for confirmado, enviamos por e-mail seu apelido, sua mensagem e sua última localização às pessoas que você escolheu. Se você não adicionar ninguém, recebe apenas a notificação push diária.</td>
+    </tr>
+    <tr>
+      <td>Última localização (serviço Anbu para mim)</td>
+      <td>Latitude, longitude, precisão e horário da última localização que você enviou</td>
+      <td>Só é guardada a última localização que você mesmo enviou com [Preciso de ajuda] ou compartilhando sua localização, para incluí-la no e-mail às pessoas escolhidas. Uma nova localização a substitui, e nenhuma é salva depois que sua assinatura termina.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -120,7 +130,7 @@
 
 <h3>1.3 Informações que NÃO Coletamos</h3>
 <ul>
-  <li>Nome, número de telefone, endereço de e-mail ou qualquer informação de identificação pessoal</li>
+  <li>Nome, número de telefone, endereço de e-mail ou qualquer informação de identificação pessoal — exceto os e-mails, o apelido e a mensagem que você informa para o serviço Anbu para mim (veja 1.2)</li>
   <li>Dados de localização durante as verificações periódicas de bem-estar (heartbeat) &mdash; não realizamos qualquer rastreamento de localização em segundo plano</li>
   <li>Fotos, contatos ou outros dados armazenados em seu dispositivo</li>
   <li>Registros de chamadas, mensagens de texto ou histórico de navegação</li>
@@ -159,6 +169,7 @@
   <li><strong>Monitoramento do Estado do Dispositivo:</strong> Informar os cuidadores sobre bateria baixa, encerramento do aplicativo ou outras condições que possam afetar as verificações de bem-estar.</li>
   <li><strong>Gestão de Assinaturas:</strong> Verificar comprovantes de compras no aplicativo e gerenciar o acesso ao serviço do cuidador.</li>
   <li><strong>Melhoria do Serviço:</strong> Diagnosticar erros e melhorar a confiabilidade do serviço.</li>
+  <li><strong>Serviço Anbu para mim:</strong> se o seu check-in não for confirmado pelo número de dias escolhido, perguntar primeiro a você e depois enviar por e-mail seu apelido, sua mensagem e sua última localização às pessoas escolhidas; o mesmo acontece quando você mesmo toca em [Enviar mensagem salva] ou [Preciso de ajuda].</li>
 </ol>
 
 <h2>3. Retenção de Dados</h2>
@@ -197,6 +208,26 @@
       <td>Mantido ap&oacute;s a exclus&atilde;o da conta</td>
       <td>Para impedir a concess&atilde;o repetida de testes gratuitos. Somente um hash unidirecional (SHA-256) do identificador do dispositivo e a data de expira&ccedil;&atilde;o do teste s&atilde;o armazenados; n&atilde;o &eacute; poss&iacute;vel identificar nenhuma pessoa.</td>
     </tr>
+    <tr>
+      <td>Informações do serviço Anbu para mim (e-mail, apelido, mensagem, e-mails das pessoas a serem avisadas)</td>
+      <td>Até você parar o serviço ou excluir sua conta</td>
+      <td>Exclusão imediata; armazenadas com criptografia em nosso servidor</td>
+    </tr>
+    <tr>
+      <td>Última localização do serviço Anbu para mim</td>
+      <td>30 dias após ser salva</td>
+      <td>Enquanto os dias sem check-in estão sendo contados, é mantida até que as pessoas escolhidas tenham sido avisadas</td>
+    </tr>
+    <tr>
+      <td>Registros de e-mails enviados</td>
+      <td>120 dias</td>
+      <td>Os endereços dos destinatários são guardados apenas como hash. Os registros de e-mails com código de verificação são guardados por 2 dias. E-mails aguardando envio ficam armazenados com criptografia, e seu conteúdo é excluído após o envio.</td>
+    </tr>
+    <tr>
+      <td>Endereços que deixaram de receber e-mails</td>
+      <td>Até você excluir sua conta</td>
+      <td>Apenas um hash do endereço é guardado, para que ele nunca mais receba e-mails, mesmo que você pare e reinicie o serviço</td>
+    </tr>
   </tbody>
 </table>
 
@@ -205,6 +236,7 @@
 <ol>
   <li><strong>Conexão Protetor-Pessoa Protegida:</strong> Quando um ente querido compartilha seu código de convite com um cuidador, o cuidador recebe o estado de bem-estar do ente querido (heartbeat recebido/não recebido, nível de bateria, passos — ou apenas um nível de atividade se o ente querido ocultar os passos). Nenhuma informação pessoal e compartilhada — apenas dados de bem-estar em nível de dispositivo.</li>
   <li><strong>Compartilhamento de Localização em Pedido de Ajuda de Emergência:</strong> Quando o ente querido pressiona o próprio botão [&#128680; Preciso de ajuda] no aplicativo e consente com o compartilhamento de localização, sua posição atual (latitude, longitude e precisão) e transmitida uma única vez a todos os cuidadores conectados. Caso a permissão de localização seja negada ou não seja possível obter o sinal de GPS, o alerta de emergência ainda assim e enviado, porém sem informações de localização.</li>
+  <li><strong>E-mails do serviço Anbu para mim:</strong> se o seu check-in não for confirmado pelo número de dias escolhido, ou se você mesmo tocar em [Enviar mensagem salva] ou [Preciso de ajuda], seu apelido, sua mensagem (ou mensagem de emergência) e sua última localização (a menos que você desative a inclusão da localização) são enviados por e-mail às pessoas escolhidas. Elas podem parar de receber esses e-mails a qualquer momento com [Não receber mais estes e-mails] no final do e-mail.</li>
   <li><strong>Requisitos Legais:</strong> Quando exigido por lei aplicável, regulamentação ou processo legal válido.</li>
 </ol>
 
@@ -236,6 +268,11 @@
       <td>Anúncios em banner</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">Como o Google usa dados de apps</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., EUA)</td>
+      <td>Envio de e-mails do serviço Anbu para mim (códigos de verificação, e-mails para você, e-mails para as pessoas escolhidas)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Política de privacidade da Resend</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -245,6 +282,7 @@
   <li><strong>Excluir Sua Conta:</strong> Você pode excluir sua conta e todos os dados associados a qualquer momento por meio da opção "Excluir Conta" nas configurações do aplicativo. A exclusão e imediata e irreversível.</li>
   <li><strong>Revogar Permissões:</strong> Você pode revogar as permissões de notificação ou de movimento a qualquer momento por meio das configurações do seu dispositivo.</li>
   <li><strong>Solicitar Acesso aos Dados:</strong> Você pode solicitar informações sobre os dados que mantemos sobre você entrando em contato conosco pelo e-mail abaixo.</li>
+  <li><strong>Parar o serviço Anbu para mim:</strong> se você parar o serviço no app, as informações dele são excluídas imediatamente (ficam apenas os hashes dos endereços que deixaram de receber e-mails).</li>
 </ol>
 
 <h3>Para Usuários no Brasil (LGPD)</h3>
@@ -291,6 +329,7 @@
     <li>Informações de assinatura</li>
     <li>Registros de notificações de alerta</li>
     <li>Configurações de notificação</li>
+    <li>Informações do serviço Anbu para mim (e-mail, apelido, mensagem, pessoas a serem avisadas, última localização e hashes dos endereços que deixaram de receber e-mails)</li>
   </ul>
 </div>
 <p>No entanto, para impedir a concess&atilde;o repetida de testes gratuitos, o hash unidirecional (SHA-256) do identificador do dispositivo e a data de expira&ccedil;&atilde;o do teste gratuito s&atilde;o mantidos ap&oacute;s a exclus&atilde;o da conta. Esses valores n&atilde;o permitem identificar uma pessoa e n&atilde;o s&atilde;o usados para qualquer outra finalidade.</p>
@@ -302,6 +341,7 @@
   <li><strong>Controle de Acesso:</strong> A autenticação baseada em token de dispositivo garante que você só possa acessar seus próprios dados.</li>
   <li><strong>Minimização de Dados:</strong> Coletamos apenas as informações mínimas necessárias para fornecer o Serviço.</li>
   <li><strong>Exclusão Automática:</strong> Dados que excederam seu período de retenção são automaticamente excluídos.</li>
+  <li><strong>Criptografia no armazenamento:</strong> no serviço Anbu para mim, seu e-mail, apelido, mensagem, os e-mails das pessoas a serem avisadas e sua última localização são armazenados com criptografia em nosso servidor.</li>
 </ol>
 
 <h2>8. Armazenamento Local</h2>
@@ -319,6 +359,7 @@
 
 <h2>9. Transferências Internacionais de Dados</h2>
 <p>Nossos servidores podem estar localizados fora do seu país de residência. Ao utilizar o Serviço, você consente com a transferência de suas informações para servidores em outras jurisdições. Garantimos que as salvaguardas apropriadas estejam em vigor para proteger seus dados de acordo com esta Política de Privacidade e com a legislação aplicável, incluindo a LGPD.</p>
+<p>Os e-mails do serviço Anbu para mim são enviados pela Resend (Plus Five Five, Inc., EUA; support@resend.com). A cada envio, o endereço do destinatário e o assunto e o corpo do e-mail (seu apelido, sua mensagem e um link de mapa com sua localização) são transferidos para os Estados Unidos por uma conexão criptografada. A Resend guarda os registros de envio por 30 dias. Nada é transferido se você não usar o serviço Anbu para mim; se não quiser essa transferência, você pode parar o serviço, mas então nenhum e-mail poderá ser enviado.</p>
 
 <h2>10. Alterações nesta Política</h2>
 <p>Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças em nossas práticas ou na legislação aplicável. Notificaremos você sobre alterações significativas por meio do aplicativo ou desta página. O uso continuado do Serviço após a publicação das alterações constitui sua aceitação da política atualizada.</p>

@@ -57,7 +57,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="date">Effective Date: April 27, 2026 | Last Updated: December 8, 2026</p>
+<p class="date">Effective Date: April 27, 2026 | Last Updated: December 18, 2026</p>
 
 <p>Anbu ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you use the Anbu mobile application (the "Service"). By using the Service, you agree to the practices described in this policy.</p>
 
@@ -135,6 +135,16 @@
       <td>A short message (up to 100 characters) the subject may type when tapping the emergency help button</td>
       <td>Delivered to connected guardians with the emergency alert</td>
     </tr>
+    <tr>
+      <td>Anbu for Me service (Optional)</td>
+      <td>Your email address, a nickname (need not be your real name), your message, the email addresses of up to 5 people to contact, and the time you gave consent</td>
+      <td>Entered by you when you start the service; your email address is confirmed with a code. If your wellness check is not confirmed for the number of days you choose (2–90), we ask you by push notification and then by email; if it is still not confirmed, we email your nickname, message and last location to the people you chose. If you add no one to contact, you only receive the daily push notification.</td>
+    </tr>
+    <tr>
+      <td>Last Location (Anbu for Me service)</td>
+      <td>Latitude, longitude, accuracy and time of the last location you sent</td>
+      <td>Only the last location you sent yourself with [I need help] or by sharing your location is kept, to include in the email to the people you chose. A new location replaces it, and none is saved after your subscription ends.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -145,7 +155,7 @@
 
 <h3>1.3 Information We Do NOT Collect</h3>
 <ul>
-  <li>Name, phone number, or email address (a phone number a guardian enters for the call button is stored only on that guardian's device)</li>
+  <li>Name, phone number, or email address (a phone number a guardian enters for the call button is stored only on that guardian's device) — except the email addresses, nickname and message you enter for the Anbu for Me service (see 1.2)</li>
   <li>Location data during routine wellness checks (heartbeat) — we never perform background location tracking</li>
   <li>Photos, contacts, or other data stored on your device</li>
   <li>Call logs, text messages, or browsing history</li>
@@ -163,6 +173,7 @@
   <li><strong>Advertising:</strong> Showing banner ads through Google AdMob to users without a paid subscription. Wellness data is never used for advertising.</li>
   <li><strong>Subscription Management:</strong> Verifying in-app purchase receipts and managing guardian service access.</li>
   <li><strong>Service Improvement:</strong> Diagnosing errors and improving service reliability.</li>
+  <li><strong>Anbu for Me Service:</strong> If your wellness check is not confirmed for the number of days you choose, asking you first and then emailing your nickname, message and last location to the people you chose; the same happens when you tap [Send saved message] or [I need help] yourself.</li>
 </ol>
 
 <h2>3. Data Retention</h2>
@@ -206,6 +217,26 @@
       <td>Retained after account deletion</td>
       <td>To prevent repeated free trials. Only a one-way hash (SHA-256) of the device identifier and the trial expiry date are stored; individuals cannot be identified.</td>
     </tr>
+    <tr>
+      <td>Anbu for Me service information (email, nickname, message, email addresses of people to contact)</td>
+      <td>Until you stop the service or delete your account</td>
+      <td>Deleted immediately; stored encrypted on our server</td>
+    </tr>
+    <tr>
+      <td>Last location for the Anbu for Me service</td>
+      <td>30 days after it is saved</td>
+      <td>While days without a wellness check are being counted, kept until the people you chose have been contacted</td>
+    </tr>
+    <tr>
+      <td>Email sending records</td>
+      <td>120 days</td>
+      <td>Recipient addresses are kept only as hashes. Records of verification-code emails are kept for 2 days. Emails waiting to be sent are stored encrypted, and their content is deleted once sent.</td>
+    </tr>
+    <tr>
+      <td>Addresses that stopped receiving emails</td>
+      <td>Until you delete your account</td>
+      <td>Only a hash of the address is kept, so that it is never emailed again even if you stop and restart the service</td>
+    </tr>
   </tbody>
 </table>
 
@@ -216,6 +247,7 @@
   <li><strong>Location Sharing During Emergency Help Requests:</strong> When the subject directly taps the [🚨] emergency help button in the app and consents to location sharing, the current location (latitude, longitude, and accuracy) is provided one time to all connected guardians. If location permission is denied or a GPS signal is unavailable, only the emergency alert is delivered without any location data.</li>
   <li><strong>Location Sharing from Wellness-Check Notifications:</strong> When the subject taps one of their own wellness-check notifications to share their location, the current location (latitude, longitude, and accuracy) is provided one time to all connected guardians. Tapping today’s notification saying the wellness check was delivered sends it right away, as the notification states; tapping any other wellness-check notification (for example, one saying the check-in has not been sent yet, or a notification from an earlier day) asks first. The location is obtained once, only while the app is open, and nothing is sent if it cannot be obtained.</li>
   <li><strong>Advertising:</strong> The Google Mobile Ads SDK collects the advertising data described in Section 1.1 to show ads. We do not share wellness data (steps, check-ins, location, nicknames or emergency messages) with advertising networks.</li>
+  <li><strong>Anbu for Me Service Emails:</strong> If your wellness check is not confirmed for the number of days you choose, or if you tap [Send saved message] or [I need help] yourself, your nickname, your message (or emergency message) and your last location (unless you turn off including your location) are emailed to the people you chose. They can stop these emails at any time with [Stop receiving these emails] at the bottom of the email.</li>
   <li><strong>Legal Requirements:</strong> When required by applicable law, regulation, or valid legal process.</li>
 </ol>
 
@@ -247,6 +279,11 @@
       <td>Banner advertising</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., USA)</td>
+      <td>Email delivery for the Anbu for Me service (verification codes, emails to you, emails to the people you chose)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Resend Privacy</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -256,6 +293,7 @@
   <li><strong>Delete Your Account:</strong> You can delete your account and all associated data at any time through the "Delete Account" option in the app settings. Deletion is immediate and irreversible.</li>
   <li><strong>Revoke Permissions:</strong> You can revoke notification, motion, location or tracking permissions at any time through your device settings. Users in the EEA, UK and Switzerland can change their ad consent in the app under Settings &gt; Ad consent settings.</li>
   <li><strong>Request Data Access:</strong> You can request information about the data we hold about you by contacting us at the email below.</li>
+  <li><strong>Stop the Anbu for Me Service:</strong> If you stop the service in the app, its information is deleted immediately (only hashes of addresses that stopped receiving emails remain).</li>
 </ol>
 
 <h3>For Users in the European Economic Area (EEA)</h3>
@@ -289,6 +327,7 @@
     <li>Subscription information</li>
     <li>Alert notification records</li>
     <li>Notification settings</li>
+    <li>Anbu for Me service information (email, nickname, message, people to contact, last location, and hashes of addresses that stopped receiving emails)</li>
   </ul>
 </div>
 <p>However, to prevent repeated free trials, a one-way hash (SHA-256) of the device identifier and the free trial expiry date are retained after account deletion. These values cannot identify an individual and are not used for any other purpose.</p>
@@ -300,6 +339,7 @@
   <li><strong>Access Control:</strong> Device token-based authentication ensures you can only access your own data.</li>
   <li><strong>Data Minimization:</strong> We collect only the minimum information necessary to provide the Service.</li>
   <li><strong>Automatic Deletion:</strong> Data that has exceeded its retention period is automatically deleted.</li>
+  <li><strong>Encryption at Rest:</strong> For the Anbu for Me service, your email address, nickname, message, the email addresses of the people to contact and your last location are stored encrypted on our server.</li>
 </ol>
 
 <h2>8. Local Storage</h2>
@@ -317,6 +357,7 @@
 
 <h2>9. International Data Transfers</h2>
 <p>Our servers may be located outside your country of residence. By using the Service, you consent to the transfer of your information to servers in other jurisdictions. We ensure that appropriate safeguards are in place to protect your data in accordance with this Privacy Policy.</p>
+<p>Emails for the Anbu for Me service are sent through Resend (Plus Five Five, Inc., USA; support@resend.com). Each time an email is sent, the recipient's address and the email's subject and body (your nickname, your message and a map link to your location) are transferred to the United States over an encrypted connection. Resend keeps sending records for 30 days. Nothing is transferred if you do not use the Anbu for Me service; if you do not want this transfer, you can stop the service, but then no emails can be sent.</p>
 
 <h2>10. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable laws. We will notify you of significant changes through the app or this page. Your continued use of the Service after changes are posted constitutes your acceptance of the updated policy.</p>

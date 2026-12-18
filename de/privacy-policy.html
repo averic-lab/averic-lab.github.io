@@ -57,7 +57,7 @@
 <body>
 
 <h1>Datenschutzrichtlinie</h1>
-<p class="date">Gültig ab: 27. April 2026 | Letzte Aktualisierung: 8. Dezember 2026</p>
+<p class="date">Gültig ab: 27. April 2026 | Letzte Aktualisierung: 18. Dezember 2026</p>
 
 <p>Anbu ("wir", "uns" oder "unser") verpflichtet sich zum Schutz Ihrer Privatsphäre. Diese Datenschutzrichtlinie erläutert, wie wir Informationen erheben, verwenden, speichern und schützen, wenn Sie die mobile Anwendung Anbu (den "Dienst") nutzen. Durch die Nutzung des Dienstes stimmen Sie den in dieser Richtlinie beschriebenen Verfahren zu.</p>
 
@@ -110,6 +110,16 @@
       <td>In-App-Kaufbeleg (Apple/Google)</td>
       <td>Abonnementverifizierung und Dienstzugang</td>
     </tr>
+    <tr>
+      <td>Dienst „Anbu für mich“ (optional)</td>
+      <td>Ihre E-Mail-Adresse, ein Spitzname (muss nicht Ihr echter Name sein), Ihre Nachricht, die E-Mail-Adressen von bis zu 5 zu kontaktierenden Personen und der Zeitpunkt Ihrer Einwilligung</td>
+      <td>Von Ihnen beim Start des Dienstes eingegeben; Ihre E-Mail-Adresse wird mit einem Code bestätigt. Wird Ihr Lebenszeichen für die von Ihnen gewählte Anzahl von Tagen (2–90) nicht bestätigt, fragen wir Sie per Push-Benachrichtigung und danach per E-Mail; bleibt es weiterhin unbestätigt, senden wir Ihren Spitznamen, Ihre Nachricht und Ihren letzten Standort per E-Mail an die von Ihnen gewählten Personen. Wenn Sie niemanden eintragen, erhalten Sie nur die tägliche Push-Benachrichtigung.</td>
+    </tr>
+    <tr>
+      <td>Letzter Standort (Dienst „Anbu für mich“)</td>
+      <td>Breitengrad, Längengrad, Genauigkeit und Zeitpunkt des zuletzt von Ihnen gesendeten Standorts</td>
+      <td>Gespeichert wird nur der letzte Standort, den Sie selbst mit [Ich brauche Hilfe] oder über die Standortfreigabe gesendet haben, um ihn in die E-Mail an die gewählten Personen aufzunehmen. Ein neuer Standort ersetzt ihn; nach Ende Ihres Abonnements wird keiner mehr gespeichert.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -120,7 +130,7 @@
 
 <h3>1.3 Daten, die wir NICHT erheben</h3>
 <ul>
-  <li>Name, Telefonnummer, E-Mail-Adresse oder sonstige personenbezogene Daten</li>
+  <li>Name, Telefonnummer, E-Mail-Adresse oder sonstige personenbezogene Daten – ausgenommen die E-Mail-Adressen, der Spitzname und die Nachricht, die Sie für den Dienst „Anbu für mich“ eingeben (siehe 1.2)</li>
   <li>Standortdaten im Rahmen des regulären täglichen Lebenszeichens (Heartbeat); eine fortlaufende Standortverfolgung im Hintergrund findet zu keinem Zeitpunkt statt</li>
   <li>Fotos, Kontakte oder sonstige auf Ihrem Gerät gespeicherte Daten</li>
   <li>Anrufprotokolle, Textnachrichten oder Browserverlauf</li>
@@ -165,6 +175,7 @@
   <li><strong>Gerätestatusüberwachung:</strong> Information der Kontaktpersonen über niedrigen Akkustand, App-Beendigung oder andere Umstände, die das tägliche Lebenszeichen beeinträchtigen können.</li>
   <li><strong>Abonnementverwaltung:</strong> Verifizierung von In-App-Kaufbelegen und Verwaltung des Dienstzugangs für Kontaktpersonen.</li>
   <li><strong>Dienstverbesserung:</strong> Fehlerdiagnose und Verbesserung der Dienstzuverlässigkeit.</li>
+  <li><strong>Dienst „Anbu für mich“:</strong> Wird Ihr Lebenszeichen für die gewählte Anzahl von Tagen nicht bestätigt, zuerst Sie zu fragen und danach Ihren Spitznamen, Ihre Nachricht und Ihren letzten Standort per E-Mail an die von Ihnen gewählten Personen zu senden; dasselbe geschieht, wenn Sie selbst auf [Gespeicherte Nachricht senden] oder [Ich brauche Hilfe] tippen.</li>
 </ol>
 
 <h2>3. Datenspeicherung</h2>
@@ -203,6 +214,26 @@
       <td>Wird auch nach Kontol&ouml;schung aufbewahrt</td>
       <td>Zur Verhinderung mehrfacher kostenloser Testphasen. Gespeichert werden nur ein Einweg-Hash (SHA-256) der Ger&auml;tekennung und das Ablaufdatum der Testphase; eine Identifizierung von Personen ist nicht m&ouml;glich.</td>
     </tr>
+    <tr>
+      <td>Daten des Dienstes „Anbu für mich“ (E-Mail-Adresse, Spitzname, Nachricht, E-Mail-Adressen der zu kontaktierenden Personen)</td>
+      <td>Bis Sie den Dienst beenden oder Ihr Konto löschen</td>
+      <td>Sofortige Löschung; verschlüsselt auf unserem Server gespeichert</td>
+    </tr>
+    <tr>
+      <td>Letzter Standort für den Dienst „Anbu für mich“</td>
+      <td>30 Tage nach der Speicherung</td>
+      <td>Solange Tage ohne Lebenszeichen gezählt werden, bis die gewählten Personen benachrichtigt wurden</td>
+    </tr>
+    <tr>
+      <td>Protokolle über gesendete E-Mails</td>
+      <td>120 Tage</td>
+      <td>Empfängeradressen werden nur als Hashwerte gespeichert. Protokolle von E-Mails mit Bestätigungscodes werden 2 Tage aufbewahrt. Noch zu sendende E-Mails werden verschlüsselt gespeichert und ihr Inhalt nach dem Versand gelöscht.</td>
+    </tr>
+    <tr>
+      <td>Adressen, die keine E-Mails mehr erhalten möchten</td>
+      <td>Bis Sie Ihr Konto löschen</td>
+      <td>Nur ein Hashwert der Adresse wird gespeichert, damit diese Adresse nie wieder angeschrieben wird – auch wenn Sie den Dienst beenden und neu starten</td>
+    </tr>
   </tbody>
 </table>
 
@@ -211,6 +242,7 @@
 <ol>
   <li><strong>Verbindung zwischen Kontaktperson und verbundener Person:</strong> Wenn eine verbundene Person ihren Einladungscode mit einer Kontaktperson teilt, erhält die Kontaktperson den Lebenszeichen-Status der verbundenen Person (Heartbeat empfangen/nicht empfangen, Akkustand, Schrittzahl – oder nur eine Aktivitätsstufe, wenn die verbundene Person ihre Schritte verbirgt). Es werden keine personenbezogenen Daten weitergegeben — ausschließlich gerätebezogene Lebenszeichen-Daten.</li>
   <li><strong>Standortübermittlung bei Notfallhilfeersuchen:</strong> Betätigt die verbundene Person die in der App enthaltene Schaltfläche [🚨 Ich brauche Hilfe] selbst und stimmt der Übermittlung von Standortdaten zu, so wird der aktuelle Standort (Breitengrad, Längengrad und Genauigkeit) einmalig an sämtliche ihrer Kontaktpersonen übermittelt. Verweigert die Nutzerin oder der Nutzer die Standortberechtigung oder kann kein GPS-Signal ermittelt werden, wird die Notfallbenachrichtigung ohne Standort versandt.</li>
+  <li><strong>E-Mails des Dienstes „Anbu für mich“:</strong> Wird Ihr Lebenszeichen für die gewählte Anzahl von Tagen nicht bestätigt oder tippen Sie selbst auf [Gespeicherte Nachricht senden] oder [Ich brauche Hilfe], werden Ihr Spitzname, Ihre Nachricht (oder Notfallnachricht) und Ihr letzter Standort (sofern Sie das Mitsenden des Standorts nicht ausgeschaltet haben) per E-Mail an die von Ihnen gewählten Personen gesendet. Diese können die E-Mails jederzeit über [Keine weiteren E-Mails erhalten] am Ende der E-Mail abbestellen.</li>
   <li><strong>Gesetzliche Anforderungen:</strong> Soweit dies nach geltendem Recht, Vorschriften oder aufgrund eines gültigen Rechtsverfahrens erforderlich ist.</li>
 </ol>
 
@@ -242,6 +274,11 @@
       <td>Bannerwerbung</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Apps verwendet</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., USA)</td>
+      <td>E-Mail-Versand für den Dienst „Anbu für mich“ (Bestätigungscodes, E-Mails an Sie, E-Mails an die gewählten Personen)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Datenschutzerklärung von Resend</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -251,6 +288,7 @@
   <li><strong>Konto löschen:</strong> Sie können Ihr Konto und alle damit verbundenen Daten jederzeit über die Option "Konto löschen" in den App-Einstellungen löschen. Die Löschung erfolgt sofort und ist unwiderruflich.</li>
   <li><strong>Berechtigungen widerrufen:</strong> Sie können Benachrichtigungs- oder Bewegungsberechtigungen jederzeit über Ihre Geräteeinstellungen widerrufen.</li>
   <li><strong>Datenauskunft anfordern:</strong> Sie können Auskunft über die von uns gespeicherten Daten anfordern, indem Sie uns unter der unten angegebenen E-Mail-Adresse kontaktieren.</li>
+  <li><strong>Dienst „Anbu für mich“ beenden:</strong> Wenn Sie den Dienst in der App beenden, werden seine Daten sofort gelöscht (nur Hashwerte von Adressen, die keine E-Mails mehr erhalten möchten, bleiben bestehen).</li>
 </ol>
 
 <h3>Für Nutzer im Europäischen Wirtschaftsraum (EWR)</h3>
@@ -284,6 +322,7 @@
     <li>Abonnementinformationen</li>
     <li>Warnbenachrichtigungseinträge</li>
     <li>Benachrichtigungseinstellungen</li>
+    <li>Daten des Dienstes „Anbu für mich“ (E-Mail-Adresse, Spitzname, Nachricht, zu kontaktierende Personen, letzter Standort und Hashwerte von Adressen, die keine E-Mails mehr erhalten möchten)</li>
   </ul>
 </div>
 <p>Um die mehrfache Gew&auml;hrung kostenloser Testphasen zu verhindern, werden jedoch ein Einweg-Hash (SHA-256) der Ger&auml;tekennung sowie das Ablaufdatum der kostenlosen Testphase auch nach der Kontol&ouml;schung aufbewahrt. Diese Werte lassen keine Identifizierung einer Person zu und werden zu keinem anderen Zweck verwendet.</p>
@@ -295,6 +334,7 @@
   <li><strong>Zugangskontrolle:</strong> Die Authentifizierung auf Basis von Geräte-Token stellt sicher, dass Sie ausschließlich auf Ihre eigenen Daten zugreifen können.</li>
   <li><strong>Datenminimierung:</strong> Wir erheben nur die für die Bereitstellung des Dienstes minimal erforderlichen Informationen.</li>
   <li><strong>Automatische Löschung:</strong> Daten, deren Aufbewahrungsfrist abgelaufen ist, werden automatisch gelöscht.</li>
+  <li><strong>Verschlüsselung bei der Speicherung:</strong> Für den Dienst „Anbu für mich“ werden Ihre E-Mail-Adresse, Ihr Spitzname, Ihre Nachricht, die E-Mail-Adressen der zu kontaktierenden Personen und Ihr letzter Standort verschlüsselt auf unserem Server gespeichert.</li>
 </ol>
 
 <h2>8. Lokale Speicherung</h2>
@@ -312,6 +352,7 @@
 
 <h2>9. Internationale Datenübermittlung</h2>
 <p>Unsere Server können sich außerhalb Ihres Wohnsitzlandes befinden. Durch die Nutzung des Dienstes stimmen Sie der Übermittlung Ihrer Daten an Server in anderen Rechtsordnungen zu. Wir stellen sicher, dass angemessene Schutzmaßnahmen gemäß dieser Datenschutzrichtlinie zum Schutz Ihrer Daten bestehen.</p>
+<p>E-Mails des Dienstes „Anbu für mich“ werden über Resend (Plus Five Five, Inc., USA; support@resend.com) versendet. Bei jedem Versand werden die Empfängeradresse sowie Betreff und Text der E-Mail (Ihr Spitzname, Ihre Nachricht und ein Kartenlink zu Ihrem Standort) über eine verschlüsselte Verbindung in die USA übermittelt. Resend bewahrt Versandprotokolle 30 Tage auf. Wenn Sie den Dienst „Anbu für mich“ nicht nutzen, wird nichts übermittelt; wenn Sie diese Übermittlung nicht wünschen, können Sie den Dienst beenden – dann können jedoch keine E-Mails gesendet werden.</p>
 
 <h2>10. Änderungen dieser Richtlinie</h2>
 <p>Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren, um Änderungen unserer Verfahren oder der geltenden Gesetze widerzuspiegeln. Über wesentliche Änderungen werden wir Sie über die App oder diese Seite informieren. Die fortgesetzte Nutzung des Dienstes nach Veröffentlichung von Änderungen gilt als Zustimmung zur aktualisierten Richtlinie.</p>

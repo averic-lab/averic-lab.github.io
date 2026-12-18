@@ -57,7 +57,7 @@
 <body>
 
 <h1>Integritetspolicy</h1>
-<p class="date">Ikrafttr&auml;dande: 27 april 2026 | Senast uppdaterad: 8 december 2026</p>
+<p class="date">Ikrafttr&auml;dande: 27 april 2026 | Senast uppdaterad: 18 december 2026</p>
 
 <p>Anbu ("vi", "oss" eller "v&aring;r") &auml;r engagerade i att skydda din integritet. Denna integritetspolicy f&ouml;rklarar hur vi samlar in, anv&auml;nder, lagrar och skyddar information n&auml;r du anv&auml;nder mobilapplikationen Anbu ("Tj&auml;nsten"). Genom att anv&auml;nda Tj&auml;nsten godk&auml;nner du de rutiner som beskrivs i denna policy.</p>
 
@@ -110,6 +110,16 @@
       <td>Kvitto f&ouml;r k&ouml;p i appen (Apple/Google)</td>
       <td>Prenumerationsverifiering och &aring;tkomst till tj&auml;nsten</td>
     </tr>
+    <tr>
+      <td>Tjänsten Anbu för mig (valfritt)</td>
+      <td>Din e-postadress, ett smeknamn (behöver inte vara ditt riktiga namn), ditt meddelande, e-postadresser till upp till 5 personer att kontakta och tidpunkten för ditt samtycke</td>
+      <td>Anges av dig när du startar tjänsten; din e-postadress bekräftas med en kod. Om din incheckning inte bekräftas under det antal dagar du väljer (2–90) frågar vi dig via en pushnotis och sedan via e-post; om den fortfarande inte bekräftas mejlar vi ditt smeknamn, ditt meddelande och din senaste plats till de personer du har valt. Om du inte lägger till någon får du bara den dagliga pushnotisen.</td>
+    </tr>
+    <tr>
+      <td>Senaste plats (tjänsten Anbu för mig)</td>
+      <td>Latitud, longitud, noggrannhet och tidpunkt för den senaste plats du skickade</td>
+      <td>Endast den senaste plats som du själv skickade med [Jag behöver hjälp] eller genom att dela din plats sparas, för att tas med i mejlet till de valda personerna. En ny plats ersätter den, och ingen plats sparas efter att din prenumeration har upphört.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -120,7 +130,7 @@
 
 <h3>1.3 Information vi INTE samlar in</h3>
 <ul>
-  <li>Namn, telefonnummer, e-postadress eller n&aring;gon annan personligt identifierbar information</li>
+  <li>Namn, telefonnummer, e-postadress eller n&aring;gon annan personligt identifierbar information – utom de e-postadresser, det smeknamn och det meddelande du anger för tjänsten Anbu för mig (se 1.2)</li>
   <li>Platsdata vid den ordinarie h&auml;lsokontrollen (heartbeat); vi utf&ouml;r aldrig n&aring;gon platssp&aring;rning i bakgrunden</li>
   <li>Foton, kontakter eller andra data lagrade p&aring; din enhet</li>
   <li>Samtalsloggar, textmeddelanden eller webbhistorik</li>
@@ -165,6 +175,7 @@
   <li><strong>Enhetsstatusbevakning:</strong> Informera kontaktpersoner om l&aring;gt batteri, appavslutning eller andra f&ouml;rh&aring;llanden som kan p&aring;verka h&auml;lsokontroller.</li>
   <li><strong>Prenumerationshantering:</strong> Verifiering av kvitton f&ouml;r k&ouml;p i appen och hantering av kontaktpersons tj&auml;nst&aring;tkomst.</li>
   <li><strong>Tj&auml;nstef&ouml;rb&auml;ttring:</strong> Fels&ouml;kning och f&ouml;rb&auml;ttring av tj&auml;nstens tillf&ouml;rlitlighet.</li>
+  <li><strong>Tjänsten Anbu för mig:</strong> om din incheckning inte bekräftas under det valda antalet dagar, att först fråga dig och sedan mejla ditt smeknamn, ditt meddelande och din senaste plats till de valda personerna; samma sak sker när du själv trycker på [Skicka sparat meddelande] eller [Jag behöver hjälp].</li>
 </ol>
 
 <h2>3. Datalagring</h2>
@@ -203,6 +214,26 @@
       <td>Sparas &auml;ven efter att kontot raderats</td>
       <td>F&ouml;r att f&ouml;rhindra att kostnadsfria provperioder ges upprepade g&aring;nger. Endast en env&auml;gshash (SHA-256) av enhetsidentifieraren och provperiodens slutdatum sparas; de kan inte identifiera en person.</td>
     </tr>
+    <tr>
+      <td>Uppgifter för tjänsten Anbu för mig (e-post, smeknamn, meddelande, e-postadresser till personer att kontakta)</td>
+      <td>Tills du avslutar tjänsten eller raderar ditt konto</td>
+      <td>Raderas direkt; lagras krypterat på vår server</td>
+    </tr>
+    <tr>
+      <td>Senaste plats för tjänsten Anbu för mig</td>
+      <td>30 dagar efter att den sparats</td>
+      <td>Medan dagar utan incheckning räknas sparas den tills de valda personerna har kontaktats</td>
+    </tr>
+    <tr>
+      <td>Loggar över skickade mejl</td>
+      <td>120 dagar</td>
+      <td>Mottagaradresser sparas endast som hashvärden. Loggar över mejl med verifieringskod sparas i 2 dagar. Mejl som väntar på att skickas lagras krypterat, och innehållet raderas när de har skickats.</td>
+    </tr>
+    <tr>
+      <td>Adresser som har slutat ta emot mejl</td>
+      <td>Tills du raderar ditt konto</td>
+      <td>Endast ett hashvärde av adressen sparas, så att den aldrig mejlas igen, även om du avslutar och startar tjänsten på nytt</td>
+    </tr>
   </tbody>
 </table>
 
@@ -211,6 +242,7 @@
 <ol>
   <li><strong>Koppling mellan kontaktperson och n&auml;rst&aring;ende:</strong> N&auml;r en n&auml;rst&aring;ende delar sin inbjudningskod med en kontaktperson f&aring;r kontaktpersonen den n&auml;rst&aring;endes h&auml;lsostatus (heartbeat mottaget/uteblivet, batteriniv&aring;, antal steg &ndash; eller bara en aktivitetsniv&aring; om den n&auml;rst&aring;ende d&ouml;ljer stegen). Inga personuppgifter delas &mdash; bara h&auml;lsodata p&aring; enhetsniv&aring;.</li>
   <li><strong>Delning av plats vid n&ouml;dhj&auml;lpsbeg&auml;ran:</strong> N&auml;r den n&auml;rst&aring;ende sj&auml;lv trycker p&aring; knappen [🚨 Jag beh&ouml;ver hj&auml;lp] i appen och har samtyckt till att dela platsdata, delas den aktuella positionen (latitud, longitud och noggrannhet) en g&aring;ng med samtliga anslutna kontaktpersoner. Om platsbeh&ouml;righeten nekas eller om GPS-position inte kan fastst&auml;llas skickas n&ouml;daviseringen utan platsdata.</li>
+  <li><strong>Mejl från tjänsten Anbu för mig:</strong> om din incheckning inte bekräftas under det valda antalet dagar, eller om du själv trycker på [Skicka sparat meddelande] eller [Jag behöver hjälp], mejlas ditt smeknamn, ditt meddelande (eller nödmeddelande) och din senaste plats (om du inte har stängt av att platsen tas med) till de valda personerna. De kan när som helst stoppa mejlen med [Sluta ta emot de här mejlen] längst ned i mejlet.</li>
   <li><strong>R&auml;ttsliga krav:</strong> N&auml;r det kr&auml;vs enligt till&auml;mplig lag, f&ouml;rordning eller giltigt r&auml;ttsligt f&ouml;rfarande.</li>
 </ol>
 
@@ -242,6 +274,11 @@
       <td>Bannerannonser</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">Hur Google använder data från appar</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., USA)</td>
+      <td>Utskick av mejl för tjänsten Anbu för mig (verifieringskoder, mejl till dig, mejl till de valda personerna)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Resends integritetspolicy</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -251,6 +288,7 @@
   <li><strong>Radera ditt konto:</strong> Du kan radera ditt konto och alla tillh&ouml;rande uppgifter n&auml;r som helst via alternativet "Radera konto" i appens inst&auml;llningar. Raderingen &auml;r omedelbar och o&aring;terkallelig.</li>
   <li><strong>&Aring;terkalla beh&ouml;righeter:</strong> Du kan &aring;terkalla aviserings- eller r&ouml;relsebeh&ouml;righeter n&auml;r som helst via enhetens inst&auml;llningar.</li>
   <li><strong>Beg&auml;r &aring;tkomst till data:</strong> Du kan beg&auml;ra information om de uppgifter vi har om dig genom att kontakta oss p&aring; e-postadressen nedan.</li>
+  <li><strong>Avsluta tjänsten Anbu för mig:</strong> om du avslutar tjänsten i appen raderas dess uppgifter direkt (endast hashvärden av adresser som har slutat ta emot mejl finns kvar).</li>
 </ol>
 
 <h3>F&ouml;r anv&auml;ndare inom Europeiska ekonomiska samarbetsomr&aring;det (EES)</h3>
@@ -284,6 +322,7 @@
     <li>Prenumerationsinformation</li>
     <li>Varningsaviseringsposter</li>
     <li>Aviseringsinst&auml;llningar</li>
+    <li>Uppgifter för tjänsten Anbu för mig (e-post, smeknamn, meddelande, personer att kontakta, senaste plats och hashvärden av adresser som har slutat ta emot mejl)</li>
   </ul>
 </div>
 <p>F&ouml;r att f&ouml;rhindra att kostnadsfria provperioder ges upprepade g&aring;nger sparas dock en env&auml;gshash (SHA-256) av enhetsidentifieraren samt den kostnadsfria provperiodens slutdatum &auml;ven efter att kontot raderats. Dessa v&auml;rden kan inte identifiera en person och anv&auml;nds inte f&ouml;r n&aring;got annat &auml;ndam&aring;l.</p>
@@ -295,6 +334,7 @@
   <li><strong>&Aring;tkomstkontroll:</strong> Enhetstoken-baserad autentisering s&auml;kerst&auml;ller att du bara kan komma &aring;t dina egna uppgifter.</li>
   <li><strong>Dataminimering:</strong> Vi samlar bara in den minsta m&auml;ngd information som beh&ouml;vs f&ouml;r att tillhandah&aring;lla Tj&auml;nsten.</li>
   <li><strong>Automatisk radering:</strong> Data som &ouml;verskridit sin lagringsperiod raderas automatiskt.</li>
+  <li><strong>Kryptering vid lagring:</strong> för tjänsten Anbu för mig lagras din e-postadress, ditt smeknamn, ditt meddelande, e-postadresserna till personerna att kontakta och din senaste plats krypterat på vår server.</li>
 </ol>
 
 <h2>8. Lokal lagring</h2>
@@ -312,6 +352,7 @@
 
 <h2>9. Internationella data&ouml;verf&ouml;ringar</h2>
 <p>V&aring;ra servrar kan finnas utanf&ouml;r det land d&auml;r du &auml;r bosatt. Genom att anv&auml;nda Tj&auml;nsten samtycker du till &ouml;verf&ouml;ring av din information till servrar i andra jurisdiktioner. Vi s&auml;kerst&auml;ller att l&auml;mpliga skydds&aring;tg&auml;rder vidtas f&ouml;r att skydda dina uppgifter i enlighet med denna integritetspolicy.</p>
+<p>Mejl för tjänsten Anbu för mig skickas via Resend (Plus Five Five, Inc., USA; support@resend.com). Vid varje utskick överförs mottagarens adress samt mejlets ämne och text (ditt smeknamn, ditt meddelande och en kartlänk till din plats) till USA via en krypterad anslutning. Resend sparar utskicksloggar i 30 dagar. Inget överförs om du inte använder tjänsten Anbu för mig; om du inte vill ha denna överföring kan du avsluta tjänsten, men då kan inga mejl skickas.</p>
 
 <h2>10. &Auml;ndringar av denna policy</h2>
 <p>Vi kan uppdatera denna integritetspolicy fr&aring;n tid till annan f&ouml;r att &aring;terspegla &auml;ndringar i v&aring;ra rutiner eller till&auml;mplig lagstiftning. Vi meddelar dig om v&auml;sentliga &auml;ndringar via appen eller denna sida. Din fortsatta anv&auml;ndning av Tj&auml;nsten efter att &auml;ndringar har publicerats utg&ouml;r ditt godk&auml;nnande av den uppdaterade policyn.</p>

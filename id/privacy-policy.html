@@ -57,7 +57,7 @@
 <body>
 
 <h1>Kebijakan Privasi</h1>
-<p class="date">Tanggal berlaku: 27 April 2026 | Pembaruan terakhir: 8 Desember 2026</p>
+<p class="date">Tanggal berlaku: 27 April 2026 | Pembaruan terakhir: 18 Desember 2026</p>
 
 <p>Anbu ("kami") berkomitmen untuk melindungi privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, menyimpan, dan melindungi informasi saat Anda menggunakan aplikasi seluler Anbu ("Layanan"). Dengan menggunakan Layanan, Anda menyetujui praktik yang dijelaskan dalam kebijakan ini.</p>
 
@@ -110,6 +110,16 @@
       <td>Bukti pembelian dalam aplikasi (Apple/Google)</td>
       <td>Verifikasi langganan dan akses layanan</td>
     </tr>
+    <tr>
+      <td>Layanan Anbu untuk saya (opsional)</td>
+      <td>Alamat email Anda, nama panggilan (tidak harus nama asli), pesan Anda, alamat email maksimal 5 orang yang dihubungi, dan waktu Anda memberikan persetujuan</td>
+      <td>Diisi sendiri oleh Anda saat memulai layanan; alamat email Anda dikonfirmasi dengan kode. Jika kabar Anda tidak terkonfirmasi selama jumlah hari yang Anda pilih (2–90), kami menanyakannya kepada Anda lewat notifikasi push lalu lewat email; jika masih belum terkonfirmasi, kami mengirim nama panggilan, pesan, dan lokasi terakhir Anda lewat email kepada orang-orang yang Anda pilih. Jika Anda tidak menambahkan siapa pun, Anda hanya menerima notifikasi push harian.</td>
+    </tr>
+    <tr>
+      <td>Lokasi terakhir (layanan Anbu untuk saya)</td>
+      <td>Garis lintang, garis bujur, akurasi, dan waktu lokasi terakhir yang Anda kirim</td>
+      <td>Hanya lokasi terakhir yang Anda kirim sendiri dengan [Saya butuh bantuan] atau dengan membagikan lokasi yang disimpan, untuk dimasukkan ke email kepada orang-orang yang Anda pilih. Lokasi baru akan menggantikannya, dan tidak ada lokasi yang disimpan setelah langganan Anda berakhir.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -120,7 +130,7 @@
 
 <h3>1.3 Informasi yang TIDAK Kami Kumpulkan</h3>
 <ul>
-  <li>Nama, nomor telepon, alamat email, atau informasi pengenal pribadi apa pun</li>
+  <li>Nama, nomor telepon, alamat email, atau informasi pengenal pribadi apa pun — kecuali alamat email, nama panggilan, dan pesan yang Anda isi untuk layanan Anbu untuk saya (lihat 1.2)</li>
   <li>Data lokasi selama pemeriksaan kesejahteraan berkala (heartbeat) — kami sama sekali tidak melakukan pelacakan lokasi di latar belakang. Lokasi hanya dikumpulkan satu kali ketika Orang Tersayang menekan sendiri tombol permintaan bantuan darurat [🚨 Saya butuh bantuan] (lihat Bagian 1.2).</li>
   <li>Foto, kontak, atau data lain yang tersimpan di perangkat Anda</li>
   <li>Log panggilan, pesan teks, atau riwayat penjelajahan</li>
@@ -159,6 +169,7 @@
   <li><strong>Pemantauan Status Perangkat:</strong> Menginformasikan Pendamping tentang baterai rendah, penutupan aplikasi, atau kondisi lain yang dapat memengaruhi pemeriksaan kesejahteraan.</li>
   <li><strong>Manajemen Langganan:</strong> Memverifikasi bukti pembelian dalam aplikasi dan mengelola akses layanan Pendamping.</li>
   <li><strong>Peningkatan Layanan:</strong> Mendiagnosis kesalahan dan meningkatkan keandalan layanan.</li>
+  <li><strong>Layanan Anbu untuk saya:</strong> jika kabar Anda tidak terkonfirmasi selama jumlah hari yang dipilih, menanyakan kepada Anda terlebih dahulu, lalu mengirim nama panggilan, pesan, dan lokasi terakhir Anda lewat email kepada orang-orang yang Anda pilih; hal yang sama terjadi saat Anda sendiri mengetuk [Kirim pesan tersimpan] atau [Saya butuh bantuan].</li>
 </ol>
 
 <h2>3. Penyimpanan Data</h2>
@@ -197,6 +208,26 @@
       <td>Disimpan meskipun akun telah dihapus</td>
       <td>Untuk mencegah pemberian uji coba gratis secara berulang. Hanya hash satu arah (SHA-256) dari pengenal perangkat dan tanggal berakhirnya uji coba yang disimpan; tidak dapat mengidentifikasi individu.</td>
     </tr>
+    <tr>
+      <td>Informasi layanan Anbu untuk saya (email, nama panggilan, pesan, alamat email orang yang dihubungi)</td>
+      <td>Sampai Anda menghentikan layanan atau menghapus akun</td>
+      <td>Dihapus segera; disimpan terenkripsi di server kami</td>
+    </tr>
+    <tr>
+      <td>Lokasi terakhir untuk layanan Anbu untuk saya</td>
+      <td>30 hari setelah disimpan</td>
+      <td>Selama hari tanpa kabar sedang dihitung, disimpan sampai orang-orang yang Anda pilih selesai dihubungi</td>
+    </tr>
+    <tr>
+      <td>Catatan pengiriman email</td>
+      <td>120 hari</td>
+      <td>Alamat penerima hanya disimpan dalam bentuk hash. Catatan email kode verifikasi disimpan selama 2 hari. Email yang menunggu dikirim disimpan terenkripsi, dan isinya dihapus setelah terkirim.</td>
+    </tr>
+    <tr>
+      <td>Alamat yang berhenti menerima email</td>
+      <td>Sampai Anda menghapus akun</td>
+      <td>Hanya hash alamat yang disimpan, agar alamat itu tidak pernah dikirimi email lagi meskipun Anda menghentikan lalu memulai ulang layanan</td>
+    </tr>
   </tbody>
 </table>
 
@@ -205,6 +236,7 @@
 <ol>
   <li><strong>Koneksi Pendamping-Orang Tersayang:</strong> Ketika Orang Tersayang membagikan Kode Undangan mereka kepada Pendamping, Pendamping menerima status kesejahteraan Orang Tersayang (heartbeat diterima/tidak diterima, level baterai, jumlah langkah &mdash; atau hanya tingkat aktivitas jika Orang Tersayang menyembunyikan langkahnya). Tidak ada informasi pribadi yang dibagikan &mdash; hanya data kesejahteraan tingkat perangkat.</li>
   <li><strong>Pengiriman lokasi saat permintaan bantuan darurat:</strong> Hanya ketika Orang Tersayang menekan sendiri tombol [🚨 Saya butuh bantuan] di dalam aplikasi dan menyetujui pembagian informasi lokasi, lokasi saat ini (garis lintang, garis bujur, akurasi) akan dikirimkan satu kali kepada seluruh Pendamping yang terhubung. Jika izin lokasi ditolak atau perangkat tidak menerima sinyal GPS, hanya notifikasi darurat yang dikirim tanpa lokasi.</li>
+  <li><strong>Email layanan Anbu untuk saya:</strong> jika kabar Anda tidak terkonfirmasi selama jumlah hari yang dipilih, atau Anda sendiri mengetuk [Kirim pesan tersimpan] atau [Saya butuh bantuan], nama panggilan, pesan (atau pesan darurat), dan lokasi terakhir Anda (kecuali Anda mematikan penyertaan lokasi) dikirim lewat email kepada orang-orang yang Anda pilih. Mereka dapat berhenti menerima email ini kapan saja dengan [Berhenti menerima email ini] di bagian bawah email.</li>
   <li><strong>Persyaratan Hukum:</strong> Ketika diwajibkan oleh hukum, peraturan, atau proses hukum yang berlaku.</li>
 </ol>
 
@@ -236,6 +268,11 @@
       <td>Iklan banner</td>
       <td><a href="https://policies.google.com/technologies/partner-sites">Cara Google menggunakan data dari aplikasi</a></td>
     </tr>
+    <tr>
+      <td>Resend (Plus Five Five, Inc., AS)</td>
+      <td>Pengiriman email layanan Anbu untuk saya (kode verifikasi, email untuk Anda, email untuk orang-orang yang Anda pilih)</td>
+      <td><a href="https://resend.com/legal/privacy-policy">Kebijakan privasi Resend</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -245,6 +282,7 @@
   <li><strong>Menghapus Akun Anda:</strong> Anda dapat menghapus akun dan semua data terkait kapan saja melalui opsi "Hapus Akun" di pengaturan aplikasi. Penghapusan bersifat langsung dan tidak dapat dibatalkan.</li>
   <li><strong>Mencabut Izin:</strong> Anda dapat mencabut izin notifikasi atau gerakan kapan saja melalui pengaturan perangkat Anda.</li>
   <li><strong>Meminta Akses Data:</strong> Anda dapat meminta informasi tentang data yang kami miliki tentang Anda dengan menghubungi kami di email di bawah ini.</li>
+  <li><strong>Menghentikan layanan Anbu untuk saya:</strong> jika Anda menghentikan layanan di aplikasi, informasinya segera dihapus (hanya hash alamat yang berhenti menerima email yang tersisa).</li>
 </ol>
 
 <h3>Untuk Pengguna di Wilayah Ekonomi Eropa (EEA)</h3>
@@ -278,6 +316,7 @@
     <li>Informasi langganan</li>
     <li>Catatan notifikasi peringatan</li>
     <li>Pengaturan notifikasi</li>
+    <li>Informasi layanan Anbu untuk saya (email, nama panggilan, pesan, orang yang dihubungi, lokasi terakhir, dan hash alamat yang berhenti menerima email)</li>
   </ul>
 </div>
 <p>Namun, untuk mencegah pemberian uji coba gratis secara berulang, nilai hash satu arah (SHA-256) dari pengenal perangkat dan tanggal berakhirnya uji coba gratis tetap disimpan setelah akun dihapus. Nilai-nilai ini tidak dapat mengidentifikasi individu dan tidak digunakan untuk tujuan lain.</p>
@@ -289,6 +328,7 @@
   <li><strong>Kontrol Akses:</strong> Autentikasi berbasis token perangkat memastikan Anda hanya dapat mengakses data Anda sendiri.</li>
   <li><strong>Minimalisasi Data:</strong> Kami hanya mengumpulkan informasi minimum yang diperlukan untuk menyediakan Layanan.</li>
   <li><strong>Penghapusan Otomatis:</strong> Data yang telah melewati periode penyimpanannya akan dihapus secara otomatis.</li>
+  <li><strong>Enkripsi saat disimpan:</strong> pada layanan Anbu untuk saya, alamat email, nama panggilan, pesan, alamat email orang yang dihubungi, dan lokasi terakhir Anda disimpan terenkripsi di server kami.</li>
 </ol>
 
 <h2>8. Penyimpanan Lokal</h2>
@@ -306,6 +346,7 @@
 
 <h2>9. Transfer Data Internasional</h2>
 <p>Server kami mungkin berlokasi di luar negara tempat tinggal Anda. Dengan menggunakan Layanan, Anda menyetujui transfer informasi Anda ke server di yurisdiksi lain. Kami memastikan bahwa perlindungan yang sesuai diterapkan untuk melindungi data Anda sesuai dengan Kebijakan Privasi ini.</p>
+<p>Email layanan Anbu untuk saya dikirim melalui Resend (Plus Five Five, Inc., AS; support@resend.com). Setiap kali email dikirim, alamat penerima serta subjek dan isi email (nama panggilan, pesan, dan tautan peta ke lokasi Anda) ditransfer ke Amerika Serikat melalui koneksi terenkripsi. Resend menyimpan catatan pengiriman selama 30 hari. Tidak ada yang ditransfer jika Anda tidak menggunakan layanan Anbu untuk saya; jika Anda tidak menginginkan transfer ini, Anda dapat menghentikan layanan, tetapi email tidak akan dapat dikirim.</p>
 
 <h2>10. Perubahan Kebijakan Ini</h2>
 <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk mencerminkan perubahan dalam praktik kami atau hukum yang berlaku. Kami akan memberi tahu Anda tentang perubahan signifikan melalui aplikasi atau halaman ini. Penggunaan Layanan secara berkelanjutan setelah perubahan diposting merupakan penerimaan Anda terhadap kebijakan yang diperbarui.</p>
