@@ -113,7 +113,7 @@
         {
           "q": "Följs min plats hela tiden?",
           "a": [
-            "Nej. Under normala förhållanden samlar vi inte in någon plats alls. Först när [@subject_home_emergency_button] trycks in, eller när personen trycker på en incheckningsavisering för att själv skicka platsen, hämtas <strong>platsen i just det ögonblicket en enda gång</strong> och förmedlas till familjen; den platsen raderas från vår server vid midnatt samma dag. Om familjen trycker på [@saved_location_save_button] på kartan sparas bara den senaste platsen i deras telefon."
+            "Nej. Under normala förhållanden samlar vi inte in någon plats alls. Först när [@subject_home_emergency_button] trycks in, eller när personen trycker på en incheckningsavisering för att själv skicka platsen, hämtas <strong>platsen i just det ögonblicket en enda gång</strong> och förmedlas till familjen; den platsen raderas från vår server vid midnatt samma dag. Om du däremot använder tjänsten Anbu för mig sparas den senaste platsen krypterad i 30 dagar för att tas med i mejlet till de personer du valt (medan dagar utan incheckning räknas, tills de har kontaktats). Om familjen trycker på [@saved_location_save_button] på kartan sparas bara den senaste platsen i deras telefon."
           ]
         }
       ]
