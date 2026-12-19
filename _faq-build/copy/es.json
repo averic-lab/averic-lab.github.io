@@ -113,7 +113,7 @@
         {
           "q": "¿Se está siguiendo mi ubicación en todo momento?",
           "a": [
-            "No. En condiciones normales no recopilamos ninguna ubicación. Solo al pulsar [@subject_home_emergency_button], o al tocar una notificación de aviso para enviarla uno mismo, se toma <strong>una única lectura de ese momento</strong> y se transmite a la familia; esa ubicación se borra de nuestro servidor a medianoche de ese mismo día. No obstante, si usa el servicio Anbu para mí, la última ubicación se guarda cifrada durante 30 días para incluirla en el correo a las personas elegidas (mientras se cuentan los días sin aviso, hasta que se les haya avisado). Si la familia toca [@saved_location_save_button] en el mapa, solo esa última ubicación queda guardada en su teléfono."
+            "No. En condiciones normales no recopilamos ninguna ubicación. Solo al pulsar [@subject_home_emergency_button], o al tocar una notificación de aviso para enviarla uno mismo, se toma <strong>una única lectura de ese momento</strong> y se transmite a la familia; esa ubicación se borra de nuestro servidor a medianoche de ese mismo día. No obstante, si usa el servicio «Comprobar que estoy bien», la última ubicación se guarda cifrada durante 30 días para incluirla en el correo a las personas elegidas (mientras se cuentan los días sin aviso, hasta que se les haya avisado). Si la familia toca [@saved_location_save_button] en el mapa, solo esa última ubicación queda guardada en su teléfono."
           ]
         }
       ]

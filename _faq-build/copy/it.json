@@ -113,7 +113,7 @@
         {
           "q": "La mia posizione viene seguita sempre?",
           "a": [
-            "No. In condizioni normali non raccogliamo alcuna posizione. Solo quando si preme [@subject_home_emergency_button], o si tocca una notifica di check-in per inviarla di persona, viene rilevata <strong>una sola volta la posizione di quel momento</strong> e trasmessa alla famiglia; quella posizione viene cancellata dal nostro server a mezzanotte dello stesso giorno. Tuttavia, se usa il servizio Anbu per me, l’ultima posizione viene conservata cifrata per 30 giorni per inserirla nell’e-mail alle persone scelte (mentre si contano i giorni senza check-in, finché non sono state avvisate). Se la famiglia tocca [@saved_location_save_button] sulla mappa, sul suo telefono resta solo quest’ultima posizione."
+            "No. In condizioni normali non raccogliamo alcuna posizione. Solo quando si preme [@subject_home_emergency_button], o si tocca una notifica di check-in per inviarla di persona, viene rilevata <strong>una sola volta la posizione di quel momento</strong> e trasmessa alla famiglia; quella posizione viene cancellata dal nostro server a mezzanotte dello stesso giorno. Tuttavia, se usa il servizio «Check-in per me», l’ultima posizione viene conservata cifrata per 30 giorni per inserirla nell’e-mail alle persone scelte (mentre si contano i giorni senza check-in, finché non sono state avvisate). Se la famiglia tocca [@saved_location_save_button] sulla mappa, sul suo telefono resta solo quest’ultima posizione."
           ]
         }
       ]

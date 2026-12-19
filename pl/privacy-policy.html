@@ -111,12 +111,12 @@
       <td>Weryfikacja subskrypcji i dostęp do usługi</td>
     </tr>
     <tr>
-      <td>Usługa Anbu dla mnie (opcjonalnie)</td>
+      <td>Usługa „Sprawdzanie, co u mnie” (opcjonalnie)</td>
       <td>Twój adres e-mail, pseudonim (nie musi to być prawdziwe imię), twoja wiadomość, adresy e-mail maksymalnie 5 osób do powiadomienia oraz czas wyrażenia zgody</td>
       <td>Wpisywane przez ciebie przy włączaniu usługi; adres e-mail jest potwierdzany kodem. Jeśli twój znak życia nie zostanie potwierdzony przez wybraną liczbę dni (2–90), najpierw pytamy cię powiadomieniem push, a potem e-mailem; jeśli nadal nie zostanie potwierdzony, wysyłamy twój pseudonim, wiadomość i ostatnią lokalizację e-mailem do wybranych przez ciebie osób. Jeśli nikogo nie dodasz, otrzymujesz tylko codzienne powiadomienie push.</td>
     </tr>
     <tr>
-      <td>Ostatnia lokalizacja (usługa Anbu dla mnie)</td>
+      <td>Ostatnia lokalizacja (usługa „Sprawdzanie, co u mnie”)</td>
       <td>Szerokość i długość geograficzna, dokładność oraz czas ostatniej lokalizacji wysłanej przez ciebie</td>
       <td>Przechowywana jest tylko ostatnia lokalizacja wysłana samodzielnie przyciskiem [Potrzebuję pomocy] lub przez udostępnienie lokalizacji, aby dołączyć ją do e-maila do wybranych osób. Nowa lokalizacja ją zastępuje, a po zakończeniu subskrypcji żadna nie jest zapisywana.</td>
     </tr>
@@ -130,7 +130,7 @@
 
 <h3>1.3 Informacje, których NIE zbieramy</h3>
 <ul>
-  <li>Imię i nazwisko, numer telefonu, adres e-mail ani żadne inne dane umożliwiające identyfikacje — z wyjątkiem adresów e-mail, pseudonimu i wiadomości wpisywanych w usłudze Anbu dla mnie (zob. 1.2)</li>
+  <li>Imię i nazwisko, numer telefonu, adres e-mail ani żadne inne dane umożliwiające identyfikacje — z wyjątkiem adresów e-mail, pseudonimu i wiadomości wpisywanych w usłudze „Sprawdzanie, co u mnie” (zob. 1.2)</li>
   <li>Lokalizacja podczas zwykłych kontroli samopoczucia (heartbeat) — nie prowadzimy żadnego śledzenia lokalizacji w tle (Wi-Fi ani stacji bazowych nie wykorzystujemy do ustalania pozycji)</li>
   <li>Zdjęcia, kontakty ani inne dane przechowywane na urządzeniu</li>
   <li>Rejestry połączeń, wiadomości tekstowe ani historia przeglądania</li>
@@ -176,7 +176,7 @@
   <li><strong>Monitorowanie stanu urządzenia:</strong> Informowanie opiekunów o niskim poziomie baterii, zamknięciu aplikacji lub innych warunkach mogących wpłynąć na kontrole samopoczucia.</li>
   <li><strong>Zarządzanie subskrypcja:</strong> Weryfikacja potwierdzeń zakupów w aplikacji i zarządzanie dostępem opiekunów do usługi.</li>
   <li><strong>Ulepszanie usługi:</strong> Diagnozowanie błędów i poprawa niezawodności usługi.</li>
-  <li><strong>Usługa Anbu dla mnie:</strong> jeśli twój znak życia nie zostanie potwierdzony przez wybraną liczbę dni — najpierw zapytanie ciebie, a następnie wysłanie e-mailem twojego pseudonimu, wiadomości i ostatniej lokalizacji do wybranych osób; to samo dzieje się, gdy samodzielnie dotkniesz [Wyślij zapisaną wiadomość] lub [Potrzebuję pomocy].</li>
+  <li><strong>Usługa „Sprawdzanie, co u mnie”:</strong> jeśli twój znak życia nie zostanie potwierdzony przez wybraną liczbę dni — najpierw zapytanie ciebie, a następnie wysłanie e-mailem twojego pseudonimu, wiadomości i ostatniej lokalizacji do wybranych osób; to samo dzieje się, gdy samodzielnie dotkniesz [Wyślij zapisaną wiadomość] lub [Potrzebuję pomocy].</li>
 </ol>
 
 <h2>3. Przechowywanie danych</h2>
@@ -216,12 +216,12 @@
       <td>W celu zapobiegania wielokrotnemu przyznawaniu bezpłatnego okresu pr&oacute;bnego. Przechowywane są wyłącznie jednokierunkowy skr&oacute;t (SHA-256) identyfikatora urządzenia oraz data zakończenia okresu pr&oacute;bnego; nie umożliwiają one identyfikacji osoby.</td>
     </tr>
     <tr>
-      <td>Dane usługi Anbu dla mnie (e-mail, pseudonim, wiadomość, adresy e-mail osób do powiadomienia)</td>
+      <td>Dane usługi „Sprawdzanie, co u mnie” (e-mail, pseudonim, wiadomość, adresy e-mail osób do powiadomienia)</td>
       <td>Do wyłączenia usługi lub usunięcia konta</td>
       <td>Usuwane natychmiast; przechowywane na naszym serwerze w postaci zaszyfrowanej</td>
     </tr>
     <tr>
-      <td>Ostatnia lokalizacja w usłudze Anbu dla mnie</td>
+      <td>Ostatnia lokalizacja w usłudze „Sprawdzanie, co u mnie”</td>
       <td>30 dni od zapisania</td>
       <td>Gdy liczone są dni bez znaku życia — przechowywana do czasu powiadomienia wybranych osób</td>
     </tr>
@@ -243,7 +243,7 @@
 <ol>
   <li><strong>Połączenie Opiekun-Podopieczny:</strong> Gdy podopieczny udostępnia swój kod zaproszenia opiekunowi, opiekun otrzymuje informacje o stanie samopoczucia podopiecznego (heartbeat otrzymany/nieodebrany, poziom baterii, liczba kroków — lub tylko poziom aktywności, jeśli podopieczny ukrył kroki). Żadne dane osobowe nie są udostępniane — jedynie dane o samopoczuciu na poziomie urządzenia.</li>
   <li><strong>Przekazywanie lokalizacji w pilnej prośbie o pomoc:</strong> Gdy podopieczny samodzielnie naciśnie w aplikacji przycisk pilnej prośby o pomoc [🚨 Potrzebuje pomocy] i wyrazi zgodę na udostępnienie informacji o lokalizacji, bieżąca pozycja (szerokość geograficzna, długość geograficzna, dokładność) zostanie jednorazowo przekazana wszystkim powiązanym opiekunom. W przypadku odmowy uprawnień lokalizacyjnych lub niemożności uzyskania sygnału GPS alert pilny zostanie wysłany bez informacji o lokalizacji.</li>
-  <li><strong>E-maile usługi Anbu dla mnie:</strong> jeśli twój znak życia nie zostanie potwierdzony przez wybraną liczbę dni albo samodzielnie dotkniesz [Wyślij zapisaną wiadomość] lub [Potrzebuję pomocy], twój pseudonim, wiadomość (lub wiadomość alarmowa) i ostatnia lokalizacja (o ile nie wyłączysz dołączania lokalizacji) są wysyłane e-mailem do wybranych osób. Mogą one w każdej chwili zrezygnować z tych e-maili przyciskiem [Nie chcę już otrzymywać tych e-maili] na dole wiadomości.</li>
+  <li><strong>E-maile usługi „Sprawdzanie, co u mnie”:</strong> jeśli twój znak życia nie zostanie potwierdzony przez wybraną liczbę dni albo samodzielnie dotkniesz [Wyślij zapisaną wiadomość] lub [Potrzebuję pomocy], twój pseudonim, wiadomość (lub wiadomość alarmowa) i ostatnia lokalizacja (o ile nie wyłączysz dołączania lokalizacji) są wysyłane e-mailem do wybranych osób. Mogą one w każdej chwili zrezygnować z tych e-maili przyciskiem [Nie chcę już otrzymywać tych e-maili] na dole wiadomości.</li>
   <li><strong>Wymogi prawne:</strong> Gdy jest to wymagane przez obowiązujące prawo, przepisy lub ważny proces prawny.</li>
 </ol>
 
@@ -277,7 +277,7 @@
     </tr>
     <tr>
       <td>Resend (Plus Five Five, Inc., USA)</td>
-      <td>Wysyłka e-maili usługi Anbu dla mnie (kody weryfikacyjne, e-maile do ciebie, e-maile do wybranych osób)</td>
+      <td>Wysyłka e-maili usługi „Sprawdzanie, co u mnie” (kody weryfikacyjne, e-maile do ciebie, e-maile do wybranych osób)</td>
       <td><a href="https://resend.com/legal/privacy-policy">Polityka prywatności Resend</a></td>
     </tr>
   </tbody>
@@ -289,7 +289,7 @@
   <li><strong>Usunięcie konta:</strong> Możesz usunąć swoje konto i wszystkie powiązane dane w dowolnym momencie za pomocą opcji "Usuń konto" w ustawieniach aplikacji. Usunięcie jest natychmiastowe i nieodwracalne.</li>
   <li><strong>Cofnięcie uprawnień:</strong> Możesz cofnąć uprawnienia dotyczące powiadomień lub ruchu w dowolnym momencie w ustawieniach urządzenia.</li>
   <li><strong>Żądanie dostępu do danych:</strong> Możesz poprosić o informacje na temat danych, które posiadamy na Twój temat, kontaktując się z nami pod adresem e-mail podanym poniżej.</li>
-  <li><strong>Wyłączenie usługi Anbu dla mnie:</strong> po wyłączeniu usługi w aplikacji jej dane są natychmiast usuwane (pozostają tylko skróty adresów, które zrezygnowały z e-maili).</li>
+  <li><strong>Wyłączenie usługi „Sprawdzanie, co u mnie”:</strong> po wyłączeniu usługi w aplikacji jej dane są natychmiast usuwane (pozostają tylko skróty adresów, które zrezygnowały z e-maili).</li>
 </ol>
 
 <h3>Dla użytkowników w Europejskim Obszarze Gospodarczym (EOG)</h3>
@@ -323,7 +323,7 @@
     <li>Informacje o subskrypcji</li>
     <li>Rekordy powiadomień o alertach</li>
     <li>Ustawienia powiadomień</li>
-    <li>Dane usługi Anbu dla mnie (e-mail, pseudonim, wiadomość, osoby do powiadomienia, ostatnia lokalizacja oraz skróty adresów, które zrezygnowały z e-maili)</li>
+    <li>Dane usługi „Sprawdzanie, co u mnie” (e-mail, pseudonim, wiadomość, osoby do powiadomienia, ostatnia lokalizacja oraz skróty adresów, które zrezygnowały z e-maili)</li>
   </ul>
 </div>
 <p>Jednak w celu zapobiegania wielokrotnemu przyznawaniu bezpłatnego okresu pr&oacute;bnego jednokierunkowy skr&oacute;t (SHA-256) identyfikatora urządzenia oraz data zakończenia bezpłatnego okresu pr&oacute;bnego są przechowywane r&oacute;wnież po usunięciu konta. Wartości te nie umożliwiają identyfikacji osoby i nie są wykorzystywane w żadnym innym celu.</p>
@@ -335,7 +335,7 @@
   <li><strong>Kontrola dostępu:</strong> Uwierzytelnianie oparte na tokenie urządzenia zapewnia, że masz dostęp wyłącznie do własnych danych.</li>
   <li><strong>Minimalizacja danych:</strong> Zbieramy jedynie minimalna ilość informacji niezbędnych do świadczenia Usługi.</li>
   <li><strong>Automatyczne usuwanie:</strong> Dane, których okres przechowywania upłynął, są automatycznie usuwane.</li>
-  <li><strong>Szyfrowanie przechowywanych danych:</strong> w usłudze Anbu dla mnie twój adres e-mail, pseudonim, wiadomość, adresy e-mail osób do powiadomienia i ostatnia lokalizacja są przechowywane na naszym serwerze w postaci zaszyfrowanej.</li>
+  <li><strong>Szyfrowanie przechowywanych danych:</strong> w usłudze „Sprawdzanie, co u mnie” twój adres e-mail, pseudonim, wiadomość, adresy e-mail osób do powiadomienia i ostatnia lokalizacja są przechowywane na naszym serwerze w postaci zaszyfrowanej.</li>
 </ol>
 
 <h2>8. Przechowywanie lokalne</h2>
@@ -353,7 +353,7 @@
 
 <h2>9. Międzynarodowe transfery danych</h2>
 <p>Nasze serwery mogą znajdować się poza krajem Twojego zamieszkania. Korzystając z Usługi, wyrażasz zgodę na transfer Twoich informacji na serwery w innych jurysdykcjach. Zapewniamy, że stosowane są odpowiednie zabezpieczenia w celu ochrony Twoich danych zgodnie z niniejszą Polityką prywatności.</p>
-<p>E-maile usługi Anbu dla mnie są wysyłane przez Resend (Plus Five Five, Inc., USA; support@resend.com). Przy każdej wysyłce adres odbiorcy oraz temat i treść e-maila (twój pseudonim, wiadomość i link do mapy z twoją lokalizacją) są przekazywane do Stanów Zjednoczonych szyfrowanym połączeniem. Resend przechowuje rejestr wysyłki przez 30 dni. Jeśli nie korzystasz z usługi Anbu dla mnie, nic nie jest przekazywane; jeśli nie chcesz tego przekazywania, możesz wyłączyć usługę, ale wtedy e-maile nie będą mogły być wysyłane.</p>
+<p>E-maile usługi „Sprawdzanie, co u mnie” są wysyłane przez Resend (Plus Five Five, Inc., USA; support@resend.com). Przy każdej wysyłce adres odbiorcy oraz temat i treść e-maila (twój pseudonim, wiadomość i link do mapy z twoją lokalizacją) są przekazywane do Stanów Zjednoczonych szyfrowanym połączeniem. Resend przechowuje rejestr wysyłki przez 30 dni. Jeśli nie korzystasz z usługi „Sprawdzanie, co u mnie”, nic nie jest przekazywane; jeśli nie chcesz tego przekazywania, możesz wyłączyć usługę, ale wtedy e-maile nie będą mogły być wysyłane.</p>
 
 <h2>10. Zmiany w niniejszej polityce</h2>
 <p>Możemy od czasu do czasu aktualizować niniejsza Politykę prywatności w celu odzwierciedlenia zmian w naszych praktykach lub obowiązującym prawie. O istotnych zmianach powiadomimy Cię za pośrednictwem aplikacji lub tej strony. Dalsze korzystanie z Usługi po opublikowaniu zmian oznacza akceptacje zaktualizowanej polityki.</p>

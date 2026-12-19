@@ -100,7 +100,7 @@
         {
           "q": "Suivez-vous ma position en permanence ?",
           "a": [
-            "Non. En temps normal, nous ne collectons aucune position. Seulement lorsque l’on appuie sur [@subject_home_emergency_button], ou que l’on touche une notification de nouvelles pour l’envoyer soi-même, <strong>la position de cet instant est relevée une seule fois</strong> et transmise à la famille ; cette position est effacée de notre serveur à minuit le jour même. Toutefois, si vous utilisez le service Anbu pour moi, la dernière position est conservée chiffrée pendant 30 jours pour figurer dans l’e-mail envoyé aux personnes choisies (pendant que les jours sans nouvelles sont comptés, jusqu’à ce qu’elles aient été prévenues). Si la famille touche [@saved_location_save_button] sur la carte, seule cette dernière position reste sur son téléphone."
+            "Non. En temps normal, nous ne collectons aucune position. Seulement lorsque l’on appuie sur [@subject_home_emergency_button], ou que l’on touche une notification de nouvelles pour l’envoyer soi-même, <strong>la position de cet instant est relevée une seule fois</strong> et transmise à la famille ; cette position est effacée de notre serveur à minuit le jour même. Toutefois, si vous utilisez le service « Prendre de mes nouvelles », la dernière position est conservée chiffrée pendant 30 jours pour figurer dans l’e-mail envoyé aux personnes choisies (pendant que les jours sans nouvelles sont comptés, jusqu’à ce qu’elles aient été prévenues). Si la famille touche [@saved_location_save_button] sur la carte, seule cette dernière position reste sur son téléphone."
           ]
         }
       ]

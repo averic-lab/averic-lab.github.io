@@ -111,12 +111,12 @@
       <td>Abonelik doğrulaması ve hizmet erişimi</td>
     </tr>
     <tr>
-      <td>Benim için Anbu hizmeti (isteğe bağlı)</td>
+      <td>“İyiyim haberi” hizmeti (isteğe bağlı)</td>
       <td>E-posta adresiniz, bir takma ad (gerçek adınız olması gerekmez), mesajınız, en fazla 5 haber verilecek kişinin e-posta adresleri ve onay verdiğiniz zaman</td>
       <td>Hizmeti başlatırken sizin tarafınızdan girilir; e-posta adresiniz bir kodla doğrulanır. Seçtiğiniz gün sayısı (2–90) boyunca sizden haber alınamazsa önce anlık bildirimle, ardından e-postayla size sorarız; yine de haber alınamazsa takma adınızı, mesajınızı ve son konumunuzu seçtiğiniz kişilere e-postayla göndeririz. Kimseyi eklemezseniz yalnızca günlük anlık bildirimi alırsınız.</td>
     </tr>
     <tr>
-      <td>Son konum (Benim için Anbu hizmeti)</td>
+      <td>Son konum (“İyiyim haberi” hizmeti)</td>
       <td>Gönderdiğiniz son konumun enlemi, boylamı, doğruluğu ve zamanı</td>
       <td>Yalnızca [Yardıma ihtiyacım var] ile ya da konumunuzu paylaşarak kendiniz gönderdiğiniz son konum, seçtiğiniz kişilere giden e-postaya eklenmek üzere saklanır. Yeni bir konum gelince onun yerine geçer; aboneliğiniz bittikten sonra konum kaydedilmez.</td>
     </tr>
@@ -130,7 +130,7 @@
 
 <h3>1.3 Toplamadığımız Bilgiler</h3>
 <ul>
-  <li>Ad, telefon numarası, e-posta adresi veya kişisel olarak tanımlanabilir herhangi bir bilgi — Benim için Anbu hizmeti için girdiğiniz e-posta adresleri, takma ad ve mesaj hariç (bkz. 1.2)</li>
+  <li>Ad, telefon numarası, e-posta adresi veya kişisel olarak tanımlanabilir herhangi bir bilgi — “İyiyim haberi” hizmeti için girdiğiniz e-posta adresleri, takma ad ve mesaj hariç (bkz. 1.2)</li>
   <li>Olağan günlük haberlerde (heartbeat) konum verisi — arka planda hiçbir konum takibi yapmıyoruz</li>
   <li>Cihazınızda kayıtlı fotoğraflar, kişiler veya diğer veriler</li>
   <li>Arama kayıtları, kısa mesajlar veya tarama geçmişi</li>
@@ -176,7 +176,7 @@
   <li><strong>Cihaz Durumu Izleme:</strong> Düşük pil, uygulamanın kapatılması veya haberin gönderilmesini etkileyebilecek diğer durumlar hakkında koruyucuları bilgilendirmek.</li>
   <li><strong>Abonelik Yönetimi:</strong> Uygulama içi satın alma makbuzlarını doğrulamak ve koruyucu hizmet erişimini yönetmek.</li>
   <li><strong>Hizmet Iyileştirme:</strong> Hataları teşhis etmek ve hizmet güvenilirliğini artırmak.</li>
-  <li><strong>Benim için Anbu hizmeti:</strong> Seçtiğiniz gün sayısı boyunca sizden haber alınamazsa önce size sormak, ardından takma adınızı, mesajınızı ve son konumunuzu seçtiğiniz kişilere e-postayla göndermek; [Kayıtlı mesajı gönder] veya [Yardıma ihtiyacım var] düğmesine kendiniz dokunduğunuzda da aynısı yapılır.</li>
+  <li><strong>“İyiyim haberi” hizmeti:</strong> Seçtiğiniz gün sayısı boyunca sizden haber alınamazsa önce size sormak, ardından takma adınızı, mesajınızı ve son konumunuzu seçtiğiniz kişilere e-postayla göndermek; [Kayıtlı mesajı gönder] veya [Yardıma ihtiyacım var] düğmesine kendiniz dokunduğunuzda da aynısı yapılır.</li>
 </ol>
 
 <h2>3. Veri Saklama</h2>
@@ -216,12 +216,12 @@
       <td>&Uuml;cretsiz denemenin tekrar tekrar verilmesini &ouml;nlemek amacıyla. Yalnızca cihaz tanımlayıcısının tek y&ouml;nl&uuml; karma değeri (SHA-256) ve deneme bitiş tarihi saklanır; kişi kimliği belirlenemez.</td>
     </tr>
     <tr>
-      <td>Benim için Anbu hizmeti bilgileri (e-posta, takma ad, mesaj, haber verilecek kişilerin e-posta adresleri)</td>
+      <td>“İyiyim haberi” hizmeti bilgileri (e-posta, takma ad, mesaj, haber verilecek kişilerin e-posta adresleri)</td>
       <td>Hizmeti durdurana veya hesabınızı silene kadar</td>
       <td>Hemen silinir; sunucumuzda şifrelenmiş olarak saklanır</td>
     </tr>
     <tr>
-      <td>Benim için Anbu hizmeti için son konum</td>
+      <td>“İyiyim haberi” hizmeti için son konum</td>
       <td>Kaydedildikten sonra 30 gün</td>
       <td>Haber alınamayan günler sayılırken, seçtiğiniz kişilere haber verilene kadar saklanır</td>
     </tr>
@@ -243,7 +243,7 @@
 <ol>
   <li><strong>Koruyucu-Yakın Bağlantısı:</strong> Yakın davet kodunu bir koruyucuyla paylasitiginda, koruyucu yakının durumunu (heartbeat alınıp alınmadığı, pil seviyesi, adım sayısı — yakın adımlarını gizlediyse yalnızca etkinlik düzeyi) alır. Kişisel bilgi paylaşılmaz; yalnızca cihaz düzeyinde sağlık verileri paylaşılır.</li>
   <li><strong>Acil yardım talebinde konum paylaşımı:</strong> Yakın uygulama içindeki [🚨 Yardıma ihtiyacım var] acil yardım talebi düğmesine kendisi bastığında ve konum bilgisinin paylaşılmasına onay verdiğinde, mevcut konumu (enlem, boylam, doğruluk) bağlantılı tüm koruyuculara tek seferlik iletilir. Konum izninin reddedilmesi veya GPS sinyalinin alınamaması durumunda acil bildirim konum bilgisi olmadan gönderilir.</li>
-  <li><strong>Benim için Anbu hizmeti e-postaları:</strong> Seçtiğiniz gün sayısı boyunca sizden haber alınamazsa veya [Kayıtlı mesajı gönder] ya da [Yardıma ihtiyacım var] düğmesine kendiniz dokunursanız takma adınız, mesajınız (veya acil durum mesajınız) ve son konumunuz (konum eklemeyi kapatmadıysanız) seçtiğiniz kişilere e-postayla gönderilir. Bu kişiler, e-postanın altındaki [Bu e-postaları artık almak istemiyorum] ile istedikleri zaman bu e-postaları durdurabilir.</li>
+  <li><strong>“İyiyim haberi” hizmeti e-postaları:</strong> Seçtiğiniz gün sayısı boyunca sizden haber alınamazsa veya [Kayıtlı mesajı gönder] ya da [Yardıma ihtiyacım var] düğmesine kendiniz dokunursanız takma adınız, mesajınız (veya acil durum mesajınız) ve son konumunuz (konum eklemeyi kapatmadıysanız) seçtiğiniz kişilere e-postayla gönderilir. Bu kişiler, e-postanın altındaki [Bu e-postaları artık almak istemiyorum] ile istedikleri zaman bu e-postaları durdurabilir.</li>
   <li><strong>Yasal Gereklilikler:</strong> Yürürlükteki yasa, yönetmelik veya geçerli yasal süreç gerektirdiğinde.</li>
 </ol>
 
@@ -277,7 +277,7 @@
     </tr>
     <tr>
       <td>Resend (Plus Five Five, Inc., ABD)</td>
-      <td>Benim için Anbu hizmetinin e-posta gönderimi (doğrulama kodları, size giden e-postalar, seçtiğiniz kişilere giden e-postalar)</td>
+      <td>“İyiyim haberi” hizmetinin e-posta gönderimi (doğrulama kodları, size giden e-postalar, seçtiğiniz kişilere giden e-postalar)</td>
       <td><a href="https://resend.com/legal/privacy-policy">Resend gizlilik politikası</a></td>
     </tr>
   </tbody>
@@ -289,7 +289,7 @@
   <li><strong>Hesabınızı Silin:</strong> Uygulama ayarlarındaki "Hesabı Sil" seçeneği aracılığıyla istediğiniz zaman hesabınızı ve ilgili tüm verileri silebilirsiniz. Silme işlemi anında gerçekleşir ve geri alınamaz.</li>
   <li><strong>Izinleri Geri Alın:</strong> Bildirim veya hareket izinlerini istediğiniz zaman cihaz ayarlarınızdan geri alabilirsiniz.</li>
   <li><strong>Veri Erişimi Talebi:</strong> Hakkınızdaki veriler konusunda aşağıdaki e-posta adresi üzerinden bize ulaşarak bilgi talep edebilirsiniz.</li>
-  <li><strong>Benim için Anbu hizmetini durdurma:</strong> Hizmeti uygulamada durdurursanız bilgileri hemen silinir (yalnızca e-posta almayı durduran adreslerin karma değerleri kalır).</li>
+  <li><strong>“İyiyim haberi” hizmetini durdurma:</strong> Hizmeti uygulamada durdurursanız bilgileri hemen silinir (yalnızca e-posta almayı durduran adreslerin karma değerleri kalır).</li>
 </ol>
 
 <h3>Avrupa Ekonomik Alanı (AEA) Kullanıcıları Için</h3>
@@ -337,7 +337,7 @@
     <li>Abonelik bilgileri</li>
     <li>Uyarı bildirim kayıtları</li>
     <li>Bildirim ayarları</li>
-    <li>Benim için Anbu hizmeti bilgileri (e-posta, takma ad, mesaj, haber verilecek kişiler, son konum ve e-posta almayı durduran adreslerin karma değerleri)</li>
+    <li>“İyiyim haberi” hizmeti bilgileri (e-posta, takma ad, mesaj, haber verilecek kişiler, son konum ve e-posta almayı durduran adreslerin karma değerleri)</li>
   </ul>
 </div>
 <p>Ancak &uuml;cretsiz denemenin tekrar tekrar verilmesini &ouml;nlemek amacıyla, cihaz tanımlayıcısının tek y&ouml;nl&uuml; karma değeri (SHA-256) ve &uuml;cretsiz deneme bitiş tarihi hesap silindikten sonra da saklanır. Bu değerlerle bir kişinin kimliği belirlenemez ve başka hi&ccedil;bir ama&ccedil;la kullanılmaz.</p>
@@ -349,7 +349,7 @@
   <li><strong>Erişim Kontrolü:</strong> Cihaz jetonu tabanlı kimlik doğrulama, yalnızca kendi verilerinize erişmenizi sağlar.</li>
   <li><strong>Veri Minimizasyonu:</strong> Hizmeti sağlamak için yalnızca gerekli minimum bilgiyi topluyoruz.</li>
   <li><strong>Otomatik Silme:</strong> Saklama süresini aşan veriler otomatik olarak silinir.</li>
-  <li><strong>Depolamada şifreleme:</strong> Benim için Anbu hizmetinde e-posta adresiniz, takma adınız, mesajınız, haber verilecek kişilerin e-posta adresleri ve son konumunuz sunucumuzda şifrelenmiş olarak saklanır.</li>
+  <li><strong>Depolamada şifreleme:</strong> “İyiyim haberi” hizmetinde e-posta adresiniz, takma adınız, mesajınız, haber verilecek kişilerin e-posta adresleri ve son konumunuz sunucumuzda şifrelenmiş olarak saklanır.</li>
 </ol>
 
 <h2>8. Yerel Depolama</h2>
@@ -367,7 +367,7 @@
 
 <h2>9. Uluslararası Veri Aktarımları</h2>
 <p>Sunucularımız ikamet ülkenizin dışında bulunabilir. Hizmeti kullanarak, bilgilerinizin başka yargı bölgelerindeki sunuculara aktarılmasına onay vermiş olursunuz. Bu Gizlilik Politikasına uygun olarak verilerinizi korumak için uygun güvencelerin mevcut olmasını sağlıyoruz.</p>
-<p>Benim için Anbu hizmetinin e-postaları Resend (Plus Five Five, Inc., ABD; support@resend.com) üzerinden gönderilir. Her gönderimde alıcının adresi ile e-postanın konusu ve metni (takma adınız, mesajınız ve konumunuzu gösteren bir harita bağlantısı) şifreli bir bağlantıyla Amerika Birleşik Devletleri'ne aktarılır. Resend gönderim kayıtlarını 30 gün saklar. Benim için Anbu hizmetini kullanmazsanız hiçbir şey aktarılmaz; bu aktarımı istemiyorsanız hizmeti durdurabilirsiniz, ancak bu durumda e-posta gönderilemez.</p>
+<p>“İyiyim haberi” hizmetinin e-postaları Resend (Plus Five Five, Inc., ABD; support@resend.com) üzerinden gönderilir. Her gönderimde alıcının adresi ile e-postanın konusu ve metni (takma adınız, mesajınız ve konumunuzu gösteren bir harita bağlantısı) şifreli bir bağlantıyla Amerika Birleşik Devletleri'ne aktarılır. Resend gönderim kayıtlarını 30 gün saklar. “İyiyim haberi” hizmetini kullanmazsanız hiçbir şey aktarılmaz; bu aktarımı istemiyorsanız hizmeti durdurabilirsiniz, ancak bu durumda e-posta gönderilemez.</p>
 
 <h2>10. Bu Politikadaki Değişiklikler</h2>
 <p>Uygulamalarımızı veya yürürlükteki yasaları yansıtmak için bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikleri uygulama veya bu sayfa aracılığıyla size bildiririz. Değişiklikler yayınlandıktan sonra Hizmeti kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelir.</p>
