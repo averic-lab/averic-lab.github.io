@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "now",
+ "alias": "Mom",
+ "push": {
+  "ok": [
+   "✅ Today's wellness check received",
+   "Mom · Today's activity: Active"
+  ],
+  "caution": [
+   "⚠ Caution",
+   "Mom · Today's scheduled wellness check hasn't arrived yet. Please check on them yourself."
+  ],
+  "warning": [
+   "⚠ Warning",
+   "Mom · Wellness checks have been missed on consecutive days. Please check on them yourself."
+  ],
+  "urgent": [
+   "🚨 Urgent",
+   "Mom · No wellness check for 3 days. Please check on them right away."
+  ],
+  "sos": [
+   "🚨 Emergency help request",
+   "Mom · Your loved one has asked for help. Please check on them right away."
+  ]
+ },
+ "who": {
+  "family": "Loved one’s phone",
+  "mine": "My phone"
+ },
+ "cap": {
+  "t1": "How to use",
+  "t2": "Anbu",
+  "t3": "Install it on both phones to start",
+  "c1": "In Settings on your loved one’s phone",
+  "c3": "With this code",
+  "c4": "you connect",
+  "d1": "On your own phone",
+  "d3": "Enter the code and a name",
+  "d5": "You’re connected!",
+  "e1": "Once a day, a wellness check",
+  "e2": "arrives by itself",
+  "e3": "Your loved one doesn’t have to tap anything",
+  "f1": "If no wellness check comes,",
+  "f2": "we let you know",
+  "f3": "Call them, then tap",
+  "g1": "In an emergency",
+  "g3": "With their location,",
+  "g4": "you’re alerted right away",
+  "z1": "In your app store",
+  "z2": "search “Anbu”",
+  "k1": "Sharing steps?",
+  "k2": "Your loved one decides",
+  "k3": "Off at first",
+  "k4": "Only activity level shows",
+  "k5": "Turn it on",
+  "k6": "and you see the steps too",
+  "c2": "[Create my safety code]",
+  "d2": "[Add a loved one]",
+  "d4": "[Connect]",
+  "f4": "[Confirm safe]",
+  "g2": "[I need help]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Are you okay today?",
+  "ask2": "Day 2. We’re worried",
+  "ask3": "Day 3. Still waiting",
+  "family": "Family",
+  "friend": "Friend",
+  "neighbor": "Neighbor",
+  "used": "Phone used",
+  "steps": "@steps steps",
+  "todayOk": "Wellness check",
+  "noPhone": "No phone use",
+  "noSteps": "No steps",
+  "noNews": "No news",
+  "confirmed": "Confirmed",
+  "ok": "I’m okay",
+  "mailAsk": "Are you okay?",
+  "myNote": "My message",
+  "myMail": "My email",
+  "time": "9:00 AM",
+  "days": [
+   "1 day",
+   "2 days",
+   "3 days",
+   "4 days",
+   "5 days"
+  ],
+  "message": "Emma, if you haven’t heard from me for days, please call. If I don’t answer, please come by.",
+  "cap": {
+   "a1": "Even living alone,",
+   "a2": "I look after myself",
+   "a3": "“Wellness Check for Me”",
+   "e1": "If there’s still no answer,",
+   "f1": "No news by the day you chose?",
+   "f2": "What you wrote goes",
+   "f3": "to the people you chose",
+   "g1": "How to start",
+   "g2": "Just 4 steps",
+   "h1": "After how many days?",
+   "i1": "Who should we contact?",
+   "j1": "What should we tell them?",
+   "k1": "Check and start!",
+   "b1": "When you go about your day,",
+   "b2": "no alerts are sent",
+   "c1": "After a day with no news,",
+   "c2": "we ask on your phone every day",
+   "d1": "When you tap [I’m okay]",
+   "d2": "the day count starts over",
+   "e2": "we check by email with you first",
+   "l1": "We will check on you from today",
+   "h0": "Step 1",
+   "i0": "Step 2",
+   "j0": "Step 3",
+   "k0": "Step 4"
+  }
+ }
+}

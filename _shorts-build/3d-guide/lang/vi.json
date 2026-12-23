@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "bây giờ",
+ "alias": "Mẹ",
+ "push": {
+  "ok": [
+   "✅ Đã nhận tin bình an hôm nay",
+   "Mẹ · Mức hoạt động hôm nay: Năng động"
+  ],
+  "caution": [
+   "⚠ Chú ý",
+   "Mẹ · Tin bình an theo lịch hôm nay vẫn chưa đến. Vui lòng tự kiểm tra trực tiếp."
+  ],
+  "warning": [
+   "⚠ Cảnh báo",
+   "Mẹ · Đã nhiều ngày liên tiếp không nhận được tin bình an. Bạn cần tự kiểm tra trực tiếp."
+  ],
+  "urgent": [
+   "🚨 Khẩn cấp",
+   "Mẹ · Đã 3 ngày không có tin bình an. Vui lòng kiểm tra ngay."
+  ],
+  "sos": [
+   "🚨 Yêu cầu trợ giúp khẩn cấp",
+   "Mẹ · Người thân của bạn đã yêu cầu trợ giúp. Vui lòng kiểm tra ngay."
+  ]
+ },
+ "who": {
+  "family": "Điện thoại người thân",
+  "mine": "Điện thoại của tôi"
+ },
+ "cap": {
+  "t1": "Cách dùng",
+  "t2": "Anbu",
+  "t3": "Cài trên cả hai điện thoại là bắt đầu",
+  "c1": "Trong Cài đặt trên máy người thân",
+  "c3": "Dùng mã này",
+  "c4": "để kết nối",
+  "d1": "Trên điện thoại của bạn",
+  "d3": "Nhập mã và tên gọi",
+  "d5": "Đã kết nối!",
+  "e1": "Từ nay, mỗi ngày một lần",
+  "e2": "tin bình an tự đến",
+  "e3": "Người thân không cần bấm gì cả",
+  "f1": "Nếu không có tin bình an",
+  "f2": "chúng tôi báo cho bạn",
+  "f3": "Gọi hỏi thăm rồi bấm",
+  "g1": "Khi khẩn cấp",
+  "g3": "Kèm vị trí hiện tại",
+  "g4": "thông báo đến ngay",
+  "z1": "Trên kho ứng dụng",
+  "z2": "tìm “Anbu”",
+  "k1": "Hiện số bước hay không",
+  "k2": "do người thân quyết định",
+  "k3": "Ban đầu được ẩn",
+  "k4": "chỉ hiện mức hoạt động",
+  "k5": "Bật công tắc",
+  "k6": "là thấy cả số bước",
+  "c2": "[Tạo mã an toàn của tôi]",
+  "d2": "[Thêm người thân]",
+  "d4": "[Kết nối]",
+  "f4": "[Xác nhận an toàn]",
+  "g2": "[Tôi cần giúp đỡ]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Hôm nay bạn ổn không?",
+  "ask2": "Ngày 2, chúng tôi lo lắng",
+  "ask3": "Ngày 3, vẫn đang chờ bạn",
+  "family": "Gia đình",
+  "friend": "Bạn bè",
+  "neighbor": "Hàng xóm",
+  "used": "Điện thoại",
+  "steps": "@steps bước",
+  "todayOk": "Tin hôm nay",
+  "noPhone": "Không dùng máy",
+  "noSteps": "Không có bước",
+  "noNews": "Không có tin",
+  "confirmed": "Đã xác nhận",
+  "ok": "Tôi ổn",
+  "mailAsk": "Bạn có ổn không?",
+  "myNote": "Lời nhắn",
+  "myMail": "Email của tôi",
+  "time": "9:00 sáng",
+  "days": [
+   "1 ngày",
+   "2 ngày",
+   "3 ngày",
+   "4 ngày",
+   "5 ngày"
+  ],
+  "message": "Lan ơi, nếu mấy ngày không có tin của mình thì gọi cho mình nhé. Nếu mình không nghe máy thì ghé nhà giúp.",
+  "cap": {
+   "a1": "Dù sống một mình",
+   "a2": "tôi vẫn tự lo cho mình",
+   "a3": "Dịch vụ “Tự báo bình an”",
+   "e1": "Nếu vẫn chưa trả lời",
+   "f1": "Đến ngày đã chọn vẫn không có tin",
+   "f2": "lời nhắn bạn viết",
+   "f3": "sẽ đến người bạn chọn",
+   "g1": "Cách bắt đầu",
+   "g2": "Chỉ 4 bước",
+   "h1": "Sau mấy ngày thì liên hệ?",
+   "i1": "Liên hệ với ai?",
+   "j1": "Nhắn điều gì?",
+   "k1": "Kiểm tra rồi bắt đầu!",
+   "b1": "Khi bạn sinh hoạt như mọi ngày",
+   "b2": "không có thông báo nào được gửi",
+   "c1": "Sau một ngày không có tin",
+   "c2": "hỏi bạn mỗi ngày trên điện thoại",
+   "d1": "Khi bạn nhấn [Tôi ổn]",
+   "d2": "số ngày được đếm lại từ đầu",
+   "e2": "chúng tôi hỏi bạn trước qua email",
+   "l1": "Từ hôm nay, chúng tôi sẽ hỏi thăm bạn",
+   "h0": "Bước 1",
+   "i0": "Bước 2",
+   "j0": "Bước 3",
+   "k0": "Bước 4"
+  }
+ }
+}

@@ -1,69 +1,167 @@
 {
-  "lang_name": "Polski",
-  "meta_title": "Połączenie z rodziną przez kod bezpieczeństwa — Anbu",
-  "meta_desc": "Krok po kroku po prawdziwych ekranach aplikacji: utworzyć kod bezpieczeństwa, przekazać go i pozwolić rodzinie się połączyć.",
-  "page_eyebrow": "Jak to działa",
-  "page_title": "Połączenie z rodziną przez kod bezpieczeństwa",
-  "page_lead": "Anbu łączy ludzi jednym <strong>kodem bezpieczeństwa</strong>. Tworzysz kod na swoim telefonie i przekazujesz go dalej; rodzina wpisuje go na swoim.",
-  "phone_me": "Mój telefon — tu powstaje kod",
-  "phone_family": "Telefon rodziny — ci, którzy mnie doglądają",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mama",
-    "alias2": "Tata",
-    "phone": "512345678"
+ "meta_title": "Jak korzystać z Anbu — łączenie kodem bezpieczeństwa i „Sprawdzanie, co u mnie”",
+ "meta_desc": "Jak połączyć się z bliskimi kodem bezpieczeństwa i jak „Sprawdzanie, co u mnie” dba o Ciebie, gdy mieszkasz samotnie — z filmami i prawdziwymi ekranami aplikacji.",
+ "eyebrow": "Instrukcja",
+ "title": "Jak korzystać z Anbu",
+ "lead": "Zainstaluj aplikację na telefonie bliskiej osoby i na swoim, a potem połącz je jeden raz <strong>kodem bezpieczeństwa</strong>. Najpierw obejrzyj minutowy film, a potem wykonaj kroki poniżej.",
+ "video_howto": "Jak korzystać z Anbu",
+ "video_care": "Usługa „Sprawdzanie, co u mnie”",
+ "connect_h": "Łączenie kodem bezpieczeństwa",
+ "connect_p": "Utwórz kod na telefonie bliskiej osoby, która będzie wysyłać znak życia, a potem wpisz go na swoim telefonie.",
+ "who_family": "Telefon bliskiej osoby",
+ "who_mine": "Mój telefon",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "W ustawieniach naciśnij [@gs_enable_button]",
+   "d": "Znajdziesz to na samej górze zakładki <b>@nav_settings</b> na dole ekranu."
   },
-  "ctrl_prev": "Wstecz",
-  "ctrl_next": "Dalej",
-  "ctrl_replay": "Od początku",
-  "mockup_caption": "To prawdziwe ekrany aplikacji, odtworzone. Kod, imię i numer to wartości przykładowe.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Naciśnij [@gs_enable_confirm]",
+   "d": "Kod bezpieczeństwa powstaje od razu."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Wyślij kod na swój telefon",
+   "d": "Lewy przycisk kopiuje kod, prawy go udostępnia. Kod można też podyktować przez telefon."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Zdecyduj, czy pokazywać kroki",
+   "d": "W <b>[@schedule_row_subtitle]</b> niżej jest przełącznik. Na początku jest wyłączony (kroki ukryte) i można to zmienić w każdej chwili.",
+   "compare_h": "Tak to wygląda na Twoim telefonie",
+   "compare": [
     {
-      "h": "W ustawieniach dotknij [@gs_enable_button]",
-      "d": "Otwórz na dole kartę <b>@nav_settings</b> — przycisk jest na samej górze. Przechodzisz od samego doglądania rodziny do <b>wysyłania także własnego znaku życia</b>."
+     "img": "h2",
+     "h": "Ukryte",
+     "d": "Zamiast liczby kroków widać tylko aktywność (na przykład „Wysoka” lub „Niska”)."
     },
     {
-      "h": "W oknie potwierdzenia dotknij [@gs_enable_confirm]",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Kod bezpieczeństwa zostaje utworzony",
-      "d": "Puste miejsce wypełnia <b>kod z 7 znaków</b>. Na urządzenie przypada jeden kod, a po usunięciu i ponownej instalacji wraca ten sam."
-    },
-    {
-      "h": "Skopiuj lub udostępnij kod rodzinie",
-      "d": "Lewy przycisk kopiuje, prawy udostępnia. Po skopiowaniu pojawia się <b>@subject_home_code_copied</b>. Wyślij wiadomością — to 7 znaków, można je też podyktować przez telefon."
-    },
-    {
-      "h": "Od tego miejsca to telefon rodziny",
-      "d": "Kto otrzymał kod, otwiera we własnej aplikacji kartę <b>@nav_connection</b> i dotyka [<b>@add_subject_button</b>]. Do wypełnienia są trzy pola."
-    },
-    {
-      "h": "Wpisz otrzymany kod",
-      "d": "@add_subject_code_info Małe litery zamieniają się na wielkie. <b>Zostaw myślnik (-) w środku</b> — bez niego między 3 a 4 znakami kod nie zostanie rozpoznany."
-    },
-    {
-      "h": "Ustal imię",
-      "d": "Tak ta osoba będzie nazywana na ekranie rodziny. W odróżnieniu od numeru poniżej <b>tego pola nie można zostawić pustego.</b>"
-    },
-    {
-      "h": "Podaj numer telefonu (opcjonalnie)",
-      "d": "Tak wygląda karta tej osoby na ekranie głównym rodziny. Numer jest <b>opcjonalny</b>, a nawet podany nie trafia na nasz serwer — zostaje <b>tylko w telefonie rodziny</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Wykres kroków pojawia się tylko wtedy, gdy osoba wysyłająca zdecyduje się udostępniać kroki. Na początku jest to wyłączone, więc zamiast wykresu widać tylko poziom aktywności; można to zmienić w każdej chwili przyciskiem <b>[@schedule_row_subtitle]</b> na swoim telefonie.",
-        "Gdy zadzwonisz i osobiście upewnisz się, że wszystko w porządku, dotknij <b>[@guardian_confirm_safety]</b>. Ostrzeżenie zostaje zdjęte, stan wraca do normalnego, a <b>pozostali opiekunowie</b> otrzymują powiadomienie o potwierdzeniu."
-      ]
-    },
-    {
-      "h": "Dotknij [@add_subject_connect] i gotowe",
-      "d": "Przycisk rozjaśnia się, gdy kod i imię są wypełnione. Jedno dotknięcie łączy, a karta widoczna powyżej pojawia się na ekranie głównym rodziny."
+     "img": "h3",
+     "h": "Widoczne",
+     "d": "Widać też kroki z każdego dnia i wykres."
     }
-  ],
-  "note": "Po połączeniu nie trzeba już nic robić. Anbu wysyła znak życia <strong>sam, codziennie około ustalonej godziny</strong>, a jeśli po dwóch godzinach od tej pory nic nie nadejdzie — powiadamia rodzinę. Gdy znak życia się spóźnia albo kroki wyglądają na puste, zajrzyj do <a href=\"faq.html\">najczęstszych pytań</a>.",
-  "footer_home": "Strona główna",
-  "footer_faq": "Najczęstsze pytania",
-  "footer_privacy": "Polityka prywatności",
-  "footer_terms": "Warunki korzystania",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Na ekranie głównym naciśnij [@add_subject_button]",
+   "d": "Tutaj pojawi się karta bliskiej osoby."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Wpisz otrzymany kod",
+   "d": "<b>Łącznik (-) dodaje się automatycznie.</b> Małe litery zamieniają się w wielkie."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Wybierz nazwę",
+   "d": "Taką, po której rozpoznasz tę osobę, na przykład „Mama”. Pojawia się też w powiadomieniach."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Wpisz numer telefonu i naciśnij [@add_subject_connect]",
+   "d": "Numer można pominąć. Dzięki niemu w razie potrzeby zadzwonisz od razu; zostaje tylko na Twoim telefonie."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Połączono",
+   "d": "Na Twoim ekranie głównym pojawi się karta bliskiej osoby."
+  }
+ ],
+ "daily_h": "Po połączeniu",
+ "daily_p": "Bliska osoba nie musi robić nic więcej.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Raz dziennie, samo z siebie",
+   "d": "Około ustawionej godziny znak życia bliskiej osoby dociera na Twój telefon. Godzinę zmienia się na telefonie bliskiej osoby w <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Gdy znak życia nie dotrze, damy Ci znać",
+   "d": "Jeśli 2 godziny po ustawionej godzinie nadal nie ma znaku życia w aplikacji Anbu, dostaniesz powiadomienie. Zadzwoń, a gdy wszystko jest dobrze, naciśnij <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "W pilnej sytuacji: [@subject_home_emergency_button]",
+   "d": "Gdy bliska osoba naciśnie ten przycisk, od razu dostaniesz powiadomienie z jej aktualną lokalizacją."
+  }
+ ],
+ "care_h": "Usługa „Sprawdzanie, co u mnie”",
+ "care_p": "Nawet mieszkając samotnie, możesz zadbać o siebie. Nikt inny nie musi używać aplikacji, a w zwykłe dni nikt nie dostaje żadnej wiadomości.",
+ "care_since": "Dostępne od wersji aplikacji <b>2.0.0</b>.",
+ "care_flow_h": "Tak usługa dba o Ciebie",
+ "care_flow": [
+  {
+   "h": "Gdy wszystko jest jak zwykle",
+   "d": "Gdy używasz telefonu lub jesteś w ruchu, <b>żadne powiadomienia nie są wysyłane.</b>"
+  },
+  {
+   "h": "Po całej dobie bez aktywności i bez używania telefonu",
+   "d": "<b>Twój własny telefon</b> codziennie pyta, czy wszystko dobrze."
+  },
+  {
+   "h": "Zanim powiadomimy kogoś innego",
+   "d": "Najpierw pytamy Ciebie także <b>e-mailem</b> — na wypadek, gdyby telefon się zepsuł albo zgubił."
+  },
+  {
+   "h": "Gdy do wybranego dnia nie ma od Ciebie wieści",
+   "d": "Następnego dnia o 9:00 wyślemy e-mailem Twoją wiadomość do <b>wybranych przez Ciebie osób</b>."
+  }
+ ],
+ "care_ok": "Naciśnij <b>[@self_care_show_ok_button]</b> w powiadomieniu lub e-mailu, a wszystko będzie od razu potwierdzone i liczenie dni zacznie się od nowa.",
+ "care_steps_h": "Jak zacząć",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "W ustawieniach naciśnij [@self_care_title]",
+   "d": "Jeśli nie masz jeszcze nikogo połączonego, możesz też zacząć od koperty na ekranie głównym."
+  },
+  {
+   "img": "s2",
+   "h": "Wybierz, po ilu dniach kogoś powiadomić",
+   "d": "Od 2 do 90 dni. Później można to zmienić."
+  },
+  {
+   "img": "s3",
+   "h": "Podaj swój e-mail i osoby do powiadomienia",
+   "d": "Twój e-mail potwierdza się kodem. Osobami do powiadomienia mogą być rodzina, przyjaciele lub sąsiedzi, najwyżej 5."
+  },
+  {
+   "img": "s4",
+   "h": "Wpisz swój pseudonim i wiadomość",
+   "d": "Zostanie wysłana dokładnie tak, jak ją napiszesz. Warto podać, gdzie Cię szukać lub jak się z Tobą skontaktować."
+  },
+  {
+   "img": "s5",
+   "h": "Wyraź zgodę i naciśnij [@common_start]",
+   "d": "[@self_care_preview] pokaże, co dostałyby te osoby. Usługa dba o Ciebie już od dziś."
+  }
+ ],
+ "care_notes_h": "Warto wiedzieć",
+ "care_notes": [
+  "Osoby do powiadomienia dostają e-mail <b>tylko w dniu, gdy to naprawdę potrzebne</b>. Przy dodawaniu nic się do nich nie wysyła.",
+  "Jeśli z powodu podróży lub pobytu w szpitalu nie możesz używać telefonu, wcześniej wybierz <b>[@self_care_pause_row]</b>.",
+  "3 miesiące za darmo, potem 9,99 USD rocznie. To ta sama subskrypcja co przy otrzymywaniu znaku życia od bliskich, bez dopłat.",
+  "E-mail, pseudonim i wiadomość są przechowywane w postaci zaszyfrowanej i usuwane od razu po wyłączeniu usługi.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "To prawdziwe ekrany aplikacji. Kod, imiona i adresy e-mail są przykładowe.",
+ "note": "Więcej znajdziesz w <a href=\"/pl/faq.html\">częstych pytaniach</a>.",
+ "footer_home": "Strona główna",
+ "footer_faq": "Najczęstsze pytania",
+ "footer_privacy": "Polityka prywatności",
+ "footer_terms": "Warunki korzystania",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

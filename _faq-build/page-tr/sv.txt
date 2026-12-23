@@ -1,0 +1,217 @@
+# guide
+Så använder du Anbu — koppla ihop med säkerhetskoden och ”Trygghetskoll för mig”
+Så kopplar du ihop dig med familjen med en säkerhetskod, och så håller ”Trygghetskoll för mig” koll på dig när du bor ensam – med videor och riktiga skärmbilder från appen.
+Användarguide
+Så använder du Anbu
+Installera appen på din närståendes mobil och på din egen och koppla ihop dem en enda gång med en <strong>säkerhetskod</strong>. Se först videon på 1 minut och följ sedan stegen nedan.
+Så använder du Anbu
+Tjänsten ”Trygghetskoll för mig”
+Koppla ihop med säkerhetskoden
+Skapa koden på mobilen hos den närstående som ska skicka incheckningen och skriv sedan in den på din egen mobil.
+Närståendes mobil
+Min mobil
+Tryck på [@gs_enable_button] i inställningarna
+Den finns högst upp på fliken <b>@nav_settings</b> längst ner på skärmen.
+Tryck på [@gs_enable_confirm]
+Säkerhetskoden skapas direkt.
+Skicka koden till din mobil
+Den vänstra knappen kopierar koden och den högra delar den. Den går också bra att läsa upp i telefon.
+Välj om stegen ska visas
+Under <b>[@schedule_row_subtitle]</b> finns ett reglage längre ner. Det är av från början (stegen dolda) och kan ändras när som helst.
+Så här ser det ut på din mobil
+Dolda
+I stället för steg visas bara aktivitetsnivån (till exempel ”Aktiv” eller ”Låg aktivitet”).
+Synliga
+Även stegen per dag och diagrammet visas.
+Tryck på [@add_subject_button] på startsidan
+Här hamnar din närståendes kort.
+Skriv in koden du fått
+<b>Bindestrecket (-) läggs till automatiskt.</b> Små bokstäver blir stora.
+Välj ett namn
+Ett namn du känner igen, till exempel ”Mamma”. Det syns också i aviseringarna.
+Skriv in ett telefonnummer och tryck på [@add_subject_connect]
+Telefonnumret kan lämnas tomt. Med ett nummer kan du ringa direkt när det behövs, och det sparas bara i din mobil.
+Ihopkopplade
+Din närståendes kort visas på din startsida.
+När ni är ihopkopplade
+Din närstående behöver inte göra något mer.
+En gång om dagen, av sig själv
+Runt den inställda tiden kommer din närståendes incheckning till din mobil. Tiden ändras på din närståendes mobil under <b>[@schedule_row_subtitle]</b>.
+Kommer ingen incheckning säger vi till
+Har det gått 2 timmar efter den inställda tiden utan incheckning får du en avisering. Ring din närstående, och om allt är bra trycker du på <b>[@guardian_confirm_safety]</b>.
+När det är bråttom: [@subject_home_emergency_button]
+När din närstående trycker på den får du direkt en avisering med aktuell plats.
+Tjänsten ”Trygghetskoll för mig”
+Även om du bor ensam kan du ta hand om dig själv. Ingen annan behöver använda appen, och vanliga dagar kontaktas ingen.
+Finns från appversion <b>2.0.0</b>.
+Så håller tjänsten koll på dig
+När allt är som vanligt
+Om du använder mobilen eller rör på dig <b>skickas inga aviseringar.</b>
+Efter ett helt dygn utan aktivitet och utan att mobilen använts
+<b>Din egen mobil</b> frågar varje dag om allt är bra.
+Innan någon annan kontaktas
+Vi frågar dig först även <b>via e-post</b>, ifall mobilen är trasig eller borttappad.
+Om vi inte hört av dig till den dag du valt
+Klockan 9.00 dagen därpå mejlar vi det du har skrivit till <b>personerna du valt</b>.
+Tryck på <b>[@self_care_show_ok_button]</b> i aviseringen eller mejlet så är det bekräftat direkt, och dagarna börjar räknas om från början.
+Så kommer du i gång
+Tryck på [@self_care_title] i inställningarna
+Om du inte har kopplat ihop dig med någon än kan du också börja från kuvertet på startsidan.
+Välj efter hur många dagar någon ska kontaktas
+Mellan 2 och 90 dagar. Du kan ändra det senare.
+Skriv in din e-post och personerna att kontakta
+Din egen e-post bekräftas med en kod. Personer att kontakta kan vara familj, vänner eller grannar, högst 5.
+Skriv ditt smeknamn och ditt meddelande
+Det skickas precis som du skrivit det. Skriv gärna var du finns eller hur man når dig.
+Godkänn och tryck på [@common_start]
+Med [@self_care_preview] ser du vad personerna skulle få. Tjänsten håller koll på dig redan från i dag.
+Bra att veta
+Personerna att kontakta får mejl <b>bara den dag det verkligen behövs</b>. Inget skickas till dem när du lägger till dem.
+Om du inte kan använda mobilen på grund av en resa eller sjukhusvistelse, välj <b>[@self_care_pause_row]</b> i förväg.
+3 månader gratis, därefter 9,99 USD per år. Det är samma prenumeration som för att få närståendes incheckningar, så det kostar inget extra.
+E-post, smeknamn och meddelande sparas krypterat och raderas direkt när du slutar använda tjänsten.
+@self_care_not_emergency
+Det här är riktiga skärmbilder från appen. Kod, namn och e-postadresser är exempel.
+Läs mer i <a href="/ko/faq.html">vanliga frågor</a>.
+# faq
+Vanliga frågor — Anbu
+Svar om sena incheckningar, aviseringarna Observera och Varning, steg, hjälpbegäran och plats, ”Trygghetskoll för mig”, mobilbyte, pris och utlandsresor.
+Vanliga frågor
+Vad vill du veta?
+Tryck på en fråga för att se svaret. Hur ni kopplar ihop er första gången visas i <a href="/ko/guide.html">användarguiden</a>, med video.
+Först: så här kallar vi de två personerna
+Närstående
+Den som <b>skickar</b> incheckningen. Den närståendes mobil skickar den varje dag av sig själv. I användarguiden är det personen med ”Närståendes mobil”.
+Kontaktperson
+Den som <b>får</b> den närståendes incheckning. Det behöver inte vara någon i familjen. I användarguiden är det personen med ”Min mobil”.
+En och samma person kan vara både kontaktperson och närstående.
+Ämnen
+Den närståendes incheckning är sen eller uteblir
+Den inställda tiden har passerat men den närståendes incheckning har inte kommit.
+Den närståendes mobil skickar incheckningen <b>runt</b> den inställda tiden. Om mobilen är i energisparläge kan det dröja lite längre.
+Har det gått <b>2 timmar</b> efter den inställda tiden utan incheckning får kontaktpersonens mobil en avisering på nivån <b>@notifications_level_caution</b>. Då bör kontaktpersonen ringa den närstående.
+Om den närståendes mobil är avstängd eller saknar internet kan den inte skicka någon incheckning. När den är på och uppkopplad igen skickas incheckningen av sig själv.
+På den närståendes mobil visas aviseringen ”@push_subject_safety_net_title”.
+Det betyder att den närståendes incheckning ännu inte har nått kontaktpersonen i dag. <b>Om den närstående trycker en gång på aviseringen</b> skickar mobilen incheckningen direkt. Samma sak gäller aviseringen ”@offline_alarm_title”.
+Om den närståendes mobil saknade internet, anslut den först och tryck sedan på aviseringen.
+Måste den närstående ha Anbu-appen öppen hela tiden?
+Nej. Även när Anbu-appen är stängd skickar den närståendes mobil incheckningen av sig själv varje dag. Den närstående behöver inte trycka på någon knapp.
+I de här två fallen kan den närståendes mobil däremot inte skicka incheckningen av sig själv.
+<b>Android-mobil</b>: den närstående har tvingat Anbu-appen att stoppa i mobilens inställningar. Det fungerar igen när den närstående öppnar Anbu-appen.
+<b>iPhone</b>: den närstående har stängt av aviseringarna för Anbu-appen. Det fungerar igen när den närstående slår på dem.
+På den närståendes Android-mobil visas ”@stability_battery_warning_short”.
+Tryck på texten på den närståendes mobil, tryck på [@permission_hibernation_go_to_settings] i fönstret som öppnas och ändra inställningarna så som det står där. Därefter försvinner texten.
+Då skickar den närståendes mobil incheckningen mer tillförlitligt även i energisparläge. Inställningarnas namn skiljer sig lite mellan olika mobiler.
+Hur ändrar man tiden då incheckningen skickas?
+Det går bara på den <b>närståendes mobil</b>. Öppna <b>@nav_settings → @gs_safety_code_button</b> där och tryck på <b>[@schedule_row_subtitle]</b>. Du kan välja vilken tid som helst före 22.00.
+På kontaktpersonens mobil går det inte att ändra den närståendes tid.
+Observera, Varning och Brådskande: aviseringar till kontaktpersonen
+Vad är skillnaden mellan Observera, Varning och Brådskande?
+Om den närståendes incheckning uteblir, eller kommer men utan registrerad aktivitet, och det fortsätter flera dagar i rad, höjs aviseringen på kontaktpersonens mobil en nivå per dag.
+Första dagen: <b>@notifications_level_caution</b>
+Andra dagen: <b>@notifications_level_warning</b>
+Från tredje dagen: <b>@notifications_level_urgent</b>. Kontaktpersonen får en avisering varje dag tills det är bekräftat att allt är bra med den närstående.
+Om den närstående själv trycker på [@subject_home_emergency_button] får kontaktpersonen direkt en brådskande avisering, oavsett dag.
+Den närståendes incheckning kom, men det står att det inte finns någon aktivitet.
+Den närståendes mobil skickade incheckningen, men den dagen finns inga steg och ingen mobilanvändning registrerad. Det kan också hända om den närstående gått ut och lämnat mobilen hemma. Kontaktpersonen bör höra av sig till den närstående.
+Allt är bra med den närstående, men kontaktpersonens mobil visar fortfarande Observera, Varning eller Brådskande. Hur får man bort det?
+Det finns tre sätt att få den närståendes kort på kontaktpersonens mobil att bli normalt igen. Det räcker med <b>ett av dem</b>.
+<b>Den närstående</b> öppnar Anbu-appen en gång på sin egen mobil.
+<b>Kontaktpersonen</b> ringer eller besöker den närstående för att se att allt är bra och trycker sedan på <b>[@guardian_confirm_safety]</b> på den närståendes kort på kontaktpersonens mobil. Finns det flera kontaktpersoner får även de andra veta det.
+<b>Det går också bra att låta det vara.</b> Även om Observera, Varning eller Brådskande visas blir allt normalt av sig själv om den närståendes incheckning kommer som vanligt nästa dag.
+Det är annorlunda när den närstående har tryckt på [@subject_home_emergency_button]. Den brådskande aviseringen försvinner inte bara för att den närstående öppnar Anbu-appen. Vänta inte på nästa incheckning: kontaktpersonen ska kontakta den närstående direkt, se till att allt är bra och först därefter trycka på [@guardian_confirm_safety].
+När får man veta att den närståendes batteri är lågt?
+Kontaktpersonen får veta det om batteriet är under 20 % när den närståendes mobil skickar incheckningen.
+Om incheckningarna sedan uteblir får kontaktpersonen första dagen veta att den närståendes mobil troligen har stängts av på grund av tomt batteri. Kommer ingen incheckning nästa dag heller får kontaktpersonen en avisering på nivån <b>@notifications_level_caution</b>.
+Jag är kontaktperson och vill inte ha aviseringar på natten.
+Öppna <b>@nav_settings → @settings_notification</b> på kontaktpersonens mobil och slå på <b>[@notification_settings_dnd]</b>. Under den tiden är kontaktpersonens mobil tyst, och det som kommit in finns på sidan [@nav_notification].
+<b>Brådskande aviseringar låter även under Stör ej-tiderna.</b>
+Listan på sidan [@nav_notification] på kontaktpersonens mobil töms varje dag vid midnatt.
+Den närståendes steg
+På kontaktpersonens mobil står det ”@guardian_steps_private” i stället för den närståendes steg.
+Den närstående har valt att inte visa sina steg för kontaktpersonen. Från början är de dolda för alla, och kontaktpersonen ser bara aktivitetsnivån, till exempel ”Aktiv”.
+<b>Bara den närstående</b> kan bestämma om stegen ska visas. Tryck på <b>[@schedule_row_subtitle]</b> på den närståendes mobil och slå på <b>”@share_steps_title”</b>, så syns stegen på kontaktpersonens mobil.
+Den närstående visar sina steg, men de syns inte på kontaktpersonens mobil.
+Behörigheten för steg kan vara avstängd på den närståendes mobil. Öppna <b>@nav_settings → @gs_safety_code_button</b> där. Om det finns en röd text under säkerhetskoden, tryck på den och tillåt åtkomst till stegen.
+Även utan den behörigheten kommer den närståendes incheckning fram till kontaktpersonen.
+Aviseringen visar färre steg än den närstående faktiskt har gått.
+Aviseringen till kontaktpersonen visar den närståendes steg från midnatt <b>tills den närståendes mobil skickade incheckningen</b>. Steg efter det ingår inte i den aviseringen.
+Vad kan kontaktpersonen se om den närstående?
+Kontaktpersonen ser den närståendes aktivitetsnivå, batterinivån i den närståendes mobil och när den senaste incheckningen kom. Om den närstående visar sina steg syns även de.
+Kontaktpersonen ser inte vilka appar den närstående har använt, vem den närstående har haft kontakt med eller var den närstående har varit.
+Den närståendes hjälpbegäran och plats
+Vad händer när den närstående trycker på [@subject_home_emergency_button]?
+Den närståendes mobil frågar en gång till om det verkligen ska skickas. Om den närstående bekräftar får <b>alla kontaktpersoner</b> med provperiod eller prenumeration en brådskande avisering med den närståendes aktuella plats. Den närstående kan också skriva ett kort meddelande.
+Om den närstående även har lagt till personer att kontakta i ”Trygghetskoll för mig” kan den närstående välja vem som ska få det: kontaktpersonerna eller de personerna. De senare får ett mejl.
+<b>Anbu är ingen räddningstjänst och larmar inte automatiskt.</b> I en nödsituation måste den närstående eller kontaktpersonen själv ringa det lokala nödnumret.
+Knappen [@subject_home_emergency_button] på den närståendes mobil går inte att trycka på.
+Det betyder att det just nu inte finns någon kontaktperson som kan ta emot den närståendes hjälpbegäran. Antingen är ingen kontaktperson ihopkopplad än, eller så har provperioden eller prenumerationen gått ut för alla.
+Om den närstående även använder ”Trygghetskoll för mig” och har lagt till personer att kontakta visas knappen <b>[@self_care_send_button]</b> där. När den närstående trycker på den får personerna ett mejl.
+Den brådskande aviseringen till kontaktpersonen saknar knappen [@notifications_view_location].
+Om platsbehörigheten för Anbu-appen är avstängd på den närståendes mobil får kontaktpersonen bara den brådskande aviseringen, utan plats.
+Titta under knappen [@subject_home_emergency_button] på den närståendes mobil. Om det finns en röd text, tryck på den och tillåt åtkomst till platsen.
+Jag är den närstående. Det är inte bråttom, men jag vill visa min kontaktperson var jag är nu.
+När den närståendes incheckning har nått kontaktpersonen visas aviseringen ”@nse_delivered_title” på den <b>närståendes mobil</b>. Om den närstående <b>håller den intryckt eller fäller ut den</b> visas knappen <b>@nse_delivered_action</b>. Den skickar den närståendes aktuella plats en gång till kontaktpersonen.
+Följer Anbu den närståendes plats resten av tiden?
+Nej. Anbu kontrollerar den närståendes plats en enda gång, och bara när den närstående ber om hjälp eller själv skickar sin plats.
+En skickad plats raderas från servern efter midnatt. Men om kontaktpersonen trycker på [@saved_location_save_button] på kartan sparas den närståendes senaste plats i den kontaktpersonens mobil.
+Om den närstående även använder ”Trygghetskoll för mig” sparas den senast skickade platsen krypterad på servern i 30 dagar, så att den kan tas med i mejlet till personerna att kontakta. Så länge ingen har hört av den närstående sparas den längre än 30 dagar, tills det mejlet har skickats.
+Tjänsten ”Trygghetskoll för mig”
+Vad är skillnaden mot att vara ihopkopplad med en kontaktperson?
+Om du är ihopkopplad med en kontaktperson får den personen din incheckning <b>varje dag</b>. Kontaktpersonen måste också installera Anbu-appen.
+”Trygghetskoll för mig” meddelar ingen vanliga dagar. Personerna att kontakta får ett mejl <b>bara om ingen har hört av dig till den dag du valt</b>. Du kan använda båda samtidigt.
+Måste personerna att kontakta också installera Anbu?
+Nej. Det räcker med en e-postadress. Inget skickas till dem när du lägger till dem.
+Om någon som fått mejlet inte vill ha fler kan personen välja det längst ner i mejlet. Din Anbu-app visar det, så välj då någon annan.
+Jag är orolig för att ett mejl ska skickas till personerna att kontakta fast allt är bra.
+Innan Anbu mejlar personerna att kontakta frågar appen <b>dig först</b>: varje dag med en avisering på mobilen och även via e-post. Om du använder mobilen som vanligt eller trycker på [@self_care_show_ok_button] i aviseringen skickas inget mejl, och dagarna börjar räknas om från början.
+Om du inte kan använda mobilen på grund av en resa eller sjukhusvistelse, välj <b>[@self_care_pause_row]</b> i förväg. Det finns på sidan <b>@nav_connection</b> på din mobil, under redigeringsknappen på ditt eget kort.
+Jag vill kontrollera att mejlet till personerna att kontakta fungerar.
+Tryck på redigeringsknappen på ditt eget kort på sidan <b>@nav_connection</b> i din mobil och sedan på <b>[@self_care_test_row]</b>. Samma mejl som personerna skulle få skickas till <b>din egen e-post</b>. Inget skickas till dem.
+Om du inte ser det i inkorgen, titta även i skräpposten.
+Hjälper det om jag plötsligt hamnar i en nödsituation?
+Nej. ”Trygghetskoll för mig” meddelar personerna du valt när ingen har hört av dig på flera dagar, så tjänsten passar inte för nödsituationer. Den är ingen räddningstjänst och larmar inte automatiskt. Ring själv det lokala nödnumret i en nödsituation.
+<b>Du</b> är här den som använder tjänsten. <b>Personer att kontakta</b> är de som du i förväg har valt ska få ett mejl om ingen hör av dig.
+Finns från appversion <b>2.0.0</b>.
+Koppla ihop närstående och kontaktperson, och byta mobil
+Jag skrev in den närståendes säkerhetskod på kontaktpersonens mobil, men det går inte att koppla ihop.
+Kontaktpersonen kan kontrollera följande.
+Om den närstående har raderat säkerhetskoden och skapat en ny måste kontaktpersonen skriva in den <b>nya koden</b>.
+En kod som kontaktpersonen har skapat på sin egen mobil fungerar inte.
+En kontaktperson kan koppla ihop sig med högst <b>5</b> närstående. Om kontaktpersonen använder ”Trygghetskoll för mig” räknas även hen som en av dem.
+Måste jag börja om från början om jag raderar Anbu och installerar appen igen?
+Nej. På samma mobil blir allt som det var när du installerar appen igen.
+<b>Den närståendes mobil</b>: säkerhetskoden och kopplingen till kontaktpersonerna kommer tillbaka.
+<b>Kontaktpersonens mobil</b>: kopplingarna till närstående och prenumerationen kommer tillbaka. Namn och telefonnummer till de närstående måste kontaktpersonen dock skriva in igen på sidan <b>@nav_connection</b>.
+Jag har bytt mobil.
+<b>Om den närstående har bytt mobil</b>: den närstående skapar en ny säkerhetskod på den nya mobilen och kontaktpersonen skriver in den på sin mobil. Kontaktpersonen bör sedan ta bort den gamla kopplingen på sidan <b>@nav_connection</b>. Annars fortsätter det komma aviseringar om att den närståendes incheckning uteblir.
+<b>Om kontaktpersonen har bytt mobil</b>: kontaktpersonen skriver in den närståendes säkerhetskod igen på den nya mobilen. Prenumerationen fortsätter om kontaktpersonen där trycker på [@subscription_restore] med samma butikskonto som tidigare. En prenumeration kan inte flyttas mellan Android och iPhone.
+<b>Om någon som använder ”Trygghetskoll för mig” har bytt mobil</b>: avsluta först tjänsten på den gamla mobilen och ställ sedan in den på den nya. Om den är kvar på den gamla mobilen kan personerna att kontakta få ett mejl.
+Jag vill avsluta kopplingen mellan den närstående och kontaktpersonen.
+<b>Om kontaktpersonen avslutar den</b>: öppna sidan <b>@nav_connection</b> på kontaktpersonens mobil och koppla bort bara den närstående.
+<b>Om den närstående avslutar den</b>: öppna <b>@nav_settings → @gs_safety_code_button</b> på den närståendes mobil och tryck på [@gs_delete_button]. Kopplingen till alla kontaktpersoner avslutas, och de får veta det.
+Pris och att radera kontot
+Vem betalar?
+<b>Närstående</b>: gratis. Det kostar inget att skicka incheckningar till en kontaktperson.
+<b>Kontaktpersoner</b> och <b>de som använder ”Trygghetskoll för mig”</b>: 3 månader gratis, därefter 9,99 USD per år. Den som använder båda behöver bara en prenumeration. Det exakta priset visas i butiken.
+När provperioden är slut <b>dras inga pengar automatiskt.</b> Den som vill fortsätta måste själv starta en prenumeration i Anbu-appen.
+Vad händer när kontaktpersonens provperiod eller prenumeration går ut?
+Den kontaktpersonens mobil får inte längre aviseringar om den närståendes incheckningar. <b>Även om den närstående trycker på [@subject_home_emergency_button] får den kontaktpersonen ingen avisering.</b> Om kontaktpersonen också använde ”Trygghetskoll för mig” stannar även den tjänsten. Allt fortsätter när kontaktpersonen prenumererar igen.
+Den närståendes mobil fortsätter att skicka incheckningar varje dag, oavsett kontaktpersonens prenumeration.
+Jag vill säga upp prenumerationen eller radera mitt konto.
+<b>Säga upp prenumerationen</b>: den som prenumererar trycker på <b>@nav_settings → @settings_manage_subscription</b> på sin egen mobil och kommer då till butiken. Uppsägningen görs där. Prenumerationen <b>sägs inte upp</b> när du tar bort appen eller kontot, så säg upp den först.
+<b>Radera kontot</b>: det görs på den egna mobilen på sidan <b>@nav_settings</b>. Personens konto och alla uppgifter raderas, och det blir ingen ny provperiod om man registrerar sig igen.
+Måste man ange namn eller telefonnummer i Anbu?
+Nej. Varken den närstående eller kontaktpersonen registrerar sig; de kopplas ihop enbart med säkerhetskoden.
+Namnet som kontaktpersonen ger den närstående sparas även på servern så att det kan visas i aviseringar. Den närståendes telefonnummer skickas inte till servern utan sparas bara i kontaktpersonens mobil.
+Den som använder ”Trygghetskoll för mig” anger e-post, smeknamn och ett meddelande till personerna att kontakta. Uppgifterna sparas krypterade på servern.
+Resor utomlands
+Vad ska den närstående göra utomlands?
+Efter ankomsten bör den närstående <b>öppna Anbu-appen en gång på sin egen mobil.</b> Då följer incheckningen lokal tid. Öppna appen en gång till på samma sätt efter hemkomsten.
+Om den närstående inte öppnar appen väntas incheckningen de första en eller två dagarna fortfarande enligt tiden hemma. Kontaktpersonen kan därför få en avisering på nivån <b>@notifications_level_caution</b> fast allt är bra. Det blir normalt av sig själv när den närståendes mobil skickar sin första incheckning enligt lokal tid.
+Måste den närstående ställa in tiden igen under resan?
+Nej. Om incheckningen är inställd på 18.00 skickar den närståendes mobil den runt 18.00 lokal tid även på resmålet.
+Vad ska kontaktpersonen göra utomlands?
+Om kontaktpersonen har ställt in Stör ej-tider bör hen efter ankomsten <b>öppna Anbu-appen en gång på sin mobil.</b> Då följer Stör ej-tiderna lokal tid. Annars kan mobilen låta mitt i natten där.
+Hittade du inte svaret?
+Se <a href="/ko/guide.html">användarguiden</a> eller <a href="/ko/#contactForm">kontakta oss</a>.

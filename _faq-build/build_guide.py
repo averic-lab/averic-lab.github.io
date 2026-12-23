@@ -1,218 +1,130 @@
 #!/usr/bin/env python3
-"""guide-copy/{lang}.json + app-strings.json → ../{lang}/guide.html
+"""guide-copy/{lang}.json + 앱 화면 캡처 → ../{lang}/guide.html (사용설명, 20개 언어)
 
-    python3 build_guide.py
+    python3 build_guide.py            # 전체
+    python3 build_guide.py ko en      # 일부
 
-안전 코드를 만들어 가족에게 알려주고, 가족이 그 코드로 연결하기까지를 앱 화면
-그대로 보여주는 사용설명 페이지. FAQ와 같은 원칙이다 — 스크린샷을 쓰지 않고 앱
-UI를 HTML/CSS로 재현하며, 화면 안 문구는 앱 번역 파일에서 추출한다(PRD-FAQ.md §1).
-
-**guide-copy/에 파일이 있는 언어만 생성한다.** 언어를 추가하려면 guide-copy/ko.json을
-복사해 번역하고 파일명을 언어 코드로 바꾸면 되고, 이 스크립트는 고칠 필요가 없다.
-
-단계 수는 카피의 steps 배열이 아니라 **guide-template.html의 STEPS(JS)**가 정한다.
-둘의 길이가 어긋나면 번호와 화면이 따로 놀므로 build()에서 확인해 exit 1 한다.
+- 카피의 @키는 앱 번역 파일에서 **바로** 읽는다(없는 키면 실패). app-strings.json 은 홈 목업용이라 쓰지 않는다.
+- 화면 그림은 앱을 그대로 캡처한 _shorts-build/3d-guide/shots/<lang>(앱 저장소 .ref/guide-shots/run.sh)에서
+  누를 곳만 잘라 ../media/guide/<lang>/ 에 만든다. 캡처 PNG 는 커밋하지 않고 위치표(rects.json)와 잘라 낸 webp 만 커밋한다
+  — PNG 가 없으면 이미 있는 webp 를 그대로 쓴다.
+- 영상 두 편(VIDEOS)은 publish.json 에 유튜브 ID 가 있는 언어에만 나온다.
+- 번역은 page-tr/<lang>.txt 를 고치고 tr_pages.py 로 다시 만든다(guide-copy/ko.json 만 직접 고친다).
 """
-import json
-import os
-import re
-import sys
+import json, os, re, subprocess, sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "i18n"))
-from build import guide_video  # noqa: E402  (영상 마크업·유튜브 판정은 랜딩 빌더가 단일 출처)
-from common import (SITE, og_tags, META, ORDER, ROOT, LANG_TO_STRINGS, css, esc, head_links,
-                    interpolate, load, load_copy, switcher)
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "i18n"))
+import extract_strings as ex  # noqa: E402
+from build import video_figs, SHORTS, YOUTUBE, media_name  # noqa: E402
+from common import SITE, og_tags, META, ORDER, LANG_TO_STRINGS, css, esc, head_links, interpolate, switcher  # noqa: E402
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-
-# 템플릿 JS의 STEPS 길이 — 카피가 이 수만큼 단계를 갖고 있어야 한다
-STEP_COUNT = 9
-
-# 하단 네비게이션 4탭. 설정 화면은 4번째, 연결 화면은 2번째가 선택 상태다
-# (guardian_bottom_nav.dart의 currentIndex 3 / 1).
-NAV = [
-    ("nav_home", 'M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z'),
-    ("nav_connection",
-     'M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7a5 5 0 0 0 0 10h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1z'
-     'M8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4a5 5 0 0 0 0-10z'),
-    ("nav_notification",
-     'M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5'
-     's-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z'),
-    ("nav_settings",
-     'M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32'
-     'a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84'
-     'c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.48.48 0 0 0-.59.22L2.74 8.87'
-     'a.48.48 0 0 0 .12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61'
-     'l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84'
-     'c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32'
-     'a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z'),
-]
+VIDEOS = ("app-howto-3d", "self-care-3d")
+H = 300   # 잘라 낼 높이(pt, 폭은 393 전체)
+# 그림 = (캡처, 기준 상자(rects.json 이름), 기준 상자 위로 보일 높이, 강조 상자[, 잘라 낼 높이])
+# 위치는 언어마다 글 길이에 따라 달라지므로 고정값을 쓰지 않고 기준 상자에서 계산한다. 강조가 그림 밖이면 멈춘다.
+SELF = lambda r: r
+SHOT = {
+    "c1": ("settings", "gs", 72, SELF), "c2": ("settings_dialog", "btn", 213, SELF), "c3": ("home_new", "icons", 54, "icons2"),
+    "c4": ("dash_empty", "addBox", 96, SELF), "c5": ("add_n1", "code", 168, SELF), "c6": ("add_nameN", "name", 83, SELF),
+    "c7": ("add_ok", "ok", 175, SELF), "c8": ("dash_new", "card", 46, None),
+    # 걸음수 공개(넓은 카드)
+    "h1": ("share_off", "box", 13, "sw", "box"), "h2": ("dash_normal", "card", 8, None, 226), "h3": ("dash_steps", "card", 8, None, 226),
+    "d1": ("dash_normal", "card", 46, None), "d2": ("dash_caution", "confirmBox", 180, SELF), "d3": ("home", "sos", 160, SELF),
+    "s1": ("settings", "care", 95, SELF), "s2": ("care_1b", "d5box", 94, "days"), "s3": ("care_2c", "contact", 222, SELF),
+    "s4": ("care_3b", "msgField", 71, "msgBox"), "s5": ("care_4b", "agree", 186, SELF),
+}
 
 
 def _slice(path, start, end):
     """style.css / site.js 의 마커 구간을 그대로 가져온다 — 영상 플레이어 규칙을 두 벌로 만들지 않으려는 것."""
-    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
-        text = f.read()
-    a = text.index(start)
-    a = text.index("\n", a) + 1
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f: text = f.read()
+    a = text.index("\n", text.index(start)) + 1
     return text[a:text.index(end, a)]
 
 
-def fill(text, app, where):
-    """카피의 @키를 앱 문구로 치환하고, 남은 @키가 있으면 실패시킨다.
-
-    검사는 **카피 문자열에만** 건다 — 완성된 페이지 전체를 훑으면 CSS의 @media나
-    앱 문구 안의 자리표시자(@time)까지 잡혀 거짓 실패가 난다.
-    """
-    out = interpolate(text, app)
-    stray = set(re.findall(r"@[a-z][a-z0-9_]{3,}", out))
-    if stray:
-        sys.exit(f"오류: {where} — app-strings.json에 없는 @키 {stray}. "
-                 f"extract_strings.py의 KEYS에 넣거나 인용을 고치세요.")
-    return out
+def crop(png, out, y, h):
+    """폭 전체 × (y, 높이 h)pt 를 잘라 webp 로. 캡처가 없거나 이미 최신이면 그대로 둔다."""
+    if not os.path.exists(png):
+        if not os.path.exists(out): sys.exit(f"오류: 캡처도 그림도 없습니다 — {png}")
+        return
+    if os.path.exists(out) and os.path.getmtime(out) > max(os.path.getmtime(png), os.path.getmtime(os.path.abspath(sys.argv[0]))): return
+    subprocess.run(["cwebp", "-quiet", "-q", "82", "-crop", "0", str(y * 3), "1179", str(h * 3), "-resize", "786", "0", png, "-o", out], check=True)
 
 
-def render_bnav(app, active):
-    out = []
-    for i, (key, path) in enumerate(NAV):
-        cls = "tab on" if i == active else "tab"
-        out.append(f'<span class="{cls}">'
-                   f'<svg viewBox="0 0 24 24"><path d="{path}"/></svg>'
-                   f'<span>{esc(app[key])}</span></span>')
-    return "".join(out)
+def shots(code):
+    src = os.path.join(ROOT, "_shorts-build/3d-guide/shots", code); out = os.path.join(ROOT, "media/guide", code)
+    os.makedirs(out, exist_ok=True)
+    rects = json.load(open(os.path.join(src, "rects.json"), encoding="utf-8")); html = {}
+    for k, (name, base, above, ring, *tall) in SHOT.items():
+        if name == "add_nameN": name = f'add_n{rects["add_meta"]["nameN"][0]}'   # 이름을 다 친 마지막 장
+        rc = rects[name]; bx = rc[base]
+        H_ = round(bx[3] + 2 * above) if tall == ["box"] else tall[0] if tall else H
+        y = max(0, min(max(round(bx[1] - above), round(bx[1] + bx[3] + 8 - H_)), 852 - H_))   # 기준 상자가 길면 그만큼 내려 자른다
+        f = os.path.join(out, k + ".webp")
+        crop(os.path.join(src, name + ".png"), f, y, H_)
+        r = None
+        if ring == "icons2":   # 복사·공유 두 버튼(아랍어는 왼쪽에 있다)
+            x0 = 47 if META[code][1] == "rtl" else 258; r = [x0 + 4, bx[1] + .5, 80, 37]
+        elif ring == "days": r = [29, bx[1], 334, 108]
+        elif ring == "msgBox": m = rc["msg"]; r = [32, m[1] - 10, 329, m[3] + 21]   # 이름표를 뺀 입력 상자만
+        elif ring is SELF: r = bx
+        elif ring: r = rc[ring]
+        mark = ""
+        if r:
+            p = 4; x, t, w, h = r[0] - p, r[1] - p - y, r[2] + 2 * p, r[3] + 2 * p
+            if t < 0 or t + h > H_ + 1: sys.exit(f"오류: {code} {k} 강조({t:.0f}~{t + h:.0f})가 그림({H_}) 밖이다")
+            mark = f'<i style="left:{x/3.93:.1f}%;top:{t/H_*100:.1f}%;width:{w/3.93:.1f}%;height:{h/H_*100:.1f}%"></i>'
+        html[k] = f'<span class="gd-shot"' + (f' style="aspect-ratio:393/{H_}"' if tall else "") + f'><img src="/media/guide/{code}/{k}.webp" width="786" height="{H_ * 2}" alt="" loading="lazy">{mark}</span>'
+    return html
 
 
-def render_cards(app):
-    """보호 대상자 리스트 제목 + 카드 + 메뉴바.
+def main(code):
+    copy = json.load(open(os.path.join(HERE, "guide-copy", code + ".json"), encoding="utf-8"))
+    app = ex.extract(LANG_TO_STRINGS[code]); pic = shots(code)
 
-    연락처를 왜 넣는지는 말로만 하면 와닿지 않아서, 그 설명 안에 대상자 카드를
-    실물 그대로 끼워 넣는다. 카드 마크업은 이 파일 하나에서만 만들어 쓴다.
-    """
-    with open(os.path.join(HERE, "_cards_block.html"), encoding="utf-8") as f:
-        block = f.read()
-    return ('<div class="inline-card">'
-            + block.replace("{{BNAV_HOME}}", render_bnav(app, 0))
-            + '</div>')
+    def T(s):
+        out = interpolate(s, app); bad = re.findall(r"@[a-z][a-z0-9_]{3,}", out)
+        if bad: sys.exit(f"오류: 앱 문구에 없는 @키 {bad}")
+        return out
 
+    def cards(rows, num=True):
+        out = []
+        for i, s in enumerate(rows, 1):
+            top = f'<span class="gd-n">{i}</span>' if num else ""
+            if s.get("who"): top += f'<span class="gd-who {s["who"]}">{copy["who_" + s["who"]]}</span>'
+            if s.get("compare"):   # 넓은 카드: 왼쪽 설명 + 오른쪽에 내 폰에서 보이는 모습 비교
+                fig = "".join(f'<figure>{pic[c["img"]]}<figcaption><b>{T(c["h"])}</b>{T(c["d"])}</figcaption></figure>' for c in s["compare"])
+                out.append(f'<li class="gd-card gd-wide"><div class="gd-txt"><div class="gd-top">{top}</div><p class="h">{T(s["h"])}</p><p class="d">{T(s["d"])}</p>{pic[s["img"]]}</div>'
+                           f'<div class="gd-cmp"><p>{T(s["compare_h"])}</p><div>{fig}</div></div></li>')
+                continue
+            out.append(f'<li class="gd-card">{pic[s["img"]]}<div class="gd-txt">' + (f'<div class="gd-top">{top}</div>' if top else "")
+                       + f'<p class="h">{T(s["h"])}</p><p class="d">{T(s["d"])}</p></div></li>')
+        return "\n".join(out)
 
-def render_steps(copy, app, code):
-    """단계 목록. 애니메이션을 보지 않아도 순서대로 읽히는 본문이기도 하다."""
-    out = []
-    for i, st in enumerate(copy["steps"]):
-        w = f"{code} 단계 {i + 1}"
-        out.append(
-            f'<li><button class="step" type="button">'
-            f'<span class="n">{i + 1}</span>'
-            f'<span><span class="h">{fill(st["h"], app, w)}</span>'
-            f'<span class="d">{fill(st["d"], app, w)}</span></span>'
-            f'</button>'
-            # 카드는 button 밖에 둔다 — <button> 안의 <p>/<div>는 유효하지 않은 HTML이라
-            # 브라우저마다 렌더가 달라진다. 들여쓰기는 .extra가 맞춘다.
-            f'{extra(st, app, w)}'
-            f'</li>')
-    return "\n".join(out)
+    play, replay = SHORTS[code]["play"], SHORTS[code]["replay"]
+    def vid(v, cap):   # 유튜브에 올라가고 포스터가 있는 언어에만 낸다
+        if (v, code) not in YOUTUBE or not os.path.exists(os.path.join(ROOT, "media/shorts", code, media_name(code, v) + ".jpg")):
+            print(f"  ⚠ {code} {v}: 유튜브 ID 나 포스터가 없어 영상을 뺍니다"); return ""
+        return f'<div class="vlist guide-video">\n{video_figs(code, [(v, cap)], play, replay, "      ", youtube=True)}\n    </div>'
 
-
-def extra(st, app, w):
-    """단계 설명 아래에 붙는 그림 + 이어지는 설명."""
-    if st.get("illus") != "cards" and not st.get("d_after"):
-        return ""
-    da = st.get("d_after")
-    if isinstance(da, str):
-        da = [da]
-    after = "".join(f'<p class="d">{fill(x, app, w)}</p>' for x in (da or []))
-    cards = render_cards(app) if st.get("illus") == "cards" else ""
-    return f'<div class="extra">{cards}{after}</div>'
-
-
-def build(code, copy, app):
-    bcp, direction, _og, _label, _native = META[code]
-    if len(copy["steps"]) != STEP_COUNT:
-        sys.exit(f"오류: {code} — 단계가 {len(copy['steps'])}개입니다. "
-                 f"guide-template.html의 STEPS는 {STEP_COUNT}개라 번호와 화면이 어긋납니다.")
-
-    with open(os.path.join(HERE, "guide-template.html"), encoding="utf-8") as f:
-        page = f.read()
-
-    available = [c for c in ORDER if c in COPY_LANGS]
-    repl = {
-        "CSS_BASE": css("base.css"),
-        "CSS_MOCKUP": css("mockup.css"),
-        "CSS_GUIDE_MOCKUP": css("guide-mockup.css"),
-        "CSS_FOOTER": css("footer.css"),
-        "CSS_VIDEO": _slice("style.css", "@video-css:start", "/* @video-css:end"),
-        "JS_VIDEO": _slice("site.js", "@video-js:start", "// @video-js:end"),
-        "GUIDE_VIDEO": guide_video(code),
-        "INTRO_CLS": " has-video" if guide_video(code) else "",
-        "BRAND": esc(app["app_name"]),   # 한국어만 "안부", 나머지 "Anbu"
-        "HTML_LANG": bcp,
-        "DIR_ATTR": ' dir="rtl"' if direction == "rtl" else "",
-        "PATH": f"/{code}/",
-        "META_TITLE": esc(copy["meta_title"]),
-        "META_DESC": esc(copy["meta_desc"]),
-        "HEAD_LINKS": head_links(code, available, "guide.html"),
-        "OG_TAGS": og_tags(f"{SITE}/{code}/guide.html", copy["meta_title"], copy["meta_desc"],
-                           META[code][2], app["app_name"]),
-        "SWITCHER": switcher(code, available, "guide.html"),
-        "EYEBROW": copy["page_eyebrow"],
-        "TITLE": copy["page_title"],
-        "LEAD": fill(copy["page_lead"], app, code + " lead"),
-        "BNAV_SETTINGS": render_bnav(app, 3),
-        "BNAV_CONNECT": render_bnav(app, 1),
-        "STEPS": render_steps(copy, app, code),
-        "NOTE": f'<p class="note">{fill(copy["note"], app, code + " note")}</p>',
-        "CTRL_PREV": esc(copy["ctrl_prev"]),
-        "CTRL_NEXT": esc(copy["ctrl_next"]),
-        "CTRL_REPLAY": esc(copy["ctrl_replay"]),
-        "MOCKUP_CAPTION": copy["mockup_caption"],
-        "APP_STRINGS": json.dumps(app, ensure_ascii=False),
-        "WHO": json.dumps([copy["phone_me"], copy["phone_family"]], ensure_ascii=False),
-        "DEMO": json.dumps(copy["demo"], ensure_ascii=False),
-        "FOOTER_HOME": copy["footer_home"],
-        "FOOTER_FAQ": copy["footer_faq"],
-        "FOOTER_PRIVACY": copy["footer_privacy"],
-        "FOOTER_TERMS": copy["footer_terms"],
-        "FOOTER_COPYRIGHT": copy["footer_copyright"],
-    }
-    for k, v in repl.items():
-        page = page.replace("{{" + k + "}}", v)
-
-    leftover = re.findall(r"\{\{[A-Z_]+\}\}", page)
-    if leftover:
-        sys.exit(f"오류: {code} — 치환되지 않은 토큰 {set(leftover)}")
-    return page
-
-
-def main():
-    copy_all = load_copy("guide-copy")
-    strings = load("app-strings.json")
-
-    global COPY_LANGS
-    COPY_LANGS = list(copy_all)
-    if not COPY_LANGS:
-        sys.exit("오류: guide-copy/ 폴더에 언어 파일이 없습니다.")
-
-    for code in COPY_LANGS:
-        if code not in META:
-            sys.exit(f"오류: 알 수 없는 언어 코드 '{code}' — i18n/build.py의 META에 없습니다.")
-        skey = LANG_TO_STRINGS.get(code)
-        if not skey or skey not in strings:
-            sys.exit(f"오류: '{code}'의 앱 문구가 app-strings.json에 없습니다. "
-                     f"extract_strings.py를 먼저 실행하세요.")
-
-        page = build(code, copy_all[code], strings[skey])
-        outdir = os.path.join(ROOT, code)
-        os.makedirs(outdir, exist_ok=True)
-        with open(os.path.join(outdir, "guide.html"), "w", encoding="utf-8") as f:
-            f.write(page)
-        print(f"  생성  /{code}/guide.html  ({len(page) / 1024:.1f} KB)")
-
-    missing = [c for c in ORDER if c not in COPY_LANGS]
-    print(f"\n완료 — {len(COPY_LANGS)}개 언어")
-    if missing:
-        print(f"미생성 {len(missing)}개: {', '.join(missing)}")
-        print("→ guide-copy/{lang}.json을 추가하면 자동으로 생성됩니다.")
+    bcp, direction = META[code][:2]; langs = list(META)
+    R = {k.upper(): T(v) for k, v in copy.items() if isinstance(v, str)}
+    R |= {"META_TITLE": esc(copy["meta_title"]), "META_DESC": esc(copy["meta_desc"]), "HTML_LANG": bcp, "DIR_ATTR": ' dir="rtl"' if direction == "rtl" else "",
+          "PATH": f"/{code}/", "BRAND": esc(app["app_name"]), "HEAD_LINKS": head_links(code, langs, "guide.html"), "SWITCHER": switcher(code, langs, "guide.html"),
+          "OG_TAGS": og_tags(f"{SITE}/{code}/guide.html", copy["meta_title"], copy["meta_desc"], META[code][2], app["app_name"]),
+          "CSS_BASE": css("base.css"), "CSS_FOOTER": css("footer.css"), "CSS_VIDEO": _slice("style.css", "@video-css:start", "/* @video-css:end"),
+          "JS_VIDEO": _slice("site.js", "@video-js:start", "// @video-js:end"), "JS_LANG": css("lang-menu.js"),
+          "VIDEO_HOWTO": vid(VIDEOS[0], copy["video_howto"]), "VIDEO_CARE": vid(VIDEOS[1], copy["video_care"]),
+          "CONNECT": cards(copy["connect"]), "DAILY": cards(copy["daily"], False), "CARE_STEPS": cards(copy["care_steps"]),
+          "CARE_FLOW": "\n".join(f'<li><p class="h">{T(s["h"])}</p><p class="d">{T(s["d"])}</p></li>' for s in copy["care_flow"]),
+          "CARE_NOTES": "\n".join(f"<li>{T(s)}</li>" for s in copy["care_notes"])}
+    page = open(os.path.join(HERE, "guide-template.html"), encoding="utf-8").read()
+    for k, v in R.items(): page = page.replace("{{" + k + "}}", v)
+    left = re.findall(r"\{\{[A-Z_]+\}\}", page)
+    if left: sys.exit(f"오류: 채우지 않은 자리 {set(left)}")
+    open(os.path.join(ROOT, code, "guide.html"), "w", encoding="utf-8").write(page); print(f"  생성  /{code}/guide.html  ({len(page) / 1024:.1f} KB)")
 
 
 if __name__ == "__main__":
-    main()
+    for c in sys.argv[1:] or ORDER: main(c)

@@ -1,164 +1,400 @@
 {
-  "lang_name": "Türkçe",
-  "meta_title": "İyilik haberi ulaşmadığında — Anbu",
-  "meta_desc": "Haber geç ulaştığında ya da adım ve konum onunla birlikte gelmediğinde nelere bakmalı.",
-  "page_eyebrow": "Sık sorulan sorular",
-  "page_title": "İyilik haberi ulaşmadığında",
-  "page_lead": "Bazen haber geç ulaşır ya da adım ve konum onunla birlikte gelmez. Çoğu durumda <strong>haberi gönderen kişinin telefonunda tek bir izni açmak</strong> sorunu çözer.",
-  "mockup_caption": "Anlatım kolaylığı için üç uyarı burada tek ekranda toplanmıştır. Gerçekte yalnızca ilgili durumlarda birer birer görünür ve sorun giderildiğinde kaybolur.",
-  "mockup_hint": "Ekranda nerede olduğunu gör",
-  "back_to_answer": "Açıklamaya dön",
-  "spot_all": "Tüm ekran",
-  "spot_battery": "Haber gecikiyor",
-  "spot_activity": "Adım yok",
-  "spot_location": "Konum yok",
-  "sections": [
+ "meta_title": "Sık sorulan sorular — Anbu",
+ "meta_desc": "Geciken haberler, Dikkat ve Uyarı bildirimleri, adımlar, yardım isteği ve konum, “İyiyim haberi”, telefon değiştirme, ücret ve yurt dışı seyahatleri hakkında yanıtlar.",
+ "eyebrow": "Sık sorulan sorular",
+ "title": "Ne öğrenmek istiyorsunuz?",
+ "lead": "Yanıtı görmek için soruya dokunun. İlk bağlanma, videosuyla birlikte <a href=\"/tr/guide.html\">kullanım kılavuzunda</a> anlatılıyor.",
+ "who_h": "Önce, iki kişiyi şöyle adlandırıyoruz",
+ "who_1_t": "Yakın",
+ "who_1_d": "Haberi <b>gönderen</b> kişi. Yakının telefonu her gün haberi kendiliğinden gönderir. Kullanım kılavuzunda “Yakınımın telefonu”nu kullanan kişidir.",
+ "who_2_t": "Koruyucu",
+ "who_2_d": "Yakının haberini <b>alan</b> kişi. Aileden olması gerekmez. Kullanım kılavuzunda “Benim telefonum”u kullanan kişidir.",
+ "who_note": "Bir kişi hem koruyucu hem yakın olabilir.",
+ "toc_h": "Konular",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Yakının haberi geç geliyor veya hiç gelmiyor",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Haber geç ulaşıyor",
-      "dialog": {
-        "lead": "Sarı uyarıya dokunmak bu pencereyi hemen açar.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Telefonuma sık sık “💗 İyi olduğunuzu bildirin” bildirimi geliyor. Sanki yalnızca uygulamayı açtığımda gönderiliyor.",
-          "q2": "Aileme <b>“@notifications_level_caution”</b> uyarısı ile <b>“@noti_caution_missing_body”</b> mesajı geldi.",
-          "a": [
-            "Pil tasarrufu için Android, seyrek kullanılan uygulamaları yavaşlatır veya durdurur. Anbu, haberi göndermek üzere günde bir kez belirlenen saat civarında kısa süreliğine çalışır; bu kısıtlama devredeyse <strong>belirlenen saat kaçırılabilir ve haber çok geç ulaşabilir.</strong> Yukarıdaki bildirim bu durumlarda gelir.",
-            "Belirlenen saatten <strong>iki saat sonra da haber ulaşmazsa</strong> aileye yukarıdaki uyarı gider. Gönderen kişi gayet iyiyken yalnızca gönderim geciktiğinde de bu uyarı gidebilir.",
-            "Gönderen kişinin telefonunda uygulamayı açın ve ekranın üst kısmında <b>“@stability_battery_warning_short”</b> sarı uyarısının olup olmadığına bakın. Dokunduğunuzda doğrudan ayarlara gider; kısıtlamayı bir kez kaldırdığınızda uyarı kaybolur."
-          ]
-        },
-        {
-          "q": "Neden yalnızca bu uyarı sarı?",
-          "a": [
-            "Haberlerin tamamen durmadığı, yalnızca <strong>gecikebileceği</strong> anlamına gelir. Kırmızı gösterilen uyarılar bir işlevin gerçekten engellendiğini belirtir."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Belirlenen saat geçti ama yakının haberi gelmedi.",
+     "a": [
+      "Yakının telefonu haberi belirlenen saat <b>civarında</b> gönderir. Telefon güç tasarrufundaysa biraz gecikebilir.",
+      "Belirlenen saatten <b>2 saat</b> sonra hâlâ haber yoksa koruyucunun telefonuna <b>@notifications_level_caution</b> bildirimi gelir. Bu durumda koruyucu yakını aramalıdır.",
+      "Yakının telefonu kapalıysa veya interneti yoksa haber gönderemez. Telefon açılıp yeniden internete bağlanınca haberi kendiliğinden gönderir."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Adım sayısı görünmüyor",
-      "dialog": {
-        "lead": "Kırmızı uyarıya dokunmak <strong>Android'in kendi izin isteğini</strong> açar. Orada izin vermek yeterlidir.<br>Ancak daha önce birkaç kez reddettiyseniz Android bu isteği artık göstermez. O durumda bunun yerine aşağıdaki pencere görünür.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Yakınımın kartında adım sayısı yerine <b>“@guardian_steps_private”</b> yazıyor; bildirimlerde de adım yok.",
-          "a": [
-            "Bu, haber gönderen kişinin <strong>adım sayısını göstermemeyi seçtiği</strong> anlamına gelir. Bu bir izin sorunu değildir, bu yüzden kırmızı uyarı da çıkmaz. Aile adım sayısı yerine yalnızca <b>“@guardian_activity_active”</b> gibi bir etkinlik düzeyi görür.",
-            "Uygulamayı ilk kez kullanmaya başlayınca adımlar paylaşılmaz. Adımları göstermek için gönderen kişinin telefonunda <b>[@schedule_row_subtitle]</b> düğmesine dokunup <b>“@share_steps_title”</b> seçeneğini açın. Ailenin telefonundan değiştirilemez."
-          ]
-        },
-        {
-          "q": "Yakınımın adım sayısı görünmüyor. “Bugün N adım yürüdünüz” bildirimi hiç gelmiyor.",
-          "a": [
-            "Her günkü haber, <strong>o günün adım sayısını</strong> da taşır; böylece aile ne kadar hareket edildiğini görebilir. Gönderen kişinin telefonunda izin kapalıysa <strong>haber yine ulaşır, yalnızca adım sayısı eksik kalır.</strong>",
-            "O telefonda uygulamayı açın ve güvenlik kodunun altında <b>“@gs_activity_permission_denied_warning”</b> kırmızı uyarısının olup olmadığına bakın. Dokunduğunuzda izin yeniden istenir."
-          ]
-        },
-        {
-          "q": "Adım dışında başka bir şeye bakılıyor mu?",
-          "a": [
-            "Yalnızca adım sayısı gönderilir. Nereye gidildiğini veya hangi uygulamaların kullanıldığını incelemeyiz."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Yakının telefonunda “@push_subject_safety_net_title” bildirimi çıktı.",
+     "a": [
+      "Yakının bugünkü haberinin koruyucuya henüz ulaşmadığı anlamına gelir. <b>Yakın bu bildirime bir kez dokunursa</b> telefonu haberi hemen gönderir. “@offline_alarm_title” bildirimi için de aynısı geçerlidir.",
+      "Yakının telefonunda internet yoksa önce internete bağlayın, sonra bildirime dokunun."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Acil yardım isteği konumsuz geldi",
-      "dialog": {
-        "lead": "Kırmızı uyarıya dokunmak <strong>Android'in kendi izin isteğini</strong> açar. Orada izin vermek yeterlidir.<br>Ancak daha önce birkaç kez reddettiyseniz Android bu isteği artık göstermez. O durumda bunun yerine aşağıdaki pencere görünür.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Acil yardım isteği aldım ama bildirimde [@notifications_view_location] düğmesi yok.",
-          "a": [
-            "Acil düğmesine basıldığında <strong>mevcut konumun da gönderilebilmesi için</strong> konum izni gerekir. İzin yoksa acil bildirimin kendisi yine ailenin tamamına ulaşır, ancak nerede olunduğu bilgisi eklenmez.",
-            "Gönderen kişinin telefonunda uygulamayı açın ve [@subject_home_emergency_button] düğmesinin altında kırmızı bir uyarı olup olmadığına bakın. Dokunduğunuzda izin yeniden istenir."
-          ]
-        },
-        {
-          "q": "Konumum sürekli takip ediliyor mu?",
-          "a": [
-            "Hayır. Normal koşullarda hiçbir konum toplamıyoruz. Yalnızca [@subject_home_emergency_button] düğmesine basıldığında ya da kişi konumunu kendisi göndermek için bir haber bildirimine dokunduğunda <strong>o anki konum bir kez</strong> alınır ve aileye iletilir; bu konum o günün gece yarısı sunucumuzdan silinir. Ancak “İyiyim haberi” hizmetini kullanıyorsanız, seçtiğiniz kişilere gidecek e-postaya eklemek için son konum şifrelenerek 30 gün saklanır (haber alınamayan günler sayılırken, bu kişilere haber verilene kadar). Aile haritada [@saved_location_save_button] düğmesine dokunursa yalnızca bu son konum ailenin telefonunda kalır."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Diğer",
-      "items": [
-        {
-          "q": "Uyarıya dokundum ama ayarlar ekranı düzgün açılmadı.",
-          "a": [
-            "Ayarlar ekranının adı ve yeri üreticiye göre biraz değişir. Ayarlar uygulamasını açıp <b>Anbu</b>'yu bulun ve izinler bölümünü doğrudan kontrol edin."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Yurt dışına seyahat ederken",
-    "items": [
+     "id": "late-close",
+     "q": "Yakının Anbu uygulamasını sürekli açık tutması gerekir mi?",
+     "a": [
+      "Hayır. Anbu uygulaması kapalıyken de yakının telefonu her gün haberi kendiliğinden gönderir. Yakının hiçbir düğmeye dokunması gerekmez.",
+      "Ancak şu iki durumda yakının telefonu haberi kendiliğinden gönderemez.",
       {
-        "q": "Yurt dışına vardıktan sonra aileme “@notifications_level_caution” uyarısı gitti.",
-        "a": [
-          "Haber, telefonunuzda görünen <strong>yerel saate</strong> göre gönderilir. Ancak başka bir ülkeye vardıktan sonraki ilk bir iki gün yeni saat henüz iletilmediği için haber hâlâ ayrıldığınız ülkenin saatine göre beklenir. Saat farkı yüzünden <strong>haber henüz gelmemiş gibi görünür</strong>; ailenize uyarı gidebilir, sizin telefonunuzda da gece yarısı bir hatırlatma çıkabilir.",
-          "Siz iyisiniz, yalnızca saat kaymış durumda. Yerel saate göre ilk haber gönderildiğinde her şey kendiliğinden normale döner."
-        ]
-      },
-      {
-        "q": "Bunu önceden önleyebilir miyim?",
-        "a": [
-          "Vardıktan sonra <strong>Anbu uygulamasını bir kez açın.</strong> Açtığınız anda yeni saat iletilir ve o andan itibaren haber yerel saate göre gönderilir. Döndüğünüzde de aynı şekilde bir kez açın.",
-          "Rahatsız Etmeyin saatlerini ayarladıysanız, vardığınızda uygulamayı yine bir kez açın. Böylece uyarı almamayı seçtiğiniz saatler (örneğin 22:00 ile 07:00 arası) yerel saate göre ayarlanır. Açmazsanız ayrıldığınız ülkenin saati geçerli kalır; uyarılar gece yarısı çalabilir ya da gündüz sessiz kalabilir."
-        ]
-      },
-      {
-        "q": "Seyahatte haber saatini değiştirmem gerekir mi?",
-        "a": [
-          "Hayır. Belirlediğiniz saat <strong>şu an bulunduğunuz yerin saatine</strong> göre uygulanır. 18:00 olarak ayarladıysanız seyahatte de haber yerel saatle 18:00 civarında gönderilir."
-        ]
+       "ul": [
+        "<b>Android telefon</b>: Yakın, telefon ayarlarından Anbu uygulamasını zorla durdurmuşsa. Yakın Anbu uygulamasını yeniden açınca gönderim sürer.",
+        "<b>iPhone</b>: Yakın, Anbu uygulamasının bildirimlerini kapatmışsa. Bildirimleri yeniden açınca gönderim sürer."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Yakının Android telefonunda “@stability_battery_warning_short” yazısı görünüyor.",
+     "img": "battery",
+     "a": [
+      "Yakının telefonunda bu yazıya, açılan pencerede de [@permission_hibernation_go_to_settings] düğmesine dokunun ve ayarları orada yazdığı gibi değiştirin. Sonra yazı kaybolur.",
+      "Böylece yakının telefonu güç tasarrufundayken bile haberi daha düzenli gönderir. Ayar adları telefona göre biraz değişebilir."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Haberin gönderildiği saati nasıl değiştirebilirim?",
+     "a": [
+      "Bu yalnızca <b>yakının telefonunda</b> yapılabilir. Yakının telefonunda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açıp <b>[@schedule_row_subtitle]</b> seçeneğine dokunun. 22.00’den önceki herhangi bir saat seçilebilir.",
+      "Yakının haber saati koruyucunun telefonundan değiştirilemez."
+     ]
+    }
+   ]
   },
-  "footer_home": "Ana sayfa",
-  "footer_privacy": "Gizlilik Politikası",
-  "footer_terms": "Kullanım Koşulları",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Koruyucuya gelen Dikkat, Uyarı ve Acil bildirimleri",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Dikkat, Uyarı ve Acil bildirimleri arasında ne fark var?",
+     "a": [
+      "Yakından haber gelmezse veya haber gelip de hareket kaydı bulunmazsa ve bu günlerce sürerse, koruyucunun telefonundaki bildirim her gün bir düzey yükselir.",
+      {
+       "ul": [
+        "Birinci gün: <b>@notifications_level_caution</b>",
+        "İkinci gün: <b>@notifications_level_warning</b>",
+        "Üçüncü günden itibaren: <b>@notifications_level_urgent</b>. Yakının iyi olduğu onaylanana kadar koruyucuya her gün bildirim gider."
+       ]
+      },
+      "Yakın [@subject_home_emergency_button] düğmesine dokunursa, hangi gün olursa olsun koruyucuya hemen acil bildirim gider."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Yakının haberi geldi ama hareket kaydı olmadığı yazıyor.",
+     "a": [
+      "Yakının telefonu haberi gönderdi ama o gün yürüdüğüne veya telefonu kullandığına dair kayıt yok demektir. Yakın, telefonu evde bırakıp çıktığında da böyle olabilir. Koruyucu yakınla bir görüşmelidir."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Yakın iyi ama koruyucunun telefonunda hâlâ Dikkat, Uyarı veya Acil görünüyor. Nasıl kaldırılır?",
+     "a": [
+      "Koruyucunun telefonunda yakının kartını normale döndürmenin üç yolu var. <b>Yalnızca biri</b> yeterlidir.",
+      {
+       "ul": [
+        "<b>Yakın</b>, kendi telefonunda Anbu uygulamasını bir kez açar.",
+        "<b>Koruyucu</b>, yakını arayarak veya ziyaret ederek iyi olduğunu görür, sonra koruyucunun telefonunda yakının kartındaki <b>[@guardian_confirm_safety]</b> düğmesine dokunur. Birden çok koruyucu varsa diğerlerine de bildirilir.",
+        "<b>Olduğu gibi de bırakabilirsiniz.</b> Dikkat, Uyarı veya Acil görünse bile, ertesi gün yakının haberi normal şekilde gelirse kendiliğinden normale döner."
+       ]
+      },
+      "Yakın [@subject_home_emergency_button] düğmesine dokunduğu için gelen acil bildirim farklıdır. Yakının Anbu uygulamasını açmasıyla kaybolmaz. Sonraki haberi beklemeyin: Koruyucu hemen yakınla görüşüp iyi olduğundan emin olmalı, ancak ondan sonra [@guardian_confirm_safety] düğmesine dokunmalıdır."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Yakının telefonunda pilin azaldığı ne zaman bildirilir?",
+     "a": [
+      "Yakının telefonu haberi gönderirken pil %20’nin altındaysa koruyucuya bildirilir.",
+      "Sonrasında haberler kesilirse, ilk gün koruyucuya yakının telefonunun büyük olasılıkla pili bitip kapandığı bildirilir. Ertesi gün de haber yoksa koruyucuya <b>@notifications_level_caution</b> bildirimi gider."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Koruyucuyum ve gece bildirim almak istemiyorum.",
+     "a": [
+      "Koruyucunun telefonunda <b>@nav_settings → @settings_notification</b> bölümünü açıp <b>[@notification_settings_dnd]</b> seçeneğini açın. Bu saatlerde koruyucunun telefonu çalmaz; gelenler [@nav_notification] ekranında görülebilir.",
+      "<b>Acil bildirimler Rahatsız Etmeyin saatlerinde de çalar.</b>",
+      "Koruyucunun telefonundaki [@nav_notification] ekranının listesi her gün gece yarısı silinir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Yakının adımları",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Koruyucunun telefonunda yakının adımları yerine “@guardian_steps_private” yazıyor.",
+     "a": [
+      "Yakın, adımlarını koruyucuya göstermemeyi seçmiştir. Başta herkeste gizlidir ve koruyucu yalnızca “Hareketli” gibi hareket düzeyini görür.",
+      "Adımların gösterilip gösterilmeyeceğine <b>yalnızca yakın</b> karar verebilir. Yakının telefonunda <b>[@schedule_row_subtitle]</b> seçeneğine dokunup <b>“@share_steps_title”</b> seçeneğini açın; adımlar koruyucunun telefonunda görünür."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "Yakın adımlarını gösteriyor ama koruyucunun telefonunda görünmüyor.",
+     "img": "steps",
+     "a": [
+      "Yakının telefonunda adım izni kapalı olabilir. O telefonda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açın. Güvenlik kodunun altında kırmızı bir yazı varsa ona dokunup adımlara izin verin.",
+      "Bu izin kapalı olsa da yakının haberi koruyucuya ulaşır."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "Bildirimdeki adımlar, yakının gerçekte attığından az.",
+     "a": [
+      "Koruyucuya gelen bildirimde yakının gece yarısından <b>telefonu haberi gönderene kadar</b> attığı adımlar yer alır. Sonradan atılan adımlar o bildirimde bulunmaz."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Koruyucu yakın hakkında neleri görebilir?",
+     "a": [
+      "Koruyucu; yakının hareket düzeyini, telefonunun pil durumunu ve son haberin ne zaman geldiğini görür. Yakın adımlarını gösteriyorsa onları da görür.",
+      "Yakının hangi uygulamaları kullandığını, kiminle görüştüğünü ve nerelere gittiğini koruyucu göremez."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Yakının yardım isteği ve konumu",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Yakın [@subject_home_emergency_button] düğmesine dokununca ne olur?",
+     "a": [
+      "Yakının telefonu gerçekten gönderilsin mi diye bir kez daha sorar. Yakın onaylarsa, ücretsiz denemede veya abone olan <b>tüm koruyuculara</b> yakının o anki konumuyla birlikte acil bildirim gider. Yakın kısa bir mesaj da ekleyebilir.",
+      "Yakın, “İyiyim haberi” hizmetinde haber verilecek kişiler de eklediyse isteğin kime gideceğini seçebilir: koruyuculara mı, bu kişilere mi. Bu kişilere e-posta gider.",
+      "<b>Anbu bir acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz.</b> Acil durumda yakın veya koruyucu, yerel acil yardım numarasını kendisi aramalıdır."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Yakının telefonunda [@subject_home_emergency_button] düğmesine dokunulmuyor.",
+     "a": [
+      "Şu anda yakının yardım isteğini alabilecek bir koruyucu olmadığı anlamına gelir. Ya henüz bağlı bir koruyucu yoktur ya da bağlı koruyucuların hepsinin ücretsiz denemesi veya aboneliği bitmiştir.",
+      "Yakın “İyiyim haberi” hizmetini de kullanıyor ve haber verilecek kişiler eklediyse orada <b>[@self_care_send_button]</b> düğmesi görünür. Yakın buna dokununca bu kişilere e-posta gider."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "Koruyucuya gelen acil bildirimde [@notifications_view_location] düğmesi yok.",
+     "img": "location",
+     "a": [
+      "Yakının telefonunda Anbu uygulamasının konum izni kapalıysa koruyucuya yalnızca acil bildirim gider, yakının konumu yer almaz.",
+      "Yakının telefonunda [@subject_home_emergency_button] düğmesinin altına bakın. Kırmızı bir yazı varsa ona dokunup konum izni verin."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Ben yakınım. Acil bir şey yok ama koruyucuma şu an nerede olduğumu bildirmek istiyorum.",
+     "a": [
+      "Yakının haberi koruyucuya ulaşınca <b>yakının telefonunda</b> “@nse_delivered_title” bildirimi görünür. Yakın bu bildirimi <b>basılı tutar veya genişletirse</b> <b>@nse_delivered_action</b> düğmesi çıkar. Buna dokununca yakının o anki konumu koruyucuya bir kez gönderilir."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Anbu diğer zamanlarda yakının konumunu izliyor mu?",
+     "a": [
+      "Hayır. Anbu yakının konumunu yalnızca yakın yardım istediğinde veya konumunu kendisi gönderdiğinde, bir kez alır.",
+      "Gönderilen konum gece yarısından sonra sunucudan silinir. Ancak koruyucu haritada [@saved_location_save_button] düğmesine dokunursa, yakının yalnızca son konumu o koruyucunun telefonunda kalır.",
+      "Yakın “İyiyim haberi” hizmetini de kullanıyorsa, haber verilecek kişilere gidecek e-postada yer alabilmesi için son gönderdiği konum sunucuda 30 gün şifreli saklanır. Yakından haber alınamadığı sürece, bu e-posta gönderilene kadar 30 günden sonra da silinmez."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "“İyiyim haberi” hizmeti",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Bir koruyucuya bağlanmaktan farkı ne?",
+     "a": [
+      "Bir koruyucuya bağlanırsanız haberiniz koruyucuya <b>her gün</b> gider. Koruyucunun da Anbu uygulamasını yüklemesi gerekir.",
+      "“İyiyim haberi” olağan günlerde kimseye haber vermez. Haber verilecek kişilere <b>yalnızca seçtiğiniz güne kadar sizden haber alınamazsa</b> e-posta gider. İkisini birlikte de kullanabilirsiniz."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Haber verilecek kişilerin de Anbu’yu yüklemesi gerekir mi?",
+     "a": [
+      "Hayır. Bir e-posta adresi yeterlidir. Onları eklediğinizde kendilerine hiçbir şey gönderilmez.",
+      "E-postayı alan kişi artık almak istemezse bunu e-postanın en altında belirtebilir. Anbu uygulamanız bunu gösterir; o zaman başka birini seçin."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "İyi olduğum hâlde haber verilecek kişilere e-posta gitmesinden endişeleniyorum.",
+     "a": [
+      "Anbu, haber verilecek kişilere yazmadan önce <b>size sorar</b>: her gün telefonunuzda bir bildirimle, ayrıca e-postayla. Telefonunuzu her zamanki gibi kullanır veya bildirimdeki [@self_care_show_ok_button] düğmesine dokunursanız e-posta gitmez ve günler baştan sayılır.",
+      "Seyahat veya hastane nedeniyle telefonunuzu kullanamayacaksanız önceden <b>[@self_care_pause_row]</b> seçeneğini kullanın. Telefonunuzda <b>@nav_connection</b> ekranında, kendi kartınızdaki düzenleme düğmesinin içindedir."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Haber verilecek kişilere giden e-postanın çalıştığını görmek istiyorum.",
+     "a": [
+      "Telefonunuzda <b>@nav_connection</b> ekranında kendi kartınızdaki düzenleme düğmesine, sonra <b>[@self_care_test_row]</b> seçeneğine dokunun. Bu kişilere gidecek e-postanın aynısı <b>kendi e-postanıza</b> gelir. Onlara bir şey gitmez.",
+      "Gelen kutunuzda görmüyorsanız istenmeyen posta klasörüne de bakın."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Aniden acil bir durum yaşarsam da işe yarar mı?",
+     "a": [
+      "Hayır. “İyiyim haberi”, sizden günlerce haber alınamadığında seçtiğiniz kişilere haber verir; bu yüzden acil durumlara uygun değildir. Acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz. Acil durumda yerel acil yardım numarasını kendiniz arayın."
+     ]
+    }
+   ],
+   "p": "Buradaki <b>siz</b>, bu hizmeti kullanan kişidir. <b>Haber verilecek kişiler</b>, sizden haber alınamazsa e-posta almaları için önceden seçtiğiniz kişilerdir.",
+   "since": "Uygulamanın <b>2.0.0</b> sürümünden itibaren kullanılabilir."
+  },
+  {
+   "id": "phone",
+   "h": "Yakın ile koruyucunun bağlanması ve telefon değiştirme",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Yakının güvenlik kodunu koruyucunun telefonuna girdim ama bağlanmıyor.",
+     "a": [
+      "Koruyucu şunları kontrol etmelidir.",
+      {
+       "ul": [
+        "Yakın güvenlik kodunu silip yeniden oluşturduysa koruyucu <b>yeni kodu</b> girmelidir.",
+        "Koruyucunun kendi telefonunda oluşturduğu kod girilirse bağlanmaz.",
+        "Bir koruyucu en fazla <b>5</b> yakın bağlayabilir. Koruyucu “İyiyim haberi” hizmetini kullanıyorsa kendisi de bunlardan biri sayılır."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Anbu’yu silip yeniden yüklersem baştan mı başlamam gerekir?",
+     "a": [
+      "Hayır. Aynı telefona yeniden yüklerseniz her şey eskisi gibi olur.",
+      {
+       "ul": [
+        "<b>Yakının telefonu</b>: Güvenlik kodu ve koruyucularla bağlantı geri gelir.",
+        "<b>Koruyucunun telefonu</b>: Yakınlarla bağlantı ve abonelik geri gelir. Ancak koruyucunun yakınların adlarını ve telefon numaralarını <b>@nav_connection</b> ekranında yeniden girmesi gerekir."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Telefonumu değiştirdim.",
+     "a": [
+      {
+       "ul": [
+        "<b>Telefonu yakın değiştirdiyse</b>: Yakın yeni telefonda yeni bir güvenlik kodu oluşturur, koruyucu da bu kodu kendi telefonuna girer. Koruyucu sonra <b>@nav_connection</b> ekranında yakının eski bağlantısını kaldırmalıdır. Kaldırmazsa yakından haber gelmediğine dair bildirimler sürer.",
+        "<b>Telefonu koruyucu değiştirdiyse</b>: Koruyucu, yakının güvenlik kodunu yeni telefona yeniden girer. Yeni telefonda eskisiyle aynı mağaza hesabıyla [@subscription_restore] düğmesine dokunursa abonelik sürer. Abonelik Android ile iPhone arasında taşınamaz.",
+        "<b>Telefonu “İyiyim haberi” hizmetini kullanan kişi değiştirdiyse</b>: Hizmeti önce eski telefonda bırakın, sonra yeni telefonda yeniden kurun. Eski telefonda açık kalırsa haber verilecek kişilere e-posta gidebilir."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Yakın ile koruyucu arasındaki bağlantıyı sonlandırmak istiyorum.",
+     "a": [
+      {
+       "ul": [
+        "<b>Koruyucu sonlandıracaksa</b>: Koruyucunun telefonunda <b>@nav_connection</b> ekranını açıp yalnızca o yakının bağlantısını kaldırın.",
+        "<b>Yakın sonlandıracaksa</b>: Yakının telefonunda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açıp [@gs_delete_button] düğmesine dokunun. Tüm koruyucularla bağlantı kesilir ve koruyuculara bildirilir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Ücret ve hesap silme",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Ücreti kim öder?",
+     "a": [
+      {
+       "ul": [
+        "<b>Yakın</b>: Ücretsiz. Koruyucuya haber göndermenin bir bedeli yoktur.",
+        "<b>Koruyucular</b> ve <b>“İyiyim haberi” hizmetini kullananlar</b>: 3 ay ücretsiz, sonra yılda 9,99 $. İkisini de kullanan kişiye tek abonelik yeter. Kesin fiyat mağazada gösterilir."
+       ]
+      },
+      "Ücretsiz deneme bitince <b>kendiliğinden ücret alınmaz.</b> Devam etmek isteyen kişinin Anbu uygulamasında kendisinin abone olması gerekir."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Koruyucunun ücretsiz denemesi veya aboneliği bitince ne olur?",
+     "a": [
+      "O koruyucunun telefonuna yakının haberleriyle ilgili bildirim gelmez. <b>Yakın [@subject_home_emergency_button] düğmesine dokunsa bile o koruyucuya bildirim gitmez.</b> O koruyucu “İyiyim haberi” hizmetini de kullanıyorsa o hizmet de durur. Koruyucu yeniden abone olunca hepsi sürer.",
+      "Yakının telefonu, koruyucunun aboneliğinden bağımsız olarak her gün haber göndermeyi sürdürür."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Aboneliği iptal etmek veya hesabımı silmek istiyorum.",
+     "a": [
+      "<b>Abonelik iptali</b>: Abone olan kişi kendi telefonunda <b>@nav_settings → @settings_manage_subscription</b> seçeneğine dokununca mağaza açılır. İptal mağazada yapılır. Uygulamayı veya hesabı silmek <b>aboneliği iptal etmez</b>; bu yüzden önce aboneliği iptal edin.",
+      "<b>Hesap silme</b>: Kişi bunu kendi telefonundaki <b>@nav_settings</b> ekranında yapar. O kişinin hesabı ve tüm verileri silinir; yeniden kaydolunca yeni bir ücretsiz deneme başlamaz."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Anbu’ya ad veya telefon numarası girmek gerekir mi?",
+     "a": [
+      "Hayır. Ne yakın ne koruyucu üye olur; yalnızca güvenlik koduyla bağlanırlar.",
+      "Koruyucunun yakına verdiği ad, bildirimlerde gösterilmek üzere sunucuda da saklanır. Koruyucunun girdiği yakının telefon numarası sunucuya gönderilmez, yalnızca koruyucunun telefonunda saklanır.",
+      "“İyiyim haberi” hizmetini kullananlar e-posta, takma ad ve haber verilecek kişilere iletilecek mesajı girer. Bunlar sunucuda şifreli saklanır."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Yurt dışına çıkarken",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Yakın yurt dışına çıkınca ne yapmalı?",
+     "a": [
+      "Yakın, vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece haber oranın saatine göre gelir. Eve dönünce de aynı şekilde bir kez açmalıdır.",
+      "Yakın uygulamayı açmazsa ilk bir iki gün haber hâlâ ayrıldığı ülkenin saatine göre beklenir. Bu yüzden yakın iyi olduğu hâlde koruyucuya <b>@notifications_level_caution</b> bildirimi gidebilir. Yakının telefonu yerel saate göre ilk haberi gönderince kendiliğinden normale döner."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Yakının seyahatte saati yeniden ayarlaması gerekir mi?",
+     "a": [
+      "Hayır. Haber saati 18.00 olarak ayarlıysa yakının telefonu gittiği yerde de oranın saatiyle 18.00 civarında gönderir."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Koruyucu yurt dışına çıkınca ne yapmalı?",
+     "a": [
+      "Koruyucu Rahatsız Etmeyin saatleri belirlediyse vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece bu saatler oranın saatine uyar. Açmazsa telefonu orada gece yarısı çalabilir."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Yanıtı bulamadınız mı?",
+ "end_p": "<a href=\"/tr/guide.html\">Kullanım kılavuzuna</a> bakın veya <a href=\"/tr/#contactForm\">bize yazın</a>.",
+ "footer_home": "Ana sayfa",
+ "footer_guide": "Kullanım kılavuzu",
+ "footer_privacy": "Gizlilik Politikası",
+ "footer_terms": "Kullanım Koşulları",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

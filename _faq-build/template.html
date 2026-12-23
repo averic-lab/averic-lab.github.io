@@ -9,411 +9,103 @@
 {{OG_TAGS}}
 <style>
 {{CSS_BASE}}
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-{{CSS_MOCKUP}}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 {{CSS_FOOTER}}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="{{PATH}}">{{BRAND}}</a>
   {{SWITCHER}}
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">{{EYEBROW}}</p>
     <h1>{{TITLE}}</h1>
     <p class="lead">{{LEAD}}</p>
+    <div class="fq-who">
+      <p class="fq-who-h">{{WHO_H}}</p>
+      <dl><div><dt>{{WHO_1_T}}</dt><dd>{{WHO_1_D}}</dd></div><div><dt>{{WHO_2_T}}</dt><dd>{{WHO_2_D}}</dd></div></dl>
+      <p>{{WHO_NOTE}}</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main>{{SECTIONS}}</main>
-
-    <aside class="sticky">
-      <div class="chips">{{CHIPS}}</div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">{{MOCKUP_CAPTION}}</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="{{TOC_H}}">{{TOC}}</ul>
+    <div>
+{{SECTIONS}}
+      <div class="fq-end"><p>{{END_H}}</p><p>{{END_P}}</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  {{TRAVEL}}
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="{{PATH}}">{{FOOTER_HOME}}</a>
+  <a href="{{PATH}}guide.html">{{FOOTER_GUIDE}}</a>
   <a href="{{PATH}}privacy-policy.html">{{FOOTER_PRIVACY}}</a>
   <a href="{{PATH}}terms-of-service.html">{{FOOTER_TERMS}}</a>
   <span class="copy">{{FOOTER_COPYRIGHT}}</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">{{BACK_TO_ANSWER}}</span>
-  </button>
-</div>
-
 <script>
-// ----- 언어 드롭다운 -----
-// 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
-// 여닫기와 언어 기억 둘 다 홈과 같은 동작이어야 한다.
-(function(){
-  var t = document.getElementById('langToggle');
-  var m = document.getElementById('langMenu');
-  if (!t || !m) return;   // 언어가 하나뿐이면 switcher() 가 아무것도 내보내지 않는다
-  function close(){
-    m.setAttribute('data-open','false');
-    m.setAttribute('aria-hidden','true');
-    t.setAttribute('aria-expanded','false');
+{{JS_LANG}}
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-  t.addEventListener('click', function(e){
-    e.stopPropagation();
-    if (m.getAttribute('data-open') === 'true') { close(); return; }
-    m.setAttribute('data-open','true');
-    m.setAttribute('aria-hidden','false');
-    t.setAttribute('aria-expanded','true');
-  });
-  document.addEventListener('click', function(e){
-    if (m.getAttribute('data-open') !== 'true') return;
-    if (m.contains(e.target) || t.contains(e.target)) return;
-    close();
-  });
-  document.addEventListener('keydown', function(e){
-    if (e.key === 'Escape') close();
-  });
-
-  // 고른 언어를 기억해 두면 루트(averic.co.kr/)의 라우터가 다음 방문에 그리로 보낸다.
-  // 키와 형식은 라우터(index.html)와 같아야 한다 — t 가 없으면 90일 만료 판정이
-  // 안 돼 그 브라우저에서 영원히 이 언어로 열린다.
-  m.querySelectorAll('.lang-option').forEach(function(opt){
-    opt.addEventListener('click', function(){
-      var code = opt.getAttribute('data-lang');
-      if (!code) return;
-      try {
-        localStorage.setItem('anbu.lang', JSON.stringify({ code: code, t: Date.now() }));
-      } catch (e) {}
-    });
-  });
+  addEventListener('hashchange', open); open();
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {{APP_STRINGS}};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
-  }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
 </script>
 </body>
 </html>

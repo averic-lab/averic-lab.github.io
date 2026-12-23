@@ -1,69 +1,167 @@
 {
-  "lang_name": "Bahasa Indonesia",
-  "meta_title": "Terhubung dengan keluarga lewat kode keamanan — Anbu",
-  "meta_desc": "Ikuti langkah demi langkah di layar asli aplikasi: membuat kode keamanan, membagikannya, dan keluarga terhubung dengan kode itu.",
-  "page_eyebrow": "Cara pakai",
-  "page_title": "Terhubung dengan keluarga lewat kode keamanan",
-  "page_lead": "Anbu menghubungkan orang dengan satu <strong>kode keamanan</strong>. Anda membuat kode di ponsel sendiri lalu memberitahukannya; keluarga memasukkannya di ponsel mereka.",
-  "phone_me": "Ponsel saya — tempat kode dibuat",
-  "phone_family": "Ponsel keluarga — yang menjaga saya",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Ibu",
-    "alias2": "Ayah",
-    "phone": "08123456789"
+ "meta_title": "Cara memakai Anbu — terhubung dengan kode keamanan dan layanan “Cek kabar saya”",
+ "meta_desc": "Lihat cara terhubung dengan keluarga lewat kode keamanan, dan cara “Cek kabar saya” menjaga Anda yang tinggal sendiri, lewat video dan layar asli aplikasi.",
+ "eyebrow": "Panduan",
+ "title": "Cara memakai Anbu",
+ "lead": "Pasang aplikasi di ponsel orang tersayang dan di ponsel Anda, lalu hubungkan satu kali saja dengan <strong>kode keamanan</strong>. Tonton dulu video 1 menit, lalu ikuti langkah-langkah di bawah.",
+ "video_howto": "Cara memakai Anbu",
+ "video_care": "Layanan “Cek kabar saya”",
+ "connect_h": "Terhubung dengan kode keamanan",
+ "connect_p": "Buat kode di ponsel orang tersayang yang akan mengirim kabar, lalu masukkan kode itu di ponsel Anda.",
+ "who_family": "Ponsel orang tersayang",
+ "who_mine": "Ponsel saya",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Di pengaturan, ketuk [@gs_enable_button]",
+   "d": "Letaknya paling atas di tab <b>@nav_settings</b> di bagian bawah layar."
   },
-  "ctrl_prev": "Sebelumnya",
-  "ctrl_next": "Berikutnya",
-  "ctrl_replay": "Dari awal",
-  "mockup_caption": "Ini layar asli aplikasi yang dibuat ulang. Kode, nama panggilan, dan nomor telepon hanyalah contoh.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Ketuk [@gs_enable_confirm]",
+   "d": "Kode keamanan langsung dibuat."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Kirim kode ke ponsel Anda",
+   "d": "Tombol kiri untuk menyalin, tombol kanan untuk membagikan. Kodenya juga bisa dibacakan lewat telepon."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Tentukan apakah langkah ditampilkan",
+   "d": "Buka <b>[@schedule_row_subtitle]</b>, di bagian bawah ada tombol geser. Awalnya mati (langkah disembunyikan) dan bisa diubah kapan saja.",
+   "compare_h": "Begini tampilannya di ponsel Anda",
+   "compare": [
     {
-      "h": "Di pengaturan, ketuk [@gs_enable_button]",
-      "d": "Buka tab <b>@nav_settings</b> di bagian bawah — tombolnya ada paling atas. Anda beralih dari sekadar menjaga keluarga menjadi <b>ikut mengirim kabar sendiri</b>."
+     "img": "h2",
+     "h": "Disembunyikan",
+     "d": "Yang terlihat hanya tingkat aktivitas (seperti “Aktif” atau “Kurang gerak”), bukan jumlah langkah."
     },
     {
-      "h": "Ketuk [@gs_enable_confirm] di jendela konfirmasi",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Kode keamanan terbentuk",
-      "d": "Bagian yang tadinya kosong terisi <b>kode 7 karakter</b>. Satu kode untuk satu perangkat, dan meski aplikasi dihapus lalu dipasang lagi, kode yang sama akan kembali."
-    },
-    {
-      "h": "Salin atau bagikan kode kepada keluarga",
-      "d": "Tombol kiri untuk menyalin, tombol kanan untuk membagikan. Setelah disalin muncul <b>@subject_home_code_copied</b>. Kirim lewat pesan — hanya 7 karakter, dibacakan lewat telepon pun cukup."
-    },
-    {
-      "h": "Mulai dari sini adalah ponsel keluarga",
-      "d": "Yang menerima kode membuka tab <b>@nav_connection</b> di aplikasinya lalu mengetuk [<b>@add_subject_button</b>], dan layar ini muncul. Ada tiga kolom yang perlu diisi."
-    },
-    {
-      "h": "Masukkan kode yang diterima",
-      "d": "@add_subject_code_info Huruf kecil otomatis berubah menjadi huruf besar. <b>Biarkan tanda hubung (-) di tengah</b> — tanpa tanda itu di antara 3 dan 4 karakter, kode tidak dikenali."
-    },
-    {
-      "h": "Tentukan nama panggilan",
-      "d": "Begitulah orang ini akan dipanggil di layar keluarga. Berbeda dengan nomor telepon di bawah, <b>kolom ini tidak boleh kosong.</b>"
-    },
-    {
-      "h": "Isi nomor telepon (opsional)",
-      "d": "Beginilah kartu orang ini terlihat di layar utama keluarga. Nomor ini <b>opsional</b>, dan sekalipun diisi tidak dikirim ke server kami — hanya tersimpan <b>di ponsel keluarga</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Grafik langkah hanya muncul jika pengirim memilih membagikan jumlah langkah. Awalnya ini nonaktif, jadi yang terlihat hanya tingkat aktivitas sebagai ganti grafik; Anda dapat mengubahnya kapan saja lewat tombol <b>[@schedule_row_subtitle]</b> di ponsel Anda.",
-        "Setelah menelepon dan memastikan sendiri bahwa semuanya baik, ketuk <b>[@guardian_confirm_safety]</b>. Peringatan dicabut, status kembali normal, dan <b>pendamping lain</b> menerima pemberitahuan konfirmasi."
-      ]
-    },
-    {
-      "h": "Ketuk [@add_subject_connect], selesai",
-      "d": "Tombol menyala begitu kode dan nama panggilan terisi. Sekali ketuk langsung terhubung, dan kartu yang tadi terlihat muncul di layar utama keluarga."
+     "img": "h3",
+     "h": "Ditampilkan",
+     "d": "Langkah harian dan grafiknya juga terlihat."
     }
-  ],
-  "note": "Setelah terhubung tidak ada lagi yang perlu dilakukan. Anbu mengirim kabar <strong>sendiri, setiap hari sekitar waktu yang ditentukan</strong>, dan memberi tahu keluarga bila dua jam berlalu dari waktu itu tanpa kabar. Bila kabar terlambat atau langkah tampak kosong, lihat <a href=\"faq.html\">pertanyaan umum</a>.",
-  "footer_home": "Beranda",
-  "footer_faq": "Pertanyaan umum",
-  "footer_privacy": "Kebijakan Privasi",
-  "footer_terms": "Ketentuan Layanan",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Di beranda, ketuk [@add_subject_button]",
+   "d": "Di sinilah kartu orang tersayang akan muncul."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Masukkan kode yang diterima",
+   "d": "<b>Tanda hubung (-) ditambahkan otomatis.</b> Huruf kecil diubah menjadi huruf besar."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Tentukan nama panggilan",
+   "d": "Nama yang mudah Anda kenali, seperti “Ibu”. Nama ini juga muncul di notifikasi."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Masukkan nomor telepon dan ketuk [@add_subject_connect]",
+   "d": "Nomor telepon boleh dikosongkan. Jika diisi, Anda bisa langsung menelepon saat perlu; nomornya hanya tersimpan di ponsel Anda."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Terhubung",
+   "d": "Kartu orang tersayang muncul di beranda Anda."
+  }
+ ],
+ "daily_h": "Setelah terhubung",
+ "daily_p": "Orang tersayang tidak perlu melakukan apa-apa lagi.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Sekali sehari, dengan sendirinya",
+   "d": "Sekitar jam yang diatur, kabar dari orang tersayang tiba di ponsel Anda. Jamnya diubah di ponsel orang tersayang, di <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Jika kabar tidak datang, kami beri tahu Anda",
+   "d": "Jika sudah lewat 2 jam dari jam yang diatur dan belum ada kabar, Anda menerima notifikasi. Teleponlah, dan jika semuanya baik, ketuk <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "Saat darurat: [@subject_home_emergency_button]",
+   "d": "Jika orang tersayang mengetuknya sendiri, Anda langsung menerima notifikasi beserta lokasinya saat itu."
+  }
+ ],
+ "care_h": "Layanan “Cek kabar saya”",
+ "care_p": "Meski tinggal sendiri, Anda bisa menjaga diri sendiri. Orang lain tidak perlu memakai aplikasi, dan pada hari biasa tidak ada yang dihubungi.",
+ "care_since": "Tersedia mulai aplikasi versi <b>2.0.0</b>.",
+ "care_flow_h": "Begini cara layanan ini menjaga Anda",
+ "care_flow": [
+  {
+   "h": "Jika Anda beraktivitas seperti biasa",
+   "d": "Jika Anda memakai ponsel atau bergerak, <b>tidak ada notifikasi yang dikirim.</b>"
+  },
+  {
+   "h": "Jika seharian penuh tidak ada aktivitas maupun pemakaian ponsel",
+   "d": "<b>Ponsel Anda sendiri</b> menanyakan setiap hari apakah Anda baik-baik saja."
+  },
+  {
+   "h": "Sebelum menghubungi orang lain",
+   "d": "Kami juga bertanya dulu lewat <b>email Anda sendiri</b>, untuk berjaga-jaga jika ponsel rusak atau hilang."
+  },
+  {
+   "h": "Jika sampai hari yang Anda pilih belum ada kabar",
+   "d": "Pukul 09.00 keesokan harinya, pesan yang Anda tulis dikirim lewat email ke <b>orang yang Anda pilih</b>."
+  }
+ ],
+ "care_ok": "Ketuk <b>[@self_care_show_ok_button]</b> di notifikasi atau email, maka langsung terkonfirmasi dan hitungan hari dimulai lagi dari awal.",
+ "care_steps_h": "Cara memulai",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Di pengaturan, ketuk [@self_care_title]",
+   "d": "Jika Anda belum terhubung dengan siapa pun, Anda juga bisa mulai dari amplop di beranda."
+  },
+  {
+   "img": "s2",
+   "h": "Pilih setelah berapa hari kami menghubungi",
+   "d": "Antara 2 dan 90 hari. Bisa diubah nanti."
+  },
+  {
+   "img": "s3",
+   "h": "Masukkan email Anda dan orang yang dihubungi",
+   "d": "Email Anda dikonfirmasi dengan kode verifikasi. Orang yang dihubungi boleh keluarga, teman, atau tetangga, maksimal 5 orang."
+  },
+  {
+   "img": "s4",
+   "h": "Tulis nama panggilan dan pesan Anda",
+   "d": "Pesan dikirim persis seperti yang Anda tulis. Sebaiknya tulis di mana Anda bisa ditemui atau cara menghubungi Anda."
+  },
+  {
+   "img": "s5",
+   "h": "Setujui dan ketuk [@common_start]",
+   "d": "Lewat [@self_care_preview] Anda bisa melihat apa yang akan diterima orang yang dihubungi. Layanan mulai menjaga Anda hari ini juga."
+  }
+ ],
+ "care_notes_h": "Perlu diketahui",
+ "care_notes": [
+  "Orang yang dihubungi menerima email <b>hanya pada hari yang benar-benar diperlukan</b>. Saat Anda menambahkan mereka, tidak ada yang dikirim.",
+  "Jika Anda tidak bisa memakai ponsel karena bepergian atau dirawat di rumah sakit, pilih <b>[@self_care_pause_row]</b> terlebih dahulu.",
+  "Gratis 3 bulan, lalu 9,99 USD per tahun. Langganannya sama dengan untuk menerima kabar keluarga, jadi tidak ada biaya tambahan.",
+  "Email, nama panggilan, dan pesan Anda disimpan terenkripsi, dan langsung dihapus saat Anda berhenti memakai layanan.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Ini layar asli aplikasi. Kode, nama, dan email hanya contoh.",
+ "note": "Untuk info lebih lanjut, lihat <a href=\"/id/faq.html\">pertanyaan umum</a>.",
+ "footer_home": "Beranda",
+ "footer_faq": "Pertanyaan umum",
+ "footer_privacy": "Kebijakan Privasi",
+ "footer_terms": "Ketentuan Layanan",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

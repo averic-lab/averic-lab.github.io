@@ -1,69 +1,167 @@
 {
-  "lang_name": "Türkçe",
-  "meta_title": "Güvenlik koduyla aileye bağlanmak — Anbu",
-  "meta_desc": "Gerçek uygulama ekranlarında adım adım: güvenlik kodunu oluşturun, paylaşın ve ailenizin bu kodla bağlanmasını sağlayın.",
-  "page_eyebrow": "Nasıl kullanılır",
-  "page_title": "Güvenlik koduyla aileye bağlanmak",
-  "page_lead": "Anbu insanları tek bir <strong>güvenlik koduyla</strong> birbirine bağlar. Kodu kendi telefonunuzda oluşturup iletirsiniz; aileniz kendi telefonuna girer.",
-  "phone_me": "Benim telefonum — kodun oluşturulduğu yer",
-  "phone_family": "Ailenin telefonu — beni gözeten taraf",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Annem",
-    "alias2": "Babam",
-    "phone": "05321234567"
+ "meta_title": "Anbu nasıl kullanılır — güvenlik koduyla bağlanma ve “İyiyim haberi”",
+ "meta_desc": "Güvenlik koduyla ailenize nasıl bağlanacağınızı ve yalnız yaşıyorsanız “İyiyim haberi” hizmetinin sizi nasıl kolladığını videolar ve gerçek uygulama ekranlarıyla görün.",
+ "eyebrow": "Kullanım kılavuzu",
+ "title": "Anbu nasıl kullanılır",
+ "lead": "Uygulamayı yakınınızın telefonuna ve kendi telefonunuza yükleyin, sonra bir kez <strong>güvenlik koduyla</strong> bağlayın. Önce 1 dakikalık videoyu izleyin, ardından aşağıdaki adımları uygulayın.",
+ "video_howto": "Anbu nasıl kullanılır",
+ "video_care": "“İyiyim haberi” hizmeti",
+ "connect_h": "Güvenlik koduyla bağlanma",
+ "connect_p": "Kodu, haber gönderecek yakınınızın telefonunda oluşturun ve kendi telefonunuza girin.",
+ "who_family": "Yakınımın telefonu",
+ "who_mine": "Benim telefonum",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Ayarlarda [@gs_enable_button] düğmesine dokunun",
+   "d": "Ekranın altındaki <b>@nav_settings</b> sekmesinin en üstündedir."
   },
-  "ctrl_prev": "Geri",
-  "ctrl_next": "İleri",
-  "ctrl_replay": "Baştan",
-  "mockup_caption": "Bunlar uygulamanın gerçek ekranlarının yeniden çizilmiş hâlidir. Kod, ad ve telefon örnek değerlerdir.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "[@gs_enable_confirm] düğmesine dokunun",
+   "d": "Güvenlik kodu hemen oluşur."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Kodu kendi telefonunuza gönderin",
+   "d": "Soldaki düğme kodu kopyalar, sağdaki paylaşır. Yakınınız kodu telefonda da söyleyebilir."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Adımların gösterilip gösterilmeyeceğini seçin",
+   "d": "<b>[@schedule_row_subtitle]</b> bölümünü açınca alt tarafta bir anahtar vardır. Başta kapalıdır (adımlar gizli) ve istediğiniz zaman değiştirilebilir.",
+   "compare_h": "Kendi telefonunuzda böyle görünür",
+   "compare": [
     {
-      "h": "Ayarlarda [@gs_enable_button] düğmesine dokunun",
-      "d": "Alttaki <b>@nav_settings</b> sekmesini açın — düğme en üstte durur. Yalnızca aileyi gözetmekten, <b>kendi haberinizi de göndermeye</b> geçersiniz."
+     "img": "h2",
+     "h": "Gizli",
+     "d": "Adım sayısı yerine yalnızca hareket düzeyi görünür (“Hareketli”, “Az hareketli” gibi)."
     },
     {
-      "h": "Onay penceresinde [@gs_enable_confirm] düğmesine dokunun",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Güvenlik kodu oluşturulur",
-      "d": "Boş duran yer <b>7 karakterlik bir kodla</b> dolar. Her cihaza bir tane verilir; uygulamayı silip yeniden kursanız da aynı kod geri gelir."
-    },
-    {
-      "h": "Kodu kopyalayın veya paylaşarak ailenize iletin",
-      "d": "Soldaki düğme kopyalar, sağdaki paylaşır. Kopyalayınca <b>@subject_home_code_copied</b> uyarısı çıkar. Mesajla gönderebilirsiniz — 7 karakter olduğu için telefonda okumak da yeterlidir."
-    },
-    {
-      "h": "Buradan sonrası ailenin telefonu",
-      "d": "Kodu alan kişi kendi uygulamasında <b>@nav_connection</b> sekmesini açıp [<b>@add_subject_button</b>] düğmesine dokununca bu ekran gelir. Doldurulacak üç alan var."
-    },
-    {
-      "h": "Aldığınız kodu girin",
-      "d": "@add_subject_code_info Küçük harfler büyük harfe dönüşür. <b>Ortadaki tireyi (-) olduğu gibi bırakın</b> — 3 ile 4 karakter arasında tire olmadan kod tanınmaz."
-    },
-    {
-      "h": "Bir ad belirleyin",
-      "d": "Bu kişi ailenin ekranında böyle görünecek. Aşağıdaki telefondan farklı olarak <b>boş bırakılamaz.</b>"
-    },
-    {
-      "h": "Telefon numarası ekleyin (isteğe bağlı)",
-      "d": "Bu kişinin kartı ailenin ana ekranında böyle görünür. Numara <b>isteğe bağlıdır</b>; girilse bile sunucumuza ulaşmaz, <b>yalnızca ailenin telefonunda</b> kalır.",
-      "illus": "cards",
-      "d_after": [
-        "Adım grafiği yalnızca haber gönderen kişi adımlarını paylaşmayı seçtiğinde görünür. Başta paylaşım kapalıdır; bu yüzden grafik yerine yalnızca etkinlik düzeyi görünür. Bunu telefonunuzdaki <b>[@schedule_row_subtitle]</b> düğmesinden istediğiniz zaman değiştirebilirsiniz.",
-        "Arayıp iyi olduğunu bizzat doğruladıysanız <b>[@guardian_confirm_safety]</b> düğmesine dokunun. Uyarı kalkar, durum yeniden normale döner ve <b>diğer koruyuculara</b> doğrulama bildirimi gider."
-      ]
-    },
-    {
-      "h": "[@add_subject_connect] düğmesine dokunun, işlem tamam",
-      "d": "Kod ve ad doldurulunca düğme renklenir. Dokunduğunuz anda bağlantı kurulur ve yukarıda gördüğünüz kart ailenin ana ekranında belirir."
+     "img": "h3",
+     "h": "Açık",
+     "d": "Günlük adımlar ve grafik de görünür."
     }
-  ],
-  "note": "Bağlantı kurulduktan sonra yapılacak bir şey kalmaz. Anbu haberi <strong>her gün belirlenen saat civarında kendiliğinden</strong> gönderir ve o saatten iki saat geçtiği hâlde haber gelmediyse aileye bildirir. Haber geç geliyorsa ya da adım sayısı boş görünüyorsa <a href=\"faq.html\">sık sorulan sorular</a> sayfasına bakın.",
-  "footer_home": "Ana sayfa",
-  "footer_faq": "Sık sorulan sorular",
-  "footer_privacy": "Gizlilik Politikası",
-  "footer_terms": "Kullanım Koşulları",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Ana ekranda [@add_subject_button] düğmesine dokunun",
+   "d": "Yakınınızın kartı burada yer alacak."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Aldığınız kodu girin",
+   "d": "<b>Tire (-) kendiliğinden eklenir.</b> Küçük harfler büyük harfe çevrilir."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Bir ad seçin",
+   "d": "“Anne” gibi tanıyacağınız bir ad. Bildirimlerde de bu ad görünür."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Telefon numarasını girip [@add_subject_connect] düğmesine dokunun",
+   "d": "Numarayı boş bırakabilirsiniz. Girerseniz gerektiğinde hemen arayabilirsiniz; numara yalnızca sizin telefonunuzda kalır."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Bağlandınız",
+   "d": "Ana ekranınızda yakınınızın kartı görünür."
+  }
+ ],
+ "daily_h": "Bağlandıktan sonra",
+ "daily_p": "Yakınınızın başka bir şey yapması gerekmez.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Günde bir kez, kendiliğinden",
+   "d": "Belirlenen saat civarında yakınınızın haberi telefonunuza gelir. Saat, yakınınızın telefonunda <b>[@schedule_row_subtitle]</b> bölümünden değiştirilir."
+  },
+  {
+   "img": "d2",
+   "h": "Haber gelmezse size bildiririz",
+   "d": "Belirlenen saatten 2 saat sonra hâlâ haber yoksa bildirim alırsınız. Yakınınızı arayın; her şey yolundaysa <b>[@guardian_confirm_safety]</b> düğmesine dokunun."
+  },
+  {
+   "img": "d3",
+   "h": "Acil durumda: [@subject_home_emergency_button]",
+   "d": "Yakınınız buna dokununca, o anki konumuyla birlikte size hemen bildirim gelir."
+  }
+ ],
+ "care_h": "“İyiyim haberi” hizmeti",
+ "care_p": "Yalnız yaşasanız da kendinizi kollayabilirsiniz. Başka kimsenin uygulamayı kullanması gerekmez ve olağan günlerde kimseye haber gitmez.",
+ "care_since": "Uygulamanın <b>2.0.0</b> sürümünden itibaren kullanılabilir.",
+ "care_flow_h": "Sizi böyle kollar",
+ "care_flow": [
+  {
+   "h": "Her şey her zamanki gibiyse",
+   "d": "Telefonunuzu kullanıyor veya hareket ediyorsanız <b>hiçbir bildirim gönderilmez.</b>"
+  },
+  {
+   "h": "Tam bir gün boyunca hareket de telefon kullanımı da yoksa",
+   "d": "<b>Kendi telefonunuz</b> her gün iyi olup olmadığınızı sorar."
+  },
+  {
+   "h": "Başkasına haber vermeden önce",
+   "d": "Telefonunuz bozulmuş veya kaybolmuş olabilir diye önce size <b>e-postayla</b> da sorarız."
+  },
+  {
+   "h": "Seçtiğiniz güne kadar sizden haber yoksa",
+   "d": "Ertesi gün saat 9.00’da yazdığınız mesajı <b>seçtiğiniz kişilere</b> e-postayla göndeririz."
+  }
+ ],
+ "care_ok": "Bildirimdeki veya e-postadaki <b>[@self_care_show_ok_button]</b> düğmesine dokunduğunuz anda iyi olduğunuz onaylanır ve günler baştan sayılır.",
+ "care_steps_h": "Nasıl başlanır",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Ayarlarda [@self_care_title] seçeneğine dokunun",
+   "d": "Henüz kimseyi bağlamadıysanız ana ekrandaki zarftan da başlayabilirsiniz."
+  },
+  {
+   "img": "s2",
+   "h": "Kaç gün sonra haber verileceğini seçin",
+   "d": "2 ile 90 gün arasında. Sonradan değiştirebilirsiniz."
+  },
+  {
+   "img": "s3",
+   "h": "E-postanızı ve haber verilecek kişileri girin",
+   "d": "Kendi e-postanız bir kodla doğrulanır. Haber verilecek kişiler aileniz, arkadaşlarınız veya komşularınız olabilir; en fazla 5 kişi."
+  },
+  {
+   "img": "s4",
+   "h": "Takma adınızı ve mesajınızı yazın",
+   "d": "Yazdığınız gibi gönderilir. Sizi nerede bulabileceklerini veya size nasıl ulaşabileceklerini yazmanız iyi olur."
+  },
+  {
+   "img": "s5",
+   "h": "Onaylayıp [@common_start] düğmesine dokunun",
+   "d": "[@self_care_preview] ile bu kişilere gidecek mesajı görebilirsiniz. Hizmet sizi bugünden itibaren kollar."
+  }
+ ],
+ "care_notes_h": "Bilmeniz iyi olur",
+ "care_notes": [
+  "Haber verilecek kişilere <b>yalnızca gerçekten gerektiği gün</b> e-posta gider. Onları eklediğinizde hiçbir şey gönderilmez.",
+  "Seyahat veya hastane nedeniyle telefonunuzu kullanamayacaksanız önceden <b>[@self_care_pause_row]</b> seçeneğini kullanın.",
+  "3 ay ücretsiz, sonra yılda 9,99 $. Yakınlarınızdan haber almakla aynı aboneliktir, ek ücret yoktur.",
+  "E-postanız, takma adınız ve mesajınız şifreli saklanır; hizmeti bıraktığınızda hemen silinir.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Bunlar gerçek uygulama ekranlarıdır. Kod, adlar ve e-postalar örnektir.",
+ "note": "Daha fazlası için <a href=\"/tr/faq.html\">sık sorulan sorulara</a> bakın.",
+ "footer_home": "Ana sayfa",
+ "footer_faq": "Sık sorulan sorular",
+ "footer_privacy": "Gizlilik Politikası",
+ "footer_terms": "Kullanım Koşulları",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

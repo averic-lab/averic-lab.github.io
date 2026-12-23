@@ -1,0 +1,217 @@
+# guide
+So funktioniert Anbu — mit dem Sicherheitscode verbinden und „Mein Lebenszeichen“
+So verbinden Sie sich per Sicherheitscode mit Ihren Angehörigen, und so achtet „Mein Lebenszeichen“ auf Sie, wenn Sie allein leben — mit Videos und echten App-Bildern.
+Anleitung
+So funktioniert Anbu
+Installieren Sie die App auf dem Handy Ihrer Angehörigen und auf Ihrem eigenen und verbinden Sie beide einmalig mit einem <strong>Sicherheitscode</strong>. Sehen Sie sich zuerst das Video an (1 Minute) und folgen Sie dann den Schritten unten.
+So funktioniert Anbu
+Der Dienst „Mein Lebenszeichen“
+Mit dem Sicherheitscode verbinden
+Erstellen Sie den Code auf dem Handy der Angehörigen, von denen das Lebenszeichen kommen soll, und geben Sie ihn dann auf Ihrem Handy ein.
+Handy der Angehörigen
+Mein Handy
+In den Einstellungen auf [@gs_enable_button] tippen
+Sie finden den Punkt ganz oben im Tab <b>@nav_settings</b> am unteren Bildschirmrand.
+Auf [@gs_enable_confirm] tippen
+Der Sicherheitscode wird sofort erstellt.
+Den Code an Ihr Handy schicken
+Die linke Taste kopiert den Code, die rechte teilt ihn. Der Code kann auch am Telefon durchgesagt werden.
+Festlegen, ob die Schritte gezeigt werden
+Unter <b>[@schedule_row_subtitle]</b> gibt es weiter unten einen Schalter. Er ist anfangs aus (verborgen) und lässt sich jederzeit ändern.
+So sieht es auf Ihrem Handy aus
+Verborgen
+Statt der Schrittzahl ist nur die Aktivität zu sehen (z. B. „Aktiv“ oder „Mehr Bewegung wäre gut“).
+Sichtbar
+Auch die täglichen Schritte und das Diagramm sind zu sehen.
+Auf der Startseite auf [@add_subject_button] tippen
+Hier erscheint später die Karte Ihrer Angehörigen.
+Den erhaltenen Code eingeben
+<b>Der Bindestrich (-) wird automatisch eingefügt.</b> Kleinbuchstaben werden in Großbuchstaben umgewandelt.
+Einen Namen festlegen
+Wählen Sie einen Namen, den Sie wiedererkennen, z. B. „Mama“. Er erscheint auch in den Mitteilungen.
+Telefonnummer eingeben und auf [@add_subject_connect] tippen
+Die Telefonnummer können Sie auch weglassen. Mit Nummer können Sie im Ernstfall sofort anrufen; sie bleibt nur auf Ihrem Handy.
+Verbunden
+Auf Ihrer Startseite erscheint die Karte Ihrer Angehörigen.
+Nach dem Verbinden
+Ihre Angehörigen müssen nichts weiter tun.
+Einmal am Tag, ganz von selbst
+Etwa zur eingestellten Zeit kommt das Lebenszeichen Ihrer Angehörigen auf Ihrem Handy an. Die Uhrzeit ändern Sie auf dem Handy der Angehörigen unter <b>[@schedule_row_subtitle]</b>.
+Kommt kein Lebenszeichen, sagen wir Ihnen Bescheid
+Ist 2 Stunden nach der eingestellten Zeit noch kein Lebenszeichen über Anbu da, erhalten Sie eine Mitteilung. Rufen Sie an, und wenn alles in Ordnung ist, tippen Sie auf <b>[@guardian_confirm_safety]</b>.
+Wenn es dringend ist: [@subject_home_emergency_button]
+Tippen Ihre Angehörigen darauf, erhalten Sie sofort eine Mitteilung mit dem aktuellen Standort.
+Der Dienst „Mein Lebenszeichen“
+Auch wenn Sie allein leben, können Sie selbst auf sich achten. Niemand sonst muss die App nutzen, und an normalen Tagen wird niemand kontaktiert.
+Verfügbar ab App-Version <b>2.0.0</b>.
+So achtet der Dienst auf Sie
+Wenn alles ist wie immer
+Wenn Sie Ihr Handy benutzen oder sich bewegen, <b>wird nichts verschickt.</b>
+Nach einem ganzen Tag ohne Aktivität und ohne Handynutzung
+<b>Ihr eigenes Handy</b> fragt jeden Tag, ob es Ihnen gut geht.
+Bevor jemand anderes kontaktiert wird
+Wir fragen Sie zuerst auch <b>per E-Mail</b>, falls Ihr Handy kaputt oder verloren ist.
+Wenn bis zum gewählten Tag keine Nachricht kommt
+Am Tag darauf um 9:00 Uhr schicken wir Ihren Text per E-Mail an <b>die Personen Ihrer Wahl</b>.
+Tippen Sie in der Mitteilung oder E-Mail auf <b>[@self_care_show_ok_button]</b>, ist sofort alles bestätigt, und die Zählung der Tage beginnt von vorn.
+So starten Sie
+In den Einstellungen auf [@self_care_title] tippen
+Wenn Sie noch niemanden verbunden haben, können Sie auch über den Briefumschlag auf der Startseite beginnen.
+Festlegen, nach wie vielen Tagen wir jemanden kontaktieren
+Wählen Sie 2 bis 90 Tage. Sie können das später ändern.
+Ihre E-Mail und die zu kontaktierenden Personen eingeben
+Ihre eigene E-Mail wird mit einem Code bestätigt. Als zu kontaktierende Personen eignen sich Familie, Freunde oder Nachbarn, bis zu 5.
+Spitznamen und Ihren Text schreiben
+Der Text wird genau so gesendet, wie Sie ihn schreiben. Hilfreich ist, wo man Sie findet oder wie man Sie erreicht.
+Zustimmen und auf [@common_start] tippen
+Über [@self_care_preview] sehen Sie, was die Personen erhalten würden. Der Dienst achtet ab heute auf Sie.
+Gut zu wissen
+Die zu kontaktierenden Personen erhalten <b>nur dann eine E-Mail, wenn es wirklich nötig ist</b>. Beim Hinzufügen wird ihnen nichts geschickt.
+Wenn Sie Ihr Handy wegen einer Reise oder eines Krankenhausaufenthalts nicht nutzen können, wählen Sie vorher <b>[@self_care_pause_row]</b>.
+3 Monate kostenlos, danach 9,99 $ pro Jahr. Es ist dasselbe Abo wie für das Lebenszeichen Ihrer Angehörigen, es kommen keine Kosten hinzu.
+E-Mail, Spitzname und Text werden verschlüsselt gespeichert und sofort gelöscht, wenn Sie den Dienst beenden.
+@self_care_not_emergency
+Das sind echte Bilder aus der App. Code, Namen und E-Mail-Adressen sind Beispiele.
+Mehr dazu in den <a href="/ko/faq.html">häufigen Fragen</a>.
+# faq
+Häufige Fragen — Anbu
+Antworten zu verspäteten Lebenszeichen, den Stufen Achtung und Warnung, Schritten, Hilferuf und Standort, „Mein Lebenszeichen“, Handywechsel, Preis und Auslandsreisen.
+Häufige Fragen
+Was möchten Sie wissen?
+Tippen Sie auf eine Frage, um die Antwort zu sehen. Wie Sie sich zum ersten Mal verbinden, zeigt die <a href="/ko/guide.html">Anleitung</a> mit Video.
+Vorab: So nennen wir die beiden Seiten
+Verbundene Person
+Die Person, die das Lebenszeichen <b>sendet</b>. Ihr Handy sendet es jeden Tag von selbst. In der Anleitung benutzt sie das „Handy der Angehörigen“.
+Kontaktperson
+Die Person, die das Lebenszeichen der verbundenen Person <b>empfängt</b>. Sie muss nicht zur Familie gehören. In der Anleitung benutzt sie „Mein Handy“.
+Man kann auch beides zugleich sein: Kontaktperson und verbundene Person.
+Themen
+Das Lebenszeichen der verbundenen Person kommt spät oder gar nicht
+Die eingestellte Zeit ist vorbei, aber das Lebenszeichen der verbundenen Person ist nicht da.
+Das Handy der verbundenen Person sendet das Lebenszeichen <b>etwa</b> zur eingestellten Zeit. Ist es im Energiesparmodus, kann es etwas später kommen.
+Ist <b>2 Stunden</b> nach der eingestellten Zeit noch kein Lebenszeichen da, erhält das Handy der Kontaktperson eine Mitteilung der Stufe <b>@notifications_level_caution</b>. Dann sollte die Kontaktperson die verbundene Person anrufen.
+Ist das Handy der verbundenen Person aus oder ohne Internet, kann es kein Lebenszeichen senden. Sobald es wieder an und online ist, sendet es das Lebenszeichen von selbst.
+Auf dem Handy der verbundenen Person erscheint die Mitteilung „@push_subject_safety_net_title“.
+Das heißt: Das heutige Lebenszeichen der verbundenen Person ist noch nicht bei der Kontaktperson angekommen. <b>Tippt die verbundene Person einmal auf diese Mitteilung</b>, sendet ihr Handy das Lebenszeichen sofort. Dasselbe gilt für die Mitteilung „@offline_alarm_title“.
+War das Handy der verbundenen Person offline, verbinden Sie es zuerst mit dem Internet und tippen Sie dann auf die Mitteilung.
+Muss die verbundene Person die Anbu-App ständig geöffnet lassen?
+Nein. Auch wenn die Anbu-App geschlossen ist, sendet das Handy der verbundenen Person das Lebenszeichen jeden Tag von selbst. Die verbundene Person muss keine Taste drücken.
+In diesen beiden Fällen kann das Handy der verbundenen Person das Lebenszeichen aber nicht von selbst senden:
+<b>Android-Handy</b>: Die verbundene Person hat in den Handy-Einstellungen das Beenden der Anbu-App erzwungen. Öffnet sie die Anbu-App wieder, geht es weiter.
+<b>iPhone</b>: Die verbundene Person hat die Mitteilungen der Anbu-App ausgeschaltet. Schaltet sie die Mitteilungen wieder ein, geht es weiter.
+Auf dem Android-Handy der verbundenen Person steht der Hinweis „@stability_battery_warning_short“.
+Tippen Sie auf dem Handy der verbundenen Person auf diesen Hinweis, dann im Fenster auf [@permission_hibernation_go_to_settings], und stellen Sie alles so ein, wie es dort steht. Danach verschwindet der Hinweis.
+So sendet das Handy der verbundenen Person das Lebenszeichen auch im Energiesparmodus zuverlässiger. Die Namen der Einstellungen unterscheiden sich je nach Handy ein wenig.
+Wie lässt sich die Uhrzeit des Lebenszeichens ändern?
+Das geht nur auf dem <b>Handy der verbundenen Person</b>. Öffnen Sie dort <b>@nav_settings → @gs_safety_code_button</b> und tippen Sie auf <b>[@schedule_row_subtitle]</b>. Möglich ist jede Uhrzeit vor 22:00 Uhr.
+Auf dem Handy der Kontaktperson lässt sich die Uhrzeit der verbundenen Person nicht ändern.
+Achtung, Warnung und Dringend: Mitteilungen an die Kontaktperson
+Was ist der Unterschied zwischen Achtung, Warnung und Dringend?
+Bleibt das Lebenszeichen der verbundenen Person aus oder kommt es ohne erkennbare Aktivität, und das mehrere Tage in Folge, steigt die Stufe der Mitteilung auf dem Handy der Kontaktperson jeden Tag um eins.
+Erster Tag: <b>@notifications_level_caution</b>
+Zweiter Tag: <b>@notifications_level_warning</b>
+Ab dem dritten Tag: <b>@notifications_level_urgent</b>. Die Kontaktperson wird täglich benachrichtigt, bis bestätigt ist, dass es der verbundenen Person gut geht.
+Tippt die verbundene Person selbst auf [@subject_home_emergency_button], erhält die Kontaktperson unabhängig vom Tag sofort eine dringende Mitteilung.
+Das Lebenszeichen der verbundenen Person ist da, aber es wird keine Aktivität angezeigt.
+Das Handy der verbundenen Person hat das Lebenszeichen gesendet, aber an diesem Tag wurden weder Schritte noch Handynutzung erfasst. Das kann auch passieren, wenn die verbundene Person ohne Handy aus dem Haus gegangen ist. Die Kontaktperson sollte sich bei ihr melden.
+Der verbundenen Person geht es gut, aber auf dem Handy der Kontaktperson steht weiter Achtung, Warnung oder Dringend. Wie geht das weg?
+Es gibt drei Wege, die Karte der verbundenen Person auf dem Handy der Kontaktperson wieder auf normal zu setzen. <b>Einer davon</b> genügt.
+<b>Die verbundene Person</b> öffnet auf ihrem eigenen Handy einmal die Anbu-App.
+<b>Die Kontaktperson</b> ruft die verbundene Person an oder besucht sie, vergewissert sich, dass es ihr gut geht, und tippt dann auf ihrem eigenen Handy in der Karte der verbundenen Person auf <b>[@guardian_confirm_safety]</b>. Gibt es mehrere Kontaktpersonen, werden auch die anderen darüber informiert.
+<b>Sie können es auch einfach so lassen.</b> Selbst wenn Achtung, Warnung oder Dringend angezeigt wird: Kommt das Lebenszeichen der verbundenen Person am nächsten Tag normal an, steht die Karte von selbst wieder auf normal.
+Anders ist es, wenn die verbundene Person auf [@subject_home_emergency_button] getippt hat. Diese dringende Mitteilung verschwindet nicht schon dadurch, dass sie die Anbu-App öffnet. Warten Sie nicht auf das nächste Lebenszeichen: Die Kontaktperson sollte sich sofort bei der verbundenen Person melden, sich vergewissern, dass es ihr gut geht, und erst danach auf [@guardian_confirm_safety] tippen.
+Wann wird gemeldet, dass der Akku der verbundenen Person schwach ist?
+Die Kontaktperson wird informiert, wenn der Akku unter 20 % liegt, während das Handy der verbundenen Person das Lebenszeichen sendet.
+Bleibt das Lebenszeichen danach aus, erfährt die Kontaktperson am ersten Tag, dass das Handy der verbundenen Person vermutlich wegen leeren Akkus ausgegangen ist. Kommt auch am nächsten Tag nichts, erhält sie eine Mitteilung der Stufe <b>@notifications_level_caution</b>.
+Ich bin Kontaktperson und möchte nachts keine Mitteilungen.
+Öffnen Sie auf dem Handy der Kontaktperson <b>@nav_settings → @settings_notification</b> und schalten Sie <b>[@notification_settings_dnd]</b> ein. In dieser Zeit klingelt das Handy der Kontaktperson nicht; was inzwischen eingegangen ist, steht unter [@nav_notification].
+<b>Dringende Mitteilungen klingeln auch während der Ruhezeiten.</b>
+Die Liste unter [@nav_notification] auf dem Handy der Kontaktperson wird jeden Tag um Mitternacht geleert.
+Schritte der verbundenen Person
+Auf dem Handy der Kontaktperson steht „@guardian_steps_private“ statt der Schritte der verbundenen Person.
+Die verbundene Person zeigt der Kontaktperson ihre Schritte nicht. Anfangs sind sie bei allen verborgen; die Kontaktperson sieht dann nur die Aktivität, z. B. „Aktiv“.
+<b>Nur die verbundene Person</b> kann entscheiden, ob ihre Schritte gezeigt werden. Auf ihrem Handy auf <b>[@schedule_row_subtitle]</b> tippen und <b>„@share_steps_title“</b> einschalten, dann sind die Schritte auf dem Handy der Kontaktperson zu sehen.
+Die verbundene Person zeigt ihre Schritte, aber auf dem Handy der Kontaktperson erscheinen sie nicht.
+Vielleicht ist auf dem Handy der verbundenen Person die Berechtigung für Schritte ausgeschaltet. Öffnen Sie dort <b>@nav_settings → @gs_safety_code_button</b>. Steht unter dem Sicherheitscode ein roter Hinweis, tippen Sie darauf und erlauben Sie den Zugriff auf die Schritte.
+Auch ohne diese Berechtigung kommt das Lebenszeichen der verbundenen Person bei der Kontaktperson an.
+In der Mitteilung stehen weniger Schritte, als die verbundene Person tatsächlich gegangen ist.
+Die Mitteilung an die Kontaktperson zeigt die Schritte der verbundenen Person von Mitternacht bis zu dem Moment, <b>in dem ihr Handy das Lebenszeichen gesendet hat</b>. Spätere Schritte sind in dieser Mitteilung nicht enthalten.
+Was sieht die Kontaktperson über die verbundene Person?
+Die Kontaktperson sieht die Aktivität der verbundenen Person, den Akkustand ihres Handys und wann ihr Lebenszeichen zuletzt eingegangen ist. Zeigt die verbundene Person ihre Schritte, sieht die Kontaktperson auch diese.
+Welche Apps die verbundene Person benutzt hat, mit wem sie Kontakt hatte und wo sie war, sieht die Kontaktperson nicht.
+Hilferuf und Standort der verbundenen Person
+Was passiert, wenn die verbundene Person auf [@subject_home_emergency_button] tippt?
+Ihr Handy fragt noch einmal nach, ob wirklich gesendet werden soll. Bestätigt sie das, erhalten <b>alle Kontaktpersonen</b> mit Testphase oder Abo eine dringende Mitteilung mit dem aktuellen Standort der verbundenen Person. Sie kann auch eine kurze Nachricht dazuschreiben.
+Hat die verbundene Person in „Mein Lebenszeichen“ auch zu kontaktierende Personen eingetragen, kann sie wählen, wer den Hilferuf erhält: die Kontaktpersonen oder die dort eingetragenen Personen. Letztere werden per E-Mail benachrichtigt.
+<b>Anbu ist kein Notdienst und alarmiert nicht automatisch den Notruf.</b> Im Notfall müssen die verbundene Person oder die Kontaktperson selbst den örtlichen Notruf wählen.
+Die Taste [@subject_home_emergency_button] auf dem Handy der verbundenen Person lässt sich nicht antippen.
+Das heißt, dass es zurzeit keine Kontaktperson gibt, die den Hilferuf der verbundenen Person erhalten würde. Entweder ist noch keine Kontaktperson verbunden, oder bei allen sind Testphase oder Abo abgelaufen.
+Nutzt die verbundene Person auch „Mein Lebenszeichen“ und hat dort zu kontaktierende Personen eingetragen, steht an dieser Stelle die Taste <b>[@self_care_send_button]</b>. Tippt sie darauf, erhalten diese Personen eine E-Mail.
+In der dringenden Mitteilung an die Kontaktperson fehlt die Taste [@notifications_view_location].
+Ist auf dem Handy der verbundenen Person der Standortzugriff für die Anbu-App ausgeschaltet, erhält die Kontaktperson nur die dringende Mitteilung, ohne Standort.
+Sehen Sie auf dem Handy der verbundenen Person unter der Taste [@subject_home_emergency_button] nach. Steht dort ein roter Hinweis, tippen Sie darauf und erlauben Sie den Standortzugriff.
+Ich bin die verbundene Person und möchte meiner Kontaktperson zeigen, wo ich gerade bin, obwohl es nicht dringend ist.
+Ist das Lebenszeichen der verbundenen Person bei der Kontaktperson angekommen, erscheint auf dem <b>Handy der verbundenen Person</b> die Mitteilung „@nse_delivered_title“. Hält sie diese Mitteilung <b>gedrückt oder klappt sie auf</b>, erscheint die Taste <b>@nse_delivered_action</b>. Damit wird ihr aktueller Standort einmal an die Kontaktperson gesendet.
+Verfolgt Anbu auch sonst den Standort der verbundenen Person?
+Nein. Anbu ermittelt den Standort nur dann einmal, wenn die verbundene Person um Hilfe bittet oder ihn selbst sendet.
+Ein gesendeter Standort wird nach Mitternacht vom Server gelöscht. Tippt die Kontaktperson aber in der Karte auf [@saved_location_save_button], bleibt der letzte Standort der verbundenen Person auf dem Handy dieser Kontaktperson gespeichert.
+Nutzt die verbundene Person auch „Mein Lebenszeichen“, bleibt ihr zuletzt gesendeter Standort 30 Tage lang verschlüsselt auf dem Server, damit er in der E-Mail an die zu kontaktierenden Personen stehen kann. Solange kein Lebenszeichen von ihr kommt, wird er auch nach 30 Tagen nicht gelöscht, bis diese E-Mail verschickt ist.
+Der Dienst „Mein Lebenszeichen“
+Was ist der Unterschied zur Verbindung mit einer Kontaktperson?
+Sind Sie mit einer Kontaktperson verbunden, erhält sie <b>jeden Tag</b> Ihr Lebenszeichen. Auch die Kontaktperson muss die Anbu-App installieren.
+„Mein Lebenszeichen“ informiert an normalen Tagen niemanden. Eine E-Mail an die zu kontaktierenden Personen geht <b>nur dann raus, wenn bis zu dem von Ihnen gewählten Tag nichts von Ihnen kommt</b>. Sie können auch beides zusammen nutzen.
+Müssen die zu kontaktierenden Personen Anbu auch installieren?
+Nein. Eine E-Mail-Adresse genügt. Wenn Sie jemanden eintragen, wird dieser Person nichts geschickt.
+Möchte jemand nach Erhalt der E-Mail keine weiteren bekommen, kann er oder sie das ganz unten in der E-Mail angeben. Ihre Anbu-App zeigt Ihnen das an; tragen Sie dann bitte jemand anderen ein.
+Ich habe Sorge, dass die zu kontaktierenden Personen eine E-Mail bekommen, obwohl es mir gut geht.
+Bevor Anbu den zu kontaktierenden Personen schreibt, fragt die App <b>zuerst Sie</b>: jeden Tag per Mitteilung auf Ihrem Handy und auch per E-Mail. Benutzen Sie Ihr Handy wie gewohnt oder tippen Sie in der Mitteilung auf [@self_care_show_ok_button], geht keine E-Mail raus, und die Zählung der Tage beginnt von vorn.
+Wenn Sie Ihr Handy wegen einer Reise oder eines Krankenhausaufenthalts nicht nutzen können, wählen Sie vorher <b>[@self_care_pause_row]</b>. Sie finden das auf Ihrem Handy unter <b>@nav_connection</b> über die Bearbeiten-Taste auf Ihrer eigenen Karte.
+Ich möchte prüfen, ob die E-Mail an die zu kontaktierenden Personen funktioniert.
+Öffnen Sie auf Ihrem Handy <b>@nav_connection</b>, tippen Sie auf Ihrer eigenen Karte auf die Bearbeiten-Taste und dann auf <b>[@self_care_test_row]</b>. Sie erhalten dieselbe E-Mail wie die zu kontaktierenden Personen an <b>Ihre eigene Adresse</b>. An die Personen selbst geht nichts.
+Wenn Sie die E-Mail nicht finden, sehen Sie bitte auch im Spam-Ordner nach.
+Hilft mir der Dienst auch bei einem plötzlichen Notfall?
+Nein. „Mein Lebenszeichen“ informiert die zu kontaktierenden Personen, wenn mehrere Tage lang nichts von Ihnen kommt. Für Notfälle ist das nicht geeignet. Es ist kein Notdienst und alarmiert nicht automatisch den Notruf. Wählen Sie im Notfall bitte selbst den örtlichen Notruf.
+<b>Sie</b> sind hier die Person, die den Dienst nutzt. <b>Zu kontaktierende Personen</b> sind Menschen, die Sie vorab ausgewählt haben und die eine E-Mail erhalten, wenn nichts mehr von Ihnen kommt.
+Verfügbar ab App-Version <b>2.0.0</b>.
+Verbindung und Handywechsel
+Ich habe den Sicherheitscode der verbundenen Person auf dem Handy der Kontaktperson eingegeben, aber es klappt nicht.
+Die Kontaktperson sollte Folgendes prüfen:
+Hat die verbundene Person ihren Sicherheitscode gelöscht und neu erstellt, muss die Kontaktperson den <b>neuen Code</b> eingeben.
+Ein Code, den die Kontaktperson auf ihrem eigenen Handy erstellt hat, funktioniert dort nicht.
+Eine Kontaktperson kann bis zu <b>5</b> Personen verbinden. Nutzt sie „Mein Lebenszeichen“, zählt sie selbst als eine davon.
+Muss ich von vorn beginnen, wenn ich Anbu lösche und neu installiere?
+Nein. Auf demselben Handy ist nach der Neuinstallation alles wieder wie vorher.
+<b>Handy der verbundenen Person</b>: Sicherheitscode und Verbindung zu den Kontaktpersonen sind wieder da.
+<b>Handy der Kontaktperson</b>: Die verbundenen Personen und das Abo sind wieder da. Namen und Telefonnummern der verbundenen Personen muss die Kontaktperson aber unter <b>@nav_connection</b> neu eingeben.
+Ich habe ein neues Handy.
+<b>Wenn die verbundene Person das Handy gewechselt hat</b>: Sie erstellt auf dem neuen Handy einen neuen Sicherheitscode, und die Kontaktperson gibt ihn auf ihrem Handy ein. Danach sollte die Kontaktperson die alte Verbindung unter <b>@nav_connection</b> trennen. Sonst erhält sie weiter Mitteilungen, dass kein Lebenszeichen kommt.
+<b>Wenn die Kontaktperson das Handy gewechselt hat</b>: Sie gibt den Sicherheitscode der verbundenen Person auf dem neuen Handy noch einmal ein. Das Abo läuft weiter, wenn sie dort mit demselben Store-Konto wie zuvor auf [@subscription_restore] tippt. Zwischen Android und iPhone lässt sich ein Abo nicht übertragen.
+<b>Wenn jemand „Mein Lebenszeichen“ nutzt und das Handy gewechselt hat</b>: Beenden Sie den Dienst zuerst auf dem alten Handy und richten Sie ihn dann auf dem neuen ein. Läuft er auf dem alten Handy weiter, kann eine E-Mail an die zu kontaktierenden Personen gehen.
+Ich möchte die Verbindung zwischen verbundener Person und Kontaktperson trennen.
+<b>Wenn die Kontaktperson trennt</b>: Auf ihrem Handy <b>@nav_connection</b> öffnen und nur die gewünschte Person trennen.
+<b>Wenn die verbundene Person trennt</b>: Auf ihrem Handy <b>@nav_settings → @gs_safety_code_button</b> öffnen und auf [@gs_delete_button] tippen. Die Verbindung zu allen Kontaktpersonen wird getrennt, und die Kontaktpersonen werden darüber informiert.
+Preis und Konto löschen
+Wer bezahlt?
+<b>Verbundene Person</b>: kostenlos. Das Senden des Lebenszeichens an eine Kontaktperson kostet nichts.
+<b>Kontaktpersonen</b> und <b>alle, die „Mein Lebenszeichen“ nutzen</b>: 3 Monate kostenlos, danach 9,99 $ pro Jahr. Wer beides nutzt, braucht nur ein Abo. Den genauen Preis zeigt der Store.
+Nach der Testphase wird <b>nichts automatisch abgebucht.</b> Wer weitermachen möchte, muss das Abo selbst in der Anbu-App abschließen.
+Was passiert, wenn Testphase oder Abo der Kontaktperson enden?
+Das Handy dieser Kontaktperson erhält keine Mitteilungen zum Lebenszeichen der verbundenen Person mehr. <b>Auch wenn die verbundene Person auf [@subject_home_emergency_button] tippt, wird diese Kontaktperson nicht benachrichtigt.</b> Hat sie selbst „Mein Lebenszeichen“ genutzt, stoppt auch dieser Dienst. Mit einem neuen Abo läuft alles weiter.
+Das Handy der verbundenen Person sendet das Lebenszeichen unabhängig vom Abo der Kontaktperson jeden Tag weiter.
+Ich möchte das Abo kündigen oder mein Konto löschen.
+<b>Abo kündigen</b>: Wer das Abo abgeschlossen hat, tippt auf dem eigenen Handy auf <b>@nav_settings → @settings_manage_subscription</b> und gelangt so zum Store. Gekündigt wird dort. Durch Löschen der App oder des Kontos wird das Abo <b>nicht gekündigt</b>; bitte kündigen Sie es zuerst.
+<b>Konto löschen</b>: Das geht auf dem eigenen Handy unter <b>@nav_settings</b>. Konto und Daten dieser Person werden vollständig gelöscht. Bei einer erneuten Anmeldung beginnt keine neue Testphase.
+Muss ich in Anbu einen Namen oder eine Telefonnummer angeben?
+Nein. Weder die verbundene Person noch die Kontaktperson registriert sich; die Verbindung läuft nur über den Sicherheitscode.
+Der Name, den die Kontaktperson der verbundenen Person gibt, wird auch auf dem Server gespeichert, damit er in Mitteilungen erscheint. Die Telefonnummer der verbundenen Person wird nicht an den Server gesendet, sondern nur auf dem Handy der Kontaktperson gespeichert.
+Wer „Mein Lebenszeichen“ nutzt, gibt E-Mail, Spitznamen und einen Text für die zu kontaktierenden Personen ein. Das wird verschlüsselt auf dem Server gespeichert.
+Bei Auslandsreisen
+Was muss die verbundene Person im Ausland tun?
+Nach der Ankunft sollte die verbundene Person <b>einmal die Anbu-App auf ihrem eigenen Handy öffnen.</b> Dann richtet sich ihr Lebenszeichen nach der Ortszeit. Nach der Rückkehr bitte ebenso einmal öffnen.
+Öffnet sie die App nicht, wird ihr Lebenszeichen in den ersten ein, zwei Tagen noch nach der Zeit zu Hause erwartet. Die Kontaktperson kann dann eine Mitteilung der Stufe <b>@notifications_level_caution</b> erhalten, obwohl alles in Ordnung ist. Sobald das Handy der verbundenen Person das erste Lebenszeichen nach Ortszeit sendet, ist alles von selbst wieder normal.
+Muss die verbundene Person die Uhrzeit auf Reisen neu einstellen?
+Nein. Ist ihr Lebenszeichen auf 18:00 Uhr eingestellt, sendet ihr Handy es auch am Reiseziel gegen 18:00 Uhr Ortszeit.
+Was muss die Kontaktperson im Ausland tun?
+Hat die Kontaktperson Ruhezeiten eingestellt, sollte sie nach der Ankunft <b>einmal die Anbu-App auf ihrem Handy öffnen.</b> Dann richten sich die Ruhezeiten nach der Ortszeit. Sonst kann ihr Handy dort mitten in der Nacht klingeln.
+Keine Antwort gefunden?
+Sehen Sie in die <a href="/ko/guide.html">Anleitung</a> oder <a href="/ko/#contactForm">schreiben Sie uns</a>.

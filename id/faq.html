@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ketika kabar tidak sampai — Anbu</title>
-<meta name="description" content="Yang perlu diperiksa ketika kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim.">
+<title>Pertanyaan umum — Anbu</title>
+<meta name="description" content="Jawaban tentang kabar yang terlambat, notifikasi Perhatian dan Peringatan, langkah, permintaan bantuan dan lokasi, “Cek kabar saya”, ganti ponsel, biaya, dan bepergian ke luar negeri.">
 <link rel="canonical" href="https://averic.co.kr/id/faq.html">
   <link rel="alternate" hreflang="en" href="https://averic.co.kr/en/faq.html">
   <link rel="alternate" hreflang="ko" href="https://averic.co.kr/ko/faq.html">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://averic.co.kr/en/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anbu">
-<meta property="og:title" content="Ketika kabar tidak sampai — Anbu">
-<meta property="og:description" content="Yang perlu diperiksa ketika kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim.">
+<meta property="og:title" content="Pertanyaan umum — Anbu">
+<meta property="og:description" content="Jawaban tentang kabar yang terlambat, notifikasi Perhatian dan Peringatan, langkah, permintaan bantuan dan lokasi, “Cek kabar saya”, ganti ponsel, biaya, dan bepergian ke luar negeri.">
 <meta property="og:url" content="https://averic.co.kr/id/faq.html">
 <meta property="og:image" content="https://averic.co.kr/og-image-2.png">
 <meta property="og:image:type" content="image/png">
@@ -39,8 +39,8 @@
 <meta property="og:image:alt" content="안부 · Anbu">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ketika kabar tidak sampai — Anbu">
-<meta name="twitter:description" content="Yang perlu diperiksa ketika kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim.">
+<meta name="twitter:title" content="Pertanyaan umum — Anbu">
+<meta name="twitter:description" content="Jawaban tentang kabar yang terlambat, notifikasi Perhatian dan Peringatan, langkah, permintaan bantuan dan lokasi, “Cek kabar saya”, ganti ponsel, biaya, dan bepergian ke luar negeri.">
 <meta name="twitter:image" content="https://averic.co.kr/og-image-2.png">
 <meta name="twitter:image:alt" content="안부 · Anbu">
 <style>
@@ -187,188 +187,54 @@ a{color:inherit}
     padding:6px 12px;white-space:nowrap}
   .ctxbar #ctx-back .ctxtitle{-webkit-line-clamp:1}
 }
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-/* ── 여기부터 앱 화면 복제. 값은 앱 소스와 동일 — 임의로 바꾸지 말 것 ── */
-.device{width:373px;box-sizing:border-box;margin:0 auto;border:1px solid var(--line);
-  border-radius:26px;background:#F9F9F9;overflow:hidden;
-  box-shadow:0 10px 30px rgba(80,50,40,.10)}
-.appbar{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
-  background:#F9F9F9;font-family:var(--device)}
-.appbar svg{width:22px;height:22px;fill:#1A1C1C}
-.appbar .brand{font-size:18px;font-weight:700;color:#1A1C1C}
-.screen{font-family:var(--device);padding:0 27px 26px;background:#F9F9F9;line-height:normal}
-.gap-lg{height:16px}
-/* 경고 여백은 페이지가 아니라 위젯 자신이 갖는다 (AppSpacing.md = 12)
-   배터리는 아래, 걸음수·위치는 위 — 방향이 다르다 */
-.pad-top{padding-top:12px}
-.pad-bottom{padding-bottom:12px}
-
-.spot{border-radius:14px;transition:opacity .3s ease,filter .3s ease}
-.dimmed .spot:not(.on){opacity:.26;filter:grayscale(.75)}
-.spot.on{position:relative;z-index:2}
-.dimmed .spot.on .ring{position:relative}
-.dimmed .spot.on .ring::after{content:"";position:absolute;inset:-7px;
-  border-radius:16px;border:2px solid #00685E;pointer-events:none;
-  animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
-@media(prefers-reduced-motion:reduce){.dimmed .spot.on .ring::after{animation:none}
-  .modal{animation:none}}
-
-.hdr{font-size:20px;font-weight:600;line-height:1.4;color:#00685E;margin:0 0 8px}
-.warn-row{width:100%;min-height:48px;box-sizing:border-box;display:flex;
-  align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid;
-  font-size:12px;font-weight:600;line-height:1.33}
-.warn-row svg{flex:none;width:20px;height:20px}
-.warn-row .txt{flex:1}
-.w-batt{background:#FFF8E1;border-color:rgba(249,168,37,.4);color:#B75A00}
-.w-batt .ico{fill:#E65100}.w-batt .chev{fill:#B75A00}
-.w-perm{background:#FFEBEE;border-color:rgba(183,28,28,.3);color:#B71C1C}
-.w-perm .ico{fill:#B71C1C}
-
-.hero{position:relative;border-radius:16px;overflow:hidden;padding:16px 22px 20px;
-  background:linear-gradient(135deg,#123C63,#1D6FA5)}
-.hero .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .c1{width:132px;height:132px;right:-34px;top:-46px}
-.hero .c2{width:118px;height:118px;right:46px;bottom:-56px;background:rgba(255,255,255,.05)}
-.hero .top{position:relative;display:flex;align-items:center;gap:8px}
-.hero .kicker{flex:1;font-size:11px;font-weight:700;letter-spacing:1.4px;
-  color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero .cbtn{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);
-  border:1.2px solid rgba(255,255,255,.4);display:flex;align-items:center;
-  justify-content:center;flex:none}
-.hero .cbtn svg{width:20px;height:20px;fill:#fff}
-.hero .code{position:relative;margin-top:12px;font-size:42px;font-weight:800;
-  color:#fff;letter-spacing:3px;line-height:1.1;white-space:nowrap}
-
-.state{display:flex;border-radius:12px;overflow:hidden;background:#FFFFFF}
-.state .bar{width:5px;flex:none;background:#00685E}
-.state .in{flex:1;padding:16px;display:flex;align-items:center;gap:16px;min-width:0}
-.state .badge{width:28px;height:28px;border-radius:50%;background:#FDECEC;flex:none;
-  display:flex;align-items:center;justify-content:center}
-.state .badge svg{width:16px;height:16px;fill:#1A1C1C}
-.state .t{font-size:12px;line-height:1.33;color:#757575}
-.state .b{font-size:18px;line-height:1.44;font-weight:700;color:#00685E;margin-top:2px}
-
-.action{width:100%;box-sizing:border-box;min-height:68px;border-radius:12px;
-  display:flex;align-items:center;gap:12px;padding:12px;border:1px solid}
-.action .badge{width:40px;height:40px;border-radius:50%;flex:none;display:flex;
-  align-items:center;justify-content:center}
-.action .badge svg{width:24px;height:24px}
-.action .txt{flex:1;min-width:0}
-.action .lbl{font-size:18px;font-weight:700;line-height:1.44}
-.action .dsc{font-size:12px;font-weight:600;line-height:1.33;margin-top:2px}
-.action .chev{width:24px;height:24px;flex:none}
-.a-tonal{background:#E0F2F1;border-color:rgba(0,104,94,.28);color:#00685E}
-.a-tonal .badge{background:rgba(0,104,94,.12)}.a-tonal svg{fill:#00685E}
-.a-emg{background:linear-gradient(135deg,#6E2020,#C07878);border-color:#571818;color:#fff}
-.a-emg .badge{background:rgba(255,255,255,.9)}.a-emg .badge svg{fill:#8F3030}
-.a-emg .dsc{color:rgba(255,255,255,.85)}
-
-/* 휴면 다이얼로그 — 실제 앱처럼 화면 위에 겹친다.
-   배리어 rgba(0,0,0,.54) = Flutter 기본 Colors.black54
-   좌우 40 = AlertDialog 기본 insetPadding */
-.modal{position:absolute;inset:0;border-radius:26px;background:rgba(0,0,0,.54);
-  display:flex;align-items:center;justify-content:center;padding:24px 40px;
-  box-sizing:border-box;z-index:5;animation:fade .28s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal[hidden]{display:none}
-.dlg{width:100%;background:#fff;border-radius:16px;padding:24px 24px 8px;
-  font-family:var(--device);box-shadow:0 8px 28px rgba(0,0,0,.2);line-height:normal}
-.dlg-title{font-size:18px;font-weight:700;color:#1A1C1C;line-height:1.35;margin:0 0 16px}
-.dlg-title mark{background:none;color:#B71C1C;font-weight:700}
-.dlg-body{font-size:14px;color:#3F4948;line-height:1.5}
-.dlg-body p{margin:0 0 14px}.dlg-body p:last-child{margin:0}
-.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin:16px -12px 0;
-  padding-bottom:8px}
-.dlg-btn{font:inherit;font-size:14px;font-weight:500;color:#00685E;background:none;
-  border:0;padding:10px 12px;border-radius:8px;cursor:default}
-.dlg-btn[disabled]{opacity:1}
-
-[dir="rtl"] .warn-row,[dir="rtl"] .action{flex-direction:row-reverse}
-[dir="rtl"] .state{flex-direction:row-reverse}
-[dir="rtl"] .screen,[dir="rtl"] .appbar{text-align:right}
-[dir="rtl"] .dlg-actions{justify-content:flex-start}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;
   font-size:13px;color:var(--ink-mute)}
@@ -376,134 +242,102 @@ footer a{color:var(--ink-soft);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{margin-left:auto}
 [dir="rtl"] footer .copy{margin-left:0;margin-right:auto}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="/id/">Anbu</a>
   <span class="lang-wrap"><button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-current">ID</span><svg class="caret" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4z"/></svg></button><div class="lang-menu" id="langMenu" role="menu" aria-hidden="true"><a href="/en/faq.html" class="lang-option" role="menuitem" data-lang="en"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">English</span></a><a href="/ko/faq.html" class="lang-option" role="menuitem" data-lang="ko"><span class="lang-flag" aria-hidden="true">🇰🇷</span><span class="lang-name">한국어</span></a><a href="/ja/faq.html" class="lang-option" role="menuitem" data-lang="ja"><span class="lang-flag" aria-hidden="true">🇯🇵</span><span class="lang-name">日本語</span></a><a href="/zh-CN/faq.html" class="lang-option" role="menuitem" data-lang="zh-CN"><span class="lang-flag" aria-hidden="true">🇨🇳</span><span class="lang-name">简体中文</span></a><a href="/zh-TW/faq.html" class="lang-option" role="menuitem" data-lang="zh-TW"><span class="lang-flag" aria-hidden="true">🇹🇼</span><span class="lang-name">繁體中文</span></a><a href="/de/faq.html" class="lang-option" role="menuitem" data-lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></a><a href="/fr/faq.html" class="lang-option" role="menuitem" data-lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></a><a href="/es/faq.html" class="lang-option" role="menuitem" data-lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-name">Español</span></a><a href="/it/faq.html" class="lang-option" role="menuitem" data-lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span></a><a href="/pt-BR/faq.html" class="lang-option" role="menuitem" data-lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span></a><a href="/ru/faq.html" class="lang-option" role="menuitem" data-lang="ru"><span class="lang-flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></a><a href="/nl/faq.html" class="lang-option" role="menuitem" data-lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-name">Nederlands</span></a><a href="/pl/faq.html" class="lang-option" role="menuitem" data-lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></a><a href="/tr/faq.html" class="lang-option" role="menuitem" data-lang="tr"><span class="lang-flag" aria-hidden="true">🇹🇷</span><span class="lang-name">Türkçe</span></a><a href="/vi/faq.html" class="lang-option" role="menuitem" data-lang="vi"><span class="lang-flag" aria-hidden="true">🇻🇳</span><span class="lang-name">Tiếng Việt</span></a><a href="/th/faq.html" class="lang-option" role="menuitem" data-lang="th"><span class="lang-flag" aria-hidden="true">🇹🇭</span><span class="lang-name">ไทย</span></a><a href="/id/faq.html" class="lang-option active" role="menuitem" data-lang="id"><span class="lang-flag" aria-hidden="true">🇮🇩</span><span class="lang-name">Bahasa Indonesia</span></a><a href="/sv/faq.html" class="lang-option" role="menuitem" data-lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-name">Svenska</span></a><a href="/hi/faq.html" class="lang-option" role="menuitem" data-lang="hi"><span class="lang-flag" aria-hidden="true">🇮🇳</span><span class="lang-name">हिन्दी</span></a><a href="/ar/faq.html" class="lang-option" role="menuitem" data-lang="ar"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">العربية</span></a></div></span>
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">Pertanyaan umum</p>
-    <h1>Ketika kabar tidak sampai</h1>
-    <p class="lead">Kadang kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim. Dalam sebagian besar kasus, <strong>cukup mengaktifkan satu izin di ponsel pengirim</strong> untuk mengatasinya.</p>
+    <h1>Apa yang ingin Anda ketahui?</h1>
+    <p class="lead">Ketuk pertanyaan untuk melihat jawabannya. Cara terhubung pertama kali ada di <a href="/id/guide.html">panduan</a>, lengkap dengan video.</p>
+    <div class="fq-who">
+      <p class="fq-who-h">Pertama, begini kami menyebut kedua orang</p>
+      <dl><div><dt>Orang tersayang</dt><dd>Orang yang <b>mengirim</b> kabar. Ponsel orang tersayang mengirimnya sendiri setiap hari. Di panduan, ini orang yang memakai “Ponsel orang tersayang”.</dd></div><div><dt>Pendamping</dt><dd>Orang yang <b>menerima</b> kabar dari orang tersayang. Tidak harus keluarga. Di panduan, ini orang yang memakai “Ponsel saya”.</dd></div></dl>
+      <p>Satu orang bisa menjadi pendamping sekaligus orang tersayang.</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main><section class="topic" id="battery" data-spot="battery"><h2>Kabar datang terlambat</h2><button class="show-me" type="button" data-show="battery" aria-expanded="false" data-open="Lihat letaknya di layar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Lihat letaknya di layar</span></button><div class="qa"><p class="q">Ponsel saya sering menerima notifikasi “💗 Kirim kabar Anda hari ini”. Sepertinya kabar baru terkirim saat saya membuka aplikasi.</p><p class="q">Keluarga saya menerima peringatan <b>“Perhatian”</b> yang berbunyi <b>“Kabar yang dijadwalkan hari ini belum diterima. Silakan periksa sendiri.”</b></p><div class="a"><p>Untuk menghemat baterai, Android memperlambat atau menghentikan aplikasi yang jarang dipakai. Anbu berjalan sebentar sekali sehari sekitar waktu yang ditetapkan untuk mengirim kabar, sehingga bila pembatasan ini berlaku, <strong>waktu yang ditetapkan bisa terlewat dan kabar datang sangat terlambat.</strong> Notifikasi di atas muncul pada kasus seperti itu.</p><p>Jika <strong>dua jam setelah waktu yang ditetapkan</strong> kabar belum juga datang, keluarga akan menerima peringatan di atas. Ini bisa terjadi meskipun pengirim baik-baik saja dan hanya pengirimannya yang tertunda.</p><p>Di ponsel pengirim, buka aplikasi dan periksa bagian atas layar apakah ada pemberitahuan kuning <b>“Matikan pembatasan baterai”</b>. Menyentuhnya langsung menuju layar pengaturan, dan setelah pembatasan dilepas sekali, pemberitahuan itu akan hilang.</p></div></div><div class="qa"><p class="q">Mengapa hanya pemberitahuan ini yang berwarna kuning?</p><div class="a"><p>Artinya kabar tidak berhenti sama sekali, melainkan <strong>hanya bisa tertunda</strong>. Pemberitahuan berwarna merah menandakan sebuah fungsi benar-benar terhalang.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Menyentuh pemberitahuan kuning langsung membuka jendela ini.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Matikan pembatasan baterai</p><div class="dlg-body"><p>Saat ponsel masuk mode hemat daya, kabar Anda bisa terlambat sampai ke pendamping atau tidak sampai sama sekali.</p><p>Ketuk [Buka Pengaturan] di bawah, lalu atur "Baterai" ke "Tidak Dibatasi". Dengan begitu kabar Anda akan sampai lebih andal setiap hari, sekitar jam yang dijadwalkan.</p><p>※ Nama menu bisa sedikit berbeda menurut merek ponsel.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Nanti</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Buka Pengaturan</button></div></div></div></div></section>
-<section class="topic" id="activity" data-spot="activity"><h2>Jumlah langkah tidak muncul</h2><button class="show-me" type="button" data-show="activity" aria-expanded="false" data-open="Lihat letaknya di layar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Lihat letaknya di layar</span></button><div class="qa"><p class="q">Kartu anggota keluarga saya menampilkan <b>“Langkah disembunyikan”</b> sebagai ganti jumlah langkah, dan notifikasinya juga tidak berisi langkah.</p><div class="a"><p>Artinya pengirim <strong>memilih untuk tidak menampilkan jumlah langkah</strong>. Ini bukan masalah izin, jadi tidak ada pemberitahuan merah. Sebagai ganti langkah, keluarga hanya melihat tingkat aktivitas seperti <b>“Aktif”</b>.</p><p>Saat pertama kali memakai aplikasi, langkah belum dibagikan. Untuk menampilkannya, di ponsel pengirim ketuk <b>[Jam · Berbagi langkah]</b> lalu aktifkan <b>“Tampilkan langkah saya ke pendamping”</b>. Ini tidak bisa diubah dari ponsel keluarga.</p></div></div><div class="qa"><p class="q">Jumlah langkah anggota keluarga saya tidak muncul. Notifikasi “Hari ini berjalan N langkah” juga tidak pernah datang.</p><div class="a"><p>Kabar harian dikirim bersama <strong>jumlah langkah hari itu</strong> agar keluarga tahu seberapa banyak bergerak. Jika izin dimatikan di ponsel pengirim, <strong>kabar tetap sampai, hanya jumlah langkahnya yang hilang.</strong></p><p>Di ponsel tersebut, buka aplikasi dan periksa di bawah kode keselamatan apakah ada pemberitahuan merah <b>“Izin menghitung langkah nonaktif. Ketuk di sini untuk mengizinkan.”</b>. Menyentuhnya akan meminta izin kembali.</p></div></div><div class="qa"><p class="q">Apakah ada hal lain yang dilihat selain langkah?</p><div class="a"><p>Hanya jumlah langkah yang dikirim. Kami tidak memeriksa ke mana seseorang pergi maupun aplikasi apa yang digunakan.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Menyentuh pemberitahuan merah akan memunculkan <strong>permintaan izin dari Android sendiri</strong>. Cukup izinkan di sana.<br>Namun bila sebelumnya sudah beberapa kali ditolak, Android tidak lagi menampilkan permintaan itu. Saat itu jendela di bawah muncul sebagai gantinya.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Perlu izin</p><div class="dlg-body"><p>Silakan izinkan "Aktivitas fisik" (Gerakan & Kebugaran) di pengaturan aplikasi.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Batal</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Buka Pengaturan</button></div></div></div></div></section>
-<section class="topic" id="location" data-spot="location"><h2>Permintaan darurat datang tanpa lokasi</h2><button class="show-me" type="button" data-show="location" aria-expanded="false" data-open="Lihat letaknya di layar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Lihat letaknya di layar</span></button><div class="qa"><p class="q">Saya menerima permintaan bantuan darurat, tetapi tidak ada tombol [🗺️ Lihat lokasi] pada notifikasinya.</p><div class="a"><p>Izin lokasi diperlukan <strong>agar lokasi saat itu ikut terkirim</strong> ketika tombol darurat ditekan. Tanpa izin tersebut, notifikasi darurat tetap sampai ke seluruh keluarga, tetapi keberadaannya tidak disertakan.</p><p>Di ponsel pengirim, buka aplikasi dan periksa di bawah tombol [Saya butuh bantuan] apakah ada pemberitahuan merah. Menyentuhnya akan meminta izin kembali.</p></div></div><div class="qa"><p class="q">Apakah lokasi saya dipantau sepanjang waktu?</p><div class="a"><p>Tidak. Dalam keadaan biasa kami sama sekali tidak mengumpulkan lokasi. Hanya ketika [Saya butuh bantuan] ditekan, atau ketika notifikasi kabar diketuk untuk mengirim lokasi sendiri, lokasi <strong>pada saat itu diambil satu kali</strong> lalu diteruskan ke keluarga; lokasi tersebut dihapus dari server kami pada tengah malam hari itu. Namun, jika Anda menggunakan layanan “Cek kabar saya”, lokasi terakhir disimpan dalam bentuk terenkripsi selama 30 hari untuk dicantumkan dalam email kepada orang-orang yang Anda pilih (selama hari tanpa kabar sedang dihitung, sampai mereka selesai dihubungi). Jika keluarga mengetuk [Simpan lokasi ini] di peta, hanya lokasi terakhir itu yang tersimpan di ponsel mereka.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Menyentuh pemberitahuan merah akan memunculkan <strong>permintaan izin dari Android sendiri</strong>. Cukup izinkan di sana.<br>Namun bila sebelumnya sudah beberapa kali ditolak, Android tidak lagi menampilkan permintaan itu. Saat itu jendela di bawah muncul sebagai gantinya.</p><div class="pf-tabs"><button class="pf-tab" type="button" data-pf="0" aria-pressed="true">Android</button><button class="pf-tab" type="button" data-pf="1" aria-pressed="false">iPhone</button></div><div class="scrim"><div class="dlg"><p class="dlg-title">Perlu izin lokasi</p><div class="dlg-body"><div class="pf-body" data-pf="0"><p>Pilih "Izin" → "Lokasi", lalu pilih "Izinkan hanya saat menggunakan aplikasi".</p></div><div class="pf-body" data-pf="1" hidden><p>Cari dan pilih "Anbu", lalu di "Lokasi" pilih "Ketika Menggunakan App Ini".</p></div></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Batal</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Buka Pengaturan</button></div></div></div></div></section>
-<section class="topic" id="etc"><h2>Lainnya</h2><div class="qa"><p class="q">Saya sudah menyentuh pemberitahuannya, tetapi layar pengaturan tidak terbuka dengan benar.</p><div class="a"><p>Nama dan letak layar pengaturan sedikit berbeda tergantung produsen perangkat. Silakan buka aplikasi Pengaturan, cari <b>Anbu</b>, lalu periksa bagian izin secara langsung.</p></div></div></section></main>
-
-    <aside class="sticky">
-      <div class="chips"><button class="chip" type="button" data-spot="all" aria-pressed="true">Seluruh layar</button><button class="chip" type="button" data-spot="battery" aria-pressed="false">Kabar terlambat</button><button class="chip" type="button" data-spot="activity" aria-pressed="false">Tidak ada langkah</button><button class="chip" type="button" data-spot="location" aria-pressed="false">Tidak ada lokasi</button></div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">Untuk penjelasan, ketiga pemberitahuan ditampilkan bersama dalam satu layar. Sebenarnya semuanya muncul satu per satu, hanya bila memang berlaku, dan hilang setelah diatasi.</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="Topik"><li><a class="fq-link" href="#late">Kabar dari orang tersayang terlambat atau tidak datang</a></li><li><a class="fq-link" href="#alerts">Notifikasi Perhatian, Peringatan, dan Mendesak untuk pendamping</a></li><li><a class="fq-link" href="#steps">Langkah orang tersayang</a></li><li><a class="fq-link" href="#help">Permintaan bantuan dan lokasi orang tersayang</a></li><li><a class="fq-link" href="#selfcare">Layanan “Cek kabar saya”</a></li><li><a class="fq-link" href="#phone">Menghubungkan orang tersayang dan pendamping, serta ganti ponsel</a></li><li><a class="fq-link" href="#fee">Biaya dan penghapusan akun</a></li><li><a class="fq-link" href="#travel">Saat bepergian ke luar negeri</a></li></ul>
+    <div>
+      <section class="fq-sec" id="late">
+        <h2>Kabar dari orang tersayang terlambat atau tidak datang</h2>
+        <details class="fq" id="late-why"><summary>Jam yang diatur sudah lewat, tetapi kabar dari orang tersayang belum datang.</summary><div class="fq-a"><p>Ponsel orang tersayang mengirim kabar <b>sekitar</b> jam yang diatur. Jika ponselnya sedang dalam mode hemat daya, kabar bisa sedikit terlambat.</p><p>Jika sudah lewat <b>2 jam</b> dari jam yang diatur dan belum ada kabar, ponsel pendamping menerima notifikasi <b>Perhatian</b>. Setelah menerimanya, pendamping sebaiknya menelepon orang tersayang.</p><p>Jika ponsel orang tersayang mati atau tidak terhubung ke internet, kabar tidak bisa dikirim. Setelah ponsel menyala dan kembali terhubung ke internet, ponsel mengirimnya sendiri.</p></div></details>
+        <details class="fq" id="late-tap"><summary>Di ponsel orang tersayang muncul notifikasi “💗 Kirim kabar Anda hari ini”.</summary><div class="fq-a"><p>Artinya kabar hari ini dari orang tersayang belum sampai ke pendamping. <b>Jika orang tersayang mengetuk notifikasi ini satu kali</b>, ponselnya langsung mengirim kabar. Notifikasi “💗 Kabar Anda belum terkirim” juga sama.</p><p>Jika ponsel orang tersayang tidak terhubung ke internet, sambungkan dulu lalu ketuk notifikasinya.</p></div></details>
+        <details class="fq" id="late-close"><summary>Apakah orang tersayang harus terus membuka aplikasi Anbu?</summary><div class="fq-a"><p>Tidak. Meski aplikasi Anbu ditutup, ponsel orang tersayang mengirim kabar sendiri setiap hari. Tidak ada tombol yang perlu ditekan orang tersayang.</p><p>Namun, dalam dua keadaan berikut ponsel orang tersayang tidak bisa mengirim kabar sendiri.</p><ul><li><b>Ponsel Android</b>: orang tersayang menghentikan paksa aplikasi Anbu di pengaturan ponsel. Pengiriman berlanjut saat orang tersayang membuka aplikasi Anbu lagi.</li><li><b>iPhone</b>: orang tersayang mematikan notifikasi aplikasi Anbu. Pengiriman berlanjut saat orang tersayang menyalakan notifikasi lagi.</li></ul></div></details>
+        <details class="fq" id="late-battery"><summary>Di ponsel Android orang tersayang muncul tulisan “Matikan pembatasan baterai”.</summary><div class="fq-a"><p>Di ponsel orang tersayang, ketuk tulisan ini, ketuk [Buka Pengaturan] di jendela yang terbuka, lalu ubah sesuai petunjuk di sana. Setelah diubah, tulisan itu hilang.</p><p>Dengan begitu, ponsel orang tersayang mengirim kabar dengan lebih stabil meski dalam mode hemat daya. Nama menu pengaturan sedikit berbeda di tiap ponsel.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/id/q-battery.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:21.9%;width:87.6%;height:27.3%"></i></span></div></details>
+        <details class="fq" id="late-time"><summary>Bagaimana cara mengubah jam pengiriman kabar?</summary><div class="fq-a"><p>Hanya bisa diubah di <b>ponsel orang tersayang</b>. Di ponsel orang tersayang, buka <b>Pengaturan → Lihat kode keamanan saya</b> lalu ketuk <b>[Atur jam dan berbagi langkah]</b>. Bisa diatur ke jam berapa pun sebelum pukul 22.00.</p><p>Jam kabar orang tersayang tidak bisa diubah dari ponsel pendamping.</p></div></details>
+      </section>
+      <section class="fq-sec" id="alerts">
+        <h2>Notifikasi Perhatian, Peringatan, dan Mendesak untuk pendamping</h2>
+        <details class="fq" id="alert-levels"><summary>Apa bedanya notifikasi Perhatian, Peringatan, dan Mendesak?</summary><div class="fq-a"><p>Jika kabar dari orang tersayang tidak datang, atau datang tetapi tanpa catatan aktivitas, dan ini berlangsung berhari-hari, notifikasi di ponsel pendamping naik satu tingkat setiap hari.</p><ul><li>Hari pertama: <b>Perhatian</b></li><li>Hari kedua: <b>Peringatan</b></li><li>Mulai hari ketiga: <b>Mendesak</b>. Pendamping diberi tahu setiap hari sampai dipastikan orang tersayang baik-baik saja.</li></ul><p>Jika orang tersayang sendiri mengetuk [Saya butuh bantuan], pendamping langsung menerima notifikasi mendesak, hari apa pun itu.</p></div></details>
+        <details class="fq" id="alert-inactive"><summary>Kabar dari orang tersayang sudah datang, tetapi tertulis tidak ada catatan aktivitas.</summary><div class="fq-a"><p>Artinya ponsel orang tersayang sudah mengirim kabar, tetapi hari itu tidak ada catatan orang tersayang berjalan atau memakai ponsel. Ini juga bisa terjadi jika orang tersayang pergi dan meninggalkan ponselnya di rumah. Pendamping sebaiknya menghubungi orang tersayang.</p></div></details>
+        <details class="fq" id="alert-clear"><summary>Orang tersayang baik-baik saja, tetapi ponsel pendamping masih menampilkan Perhatian, Peringatan, atau Mendesak. Bagaimana menghilangkannya?</summary><div class="fq-a"><p>Ada tiga cara mengembalikan kartu orang tersayang di ponsel pendamping ke keadaan normal. <b>Cukup satu saja</b>.</p><ul><li><b>Orang tersayang</b> membuka aplikasi Anbu satu kali di ponselnya sendiri.</li><li><b>Pendamping</b> menelepon atau mengunjungi orang tersayang untuk memastikan ia baik-baik saja, lalu mengetuk <b>[Konfirmasi aman]</b> di kartu orang tersayang di ponsel pendamping. Jika ada beberapa pendamping, yang lain juga diberi tahu bahwa sudah dipastikan.</li><li><b>Boleh juga dibiarkan saja.</b> Meski tertulis Perhatian, Peringatan, atau Mendesak, jika kabar orang tersayang datang normal keesokan harinya, semuanya kembali normal dengan sendirinya.</li></ul><p>Notifikasi mendesak karena orang tersayang mengetuk [Saya butuh bantuan] berbeda. Notifikasi itu tidak hilang hanya karena orang tersayang membuka aplikasi Anbu. Jangan menunggu kabar berikutnya: pendamping sebaiknya segera menghubungi orang tersayang untuk memastikan keadaannya, baru mengetuk [Konfirmasi aman].</p></div></details>
+        <details class="fq" id="alert-battery"><summary>Kapan muncul pemberitahuan baterai ponsel orang tersayang lemah?</summary><div class="fq-a"><p>Pendamping diberi tahu jika baterai di bawah 20% saat ponsel orang tersayang mengirim kabar.</p><p>Jika setelah itu kabar terputus, pada hari pertama pendamping diberi tahu bahwa ponsel orang tersayang kemungkinan mati karena kehabisan baterai. Jika keesokan harinya tetap tidak ada kabar, pendamping menerima notifikasi <b>Perhatian</b>.</p></div></details>
+        <details class="fq" id="alert-dnd"><summary>Saya pendamping dan tidak ingin menerima notifikasi pada malam hari.</summary><div class="fq-a"><p>Di ponsel pendamping, buka <b>Pengaturan → Notifikasi</b> lalu nyalakan <b>[Jam Jangan Ganggu]</b>. Selama jam itu ponsel pendamping tidak berbunyi, dan notifikasi yang masuk bisa dilihat di layar [Notifikasi].</p><p><b>Notifikasi mendesak tetap berbunyi selama Jam Jangan Ganggu.</b></p><p>Daftar di layar [Notifikasi] pada ponsel pendamping dihapus setiap tengah malam.</p></div></details>
+      </section>
+      <section class="fq-sec" id="steps">
+        <h2>Langkah orang tersayang</h2>
+        <details class="fq" id="steps-private"><summary>Di ponsel pendamping tertulis “Langkah disembunyikan”, bukan jumlah langkah orang tersayang.</summary><div class="fq-a"><p>Artinya orang tersayang memilih tidak menampilkan langkahnya kepada pendamping. Awalnya semua orang disembunyikan, dan pendamping hanya melihat tingkat aktivitas seperti “Aktif”.</p><p><b>Hanya orang tersayang</b> yang bisa memutuskan apakah langkah ditampilkan. Di ponsel orang tersayang, ketuk <b>[Atur jam dan berbagi langkah]</b> lalu nyalakan <b>“Tampilkan langkah saya ke pendamping”</b>; langkahnya akan muncul di ponsel pendamping.</p></div></details>
+        <details class="fq" id="steps-missing"><summary>Orang tersayang sudah menampilkan langkahnya, tetapi tidak muncul di ponsel pendamping.</summary><div class="fq-a"><p>Mungkin izin langkah di ponsel orang tersayang sedang mati. Di ponsel orang tersayang, buka <b>Pengaturan → Lihat kode keamanan saya</b>. Jika ada tulisan merah di bawah kode keamanan, ketuk tulisan itu dan izinkan akses langkah.</p><p>Meski izin langkah mati, kabar dari orang tersayang tetap sampai ke pendamping.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/id/q-steps.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:39.3%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="steps-less"><summary>Jumlah langkah di notifikasi lebih sedikit dari yang sebenarnya ditempuh orang tersayang.</summary><div class="fq-a"><p>Notifikasi untuk pendamping menampilkan langkah orang tersayang sejak pukul 00.00 <b>sampai ponsel orang tersayang mengirim kabar</b>. Langkah setelah itu tidak termasuk dalam notifikasi tersebut.</p></div></details>
+        <details class="fq" id="steps-what"><summary>Apa saja yang bisa dilihat pendamping tentang orang tersayang?</summary><div class="fq-a"><p>Pendamping melihat tingkat aktivitas orang tersayang, sisa baterai ponselnya, dan kapan terakhir kali kabarnya diterima. Jika orang tersayang menampilkan langkahnya, pendamping juga melihatnya.</p><p>Pendamping tidak bisa melihat aplikasi apa yang dipakai orang tersayang, siapa yang dihubungi, atau ke mana ia pergi.</p></div></details>
+      </section>
+      <section class="fq-sec" id="help">
+        <h2>Permintaan bantuan dan lokasi orang tersayang</h2>
+        <details class="fq" id="help-press"><summary>Apa yang terjadi jika orang tersayang mengetuk [Saya butuh bantuan]?</summary><div class="fq-a"><p>Ponsel orang tersayang bertanya sekali lagi apakah benar-benar ingin mengirim. Jika orang tersayang setuju, <b>semua pendamping</b> yang sedang masa uji coba gratis atau berlangganan menerima notifikasi mendesak beserta lokasi orang tersayang saat itu. Orang tersayang juga bisa menambahkan pesan singkat.</p><p>Jika orang tersayang juga menambahkan orang yang dihubungi di “Cek kabar saya”, ia bisa memilih siapa yang menerimanya: pendamping atau orang yang dihubungi. Orang yang dihubungi menerimanya lewat email.</p><p><b>Anbu bukan layanan darurat dan tidak otomatis menghubungi layanan darurat.</b> Dalam keadaan darurat, orang tersayang atau pendamping harus menelepon sendiri nomor darurat setempat.</p></div></details>
+        <details class="fq" id="help-off"><summary>Tombol [Saya butuh bantuan] di ponsel orang tersayang tidak bisa diketuk.</summary><div class="fq-a"><p>Artinya saat ini tidak ada pendamping yang bisa menerima permintaan bantuan orang tersayang. Mungkin belum ada pendamping yang terhubung, atau masa uji coba maupun langganan semua pendamping sudah berakhir.</p><p>Jika orang tersayang juga memakai “Cek kabar saya” dan sudah menambahkan orang yang dihubungi, di tempat itu muncul tombol <b>[Kirim pesan tersimpan]</b>. Saat orang tersayang mengetuknya, orang yang dihubungi menerima email.</p></div></details>
+        <details class="fq" id="help-noloc"><summary>Notifikasi mendesak yang diterima pendamping tidak punya tombol [🗺️ Lihat lokasi].</summary><div class="fq-a"><p>Jika izin lokasi aplikasi Anbu di ponsel orang tersayang mati, pendamping hanya menerima notifikasi mendesak tanpa lokasi orang tersayang.</p><p>Di ponsel orang tersayang, lihat di bawah tombol [Saya butuh bantuan]. Jika ada tulisan merah, ketuk tulisan itu dan izinkan akses lokasi.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/id/q-location.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:64.0%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="help-share"><summary>Saya orang tersayang. Tidak ada yang mendesak, tetapi saya ingin memberi tahu pendamping di mana saya sekarang.</summary><div class="fq-a"><p>Saat kabar orang tersayang sampai ke pendamping, di <b>ponsel orang tersayang</b> muncul notifikasi “✅ Kabar terkirim”. Jika orang tersayang <b>menekan lama atau membentangkan</b> notifikasi itu, muncul tombol <b>[📍 Kirim lokasi]</b>. Dengan mengetuknya, lokasi orang tersayang saat itu dikirim satu kali ke pendamping.</p></div></details>
+        <details class="fq" id="help-always"><summary>Apakah Anbu juga memantau lokasi orang tersayang di waktu lain?</summary><div class="fq-a"><p>Tidak. Anbu hanya memeriksa lokasi orang tersayang satu kali, yaitu saat ia meminta bantuan atau mengirim lokasinya sendiri.</p><p>Lokasi yang dikirim orang tersayang dihapus dari server setelah tengah malam. Namun, jika pendamping mengetuk [Simpan lokasi ini] di peta, satu lokasi terakhir orang tersayang tetap tersimpan di ponsel pendamping itu.</p><p>Jika orang tersayang juga memakai “Cek kabar saya”, satu lokasi terakhir yang dikirimnya disimpan terenkripsi di server selama 30 hari agar bisa dicantumkan dalam email untuk orang yang dihubungi. Selama belum ada kabar dari orang tersayang, lokasi itu tetap disimpan lebih dari 30 hari, sampai email tersebut dikirim.</p></div></details>
+      </section>
+      <section class="fq-sec" id="selfcare">
+        <h2>Layanan “Cek kabar saya”</h2>
+        <p class="fq-sec-p">Di sini, <b>Anda</b> adalah orang yang memakai layanan ini. <b>Orang yang dihubungi</b> adalah orang yang sudah Anda pilih sebelumnya untuk menerima email jika tidak ada kabar dari Anda.</p>
+        <p class="fq-sec-p fq-since">Tersedia mulai aplikasi versi <b>2.0.0</b>.</p>
+        <details class="fq" id="care-diff"><summary>Apa bedanya dengan terhubung dengan pendamping?</summary><div class="fq-a"><p>Jika Anda terhubung dengan pendamping, kabar Anda dikirim ke pendamping <b>setiap hari</b>. Pendamping juga harus memasang aplikasi Anbu.</p><p>“Cek kabar saya” tidak memberi tahu siapa pun pada hari biasa. Email dikirim ke orang yang dihubungi <b>hanya jika sampai hari yang Anda pilih belum ada kabar dari Anda</b>. Keduanya bisa dipakai bersamaan.</p></div></details>
+        <details class="fq" id="care-contact"><summary>Apakah orang yang dihubungi juga harus memasang Anbu?</summary><div class="fq-a"><p>Tidak. Mereka cukup punya alamat email. Saat Anda menambahkan mereka, tidak ada yang dikirim kepada mereka.</p><p>Jika nanti penerima email tidak ingin menerimanya lagi, ia bisa memilih berhenti di bagian paling bawah email. Aplikasi Anbu Anda akan menampilkannya, jadi silakan ganti dengan orang lain.</p></div></details>
+        <details class="fq" id="care-false"><summary>Saya khawatir email terkirim ke orang yang dihubungi padahal saya baik-baik saja.</summary><div class="fq-a"><p>Sebelum mengirim email ke orang yang dihubungi, Anbu <b>bertanya dulu kepada Anda</b>: setiap hari lewat notifikasi di ponsel, dan juga lewat email. Jika Anda memakai ponsel seperti biasa atau mengetuk [Saya baik-baik saja] di notifikasi, email tidak dikirim dan hitungan hari dimulai lagi dari awal.</p><p>Jika Anda tidak bisa memakai ponsel karena bepergian atau dirawat di rumah sakit, pilih <b>[Jeda]</b> terlebih dahulu. Di ponsel Anda, pilihan ini ada di layar <b>Koneksi</b>, pada tombol edit di kartu Anda sendiri.</p></div></details>
+        <details class="fq" id="care-mail"><summary>Saya ingin memastikan email ke orang yang dihubungi berfungsi.</summary><div class="fq-a"><p>Di layar <b>Koneksi</b> pada ponsel Anda, ketuk tombol edit di kartu Anda sendiri, lalu ketuk <b>[Kirim email uji ke saya]</b>. Email yang sama dengan yang akan diterima orang yang dihubungi dikirim ke <b>email Anda sendiri</b>. Kepada mereka tidak ada yang dikirim.</p><p>Jika tidak ada di kotak masuk, periksa juga folder spam.</p></div></details>
+        <details class="fq" id="care-emergency"><summary>Apakah ini membantu jika saya tiba-tiba dalam keadaan darurat?</summary><div class="fq-a"><p>Tidak. “Cek kabar saya” memberi tahu orang yang dihubungi jika berhari-hari tidak ada kabar dari Anda, jadi tidak cocok untuk keadaan darurat. Ini bukan layanan darurat dan tidak otomatis menghubungi layanan darurat. Dalam keadaan darurat, teleponlah sendiri nomor darurat setempat.</p></div></details>
+      </section>
+      <section class="fq-sec" id="phone">
+        <h2>Menghubungkan orang tersayang dan pendamping, serta ganti ponsel</h2>
+        <details class="fq" id="phone-code"><summary>Kode keamanan orang tersayang sudah dimasukkan di ponsel pendamping, tetapi tidak terhubung.</summary><div class="fq-a"><p>Pendamping sebaiknya memeriksa hal berikut.</p><ul><li>Jika orang tersayang menghapus kode keamanan lalu membuatnya lagi, pendamping harus memasukkan <b>kode yang baru</b>.</li><li>Kode yang dibuat pendamping di ponselnya sendiri tidak akan terhubung.</li><li>Satu pendamping bisa terhubung dengan paling banyak <b>5</b> orang tersayang. Jika pendamping memakai “Cek kabar saya”, ia sendiri dihitung sebagai satu orang.</li></ul></div></details>
+        <details class="fq" id="phone-re"><summary>Jika Anbu dihapus lalu dipasang lagi, apakah harus mulai dari awal?</summary><div class="fq-a"><p>Tidak. Jika dipasang lagi di ponsel yang sama, semuanya kembali seperti semula.</p><ul><li><b>Ponsel orang tersayang</b>: kode keamanan dan hubungan dengan pendamping kembali.</li><li><b>Ponsel pendamping</b>: hubungan dengan orang tersayang dan langganan kembali. Namun, nama panggilan dan nomor telepon orang tersayang perlu dimasukkan lagi oleh pendamping di layar <b>Koneksi</b>.</li></ul></div></details>
+        <details class="fq" id="phone-new"><summary>Saya ganti ponsel baru.</summary><div class="fq-a"><ul><li><b>Jika orang tersayang yang ganti ponsel</b>: orang tersayang membuat kode keamanan baru di ponsel baru, lalu pendamping memasukkan kode itu di ponselnya untuk terhubung lagi. Setelah itu, pendamping perlu memutus koneksi lama di layar <b>Koneksi</b>. Jika tidak, pendamping terus menerima notifikasi bahwa kabar orang tersayang tidak datang.</li><li><b>Jika pendamping yang ganti ponsel</b>: pendamping memasukkan lagi kode keamanan orang tersayang di ponsel baru. Langganan berlanjut jika pendamping mengetuk [Pulihkan pembelian] di ponsel baru dengan akun toko yang sama seperti sebelumnya. Langganan tidak bisa dipindahkan antara Android dan iPhone.</li><li><b>Jika pemakai “Cek kabar saya” yang ganti ponsel</b>: hentikan dulu layanan di ponsel lama, lalu daftarkan lagi di ponsel baru. Jika dibiarkan aktif di ponsel lama, orang yang dihubungi bisa menerima email.</li></ul></div></details>
+        <details class="fq" id="phone-unlink"><summary>Saya ingin memutus hubungan antara orang tersayang dan pendamping.</summary><div class="fq-a"><ul><li><b>Jika pendamping yang memutus</b>: buka layar <b>Koneksi</b> di ponsel pendamping dan putuskan hanya orang tersayang itu.</li><li><b>Jika orang tersayang yang memutus</b>: di ponsel orang tersayang, buka <b>Pengaturan → Lihat kode keamanan saya</b> lalu ketuk [Hapus kode keamanan]. Hubungan dengan semua pendamping terputus, dan para pendamping diberi tahu.</li></ul></div></details>
+      </section>
+      <section class="fq-sec" id="fee">
+        <h2>Biaya dan penghapusan akun</h2>
+        <details class="fq" id="fee-how"><summary>Siapa yang membayar?</summary><div class="fq-a"><ul><li><b>Orang tersayang</b>: gratis. Mengirim kabar ke pendamping tidak dikenai biaya.</li><li><b>Pendamping</b> dan <b>pemakai “Cek kabar saya”</b>: gratis 3 bulan, lalu 9,99 USD per tahun. Orang yang memakai keduanya cukup punya satu langganan. Harga pastinya tertera di toko aplikasi.</li></ul><p>Setelah masa uji coba gratis berakhir, <b>tidak ada biaya yang ditagih otomatis.</b> Yang ingin melanjutkan harus berlangganan sendiri di aplikasi Anbu.</p></div></details>
+        <details class="fq" id="fee-end"><summary>Apa yang terjadi jika masa uji coba atau langganan pendamping berakhir?</summary><div class="fq-a"><p>Ponsel pendamping itu tidak lagi menerima notifikasi tentang kabar orang tersayang. <b>Meski orang tersayang mengetuk [Saya butuh bantuan], pendamping itu tidak menerima notifikasi.</b> Jika pendamping itu juga memakai “Cek kabar saya”, layanan itu ikut berhenti. Semuanya berlanjut saat pendamping berlangganan lagi.</p><p>Ponsel orang tersayang tetap mengirim kabar setiap hari, terlepas dari langganan pendamping.</p></div></details>
+        <details class="fq" id="fee-stop"><summary>Saya ingin membatalkan langganan atau menghapus akun.</summary><div class="fq-a"><p><b>Membatalkan langganan</b>: orang yang berlangganan mengetuk <b>Pengaturan → Kelola langganan</b> di ponselnya sendiri, lalu toko aplikasi terbuka. Pembatalan dilakukan di toko. Menghapus aplikasi atau akun <b>tidak membatalkan langganan</b>, jadi batalkan langganan terlebih dahulu.</p><p><b>Menghapus akun</b>: dilakukan di layar <b>Pengaturan</b> pada ponsel sendiri. Akun dan semua data orang itu dihapus, dan mendaftar lagi tidak memulai uji coba gratis yang baru.</p></div></details>
+        <details class="fq" id="fee-info"><summary>Apakah harus memasukkan nama atau nomor telepon di Anbu?</summary><div class="fq-a"><p>Tidak. Orang tersayang maupun pendamping tidak perlu mendaftar; keduanya terhubung hanya dengan kode keamanan.</p><p>Nama panggilan yang diberikan pendamping kepada orang tersayang juga disimpan di server agar bisa muncul di notifikasi. Nomor telepon orang tersayang yang dimasukkan pendamping tidak dikirim ke server dan hanya tersimpan di ponsel pendamping.</p><p>Pemakai “Cek kabar saya” memasukkan email, nama panggilan, dan pesan untuk orang yang dihubungi. Isinya disimpan terenkripsi di server.</p></div></details>
+      </section>
+      <section class="fq-sec" id="travel">
+        <h2>Saat bepergian ke luar negeri</h2>
+        <details class="fq" id="travel-arrive"><summary>Apa yang perlu dilakukan orang tersayang di luar negeri?</summary><div class="fq-a"><p>Setelah tiba, orang tersayang perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu kabarnya mengikuti waktu setempat. Setelah pulang, buka lagi satu kali dengan cara yang sama.</p><p>Jika tidak dibuka, selama satu atau dua hari pertama kabar masih ditunggu menurut waktu negara asal. Karena itu pendamping bisa menerima notifikasi <b>Perhatian</b> meski orang tersayang baik-baik saja. Semuanya kembali normal dengan sendirinya setelah ponsel orang tersayang mengirim kabar pertama menurut waktu setempat.</p></div></details>
+        <details class="fq" id="travel-time"><summary>Apakah orang tersayang harus mengatur ulang jamnya di tempat tujuan?</summary><div class="fq-a"><p>Tidak. Jika jamnya diatur pukul 18.00, di tempat tujuan pun ponsel orang tersayang mengirimnya sekitar pukul 18.00 waktu setempat.</p></div></details>
+        <details class="fq" id="travel-dnd"><summary>Apa yang perlu dilakukan pendamping di luar negeri?</summary><div class="fq-a"><p>Jika pendamping mengatur Jam Jangan Ganggu, setelah tiba pendamping perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu jam itu mengikuti waktu setempat. Jika tidak, ponselnya bisa berbunyi tengah malam di sana.</p></div></details>
+      </section>
+      <div class="fq-end"><p>Belum menemukan jawabannya?</p><p>Lihat <a href="/id/guide.html">panduan</a> atau <a href="/id/#contactForm">hubungi kami</a>.</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  <section class="topic travel" id="travel"><h2>Saat Anda bepergian ke luar negeri</h2><div class="qa"><p class="q">Setelah tiba di luar negeri, keluarga saya menerima peringatan “Perhatian”.</p><div class="a"><p>Kabar dikirim sesuai <strong>waktu setempat</strong> yang ditampilkan di ponsel. Namun, pada satu atau dua hari pertama setelah tiba di negara lain, waktu yang baru belum diteruskan, sehingga kabar masih ditunggu menurut waktu negara yang Anda tinggalkan. Karena perbedaan waktu, <strong>kabar tampak seolah belum datang</strong>: keluarga bisa menerima peringatan, dan ponsel Anda sendiri juga bisa menampilkan pengingat pada tengah malam.</p><p>Anda baik-baik saja, hanya waktunya yang bergeser. Begitu kabar pertama terkirim menurut waktu setempat, semuanya kembali normal dengan sendirinya.</p></div></div><div class="qa"><p class="q">Bisakah saya mencegahnya sebelumnya?</p><div class="a"><p>Setelah tiba, <strong>buka aplikasi Anbu satu kali.</strong> Begitu dibuka, waktu yang baru langsung diteruskan, dan sejak itu kabar mengikuti waktu setempat. Saat kembali pulang, buka juga satu kali.</p><p>Jika Anda mengatur jam Jangan Ganggu, buka juga aplikasi satu kali saat tiba. Dengan begitu, jam yang Anda pilih untuk tidak menerima peringatan (misalnya 22:00 sampai 07:00) menyesuaikan dengan waktu setempat. Jika tidak dibuka, waktu negara asal tetap berlaku, sehingga peringatan bisa berbunyi tengah malam atau diam pada siang hari.</p></div></div><div class="qa"><p class="q">Apakah saya perlu mengubah jam kabar selama bepergian?</p><div class="a"><p>Tidak. Jam yang Anda tetapkan berlaku <strong>menurut tempat Anda berada sekarang</strong>. Jika Anda menetapkan 18:00, selama bepergian kabar juga dikirim sekitar pukul 18:00 waktu setempat.</p></div></div></section>
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="/id/">Beranda</a>
+  <a href="/id/guide.html">Panduan</a>
   <a href="/id/privacy-policy.html">Kebijakan Privasi</a>
   <a href="/id/terms-of-service.html">Ketentuan Layanan</a>
   <span class="copy">© 2026 Averic Lab. All rights reserved.</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">Kembali ke penjelasan</span>
-  </button>
-</div>
-
 <script>
 // ----- 언어 드롭다운 -----
 // 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
@@ -546,160 +380,16 @@ footer .copy{margin-left:auto}
     });
   });
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {"stability_battery_warning_short": "Matikan pembatasan baterai", "gs_activity_permission_denied_warning": "Izin menghitung langkah nonaktif. Ketuk di sini untuk mengizinkan.", "location_permission_warning": "Lokasi tidak akan dikirim saat meminta bantuan. Ketuk untuk mengizinkan.", "permission_hibernation_title": "Matikan penghapusan izin otomatis", "permission_hibernation_highlight": "penghapusan izin otomatis", "permission_hibernation_message": "Android secara otomatis menghapus izin aplikasi yang sudah lama tidak Anda gunakan. Anbu biasanya berjalan tanpa dibuka, sehingga fitur ini dapat membuat izin hilang setelah beberapa waktu dan menghentikan pengiriman sinyal kesejahteraan.\n\nKetuk [Buka Pengaturan] di bawah — layar sakelar yang sesuai akan muncul langsung. Matikan sakelar.\n\n※ Istilah yang tepat dapat bervariasi tergantung pabrikan perangkat.", "permission_hibernation_go_to_settings": "Buka Pengaturan", "common_later": "Nanti", "app_name": "Anbu", "subject_home_share_title": "Bagikan kode keamanan Anda", "subject_home_check_title_last": "Kabar terakhir", "subject_home_check_body_reported": "Terkirim pukul @time", "heartbeat_schedule_change": "Ubah jam", "heartbeat_daily_time": "Setiap hari pukul @time", "schedule_row_subtitle": "Jam · Berbagi langkah", "subject_home_report_button": "Kabarkan sekarang bahwa saya baik", "subject_home_report_desc": "Beri tahu pendamping agar tidak khawatir", "subject_home_emergency_button": "Saya butuh bantuan", "subject_home_emergency_desc": "Memberi tahu pendamping tentang keadaan darurat", "saved_location_save_button": "Simpan lokasi ini", "notifications_level_caution": "Perhatian", "noti_caution_missing_body": "Kabar yang dijadwalkan hari ini belum diterima. Silakan periksa sendiri.", "notifications_view_location": "🗺️ Lihat lokasi", "stability_battery_dialog_title": "Matikan pembatasan baterai", "stability_battery_dialog_message": "Saat ponsel masuk mode hemat daya, kabar Anda bisa terlambat sampai ke pendamping atau tidak sampai sama sekali.\n\nKetuk [Buka Pengaturan] di bawah, lalu atur \"Baterai\" ke \"Tidak Dibatasi\". Dengan begitu kabar Anda akan sampai lebih andal setiap hari, sekitar jam yang dijadwalkan.\n\n※ Nama menu bisa sedikit berbeda menurut merek ponsel.", "gs_activity_permission_settings_title": "Perlu izin", "gs_activity_permission_settings_body": "Silakan izinkan \"Aktivitas fisik\" (Gerakan & Kebugaran) di pengaturan aplikasi.", "gs_activity_permission_settings_go": "Buka Pengaturan", "location_permission_settings_title": "Perlu izin lokasi", "location_permission_settings_body_android": "Pilih \"Izin\" → \"Lokasi\", lalu pilih \"Izinkan hanya saat menggunakan aplikasi\".", "location_permission_settings_body_ios": "Cari dan pilih \"Anbu\", lalu di \"Lokasi\" pilih \"Ketika Menggunakan App Ini\".", "common_cancel": "Batal", "settings_title": "Pengaturan", "gs_enable_button": "Buat kode keamanan saya", "gs_enable_button_desc": "Keluarga juga bisa menerima kabar Anda", "settings_subscription_service": "Langganan dan layanan", "settings_current_membership": "Paket saat ini", "settings_free_trial": "Uji coba gratis", "subscription_subscribe": "Berlangganan", "subscription_restore": "Pulihkan pembelian", "settings_notification": "Notifikasi", "settings_terms_section": "Ketentuan", "settings_privacy_policy": "Kebijakan Privasi", "settings_terms": "Ketentuan Penggunaan", "gs_enable_dialog_title": "Buat kode keamanan saya", "gs_enable_dialog_body": "Kode keamanan akan dibuat. Berikan \"kode keamanan\" Anda ke pendamping lain.", "gs_enable_confirm": "Buat", "gs_enable_dialog_ios_warning_title": "⚠ Cara sinyal kesehatan Anda dikirim", "gs_enable_dialog_ios_warning_body": "\"Notifikasi push kesehatan\" muncul setiap hari pada waktu yang dijadwalkan. Anda harus mengetuk notifikasi atau membuka aplikasi sendiri di sekitar waktu itu agar sinyal kesehatan Anda dapat dikirim. Jika Anda tidak membuka aplikasi, penjaga Anda mungkin menerima peringatan pemeriksaan terlewat.", "gs_enable_dialog_ios_confirm": "Saya mengerti, aktifkan", "subject_home_code_copied": "Kode disalin", "add_subject_title": "Tambah orang tersayang", "add_subject_button": "Tambah orang tersayang", "add_subject_guide_title": "Masukkan kode unik dan nama panggilan orang yang ingin Anda hubungkan.", "add_subject_guide_subtitle": "Setelah terhubung, setiap hari Anda bisa melihat kabar dan tingkat aktivitasnya.", "add_subject_code_label": "Kode unik (7 karakter)", "add_subject_code_info": "Kode unik ada di aplikasi orang tersayang Anda.", "add_subject_alias_label": "Nama panggilan", "add_subject_alias_hint": "mis. Ibu, Ayah", "add_subject_phone_label": "Nomor telepon (opsional)", "add_subject_phone_hint": "08123456789", "add_subject_phone_info": "Jika nomor telepon diisi, tombol telepon langsung menghubungi nomor ini. Jika dikosongkan, Anda perlu memilih kontak dari daftar.", "add_subject_connect": "Hubungkan", "guardian_today_summary": "Ringkasan hari ini", "guardian_checking_subjects": "Sedang memantau kabar\n@count orang.", "guardian_subject_list": "Orang tersayang", "guardian_status_normal": "Aman", "guardian_status_caution": "Perhatian", "guardian_status_confirmed": "✅ Aman", "guardian_safety_needed": "Perlu diperiksa", "guardian_call_now": "Telepon sekarang", "guardian_confirm_safety": "Konfirmasi aman", "guardian_last_check_hours": "Kabar terakhir: @hours jam lalu", "guardian_activity_prefix": "Aktivitas", "guardian_activity_active": "Aktif", "guardian_steps_private": "Langkah disembunyikan", "share_steps_title": "Tampilkan langkah saya ke pendamping", "guardian_chart_y_axis_steps": "Langkah", "guardian_chart_x_axis_last_7_days": "7 hari terakhir", "subject_home_emergency_confirm_title": "Permintaan bantuan darurat", "subject_home_emergency_confirm_body": "Peringatan darurat akan dikirim ke semua pendamping,\nbeserta lokasi Anda saat ini.\nYakin ingin meminta bantuan?", "subject_home_emergency_confirm_send": "Minta bantuan", "emergency_message_hint": "Tambahkan pesan (opsional)", "noti_emergency_body": "Orang tersayang Anda meminta bantuan. Segera periksa.", "emergency_map_title": "Lokasi darurat", "emergency_map_subject_label": "Orang tersayang", "emergency_map_accuracy_label": "Akurasi", "emergency_map_open_external": "Buka di aplikasi peta", "notifications_title": "Notifikasi", "notifications_level_health": "Normal", "notifications_level_info": "Info", "notifications_level_warning": "Peringatan", "notifications_level_urgent": "Mendesak", "noti_auto_report_body": "Kabar dari orang tersayang Anda diterima seperti biasa.", "noti_warning_body": "Kabar tidak diterima beberapa hari berturut-turut. Anda perlu memeriksanya sendiri.", "noti_urgent_body": "Sudah @days hari tanpa kabar. Segera periksa.", "noti_steps_body": "Hari ini berjalan @steps langkah.", "connection_title": "Kelola koneksi", "connection_connected_subjects": "Orang tersayang yang terhubung", "connection_managed_count_value": "@current / @max", "connection_heartbeat_schedule": "Setiap hari pukul @time", "nav_home": "Beranda", "nav_connection": "Koneksi", "nav_notification": "Notifikasi", "nav_settings": "Pengaturan"};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
+  addEventListener('hashchange', open); open();
+})();
 </script>
 </body>
 </html>

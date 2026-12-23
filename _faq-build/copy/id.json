@@ -1,164 +1,400 @@
 {
-  "lang_name": "Bahasa Indonesia",
-  "meta_title": "Ketika kabar tidak sampai — Anbu",
-  "meta_desc": "Yang perlu diperiksa ketika kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim.",
-  "page_eyebrow": "Pertanyaan umum",
-  "page_title": "Ketika kabar tidak sampai",
-  "page_lead": "Kadang kabar datang terlambat, atau langkah dan lokasi tidak ikut terkirim. Dalam sebagian besar kasus, <strong>cukup mengaktifkan satu izin di ponsel pengirim</strong> untuk mengatasinya.",
-  "mockup_caption": "Untuk penjelasan, ketiga pemberitahuan ditampilkan bersama dalam satu layar. Sebenarnya semuanya muncul satu per satu, hanya bila memang berlaku, dan hilang setelah diatasi.",
-  "mockup_hint": "Lihat letaknya di layar",
-  "back_to_answer": "Kembali ke penjelasan",
-  "spot_all": "Seluruh layar",
-  "spot_battery": "Kabar terlambat",
-  "spot_activity": "Tidak ada langkah",
-  "spot_location": "Tidak ada lokasi",
-  "sections": [
+ "meta_title": "Pertanyaan umum — Anbu",
+ "meta_desc": "Jawaban tentang kabar yang terlambat, notifikasi Perhatian dan Peringatan, langkah, permintaan bantuan dan lokasi, “Cek kabar saya”, ganti ponsel, biaya, dan bepergian ke luar negeri.",
+ "eyebrow": "Pertanyaan umum",
+ "title": "Apa yang ingin Anda ketahui?",
+ "lead": "Ketuk pertanyaan untuk melihat jawabannya. Cara terhubung pertama kali ada di <a href=\"/id/guide.html\">panduan</a>, lengkap dengan video.",
+ "who_h": "Pertama, begini kami menyebut kedua orang",
+ "who_1_t": "Orang tersayang",
+ "who_1_d": "Orang yang <b>mengirim</b> kabar. Ponsel orang tersayang mengirimnya sendiri setiap hari. Di panduan, ini orang yang memakai “Ponsel orang tersayang”.",
+ "who_2_t": "Pendamping",
+ "who_2_d": "Orang yang <b>menerima</b> kabar dari orang tersayang. Tidak harus keluarga. Di panduan, ini orang yang memakai “Ponsel saya”.",
+ "who_note": "Satu orang bisa menjadi pendamping sekaligus orang tersayang.",
+ "toc_h": "Topik",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Kabar dari orang tersayang terlambat atau tidak datang",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Kabar datang terlambat",
-      "dialog": {
-        "lead": "Menyentuh pemberitahuan kuning langsung membuka jendela ini.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Ponsel saya sering menerima notifikasi “💗 Kirim kabar Anda hari ini”. Sepertinya kabar baru terkirim saat saya membuka aplikasi.",
-          "q2": "Keluarga saya menerima peringatan <b>“@notifications_level_caution”</b> yang berbunyi <b>“@noti_caution_missing_body”</b>",
-          "a": [
-            "Untuk menghemat baterai, Android memperlambat atau menghentikan aplikasi yang jarang dipakai. Anbu berjalan sebentar sekali sehari sekitar waktu yang ditetapkan untuk mengirim kabar, sehingga bila pembatasan ini berlaku, <strong>waktu yang ditetapkan bisa terlewat dan kabar datang sangat terlambat.</strong> Notifikasi di atas muncul pada kasus seperti itu.",
-            "Jika <strong>dua jam setelah waktu yang ditetapkan</strong> kabar belum juga datang, keluarga akan menerima peringatan di atas. Ini bisa terjadi meskipun pengirim baik-baik saja dan hanya pengirimannya yang tertunda.",
-            "Di ponsel pengirim, buka aplikasi dan periksa bagian atas layar apakah ada pemberitahuan kuning <b>“@stability_battery_warning_short”</b>. Menyentuhnya langsung menuju layar pengaturan, dan setelah pembatasan dilepas sekali, pemberitahuan itu akan hilang."
-          ]
-        },
-        {
-          "q": "Mengapa hanya pemberitahuan ini yang berwarna kuning?",
-          "a": [
-            "Artinya kabar tidak berhenti sama sekali, melainkan <strong>hanya bisa tertunda</strong>. Pemberitahuan berwarna merah menandakan sebuah fungsi benar-benar terhalang."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Jam yang diatur sudah lewat, tetapi kabar dari orang tersayang belum datang.",
+     "a": [
+      "Ponsel orang tersayang mengirim kabar <b>sekitar</b> jam yang diatur. Jika ponselnya sedang dalam mode hemat daya, kabar bisa sedikit terlambat.",
+      "Jika sudah lewat <b>2 jam</b> dari jam yang diatur dan belum ada kabar, ponsel pendamping menerima notifikasi <b>@notifications_level_caution</b>. Setelah menerimanya, pendamping sebaiknya menelepon orang tersayang.",
+      "Jika ponsel orang tersayang mati atau tidak terhubung ke internet, kabar tidak bisa dikirim. Setelah ponsel menyala dan kembali terhubung ke internet, ponsel mengirimnya sendiri."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Jumlah langkah tidak muncul",
-      "dialog": {
-        "lead": "Menyentuh pemberitahuan merah akan memunculkan <strong>permintaan izin dari Android sendiri</strong>. Cukup izinkan di sana.<br>Namun bila sebelumnya sudah beberapa kali ditolak, Android tidak lagi menampilkan permintaan itu. Saat itu jendela di bawah muncul sebagai gantinya.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Kartu anggota keluarga saya menampilkan <b>“@guardian_steps_private”</b> sebagai ganti jumlah langkah, dan notifikasinya juga tidak berisi langkah.",
-          "a": [
-            "Artinya pengirim <strong>memilih untuk tidak menampilkan jumlah langkah</strong>. Ini bukan masalah izin, jadi tidak ada pemberitahuan merah. Sebagai ganti langkah, keluarga hanya melihat tingkat aktivitas seperti <b>“@guardian_activity_active”</b>.",
-            "Saat pertama kali memakai aplikasi, langkah belum dibagikan. Untuk menampilkannya, di ponsel pengirim ketuk <b>[@schedule_row_subtitle]</b> lalu aktifkan <b>“@share_steps_title”</b>. Ini tidak bisa diubah dari ponsel keluarga."
-          ]
-        },
-        {
-          "q": "Jumlah langkah anggota keluarga saya tidak muncul. Notifikasi “Hari ini berjalan N langkah” juga tidak pernah datang.",
-          "a": [
-            "Kabar harian dikirim bersama <strong>jumlah langkah hari itu</strong> agar keluarga tahu seberapa banyak bergerak. Jika izin dimatikan di ponsel pengirim, <strong>kabar tetap sampai, hanya jumlah langkahnya yang hilang.</strong>",
-            "Di ponsel tersebut, buka aplikasi dan periksa di bawah kode keselamatan apakah ada pemberitahuan merah <b>“@gs_activity_permission_denied_warning”</b>. Menyentuhnya akan meminta izin kembali."
-          ]
-        },
-        {
-          "q": "Apakah ada hal lain yang dilihat selain langkah?",
-          "a": [
-            "Hanya jumlah langkah yang dikirim. Kami tidak memeriksa ke mana seseorang pergi maupun aplikasi apa yang digunakan."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Di ponsel orang tersayang muncul notifikasi “@push_subject_safety_net_title”.",
+     "a": [
+      "Artinya kabar hari ini dari orang tersayang belum sampai ke pendamping. <b>Jika orang tersayang mengetuk notifikasi ini satu kali</b>, ponselnya langsung mengirim kabar. Notifikasi “@offline_alarm_title” juga sama.",
+      "Jika ponsel orang tersayang tidak terhubung ke internet, sambungkan dulu lalu ketuk notifikasinya."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Permintaan darurat datang tanpa lokasi",
-      "dialog": {
-        "lead": "Menyentuh pemberitahuan merah akan memunculkan <strong>permintaan izin dari Android sendiri</strong>. Cukup izinkan di sana.<br>Namun bila sebelumnya sudah beberapa kali ditolak, Android tidak lagi menampilkan permintaan itu. Saat itu jendela di bawah muncul sebagai gantinya.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Saya menerima permintaan bantuan darurat, tetapi tidak ada tombol [@notifications_view_location] pada notifikasinya.",
-          "a": [
-            "Izin lokasi diperlukan <strong>agar lokasi saat itu ikut terkirim</strong> ketika tombol darurat ditekan. Tanpa izin tersebut, notifikasi darurat tetap sampai ke seluruh keluarga, tetapi keberadaannya tidak disertakan.",
-            "Di ponsel pengirim, buka aplikasi dan periksa di bawah tombol [@subject_home_emergency_button] apakah ada pemberitahuan merah. Menyentuhnya akan meminta izin kembali."
-          ]
-        },
-        {
-          "q": "Apakah lokasi saya dipantau sepanjang waktu?",
-          "a": [
-            "Tidak. Dalam keadaan biasa kami sama sekali tidak mengumpulkan lokasi. Hanya ketika [@subject_home_emergency_button] ditekan, atau ketika notifikasi kabar diketuk untuk mengirim lokasi sendiri, lokasi <strong>pada saat itu diambil satu kali</strong> lalu diteruskan ke keluarga; lokasi tersebut dihapus dari server kami pada tengah malam hari itu. Namun, jika Anda menggunakan layanan “Cek kabar saya”, lokasi terakhir disimpan dalam bentuk terenkripsi selama 30 hari untuk dicantumkan dalam email kepada orang-orang yang Anda pilih (selama hari tanpa kabar sedang dihitung, sampai mereka selesai dihubungi). Jika keluarga mengetuk [@saved_location_save_button] di peta, hanya lokasi terakhir itu yang tersimpan di ponsel mereka."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Lainnya",
-      "items": [
-        {
-          "q": "Saya sudah menyentuh pemberitahuannya, tetapi layar pengaturan tidak terbuka dengan benar.",
-          "a": [
-            "Nama dan letak layar pengaturan sedikit berbeda tergantung produsen perangkat. Silakan buka aplikasi Pengaturan, cari <b>Anbu</b>, lalu periksa bagian izin secara langsung."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Saat Anda bepergian ke luar negeri",
-    "items": [
+     "id": "late-close",
+     "q": "Apakah orang tersayang harus terus membuka aplikasi Anbu?",
+     "a": [
+      "Tidak. Meski aplikasi Anbu ditutup, ponsel orang tersayang mengirim kabar sendiri setiap hari. Tidak ada tombol yang perlu ditekan orang tersayang.",
+      "Namun, dalam dua keadaan berikut ponsel orang tersayang tidak bisa mengirim kabar sendiri.",
       {
-        "q": "Setelah tiba di luar negeri, keluarga saya menerima peringatan “@notifications_level_caution”.",
-        "a": [
-          "Kabar dikirim sesuai <strong>waktu setempat</strong> yang ditampilkan di ponsel. Namun, pada satu atau dua hari pertama setelah tiba di negara lain, waktu yang baru belum diteruskan, sehingga kabar masih ditunggu menurut waktu negara yang Anda tinggalkan. Karena perbedaan waktu, <strong>kabar tampak seolah belum datang</strong>: keluarga bisa menerima peringatan, dan ponsel Anda sendiri juga bisa menampilkan pengingat pada tengah malam.",
-          "Anda baik-baik saja, hanya waktunya yang bergeser. Begitu kabar pertama terkirim menurut waktu setempat, semuanya kembali normal dengan sendirinya."
-        ]
-      },
-      {
-        "q": "Bisakah saya mencegahnya sebelumnya?",
-        "a": [
-          "Setelah tiba, <strong>buka aplikasi Anbu satu kali.</strong> Begitu dibuka, waktu yang baru langsung diteruskan, dan sejak itu kabar mengikuti waktu setempat. Saat kembali pulang, buka juga satu kali.",
-          "Jika Anda mengatur jam Jangan Ganggu, buka juga aplikasi satu kali saat tiba. Dengan begitu, jam yang Anda pilih untuk tidak menerima peringatan (misalnya 22:00 sampai 07:00) menyesuaikan dengan waktu setempat. Jika tidak dibuka, waktu negara asal tetap berlaku, sehingga peringatan bisa berbunyi tengah malam atau diam pada siang hari."
-        ]
-      },
-      {
-        "q": "Apakah saya perlu mengubah jam kabar selama bepergian?",
-        "a": [
-          "Tidak. Jam yang Anda tetapkan berlaku <strong>menurut tempat Anda berada sekarang</strong>. Jika Anda menetapkan 18:00, selama bepergian kabar juga dikirim sekitar pukul 18:00 waktu setempat."
-        ]
+       "ul": [
+        "<b>Ponsel Android</b>: orang tersayang menghentikan paksa aplikasi Anbu di pengaturan ponsel. Pengiriman berlanjut saat orang tersayang membuka aplikasi Anbu lagi.",
+        "<b>iPhone</b>: orang tersayang mematikan notifikasi aplikasi Anbu. Pengiriman berlanjut saat orang tersayang menyalakan notifikasi lagi."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Di ponsel Android orang tersayang muncul tulisan “@stability_battery_warning_short”.",
+     "img": "battery",
+     "a": [
+      "Di ponsel orang tersayang, ketuk tulisan ini, ketuk [@permission_hibernation_go_to_settings] di jendela yang terbuka, lalu ubah sesuai petunjuk di sana. Setelah diubah, tulisan itu hilang.",
+      "Dengan begitu, ponsel orang tersayang mengirim kabar dengan lebih stabil meski dalam mode hemat daya. Nama menu pengaturan sedikit berbeda di tiap ponsel."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Bagaimana cara mengubah jam pengiriman kabar?",
+     "a": [
+      "Hanya bisa diubah di <b>ponsel orang tersayang</b>. Di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b> lalu ketuk <b>[@schedule_row_subtitle]</b>. Bisa diatur ke jam berapa pun sebelum pukul 22.00.",
+      "Jam kabar orang tersayang tidak bisa diubah dari ponsel pendamping."
+     ]
+    }
+   ]
   },
-  "footer_home": "Beranda",
-  "footer_privacy": "Kebijakan Privasi",
-  "footer_terms": "Ketentuan Layanan",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Notifikasi Perhatian, Peringatan, dan Mendesak untuk pendamping",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Apa bedanya notifikasi Perhatian, Peringatan, dan Mendesak?",
+     "a": [
+      "Jika kabar dari orang tersayang tidak datang, atau datang tetapi tanpa catatan aktivitas, dan ini berlangsung berhari-hari, notifikasi di ponsel pendamping naik satu tingkat setiap hari.",
+      {
+       "ul": [
+        "Hari pertama: <b>@notifications_level_caution</b>",
+        "Hari kedua: <b>@notifications_level_warning</b>",
+        "Mulai hari ketiga: <b>@notifications_level_urgent</b>. Pendamping diberi tahu setiap hari sampai dipastikan orang tersayang baik-baik saja."
+       ]
+      },
+      "Jika orang tersayang sendiri mengetuk [@subject_home_emergency_button], pendamping langsung menerima notifikasi mendesak, hari apa pun itu."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Kabar dari orang tersayang sudah datang, tetapi tertulis tidak ada catatan aktivitas.",
+     "a": [
+      "Artinya ponsel orang tersayang sudah mengirim kabar, tetapi hari itu tidak ada catatan orang tersayang berjalan atau memakai ponsel. Ini juga bisa terjadi jika orang tersayang pergi dan meninggalkan ponselnya di rumah. Pendamping sebaiknya menghubungi orang tersayang."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Orang tersayang baik-baik saja, tetapi ponsel pendamping masih menampilkan Perhatian, Peringatan, atau Mendesak. Bagaimana menghilangkannya?",
+     "a": [
+      "Ada tiga cara mengembalikan kartu orang tersayang di ponsel pendamping ke keadaan normal. <b>Cukup satu saja</b>.",
+      {
+       "ul": [
+        "<b>Orang tersayang</b> membuka aplikasi Anbu satu kali di ponselnya sendiri.",
+        "<b>Pendamping</b> menelepon atau mengunjungi orang tersayang untuk memastikan ia baik-baik saja, lalu mengetuk <b>[@guardian_confirm_safety]</b> di kartu orang tersayang di ponsel pendamping. Jika ada beberapa pendamping, yang lain juga diberi tahu bahwa sudah dipastikan.",
+        "<b>Boleh juga dibiarkan saja.</b> Meski tertulis Perhatian, Peringatan, atau Mendesak, jika kabar orang tersayang datang normal keesokan harinya, semuanya kembali normal dengan sendirinya."
+       ]
+      },
+      "Notifikasi mendesak karena orang tersayang mengetuk [@subject_home_emergency_button] berbeda. Notifikasi itu tidak hilang hanya karena orang tersayang membuka aplikasi Anbu. Jangan menunggu kabar berikutnya: pendamping sebaiknya segera menghubungi orang tersayang untuk memastikan keadaannya, baru mengetuk [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Kapan muncul pemberitahuan baterai ponsel orang tersayang lemah?",
+     "a": [
+      "Pendamping diberi tahu jika baterai di bawah 20% saat ponsel orang tersayang mengirim kabar.",
+      "Jika setelah itu kabar terputus, pada hari pertama pendamping diberi tahu bahwa ponsel orang tersayang kemungkinan mati karena kehabisan baterai. Jika keesokan harinya tetap tidak ada kabar, pendamping menerima notifikasi <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Saya pendamping dan tidak ingin menerima notifikasi pada malam hari.",
+     "a": [
+      "Di ponsel pendamping, buka <b>@nav_settings → @settings_notification</b> lalu nyalakan <b>[@notification_settings_dnd]</b>. Selama jam itu ponsel pendamping tidak berbunyi, dan notifikasi yang masuk bisa dilihat di layar [@nav_notification].",
+      "<b>Notifikasi mendesak tetap berbunyi selama Jam Jangan Ganggu.</b>",
+      "Daftar di layar [@nav_notification] pada ponsel pendamping dihapus setiap tengah malam."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Langkah orang tersayang",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Di ponsel pendamping tertulis “@guardian_steps_private”, bukan jumlah langkah orang tersayang.",
+     "a": [
+      "Artinya orang tersayang memilih tidak menampilkan langkahnya kepada pendamping. Awalnya semua orang disembunyikan, dan pendamping hanya melihat tingkat aktivitas seperti “Aktif”.",
+      "<b>Hanya orang tersayang</b> yang bisa memutuskan apakah langkah ditampilkan. Di ponsel orang tersayang, ketuk <b>[@schedule_row_subtitle]</b> lalu nyalakan <b>“@share_steps_title”</b>; langkahnya akan muncul di ponsel pendamping."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "Orang tersayang sudah menampilkan langkahnya, tetapi tidak muncul di ponsel pendamping.",
+     "img": "steps",
+     "a": [
+      "Mungkin izin langkah di ponsel orang tersayang sedang mati. Di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b>. Jika ada tulisan merah di bawah kode keamanan, ketuk tulisan itu dan izinkan akses langkah.",
+      "Meski izin langkah mati, kabar dari orang tersayang tetap sampai ke pendamping."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "Jumlah langkah di notifikasi lebih sedikit dari yang sebenarnya ditempuh orang tersayang.",
+     "a": [
+      "Notifikasi untuk pendamping menampilkan langkah orang tersayang sejak pukul 00.00 <b>sampai ponsel orang tersayang mengirim kabar</b>. Langkah setelah itu tidak termasuk dalam notifikasi tersebut."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Apa saja yang bisa dilihat pendamping tentang orang tersayang?",
+     "a": [
+      "Pendamping melihat tingkat aktivitas orang tersayang, sisa baterai ponselnya, dan kapan terakhir kali kabarnya diterima. Jika orang tersayang menampilkan langkahnya, pendamping juga melihatnya.",
+      "Pendamping tidak bisa melihat aplikasi apa yang dipakai orang tersayang, siapa yang dihubungi, atau ke mana ia pergi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Permintaan bantuan dan lokasi orang tersayang",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Apa yang terjadi jika orang tersayang mengetuk [@subject_home_emergency_button]?",
+     "a": [
+      "Ponsel orang tersayang bertanya sekali lagi apakah benar-benar ingin mengirim. Jika orang tersayang setuju, <b>semua pendamping</b> yang sedang masa uji coba gratis atau berlangganan menerima notifikasi mendesak beserta lokasi orang tersayang saat itu. Orang tersayang juga bisa menambahkan pesan singkat.",
+      "Jika orang tersayang juga menambahkan orang yang dihubungi di “Cek kabar saya”, ia bisa memilih siapa yang menerimanya: pendamping atau orang yang dihubungi. Orang yang dihubungi menerimanya lewat email.",
+      "<b>Anbu bukan layanan darurat dan tidak otomatis menghubungi layanan darurat.</b> Dalam keadaan darurat, orang tersayang atau pendamping harus menelepon sendiri nomor darurat setempat."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Tombol [@subject_home_emergency_button] di ponsel orang tersayang tidak bisa diketuk.",
+     "a": [
+      "Artinya saat ini tidak ada pendamping yang bisa menerima permintaan bantuan orang tersayang. Mungkin belum ada pendamping yang terhubung, atau masa uji coba maupun langganan semua pendamping sudah berakhir.",
+      "Jika orang tersayang juga memakai “Cek kabar saya” dan sudah menambahkan orang yang dihubungi, di tempat itu muncul tombol <b>[@self_care_send_button]</b>. Saat orang tersayang mengetuknya, orang yang dihubungi menerima email."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "Notifikasi mendesak yang diterima pendamping tidak punya tombol [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Jika izin lokasi aplikasi Anbu di ponsel orang tersayang mati, pendamping hanya menerima notifikasi mendesak tanpa lokasi orang tersayang.",
+      "Di ponsel orang tersayang, lihat di bawah tombol [@subject_home_emergency_button]. Jika ada tulisan merah, ketuk tulisan itu dan izinkan akses lokasi."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Saya orang tersayang. Tidak ada yang mendesak, tetapi saya ingin memberi tahu pendamping di mana saya sekarang.",
+     "a": [
+      "Saat kabar orang tersayang sampai ke pendamping, di <b>ponsel orang tersayang</b> muncul notifikasi “@nse_delivered_title”. Jika orang tersayang <b>menekan lama atau membentangkan</b> notifikasi itu, muncul tombol <b>@nse_delivered_action</b>. Dengan mengetuknya, lokasi orang tersayang saat itu dikirim satu kali ke pendamping."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Apakah Anbu juga memantau lokasi orang tersayang di waktu lain?",
+     "a": [
+      "Tidak. Anbu hanya memeriksa lokasi orang tersayang satu kali, yaitu saat ia meminta bantuan atau mengirim lokasinya sendiri.",
+      "Lokasi yang dikirim orang tersayang dihapus dari server setelah tengah malam. Namun, jika pendamping mengetuk [@saved_location_save_button] di peta, satu lokasi terakhir orang tersayang tetap tersimpan di ponsel pendamping itu.",
+      "Jika orang tersayang juga memakai “Cek kabar saya”, satu lokasi terakhir yang dikirimnya disimpan terenkripsi di server selama 30 hari agar bisa dicantumkan dalam email untuk orang yang dihubungi. Selama belum ada kabar dari orang tersayang, lokasi itu tetap disimpan lebih dari 30 hari, sampai email tersebut dikirim."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Layanan “Cek kabar saya”",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Apa bedanya dengan terhubung dengan pendamping?",
+     "a": [
+      "Jika Anda terhubung dengan pendamping, kabar Anda dikirim ke pendamping <b>setiap hari</b>. Pendamping juga harus memasang aplikasi Anbu.",
+      "“Cek kabar saya” tidak memberi tahu siapa pun pada hari biasa. Email dikirim ke orang yang dihubungi <b>hanya jika sampai hari yang Anda pilih belum ada kabar dari Anda</b>. Keduanya bisa dipakai bersamaan."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Apakah orang yang dihubungi juga harus memasang Anbu?",
+     "a": [
+      "Tidak. Mereka cukup punya alamat email. Saat Anda menambahkan mereka, tidak ada yang dikirim kepada mereka.",
+      "Jika nanti penerima email tidak ingin menerimanya lagi, ia bisa memilih berhenti di bagian paling bawah email. Aplikasi Anbu Anda akan menampilkannya, jadi silakan ganti dengan orang lain."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Saya khawatir email terkirim ke orang yang dihubungi padahal saya baik-baik saja.",
+     "a": [
+      "Sebelum mengirim email ke orang yang dihubungi, Anbu <b>bertanya dulu kepada Anda</b>: setiap hari lewat notifikasi di ponsel, dan juga lewat email. Jika Anda memakai ponsel seperti biasa atau mengetuk [@self_care_show_ok_button] di notifikasi, email tidak dikirim dan hitungan hari dimulai lagi dari awal.",
+      "Jika Anda tidak bisa memakai ponsel karena bepergian atau dirawat di rumah sakit, pilih <b>[@self_care_pause_row]</b> terlebih dahulu. Di ponsel Anda, pilihan ini ada di layar <b>@nav_connection</b>, pada tombol edit di kartu Anda sendiri."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Saya ingin memastikan email ke orang yang dihubungi berfungsi.",
+     "a": [
+      "Di layar <b>@nav_connection</b> pada ponsel Anda, ketuk tombol edit di kartu Anda sendiri, lalu ketuk <b>[@self_care_test_row]</b>. Email yang sama dengan yang akan diterima orang yang dihubungi dikirim ke <b>email Anda sendiri</b>. Kepada mereka tidak ada yang dikirim.",
+      "Jika tidak ada di kotak masuk, periksa juga folder spam."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Apakah ini membantu jika saya tiba-tiba dalam keadaan darurat?",
+     "a": [
+      "Tidak. “Cek kabar saya” memberi tahu orang yang dihubungi jika berhari-hari tidak ada kabar dari Anda, jadi tidak cocok untuk keadaan darurat. Ini bukan layanan darurat dan tidak otomatis menghubungi layanan darurat. Dalam keadaan darurat, teleponlah sendiri nomor darurat setempat."
+     ]
+    }
+   ],
+   "p": "Di sini, <b>Anda</b> adalah orang yang memakai layanan ini. <b>Orang yang dihubungi</b> adalah orang yang sudah Anda pilih sebelumnya untuk menerima email jika tidak ada kabar dari Anda.",
+   "since": "Tersedia mulai aplikasi versi <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Menghubungkan orang tersayang dan pendamping, serta ganti ponsel",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Kode keamanan orang tersayang sudah dimasukkan di ponsel pendamping, tetapi tidak terhubung.",
+     "a": [
+      "Pendamping sebaiknya memeriksa hal berikut.",
+      {
+       "ul": [
+        "Jika orang tersayang menghapus kode keamanan lalu membuatnya lagi, pendamping harus memasukkan <b>kode yang baru</b>.",
+        "Kode yang dibuat pendamping di ponselnya sendiri tidak akan terhubung.",
+        "Satu pendamping bisa terhubung dengan paling banyak <b>5</b> orang tersayang. Jika pendamping memakai “Cek kabar saya”, ia sendiri dihitung sebagai satu orang."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Jika Anbu dihapus lalu dipasang lagi, apakah harus mulai dari awal?",
+     "a": [
+      "Tidak. Jika dipasang lagi di ponsel yang sama, semuanya kembali seperti semula.",
+      {
+       "ul": [
+        "<b>Ponsel orang tersayang</b>: kode keamanan dan hubungan dengan pendamping kembali.",
+        "<b>Ponsel pendamping</b>: hubungan dengan orang tersayang dan langganan kembali. Namun, nama panggilan dan nomor telepon orang tersayang perlu dimasukkan lagi oleh pendamping di layar <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Saya ganti ponsel baru.",
+     "a": [
+      {
+       "ul": [
+        "<b>Jika orang tersayang yang ganti ponsel</b>: orang tersayang membuat kode keamanan baru di ponsel baru, lalu pendamping memasukkan kode itu di ponselnya untuk terhubung lagi. Setelah itu, pendamping perlu memutus koneksi lama di layar <b>@nav_connection</b>. Jika tidak, pendamping terus menerima notifikasi bahwa kabar orang tersayang tidak datang.",
+        "<b>Jika pendamping yang ganti ponsel</b>: pendamping memasukkan lagi kode keamanan orang tersayang di ponsel baru. Langganan berlanjut jika pendamping mengetuk [@subscription_restore] di ponsel baru dengan akun toko yang sama seperti sebelumnya. Langganan tidak bisa dipindahkan antara Android dan iPhone.",
+        "<b>Jika pemakai “Cek kabar saya” yang ganti ponsel</b>: hentikan dulu layanan di ponsel lama, lalu daftarkan lagi di ponsel baru. Jika dibiarkan aktif di ponsel lama, orang yang dihubungi bisa menerima email."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Saya ingin memutus hubungan antara orang tersayang dan pendamping.",
+     "a": [
+      {
+       "ul": [
+        "<b>Jika pendamping yang memutus</b>: buka layar <b>@nav_connection</b> di ponsel pendamping dan putuskan hanya orang tersayang itu.",
+        "<b>Jika orang tersayang yang memutus</b>: di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b> lalu ketuk [@gs_delete_button]. Hubungan dengan semua pendamping terputus, dan para pendamping diberi tahu."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Biaya dan penghapusan akun",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Siapa yang membayar?",
+     "a": [
+      {
+       "ul": [
+        "<b>Orang tersayang</b>: gratis. Mengirim kabar ke pendamping tidak dikenai biaya.",
+        "<b>Pendamping</b> dan <b>pemakai “Cek kabar saya”</b>: gratis 3 bulan, lalu 9,99 USD per tahun. Orang yang memakai keduanya cukup punya satu langganan. Harga pastinya tertera di toko aplikasi."
+       ]
+      },
+      "Setelah masa uji coba gratis berakhir, <b>tidak ada biaya yang ditagih otomatis.</b> Yang ingin melanjutkan harus berlangganan sendiri di aplikasi Anbu."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Apa yang terjadi jika masa uji coba atau langganan pendamping berakhir?",
+     "a": [
+      "Ponsel pendamping itu tidak lagi menerima notifikasi tentang kabar orang tersayang. <b>Meski orang tersayang mengetuk [@subject_home_emergency_button], pendamping itu tidak menerima notifikasi.</b> Jika pendamping itu juga memakai “Cek kabar saya”, layanan itu ikut berhenti. Semuanya berlanjut saat pendamping berlangganan lagi.",
+      "Ponsel orang tersayang tetap mengirim kabar setiap hari, terlepas dari langganan pendamping."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Saya ingin membatalkan langganan atau menghapus akun.",
+     "a": [
+      "<b>Membatalkan langganan</b>: orang yang berlangganan mengetuk <b>@nav_settings → @settings_manage_subscription</b> di ponselnya sendiri, lalu toko aplikasi terbuka. Pembatalan dilakukan di toko. Menghapus aplikasi atau akun <b>tidak membatalkan langganan</b>, jadi batalkan langganan terlebih dahulu.",
+      "<b>Menghapus akun</b>: dilakukan di layar <b>@nav_settings</b> pada ponsel sendiri. Akun dan semua data orang itu dihapus, dan mendaftar lagi tidak memulai uji coba gratis yang baru."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Apakah harus memasukkan nama atau nomor telepon di Anbu?",
+     "a": [
+      "Tidak. Orang tersayang maupun pendamping tidak perlu mendaftar; keduanya terhubung hanya dengan kode keamanan.",
+      "Nama panggilan yang diberikan pendamping kepada orang tersayang juga disimpan di server agar bisa muncul di notifikasi. Nomor telepon orang tersayang yang dimasukkan pendamping tidak dikirim ke server dan hanya tersimpan di ponsel pendamping.",
+      "Pemakai “Cek kabar saya” memasukkan email, nama panggilan, dan pesan untuk orang yang dihubungi. Isinya disimpan terenkripsi di server."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Saat bepergian ke luar negeri",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Apa yang perlu dilakukan orang tersayang di luar negeri?",
+     "a": [
+      "Setelah tiba, orang tersayang perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu kabarnya mengikuti waktu setempat. Setelah pulang, buka lagi satu kali dengan cara yang sama.",
+      "Jika tidak dibuka, selama satu atau dua hari pertama kabar masih ditunggu menurut waktu negara asal. Karena itu pendamping bisa menerima notifikasi <b>@notifications_level_caution</b> meski orang tersayang baik-baik saja. Semuanya kembali normal dengan sendirinya setelah ponsel orang tersayang mengirim kabar pertama menurut waktu setempat."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Apakah orang tersayang harus mengatur ulang jamnya di tempat tujuan?",
+     "a": [
+      "Tidak. Jika jamnya diatur pukul 18.00, di tempat tujuan pun ponsel orang tersayang mengirimnya sekitar pukul 18.00 waktu setempat."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Apa yang perlu dilakukan pendamping di luar negeri?",
+     "a": [
+      "Jika pendamping mengatur Jam Jangan Ganggu, setelah tiba pendamping perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu jam itu mengikuti waktu setempat. Jika tidak, ponselnya bisa berbunyi tengah malam di sana."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Belum menemukan jawabannya?",
+ "end_p": "Lihat <a href=\"/id/guide.html\">panduan</a> atau <a href=\"/id/#contactForm\">hubungi kami</a>.",
+ "footer_home": "Beranda",
+ "footer_guide": "Panduan",
+ "footer_privacy": "Kebijakan Privasi",
+ "footer_terms": "Ketentuan Layanan",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

@@ -340,7 +340,7 @@ device_id·걸음수·배터리·locale, **긴급 요청 시 위치**(최대 24�
 
 **저장 형식은 `index.html`·`site.js`·두 FAQ 템플릿의 인라인 JS 네 곳이 맞춰야 한다** — `{"code":"ko","t":1786…}`. 문자열만 넣으면 만료 판정이 안 돼 같은 고착이 재발한다.
 
-> 참고: `faq.html`·`guide.html`은 `site.js`를 싣지 않는다. 그래서 여닫기와 언어 저장을 **두 템플릿(`_faq-build/template.html`·`guide-template.html`)의 인라인 `<script>`가 각자 갖는다** — 홈과 같은 동작이지만 코드는 별개라 한쪽만 고치면 조용히 갈린다. 저장에는 `.lang-option`의 `data-lang` 속성이 필요하므로 `common.py`의 `switcher()`에서 그 속성을 빼지 말 것. (2026-09-20 이전에는 그쪽 스위처가 언어를 저장하지 않았다.)
+> 참고: `faq.html`·`guide.html`은 `site.js`를 싣지 않는다. 그래서 여닫기와 언어 저장을 **`_faq-build/lang-menu.js` 한 벌을 두 페이지에 인라인한다** — 홈과 같은 동작이지만 코드는 별개라 한쪽만 고치면 조용히 갈린다. 저장에는 `.lang-option`의 `data-lang` 속성이 필요하므로 `common.py`의 `switcher()`에서 그 속성을 빼지 말 것. (2026-09-20 이전에는 그쪽 스위처가 언어를 저장하지 않았다.)
 >
 > 앱은 개인정보·이용약관을 `/{기기언어}/…`로 직접 열어 이 라우터를 타지 않는다. 설정 하단 `www.averic.co.kr`만 루트로 오며 `averic.co.kr`로 301된다(같은 오리진이라 저장값이 갈리지 않는다).
 
@@ -437,42 +437,37 @@ python3 build_preview.py   # preview/index.html 재생성
 
 ## FAQ · 사용설명 페이지 (`_faq-build/`)
 
-앱 사용자용 페이지 **두 종**을 만든다 — `{lang}/faq.html`(문제 해결)과 `{lang}/guide.html`(안전 코드로 가족과 연결하는 방법, 애니메이션). **상세 명세는 [`_faq-build/PRD-FAQ.md`](_faq-build/PRD-FAQ.md)** — 아래는 요약이다.
+앱 사용자용 페이지 **두 종**을 만든다 — `{lang}/faq.html`(문제 해결)과 `{lang}/guide.html`(안전 코드로 연결하기 + 나를 위한 안부 서비스, 영상·실제 앱 화면). **상세 명세는 [`_faq-build/PRD-FAQ.md`](_faq-build/PRD-FAQ.md)** — 아래는 요약이다.
 
-> ⚠️ 폴더 이름이 `_faq-build`지만 **두 페이지를 함께 만든다.** 나누지 않은 이유는 앱 문구 추출(`app-strings.json`)·언어 목록·앱 화면 복제 CSS(`mockup.css`)를 공유하기 때문이다 — 폴더를 나누면 그 셋이 두 벌이 되어 어긋나고, 그건 FAQ가 스크린샷을 버린 이유와 같은 문제다.
+> 2026-12-24에 두 페이지를 새로 만들었다(앱 2.0.0 기준). 그 전의 HTML/CSS 목업·9단계 애니메이션·`mockup.css`·`guide-mockup.css`·`STEPS`는 모두 없앴다.
 
 ```
 _faq-build/                    # 게시 제외
 ├── PRD-FAQ.md                 # 명세 (이 폴더의 권위)
-├── extract_strings.py         # 앱 저장소 번역 → JSON
-├── app-strings.json           # 앱 화면 문구. 손으로 고치지 말 것
-├── common.py                  # 두 빌더 공용 (언어 메타·@키 치환·CSS 로딩)
+├── common.py                  # 두 빌더 공용 (언어 메타·CSS 로딩)
 ├── base.css / footer.css      # 사이트 공통 (팔레트·헤더·푸터)
-├── mockup.css                 # 앱 화면 복제 — 두 페이지 공용. 값은 앱 소스와 동일
-├── guide-mockup.css           # 사용설명 전용 복제 (설정·연결 화면, 하단네비, 스낵바)
-├── copy/{lang}.json           # FAQ 질문·답변        + copy/README.md
-├── guide-copy/{lang}.json     # 사용설명 단계 설명
-├── template.html              # FAQ 골격 + 목업
-├── guide-template.html        # 사용설명 골격 + 목업 3종 + 애니메이션 JS
+├── lang-menu.js               # 언어 메뉴 여닫기 (두 페이지에 인라인)
+├── copy/{lang}.json           # FAQ 질문·답변   (ko 가 원문, 나머지는 tr_pages.py 가 만든다)
+├── guide-copy/{lang}.json     # 사용설명 문구   (위와 같음)
+├── page-tr/{lang}.txt         # 19개 언어 번역 원고 — 번역은 여기만 고친다
+├── tr_pages.py                # page-tr → copy·guide-copy (줄 수·태그·@키가 원문과 다르면 오류)
+├── template.html / guide-template.html
 ├── build_faq.py               # → ../{lang}/faq.html
-└── build_guide.py             # → ../{lang}/guide.html
+├── build_guide.py             # → ../{lang}/guide.html + ../media/guide/{lang}/*.webp
+└── extract_strings.py         # 앱 번역 → app-strings.json (홈 목업이 쓴다)
 ```
 
-- **CSS를 나눠 둔 이유**: 앱 화면 복제 값(기기 폭 373, `#00685E`, 코드 42px 등)이 두 템플릿에 복붙되면 한쪽만 고쳐져 어긋난다. 각 템플릿은 자기 **본문 마크업**만 갖고 CSS는 같은 파일을 인라인한다.
-- **`mockup.css`를 고칠 때는 FAQ도 함께 재빌드해 확인할 것** — 두 페이지가 공유한다.
-- **사용설명 단계 수는 `guide-template.html`의 `STEPS`(JS)가 정한다.** `guide-copy`의 `steps` 배열 길이가 다르면 `build_guide.py`가 exit 1 한다(번호와 화면이 따로 놀기 때문).
-- **플랫폼 토글(`#pf`)은 2026-08-31에 제거됐다.** 확인 창 단계에서 Android/iPhone 탭으로 두 개의 `.dlg`(`data-pf`)를 갈아 끼우던 장치다. 앱이 iOS 전용 경고 카드를 없애 **두 플랫폼 다이얼로그가 같아지면서** 보여줄 차이가 사라졌다(NSE 트리거 2026-08-22 + 피기백 08-29로 iPhone도 탭 없이 자동 전송된다). 다시 플랫폼별 화면이 필요해지면 마크업(`.dlg[data-pf]` + `#pf`)과 JS 세 곳(`render()`의 표시 분기, 클릭 핸들러, `platform` 변수)을 함께 되살려야 한다 — ⚠️ **엘리먼트만 넣고 JS를 빠뜨리거나 그 반대면 `$('pf')`가 null이라 스크립트가 통째로 죽는다.**
-
-- **스크린샷을 쓰지 않는다.** 앱 UI를 HTML/CSS로 재현하고, 앱 화면 문구는 앱 번역 파일에서 추출한다 — 20개 언어가 공짜이고, 앱 문구가 바뀌어도 낡지 않는다(근거는 PRD §1).
-- **문장이 두 종류다.** 앱 화면 문구는 `app-strings.json`(추출), 질문·답변과 단계 설명은 `copy/`·`guide-copy/{lang}.json`(직접 작성). 카피에서 앱 문구를 인용할 때는 **`@키`**를 쓰며 **번역하지 않는다** — 번역하면 앱 화면과 어긋난다.
+- **문구 고치는 순서**: 한국어는 `copy/ko.json`·`guide-copy/ko.json`, 다른 언어는 `page-tr/{lang}.txt` → `python3 tr_pages.py <언어…>` → 두 빌더. json을 직접 고치면 다음 `tr_pages.py`에서 덮인다.
+- **FAQ·사용설명은 사람을 분명히 부른다**: "대상자"/"보호자"로 부르고 누가·누구 폰에서·누구에게를 생략하지 않는다(2026-12-24 사용자 지시). 번역도 같다.
+- **앱 문구 인용은 `@키`**(앱 번역 파일을 직접 읽는다), 알림 문구는 `@push_*`(서버 `i18n/messages.py`). 번역하지 않는다.
+- **사용설명의 화면 그림**은 영상 프로젝트(`_shorts-build/3d-guide/shots/`)에서 뽑은 실제 앱 화면이다. 자르는 위치와 강조 상자는 `shots/<언어>/rects.json`에서 계산한다. PNG는 커밋하지 않으므로, PNG가 없는 컴퓨터에서는 이미 있는 webp를 그대로 쓴다.
+- **사용설명 상단 영상 두 편**(`app-howto-3d`·`self-care-3d`)은 `publish.json`에 유튜브 ID가 있고 포스터 jpg가 있는 언어에만 나온다. 없으면 빌더가 ⚠로 알린다.
 - **언어 목록과 국기는 `i18n/build.py`의 `META`/`ORDER`/`FLAG`를 임포트해 쓴다.** 복제하면 어긋난다. **faq.html·guide.html의 스위처는 `build_faq.py`/`build_guide.py`가 직접 만들고 링크는 `/{code}/faq.html`로** 건다(홈으로 보내지 말 것). (`build.py`의 `patch_inplace()`는 홈 단일화 이후 미사용이다.)
 - **언어 UI는 홈과 같은 드롭다운이다**(2026-09-20). 그전에는 20개 언어를 헤더에 가로로 펼쳤는데, 좁은 화면에서 3줄로 접히며 헤더 밖으로 155px 삐져나와 본문을 덮었다 — 드롭다운이 그 원인을 없앴다(헤더 133px → 63px). 클래스(`.lang-toggle`/`.lang-menu`/`.lang-option`)는 홈과 같지만 **CSS는 `base.css`에 따로 있다**: 홈은 히어로 위 투명 헤더라 밝은 글자가 기본인데 이 페이지들은 흰 헤더라, 홈의 `.scrolled` 변형을 기본값으로 가져왔다. 홈 값을 그대로 복사하면 흰 바탕에 흰 글자가 된다.
 - **언어 추가는 `copy/`·`guide-copy/`에 파일을 넣는 것으로 끝난다** — 빌더는 폴더에 있는 언어만 생성하며 스크립트를 고칠 필요가 없다. 스위처·`hreflang`도 같은 기준이라 없는 언어를 링크해 404를 내지 않는다.
 - **홈 본문은 이제 한 곳만 고친다** — `i18n/template.html`(마크업) + `i18n/translations.json`(문구) → `python3 i18n/build.py`. 예전에는 ko/en이 손으로 쓴 페이지라 세 곳을 따로 고쳐야 했고, 그래서 조용히 어긋났다(예: `nav_guide` 링크). 2026-08-07에 ko/en 카피를 `translations.json`으로 옮겨 20개 언어를 모두 템플릿에서 생성하도록 통합했다 — 이주 직후 en은 손으로 쓴 원본과 **바이트 단위로 동일**했고 18개 언어도 무변화였다. ⚠️ **`{lang}/index.html`은 산출물이다 — 직접 수정 금지.** ⚠️ `translations.json`은 `{언어: {키: 값}}` 구조에 `indent=1`이라, 스크립트로 키를 추가할 때 형식을 유지하지 않으면 diff가 2600줄로 부푼다.
 - ⚠️ **헤더 링크는 그 언어의 페이지가 실제로 있을 때만 넣는다.** 20개 언어 헤더에 먼저 링크를 걸면 아직 카피가 없는 언어가 404가 된다. FAQ·사용설명 모두 현재 20개 언어가 다 있다.
 - `{lang}/faq.html`·`{lang}/guide.html`은 산출물 — 직접 수정 금지, 항상 재빌드.
-- **FAQ의 주제는 안전 홈 화면 안내 3개 + 해외여행 섹션이다**(2026-09-25). 휴면(자동 권한 해제) 섹션·칩·목업 모달은 앱이 그 다이얼로그를 없애 함께 삭제했다. ⚠️ **해외여행 섹션은 `.cols` 그리드 밖**(`{{TRAVEL}}`)에 목업 없이 렌더한다 — 안에 두면 sticky 안전 홈 목업이 옆에 붙어 "화면 어딘가에 여행 설정이 있다"로 읽힌다. 카피는 `copy/{lang}.json`의 최상위 `travel`. ⚠️ 이 섹션의 "도착해서 앱을 한 번 열어 주세요"는 **시간대 동기화가 들어간 앱 버전이 출시된 뒤에만 참**이다 — 그 전에 push하지 말 것. 상세는 PRD-FAQ §2.
-
 ```bash
 cd _faq-build
 python3 extract_strings.py   # 앱 문구가 바뀌었을 때만 (실패 시 exit 1)

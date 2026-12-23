@@ -1,0 +1,217 @@
+# guide
+Cách dùng Anbu — kết nối bằng mã an toàn và dịch vụ “Tự báo bình an”
+Xem cách kết nối với người thân bằng mã an toàn, và cách “Tự báo bình an” giúp bạn tự chăm lo cho mình khi sống một mình, qua video và màn hình thật của ứng dụng.
+Hướng dẫn sử dụng
+Cách dùng Anbu
+Cài ứng dụng trên điện thoại của người thân và của bạn, rồi kết nối một lần bằng <strong>mã an toàn</strong> là xong. Hãy xem video 1 phút trước, sau đó làm theo từng bước bên dưới.
+Cách dùng Anbu
+Dịch vụ “Tự báo bình an”
+Kết nối bằng mã an toàn
+Tạo mã trên điện thoại của người thân sẽ báo bình an, rồi nhập mã đó vào điện thoại của bạn.
+Điện thoại người thân
+Điện thoại của tôi
+Trong phần cài đặt, nhấn [@gs_enable_button]
+Nút này nằm trên cùng của thẻ <b>@nav_settings</b> ở cuối màn hình.
+Nhấn [@gs_enable_confirm]
+Mã an toàn được tạo ngay.
+Gửi mã sang điện thoại của bạn
+Nút bên trái để sao chép, nút bên phải để chia sẻ. Người thân cũng có thể đọc mã qua điện thoại.
+Chọn có cho xem số bước hay không
+Mở <b>[@schedule_row_subtitle]</b>, phía dưới có một công tắc. Lúc đầu công tắc tắt (ẩn số bước) và có thể đổi bất cứ lúc nào.
+Trên điện thoại của bạn sẽ hiện như thế này
+Ẩn
+Chỉ hiện mức vận động thay cho số bước (như “Năng động”, “Nên vận động thêm”).
+Hiện
+Hiện cả số bước hằng ngày và biểu đồ.
+Ở màn hình chính, nhấn [@add_subject_button]
+Thẻ của người thân sẽ nằm ở đây.
+Nhập mã đã nhận
+<b>Dấu gạch nối (-) được tự động thêm vào.</b> Chữ thường sẽ đổi thành chữ in hoa.
+Đặt tên gọi
+Một tên bạn dễ nhận ra, như “Mẹ”. Tên này cũng hiện trong thông báo.
+Nhập số điện thoại và nhấn [@add_subject_connect]
+Bạn có thể để trống số điện thoại. Nếu nhập, bạn có thể gọi ngay khi cần; số chỉ được lưu trên điện thoại của bạn.
+Đã kết nối
+Thẻ của người thân hiện trên màn hình chính.
+Sau khi kết nối
+Người thân không cần làm gì thêm.
+Mỗi ngày một lần, tự động
+Khoảng giờ đã đặt, tin bình an của người thân sẽ đến điện thoại của bạn. Giờ được đổi trên điện thoại của người thân, trong <b>[@schedule_row_subtitle]</b>.
+Không thấy tin bình an, chúng tôi sẽ báo cho bạn
+Nếu quá giờ đã đặt 2 tiếng mà vẫn chưa có tin bình an, bạn sẽ nhận được thông báo. Hãy gọi cho người thân, nếu mọi việc ổn thì nhấn <b>[@guardian_confirm_safety]</b>.
+Khi khẩn cấp: [@subject_home_emergency_button]
+Khi người thân tự nhấn nút này, bạn nhận được thông báo ngay kèm vị trí hiện tại.
+Dịch vụ “Tự báo bình an”
+Dù sống một mình, bạn vẫn có thể tự chăm lo cho mình. Không cần ai khác dùng ứng dụng, và ngày thường không ai bị liên hệ.
+Dùng được từ phiên bản ứng dụng <b>2.0.0</b>.
+Dịch vụ chăm lo cho bạn như thế này
+Khi bạn sinh hoạt như thường ngày
+Nếu bạn dùng điện thoại hoặc có vận động, <b>sẽ không có thông báo nào được gửi.</b>
+Khi suốt một ngày không vận động và không dùng điện thoại
+<b>Điện thoại của chính bạn</b> sẽ hỏi mỗi ngày xem bạn có ổn không.
+Trước khi liên hệ người khác
+Chúng tôi cũng hỏi bạn trước <b>qua email</b>, phòng khi điện thoại bị hỏng hoặc bị mất.
+Khi đến ngày bạn chọn mà vẫn không có tin của bạn
+9 giờ sáng hôm sau, lời nhắn bạn đã viết sẽ được gửi qua email đến <b>những người bạn đã chọn</b>.
+Nhấn <b>[@self_care_show_ok_button]</b> trong thông báo hoặc email là được xác nhận ngay, và số ngày được đếm lại từ đầu.
+Cách bắt đầu
+Trong phần cài đặt, nhấn [@self_care_title]
+Nếu chưa kết nối với ai, bạn cũng có thể bắt đầu từ phong thư trên màn hình chính.
+Chọn sau bao nhiêu ngày thì liên hệ
+Từ 2 đến 90 ngày. Bạn có thể đổi sau.
+Nhập email của bạn và người sẽ được liên hệ
+Email của bạn được xác nhận bằng mã. Người sẽ được liên hệ có thể là gia đình, bạn bè hay hàng xóm, tối đa 5 người.
+Viết biệt danh và lời nhắn
+Lời nhắn được gửi đúng như bạn viết. Nên ghi nơi có thể tìm bạn hoặc cách liên lạc với bạn.
+Đồng ý và nhấn [@common_start]
+Nhấn [@self_care_preview] để xem nội dung người sẽ được liên hệ nhận được. Dịch vụ bắt đầu chăm lo cho bạn ngay từ hôm nay.
+Điều nên biết
+Người sẽ được liên hệ <b>chỉ nhận email vào ngày thật sự cần</b>. Khi bạn thêm họ, không có gì được gửi đi.
+Khi không dùng được điện thoại vì đi xa hoặc nằm viện, hãy chọn trước <b>[@self_care_pause_row]</b>.
+Miễn phí 3 tháng, sau đó 9,99 USD mỗi năm. Đây là cùng một gói đăng ký với việc nhận tin bình an của người thân, không tốn thêm phí.
+Email, biệt danh và lời nhắn được mã hóa khi lưu và bị xóa ngay khi bạn ngừng dịch vụ.
+@self_care_not_emergency
+Đây là màn hình thật của ứng dụng. Mã, tên và email chỉ là ví dụ.
+Nếu còn thắc mắc, hãy xem <a href="/ko/faq.html">câu hỏi thường gặp</a>.
+# faq
+Câu hỏi thường gặp — Anbu
+Giải đáp về tin bình an đến muộn, thông báo Chú ý và Cảnh báo, số bước, yêu cầu giúp đỡ và vị trí, “Tự báo bình an”, đổi điện thoại, chi phí và đi nước ngoài.
+Câu hỏi thường gặp
+Bạn muốn biết điều gì?
+Nhấn vào câu hỏi để xem câu trả lời. Cách kết nối lần đầu có trong <a href="/ko/guide.html">hướng dẫn sử dụng</a>, kèm video.
+Trước hết, chúng tôi gọi hai người như sau
+Người thân
+Người <b>gửi</b> tin bình an. Điện thoại của người thân tự động báo bình an mỗi ngày. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại người thân”.
+Người chăm sóc
+Người <b>nhận</b> tin bình an của người thân. Không nhất thiết phải là người trong gia đình. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại của tôi”.
+Một người có thể vừa là người chăm sóc vừa là người thân.
+Chủ đề
+Tin bình an của người thân đến muộn hoặc không đến
+Đã quá giờ đã đặt mà chưa thấy tin bình an của người thân.
+Điện thoại của người thân gửi tin bình an vào <b>khoảng</b> giờ đã đặt. Nếu điện thoại đang tiết kiệm pin thì có thể muộn hơn một chút.
+Nếu quá giờ đã đặt <b>2 tiếng</b> mà vẫn chưa có, điện thoại của người chăm sóc sẽ nhận thông báo <b>@notifications_level_caution</b>. Khi đó, người chăm sóc hãy gọi điện cho người thân.
+Nếu điện thoại của người thân tắt nguồn hoặc mất mạng, điện thoại không thể gửi tin bình an. Khi được bật và có mạng trở lại, điện thoại sẽ tự gửi.
+Điện thoại của người thân hiện thông báo “@push_subject_safety_net_title”.
+Nghĩa là tin bình an hôm nay của người thân chưa đến được người chăm sóc. <b>Khi người thân nhấn vào thông báo này một lần</b>, điện thoại của người thân sẽ gửi ngay. Thông báo “@offline_alarm_title” cũng vậy.
+Nếu điện thoại của người thân đang mất mạng, hãy kết nối internet trước rồi nhấn vào thông báo.
+Người thân có phải luôn mở ứng dụng Anbu không?
+Không. Dù ứng dụng Anbu đã đóng, điện thoại của người thân vẫn tự động báo bình an mỗi ngày. Người thân không phải nhấn nút nào cả.
+Tuy nhiên, trong hai trường hợp sau, điện thoại của người thân không thể tự gửi.
+<b>Điện thoại Android</b>: người thân đã “buộc dừng” ứng dụng Anbu trong phần cài đặt điện thoại. Khi người thân mở lại ứng dụng Anbu, việc gửi sẽ tiếp tục.
+<b>iPhone</b>: người thân đã tắt thông báo của ứng dụng Anbu. Khi người thân bật lại thông báo, điện thoại sẽ tự gửi trở lại.
+Điện thoại Android của người thân hiện dòng “@stability_battery_warning_short”.
+Trên điện thoại của người thân, nhấn vào dòng này, nhấn [@permission_hibernation_go_to_settings] trong cửa sổ hiện ra rồi thay đổi theo hướng dẫn ở đó. Sau khi đổi xong, dòng này sẽ biến mất.
+Làm vậy thì điện thoại của người thân báo bình an ổn định hơn, kể cả khi đang tiết kiệm pin. Tên các mục cài đặt có thể hơi khác nhau tùy điện thoại.
+Tôi muốn đổi giờ gửi tin bình an.
+Chỉ đổi được trên <b>điện thoại của người thân</b>. Trên điện thoại của người thân, mở <b>@nav_settings → @gs_safety_code_button</b> rồi nhấn <b>[@schedule_row_subtitle]</b>. Có thể chọn giờ bất kỳ trước 10 giờ tối.
+Điện thoại của người chăm sóc không đổi được giờ báo bình an của người thân.
+Thông báo Chú ý, Cảnh báo, Khẩn cấp gửi cho người chăm sóc
+Thông báo Chú ý, Cảnh báo và Khẩn cấp khác nhau thế nào?
+Nếu không có tin bình an của người thân, hoặc có tin nhưng không có ghi nhận vận động, và việc này kéo dài nhiều ngày, thông báo trên điện thoại của người chăm sóc sẽ tăng một mức mỗi ngày.
+Ngày đầu: <b>@notifications_level_caution</b>
+Ngày thứ hai: <b>@notifications_level_warning</b>
+Từ ngày thứ ba: <b>@notifications_level_urgent</b>. Người chăm sóc được báo mỗi ngày cho đến khi xác nhận người thân bình an.
+Nếu người thân tự nhấn [@subject_home_emergency_button], người chăm sóc sẽ nhận thông báo khẩn cấp ngay, bất kể ngày nào.
+Đã có tin bình an của người thân nhưng lại ghi là không có vận động.
+Nghĩa là điện thoại của người thân đã gửi tin bình an, nhưng hôm đó không có ghi nhận người thân đi bộ hay dùng điện thoại. Điều này cũng có thể xảy ra khi người thân ra ngoài mà để điện thoại ở nhà. Người chăm sóc hãy liên lạc thử với người thân.
+Người thân vẫn ổn mà điện thoại của người chăm sóc vẫn hiện Chú ý, Cảnh báo hoặc Khẩn cấp. Làm sao để hết?
+Có ba cách để thẻ của người thân trên điện thoại của người chăm sóc trở lại bình thường. <b>Chỉ cần làm một cách</b>.
+<b>Người thân</b> mở ứng dụng Anbu một lần trên điện thoại của mình.
+<b>Người chăm sóc</b> gọi điện hoặc đến thăm để biết chắc người thân bình an, rồi nhấn <b>[@guardian_confirm_safety]</b> trên thẻ của người thân ở điện thoại của người chăm sóc. Nếu có nhiều người chăm sóc, những người khác cũng được báo là đã xác nhận.
+<b>Cũng có thể để nguyên như vậy.</b> Dù đang hiện Chú ý, Cảnh báo hay Khẩn cấp, nếu hôm sau tin bình an của người thân đến bình thường thì mọi thứ sẽ tự trở lại bình thường.
+Thông báo khẩn cấp do người thân nhấn [@subject_home_emergency_button] thì khác. Thông báo đó không mất đi chỉ vì người thân mở ứng dụng Anbu. Đừng chờ tin bình an tiếp theo: người chăm sóc hãy liên lạc ngay với người thân để xác nhận, rồi mới nhấn [@guardian_confirm_safety].
+Khi nào có thông báo điện thoại của người thân sắp hết pin?
+Khi điện thoại của người thân gửi tin bình an mà pin dưới 20%, người chăm sóc sẽ được báo.
+Nếu sau đó tin bình an bị gián đoạn, ngày đầu người chăm sóc được báo rằng điện thoại của người thân có lẽ đã hết pin và tắt nguồn. Nếu hôm sau vẫn không có tin, người chăm sóc sẽ nhận thông báo <b>@notifications_level_caution</b>.
+Tôi là người chăm sóc và không muốn nhận thông báo ban đêm.
+Trên điện thoại của người chăm sóc, mở <b>@nav_settings → @settings_notification</b> rồi bật <b>[@notification_settings_dnd]</b>. Trong khoảng giờ đã đặt, điện thoại của người chăm sóc không đổ chuông, và các thông báo đến trong lúc đó có thể xem ở màn hình [@nav_notification].
+<b>Thông báo khẩn cấp vẫn đổ chuông trong giờ không làm phiền.</b>
+Danh sách ở màn hình [@nav_notification] trên điện thoại của người chăm sóc được xóa vào nửa đêm mỗi ngày.
+Số bước của người thân
+Điện thoại của người chăm sóc hiện “@guardian_steps_private” thay cho số bước của người thân.
+Nghĩa là người thân đang chọn không cho người chăm sóc xem số bước. Lúc đầu ai cũng ở chế độ ẩn, và người chăm sóc chỉ thấy mức vận động như “Năng động”.
+<b>Chỉ người thân</b> mới quyết định được có cho xem số bước hay không. Trên điện thoại của người thân, nhấn <b>[@schedule_row_subtitle]</b> rồi bật <b>“@share_steps_title”</b>, số bước sẽ hiện trên điện thoại của người chăm sóc.
+Người thân đã cho xem số bước nhưng điện thoại của người chăm sóc không hiện.
+Có thể quyền truy cập số bước đang tắt trên điện thoại của người thân. Trên điện thoại của người thân, hãy mở <b>@nav_settings → @gs_safety_code_button</b>. Nếu có dòng chữ đỏ bên dưới mã an toàn, hãy nhấn vào đó và cho phép truy cập số bước.
+Dù quyền này đang tắt, tin bình an của người thân vẫn đến được người chăm sóc.
+Số bước trong thông báo ít hơn số bước người thân thật sự đã đi.
+Thông báo gửi cho người chăm sóc ghi số bước của người thân từ 0 giờ hôm đó <b>đến lúc điện thoại của người thân gửi tin bình an</b>. Số bước đi sau đó không nằm trong thông báo này.
+Người chăm sóc xem được những gì về người thân?
+Người chăm sóc xem được mức vận động của người thân, lượng pin điện thoại của người thân và lần cuối xác nhận bình an. Nếu người thân cho xem số bước thì thấy cả số bước.
+Người chăm sóc không thấy người thân đã dùng ứng dụng nào, liên lạc với ai hay đã đi đâu.
+Yêu cầu giúp đỡ và vị trí của người thân
+Khi người thân nhấn [@subject_home_emergency_button] thì chuyện gì xảy ra?
+Điện thoại của người thân sẽ hỏi lại một lần nữa có thật sự muốn gửi không. Khi người thân đồng ý, <b>tất cả người chăm sóc</b> đang dùng thử miễn phí hoặc đang đăng ký sẽ nhận thông báo khẩn cấp kèm vị trí hiện tại của người thân. Người thân cũng có thể viết thêm một lời nhắn ngắn.
+Nếu người thân cũng đã thêm người sẽ được liên hệ trong “Tự báo bình an”, người thân có thể chọn gửi cho người chăm sóc hay cho những người đó. Những người đó sẽ nhận qua email.
+<b>Anbu không phải dịch vụ cấp cứu và không tự động gọi cấp cứu.</b> Khi nguy cấp, người thân hoặc người chăm sóc hãy trực tiếp gọi số khẩn cấp tại địa phương.
+Nút [@subject_home_emergency_button] trên điện thoại của người thân không nhấn được.
+Nghĩa là hiện không có người chăm sóc nào nhận được yêu cầu giúp đỡ của người thân. Có thể chưa có người chăm sóc nào được kết nối, hoặc thời gian dùng thử hay gói đăng ký của tất cả người chăm sóc đã hết.
+Nếu người thân cũng dùng “Tự báo bình an” và đã thêm người sẽ được liên hệ, ở vị trí đó sẽ có nút <b>[@self_care_send_button]</b>. Khi người thân nhấn nút này, những người đó sẽ nhận được email.
+Thông báo khẩn cấp mà người chăm sóc nhận được không có nút [@notifications_view_location].
+Nếu quyền vị trí của ứng dụng Anbu đang tắt trên điện thoại của người thân, người chăm sóc chỉ nhận được thông báo khẩn cấp, không có vị trí của người thân.
+Trên điện thoại của người thân, hãy xem bên dưới nút [@subject_home_emergency_button]. Nếu có dòng chữ đỏ, hãy nhấn vào đó và cho phép truy cập vị trí.
+Tôi là người thân. Không có gì gấp nhưng tôi muốn cho người chăm sóc biết mình đang ở đâu.
+Khi tin bình an của người thân đến được người chăm sóc, <b>điện thoại của người thân</b> sẽ hiện thông báo “@nse_delivered_title”. Khi người thân <b>nhấn giữ hoặc mở rộng</b> thông báo đó, nút <b>@nse_delivered_action</b> sẽ hiện ra. Nhấn nút này thì vị trí hiện tại của người thân được gửi một lần cho người chăm sóc.
+Những lúc khác, Anbu có theo dõi vị trí của người thân không?
+Không. Anbu chỉ lấy vị trí của người thân một lần khi người thân yêu cầu giúp đỡ hoặc tự gửi vị trí.
+Vị trí người thân đã gửi sẽ bị xóa khỏi máy chủ sau nửa đêm. Tuy nhiên, nếu người chăm sóc nhấn [@saved_location_save_button] trên bản đồ, một vị trí gần nhất của người thân sẽ được giữ lại trên điện thoại của người chăm sóc đó.
+Nếu người thân cũng dùng “Tự báo bình an”, vị trí gần nhất người thân đã gửi được mã hóa và lưu trên máy chủ 30 ngày để đưa vào email gửi người sẽ được liên hệ. Trong lúc chưa có tin của người thân, vị trí này được giữ quá 30 ngày, cho đến khi email đó được gửi đi.
+Dịch vụ “Tự báo bình an”
+Dịch vụ này khác gì với việc kết nối với người chăm sóc?
+Khi kết nối với người chăm sóc, tin bình an của bạn được gửi cho người chăm sóc <b>mỗi ngày</b>. Người chăm sóc cũng phải cài ứng dụng Anbu.
+“Tự báo bình an” ngày thường không báo cho ai cả. Email chỉ được gửi đến người sẽ được liên hệ <b>khi đến ngày bạn chọn mà vẫn không có tin của bạn</b>. Bạn có thể dùng cả hai cùng lúc.
+Người sẽ được liên hệ có phải cài Anbu không?
+Không. Họ chỉ cần có địa chỉ email. Khi bạn thêm họ, không có gì được gửi đến họ.
+Nếu sau này có người nhận email và không muốn nhận nữa, họ có thể chọn ngừng nhận ở cuối email. Ứng dụng Anbu của bạn sẽ hiện điều đó, khi ấy bạn hãy chọn người khác.
+Tôi lo email sẽ được gửi đến người sẽ được liên hệ dù tôi vẫn ổn.
+Trước khi gửi email cho người sẽ được liên hệ, Anbu <b>hỏi bạn trước</b>: mỗi ngày bằng thông báo trên điện thoại, và cả qua email. Nếu bạn dùng điện thoại như thường ngày hoặc nhấn [@self_care_show_ok_button] trong thông báo, sẽ không có email nào được gửi và số ngày được đếm lại từ đầu.
+Khi không dùng được điện thoại vì đi xa hoặc nằm viện, hãy chọn trước <b>[@self_care_pause_row]</b>. Trên điện thoại của bạn, mục này nằm ở màn hình <b>@nav_connection</b>, trong nút chỉnh sửa trên thẻ của chính bạn.
+Tôi muốn kiểm tra email gửi người sẽ được liên hệ có hoạt động không.
+Ở màn hình <b>@nav_connection</b> trên điện thoại của bạn, nhấn nút chỉnh sửa trên thẻ của chính bạn rồi nhấn <b>[@self_care_test_row]</b>. Email giống hệt email họ sẽ nhận được gửi đến <b>email của chính bạn</b>. Họ không nhận được gì.
+Nếu không thấy trong hộp thư đến, hãy xem cả thư mục thư rác.
+Khi tôi đột ngột gặp nguy cấp, dịch vụ này có giúp được không?
+Không. “Tự báo bình an” báo cho người bạn đã chọn khi nhiều ngày liền không có tin của bạn, nên không phù hợp với tình huống nguy cấp. Đây không phải dịch vụ cấp cứu và không tự động gọi cấp cứu. Khi nguy cấp, hãy trực tiếp gọi số khẩn cấp tại địa phương.
+Ở đây, <b>bạn</b> là người dùng dịch vụ này. <b>Người sẽ được liên hệ</b> là những người bạn đã chọn trước để nhận email khi không có tin của bạn.
+Dùng được từ phiên bản ứng dụng <b>2.0.0</b>.
+Kết nối người thân với người chăm sóc và đổi điện thoại
+Đã nhập mã an toàn của người thân vào điện thoại của người chăm sóc nhưng không kết nối được.
+Người chăm sóc hãy kiểm tra những điều sau.
+Nếu người thân đã xóa mã an toàn rồi tạo lại, người chăm sóc phải nhập <b>mã mới</b> của người thân.
+Nếu nhập mã do người chăm sóc tự tạo trên điện thoại của mình thì sẽ không kết nối được.
+Một người chăm sóc có thể kết nối tối đa <b>5</b> người thân. Nếu người chăm sóc dùng “Tự báo bình an”, chính người đó cũng được tính là một người.
+Nếu xóa Anbu rồi cài lại thì có phải làm lại từ đầu không?
+Không. Nếu cài lại trên cùng điện thoại, mọi thứ sẽ trở lại như trước.
+<b>Điện thoại của người thân</b>: mã an toàn và kết nối với người chăm sóc được giữ nguyên.
+<b>Điện thoại của người chăm sóc</b>: kết nối với người thân và gói đăng ký được giữ nguyên. Tuy nhiên, người chăm sóc cần nhập lại tên gọi và số điện thoại của người thân ở màn hình <b>@nav_connection</b>.
+Tôi đã đổi điện thoại mới.
+<b>Nếu người thân đổi điện thoại</b>: người thân tạo mã an toàn mới trên điện thoại mới, và người chăm sóc nhập mã đó vào điện thoại của mình để kết nối lại. Người chăm sóc hãy ngắt kết nối cũ của người thân ở màn hình <b>@nav_connection</b>. Nếu không, người chăm sóc sẽ tiếp tục nhận thông báo là không có tin bình an của người thân.
+<b>Nếu người chăm sóc đổi điện thoại</b>: người chăm sóc nhập lại mã an toàn của người thân trên điện thoại mới. Gói đăng ký được tiếp tục khi người chăm sóc nhấn [@subscription_restore] trên điện thoại mới với cùng tài khoản cửa hàng như trước. Không thể chuyển gói đăng ký giữa Android và iPhone.
+<b>Nếu người dùng “Tự báo bình an” đổi điện thoại</b>: hãy ngừng dịch vụ trên điện thoại cũ trước, rồi thiết lập lại dịch vụ trên điện thoại mới. Nếu để nguyên trên điện thoại cũ, email có thể được gửi đến người sẽ được liên hệ.
+Tôi muốn ngắt kết nối giữa người thân và người chăm sóc.
+<b>Khi người chăm sóc ngắt</b>: mở màn hình <b>@nav_connection</b> trên điện thoại của người chăm sóc và chỉ ngắt kết nối với người thân đó.
+<b>Khi người thân ngắt</b>: trên điện thoại của người thân, mở <b>@nav_settings → @gs_safety_code_button</b> rồi nhấn [@gs_delete_button]. Kết nối với tất cả người chăm sóc sẽ bị ngắt, và họ được báo là kết nối đã bị ngắt.
+Chi phí và xóa tài khoản
+Ai là người trả phí?
+<b>Người thân</b>: miễn phí. Báo bình an cho người chăm sóc không tốn tiền.
+<b>Người chăm sóc</b> và <b>người dùng “Tự báo bình an”</b>: miễn phí 3 tháng, sau đó 9,99 USD mỗi năm. Một người dùng cả hai cũng chỉ cần một gói đăng ký. Số tiền chính xác được hiển thị trên cửa hàng.
+Khi hết thời gian dùng thử, <b>không có khoản tiền nào tự động bị trừ.</b> Ai muốn dùng tiếp phải tự đăng ký trong ứng dụng Anbu.
+Khi thời gian dùng thử hoặc gói đăng ký của người chăm sóc hết thì sao?
+Điện thoại của người chăm sóc đó không còn nhận thông báo về tin bình an của người thân. <b>Dù người thân nhấn [@subject_home_emergency_button], người chăm sóc đó cũng không nhận được thông báo.</b> Nếu người chăm sóc đó cũng đang dùng “Tự báo bình an” thì dịch vụ đó cũng dừng. Khi đăng ký lại, tất cả sẽ tiếp tục.
+Điện thoại của người thân vẫn báo bình an mỗi ngày, không phụ thuộc vào gói đăng ký của người chăm sóc.
+Tôi muốn hủy gói đăng ký hoặc xóa tài khoản.
+<b>Hủy gói đăng ký</b>: người đã đăng ký nhấn <b>@nav_settings → @settings_manage_subscription</b> trên điện thoại của mình để mở cửa hàng. Việc hủy được thực hiện ở cửa hàng. Xóa ứng dụng hoặc tài khoản <b>không hủy gói đăng ký</b>, vì vậy hãy hủy gói trước.
+<b>Xóa tài khoản</b>: người muốn xóa thực hiện ở màn hình <b>@nav_settings</b> trên điện thoại của mình. Tài khoản và toàn bộ dữ liệu của người đó bị xóa, và khi đăng ký lại sẽ không có thêm thời gian dùng thử.
+Có phải nhập tên hay số điện thoại vào Anbu không?
+Không. Cả người thân lẫn người chăm sóc đều không cần đăng ký thành viên, chỉ kết nối bằng mã an toàn.
+Tên gọi mà người chăm sóc đặt cho người thân cũng được lưu trên máy chủ để hiện trong thông báo. Số điện thoại của người thân do người chăm sóc nhập không được gửi lên máy chủ mà chỉ lưu trên điện thoại của người chăm sóc.
+Người dùng “Tự báo bình an” nhập email, biệt danh và lời nhắn cho người sẽ được liên hệ. Nội dung này được mã hóa khi lưu trên máy chủ.
+Khi đi nước ngoài
+Người thân đi nước ngoài thì cần làm gì?
+Khi đến nơi, người thân hãy <b>mở ứng dụng Anbu một lần trên điện thoại của mình.</b> Sau đó tin bình an sẽ theo giờ địa phương. Khi về nhà, người thân cũng hãy mở một lần như vậy.
+Nếu người thân không mở, một hai ngày đầu tin bình an vẫn được chờ theo giờ của nước xuất phát. Vì vậy người chăm sóc có thể nhận thông báo <b>@notifications_level_caution</b> dù người thân vẫn bình an. Khi điện thoại của người thân gửi tin bình an đầu tiên theo giờ địa phương, mọi thứ sẽ tự trở lại bình thường.
+Người thân có phải đặt lại giờ ở nơi đến không?
+Không. Nếu đã đặt 6 giờ tối thì ở nơi đến, điện thoại của người thân cũng gửi vào khoảng 6 giờ tối theo giờ địa phương.
+Người chăm sóc đi nước ngoài thì cần làm gì?
+Nếu người chăm sóc đã đặt giờ không làm phiền, khi đến nơi hãy <b>mở ứng dụng Anbu một lần trên điện thoại của người chăm sóc.</b> Khi đó giờ không làm phiền sẽ theo giờ địa phương. Nếu không mở, điện thoại có thể đổ chuông giữa đêm ở nơi đến.
+Bạn chưa tìm thấy câu trả lời?
+Hãy xem <a href="/ko/guide.html">hướng dẫn sử dụng</a> hoặc <a href="/ko/#contactForm">liên hệ với chúng tôi</a>.

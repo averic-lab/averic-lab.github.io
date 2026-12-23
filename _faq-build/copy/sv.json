@@ -1,164 +1,400 @@
 {
-  "lang_name": "Svenska",
-  "meta_title": "När incheckningen inte kommer fram — Anbu",
-  "meta_desc": "Vad du kan kontrollera när en incheckning kommer försent, eller när steg och plats inte följer med.",
-  "page_eyebrow": "Vanliga frågor",
-  "page_title": "När incheckningen inte kommer fram",
-  "page_lead": "Ibland kommer incheckningen försent, eller så saknas steg och plats. I de flesta fall räcker det att <strong>slå på en behörighet i avsändarens telefon</strong>.",
-  "mockup_caption": "För tydlighetens skull visas alla tre meddelanden tillsammans på en och samma skärm. I verkligheten visas de ett i taget, bara när de gäller, och försvinner när saken är åtgärdad.",
-  "mockup_hint": "Visa var det finns på skärmen",
-  "back_to_answer": "Tillbaka till svaret",
-  "spot_all": "Hela skärmen",
-  "spot_battery": "Incheckningen dröjer",
-  "spot_activity": "Inga steg",
-  "spot_location": "Ingen plats",
-  "sections": [
+ "meta_title": "Vanliga frågor — Anbu",
+ "meta_desc": "Svar om sena incheckningar, aviseringarna Observera och Varning, steg, hjälpbegäran och plats, ”Trygghetskoll för mig”, mobilbyte, pris och utlandsresor.",
+ "eyebrow": "Vanliga frågor",
+ "title": "Vad vill du veta?",
+ "lead": "Tryck på en fråga för att se svaret. Hur ni kopplar ihop er första gången visas i <a href=\"/sv/guide.html\">användarguiden</a>, med video.",
+ "who_h": "Först: så här kallar vi de två personerna",
+ "who_1_t": "Närstående",
+ "who_1_d": "Den som <b>skickar</b> incheckningen. Den närståendes mobil skickar den varje dag av sig själv. I användarguiden är det personen med ”Närståendes mobil”.",
+ "who_2_t": "Kontaktperson",
+ "who_2_d": "Den som <b>får</b> den närståendes incheckning. Det behöver inte vara någon i familjen. I användarguiden är det personen med ”Min mobil”.",
+ "who_note": "En och samma person kan vara både kontaktperson och närstående.",
+ "toc_h": "Ämnen",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Den närståendes incheckning är sen eller uteblir",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Incheckningen kommer försent",
-      "dialog": {
-        "lead": "Ett tryck på det gula meddelandet öppnar det här fönstret direkt.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Jag får ofta aviseringen ”💗 Bekräfta att allt är bra” i telefonen. Det verkar som att sändningen sker först när jag öppnar appen.",
-          "q2": "Min familj fick en avisering <b>”@notifications_level_caution”</b> med texten <b>”@noti_caution_missing_body”</b>",
-          "a": [
-            "För att spara batteri saktar Android ner eller stoppar appar som används sällan. Anbu körs kort en gång om dagen omkring den inställda tiden för att skicka incheckningen — gäller den här begränsningen <strong>kan den inställda tiden missas, och incheckningen komma mycket sent.</strong> Aviseringen ovan visas i sådana fall.",
-            "Om ingen incheckning kommit in <strong>två timmar efter den inställda tiden</strong> får familjen aviseringen ovan. Det kan inträffa även när avsändaren mår alldeles utmärkt och det bara var sändningen som blev försenad.",
-            "Öppna appen i avsändarens telefon och se efter högst upp om det gula meddelandet <b>”@stability_battery_warning_short”</b> står där. Ett tryck leder direkt till inställningarna, och när begränsningen väl är borttagen försvinner meddelandet."
-          ]
-        },
-        {
-          "q": "Varför är bara det här meddelandet gult?",
-          "a": [
-            "Det betyder att incheckningarna inte har upphört helt, utan <strong>bara kan bli försenade</strong>. Meddelanden i rött betyder att en funktion verkligen är blockerad."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Den inställda tiden har passerat men den närståendes incheckning har inte kommit.",
+     "a": [
+      "Den närståendes mobil skickar incheckningen <b>runt</b> den inställda tiden. Om mobilen är i energisparläge kan det dröja lite längre.",
+      "Har det gått <b>2 timmar</b> efter den inställda tiden utan incheckning får kontaktpersonens mobil en avisering på nivån <b>@notifications_level_caution</b>. Då bör kontaktpersonen ringa den närstående.",
+      "Om den närståendes mobil är avstängd eller saknar internet kan den inte skicka någon incheckning. När den är på och uppkopplad igen skickas incheckningen av sig själv."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Stegen visas inte",
-      "dialog": {
-        "lead": "Ett tryck på det röda meddelandet öppnar <strong>Androids egen behörighetsförfrågan</strong>. Det räcker att godkänna där.<br>Har du däremot redan nekat flera gånger visar Android inte längre den förfrågan. Då visas fönstret nedan i stället.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "På min anhörigas kort står <b>”@guardian_steps_private”</b> i stället för antal steg, och aviseringarna visar inte heller några steg.",
-          "a": [
-            "Det betyder att avsändaren har <strong>valt att inte visa sina steg</strong>. Det är inget behörighetsproblem, därför visas inte heller något rött meddelande. I stället för steg ser familjen bara en aktivitetsnivå, till exempel <b>”@guardian_activity_active”</b>.",
-            "När man börjar använda appen delas stegen inte. Om du vill visa dem trycker du på <b>[@schedule_row_subtitle]</b> i avsändarens telefon och slår på <b>”@share_steps_title”</b>. Det går inte att ändra från familjens telefon."
-          ]
-        },
-        {
-          "q": "Min anhörigas steg visas inte. Aviseringen ”Du gick N steg i dag” kommer aldrig.",
-          "a": [
-            "Dagens incheckning har <strong>dagens antal steg</strong> med sig, så att familjen ser hur mycket rörelse det blivit. Är behörigheten avstängd i avsändarens telefon <strong>kommer incheckningen fram som vanligt, men stegen saknas.</strong>",
-            "Öppna appen i den telefonen och se efter under säkerhetskoden om det röda meddelandet <b>”@gs_activity_permission_denied_warning”</b> står där. Ett tryck begär behörigheten på nytt."
-          ]
-        },
-        {
-          "q": "Tittar ni på något mer än stegen?",
-          "a": [
-            "Endast antalet steg skickas. Vi kontrollerar varken var någon har varit eller vilka appar som använts."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "På den närståendes mobil visas aviseringen ”@push_subject_safety_net_title”.",
+     "a": [
+      "Det betyder att den närståendes incheckning ännu inte har nått kontaktpersonen i dag. <b>Om den närstående trycker en gång på aviseringen</b> skickar mobilen incheckningen direkt. Samma sak gäller aviseringen ”@offline_alarm_title”.",
+      "Om den närståendes mobil saknade internet, anslut den först och tryck sedan på aviseringen."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Nödanropet kom utan plats",
-      "dialog": {
-        "lead": "Ett tryck på det röda meddelandet öppnar <strong>Androids egen behörighetsförfrågan</strong>. Det räcker att godkänna där.<br>Har du däremot redan nekat flera gånger visar Android inte längre den förfrågan. Då visas fönstret nedan i stället.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Jag fick ett nödanrop, men aviseringen har ingen knapp [@notifications_view_location].",
-          "a": [
-            "Platsbehörighet krävs <strong>för att den aktuella platsen ska skickas med</strong> när nödknappen trycks in. Utan den når nödaviseringen fortfarande hela familjen, men var personen befinner sig följer inte med.",
-            "Öppna appen i avsändarens telefon och se efter under knappen [@subject_home_emergency_button] om ett rött meddelande står där. Ett tryck begär behörigheten på nytt."
-          ]
-        },
-        {
-          "q": "Följs min plats hela tiden?",
-          "a": [
-            "Nej. Under normala förhållanden samlar vi inte in någon plats alls. Först när [@subject_home_emergency_button] trycks in, eller när personen trycker på en incheckningsavisering för att själv skicka platsen, hämtas <strong>platsen i just det ögonblicket en enda gång</strong> och förmedlas till familjen; den platsen raderas från vår server vid midnatt samma dag. Om du däremot använder tjänsten ”Trygghetskoll för mig” sparas den senaste platsen krypterad i 30 dagar för att tas med i mejlet till de personer du valt (medan dagar utan incheckning räknas, tills de har kontaktats). Om familjen trycker på [@saved_location_save_button] på kartan sparas bara den senaste platsen i deras telefon."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Övrigt",
-      "items": [
-        {
-          "q": "Jag tryckte på meddelandet, men inställningsskärmen öppnades inte som den ska.",
-          "a": [
-            "Inställningsskärmens namn och placering skiljer sig något mellan tillverkare. Öppna Inställningar, sök upp <b>Anbu</b> och kontrollera avsnittet för behörigheter direkt."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "När du reser utomlands",
-    "items": [
+     "id": "late-close",
+     "q": "Måste den närstående ha Anbu-appen öppen hela tiden?",
+     "a": [
+      "Nej. Även när Anbu-appen är stängd skickar den närståendes mobil incheckningen av sig själv varje dag. Den närstående behöver inte trycka på någon knapp.",
+      "I de här två fallen kan den närståendes mobil däremot inte skicka incheckningen av sig själv.",
       {
-        "q": "Efter att jag kommit fram utomlands fick min familj aviseringen ”@notifications_level_caution”.",
-        "a": [
-          "Incheckningen skickas enligt den <strong>lokala tid</strong> som telefonen visar. Men under de första en eller två dagarna efter att du kommit till ett annat land har den nya tiden ännu inte förts vidare, så incheckningen väntas fortfarande enligt tiden i landet du lämnade. På grund av tidsskillnaden <strong>ser det ut som om incheckningen inte har kommit</strong>: familjen kan få en avisering, och din egen telefon kan visa en påminnelse mitt i natten.",
-          "Du mår bra – det är bara tiden som inte stämmer. När den första incheckningen skickas enligt lokal tid blir allt normalt igen av sig självt."
-        ]
-      },
-      {
-        "q": "Kan jag förhindra det i förväg?",
-        "a": [
-          "När du kommit fram, <strong>öppna Anbu-appen en gång.</strong> I samma stund som du öppnar den förs den nya tiden vidare, och därefter följer incheckningen den lokala tiden. Öppna den också en gång när du kommer hem igen.",
-          "Om du har ställt in tider för Stör ej, öppna också appen en gång när du kommit fram. Då anpassas tiden då du valt att inte få aviseringar (till exempel 22:00 till 07:00) efter den lokala tiden. Annars gäller fortfarande tiden i avreselandet, och aviseringar kan ringa mitt i natten eller vara tysta under dagen."
-        ]
-      },
-      {
-        "q": "Måste jag ändra tiden för incheckningen när jag reser?",
-        "a": [
-          "Nej. Den inställda tiden gäller <strong>där du befinner dig just nu</strong>. Har du valt 18:00 skickas incheckningen även på resan omkring kl. 18:00 lokal tid."
-        ]
+       "ul": [
+        "<b>Android-mobil</b>: den närstående har tvingat Anbu-appen att stoppa i mobilens inställningar. Det fungerar igen när den närstående öppnar Anbu-appen.",
+        "<b>iPhone</b>: den närstående har stängt av aviseringarna för Anbu-appen. Det fungerar igen när den närstående slår på dem."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "På den närståendes Android-mobil visas ”@stability_battery_warning_short”.",
+     "img": "battery",
+     "a": [
+      "Tryck på texten på den närståendes mobil, tryck på [@permission_hibernation_go_to_settings] i fönstret som öppnas och ändra inställningarna så som det står där. Därefter försvinner texten.",
+      "Då skickar den närståendes mobil incheckningen mer tillförlitligt även i energisparläge. Inställningarnas namn skiljer sig lite mellan olika mobiler."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Hur ändrar man tiden då incheckningen skickas?",
+     "a": [
+      "Det går bara på den <b>närståendes mobil</b>. Öppna <b>@nav_settings → @gs_safety_code_button</b> där och tryck på <b>[@schedule_row_subtitle]</b>. Du kan välja vilken tid som helst före 22.00.",
+      "På kontaktpersonens mobil går det inte att ändra den närståendes tid."
+     ]
+    }
+   ]
   },
-  "footer_home": "Hem",
-  "footer_privacy": "Integritetspolicy",
-  "footer_terms": "Användarvillkor",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Observera, Varning och Brådskande: aviseringar till kontaktpersonen",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Vad är skillnaden mellan Observera, Varning och Brådskande?",
+     "a": [
+      "Om den närståendes incheckning uteblir, eller kommer men utan registrerad aktivitet, och det fortsätter flera dagar i rad, höjs aviseringen på kontaktpersonens mobil en nivå per dag.",
+      {
+       "ul": [
+        "Första dagen: <b>@notifications_level_caution</b>",
+        "Andra dagen: <b>@notifications_level_warning</b>",
+        "Från tredje dagen: <b>@notifications_level_urgent</b>. Kontaktpersonen får en avisering varje dag tills det är bekräftat att allt är bra med den närstående."
+       ]
+      },
+      "Om den närstående själv trycker på [@subject_home_emergency_button] får kontaktpersonen direkt en brådskande avisering, oavsett dag."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Den närståendes incheckning kom, men det står att det inte finns någon aktivitet.",
+     "a": [
+      "Den närståendes mobil skickade incheckningen, men den dagen finns inga steg och ingen mobilanvändning registrerad. Det kan också hända om den närstående gått ut och lämnat mobilen hemma. Kontaktpersonen bör höra av sig till den närstående."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Allt är bra med den närstående, men kontaktpersonens mobil visar fortfarande Observera, Varning eller Brådskande. Hur får man bort det?",
+     "a": [
+      "Det finns tre sätt att få den närståendes kort på kontaktpersonens mobil att bli normalt igen. Det räcker med <b>ett av dem</b>.",
+      {
+       "ul": [
+        "<b>Den närstående</b> öppnar Anbu-appen en gång på sin egen mobil.",
+        "<b>Kontaktpersonen</b> ringer eller besöker den närstående för att se att allt är bra och trycker sedan på <b>[@guardian_confirm_safety]</b> på den närståendes kort på kontaktpersonens mobil. Finns det flera kontaktpersoner får även de andra veta det.",
+        "<b>Det går också bra att låta det vara.</b> Även om Observera, Varning eller Brådskande visas blir allt normalt av sig själv om den närståendes incheckning kommer som vanligt nästa dag."
+       ]
+      },
+      "Det är annorlunda när den närstående har tryckt på [@subject_home_emergency_button]. Den brådskande aviseringen försvinner inte bara för att den närstående öppnar Anbu-appen. Vänta inte på nästa incheckning: kontaktpersonen ska kontakta den närstående direkt, se till att allt är bra och först därefter trycka på [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "När får man veta att den närståendes batteri är lågt?",
+     "a": [
+      "Kontaktpersonen får veta det om batteriet är under 20 % när den närståendes mobil skickar incheckningen.",
+      "Om incheckningarna sedan uteblir får kontaktpersonen första dagen veta att den närståendes mobil troligen har stängts av på grund av tomt batteri. Kommer ingen incheckning nästa dag heller får kontaktpersonen en avisering på nivån <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Jag är kontaktperson och vill inte ha aviseringar på natten.",
+     "a": [
+      "Öppna <b>@nav_settings → @settings_notification</b> på kontaktpersonens mobil och slå på <b>[@notification_settings_dnd]</b>. Under den tiden är kontaktpersonens mobil tyst, och det som kommit in finns på sidan [@nav_notification].",
+      "<b>Brådskande aviseringar låter även under Stör ej-tiderna.</b>",
+      "Listan på sidan [@nav_notification] på kontaktpersonens mobil töms varje dag vid midnatt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Den närståendes steg",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "På kontaktpersonens mobil står det ”@guardian_steps_private” i stället för den närståendes steg.",
+     "a": [
+      "Den närstående har valt att inte visa sina steg för kontaktpersonen. Från början är de dolda för alla, och kontaktpersonen ser bara aktivitetsnivån, till exempel ”Aktiv”.",
+      "<b>Bara den närstående</b> kan bestämma om stegen ska visas. Tryck på <b>[@schedule_row_subtitle]</b> på den närståendes mobil och slå på <b>”@share_steps_title”</b>, så syns stegen på kontaktpersonens mobil."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "Den närstående visar sina steg, men de syns inte på kontaktpersonens mobil.",
+     "img": "steps",
+     "a": [
+      "Behörigheten för steg kan vara avstängd på den närståendes mobil. Öppna <b>@nav_settings → @gs_safety_code_button</b> där. Om det finns en röd text under säkerhetskoden, tryck på den och tillåt åtkomst till stegen.",
+      "Även utan den behörigheten kommer den närståendes incheckning fram till kontaktpersonen."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "Aviseringen visar färre steg än den närstående faktiskt har gått.",
+     "a": [
+      "Aviseringen till kontaktpersonen visar den närståendes steg från midnatt <b>tills den närståendes mobil skickade incheckningen</b>. Steg efter det ingår inte i den aviseringen."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Vad kan kontaktpersonen se om den närstående?",
+     "a": [
+      "Kontaktpersonen ser den närståendes aktivitetsnivå, batterinivån i den närståendes mobil och när den senaste incheckningen kom. Om den närstående visar sina steg syns även de.",
+      "Kontaktpersonen ser inte vilka appar den närstående har använt, vem den närstående har haft kontakt med eller var den närstående har varit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Den närståendes hjälpbegäran och plats",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Vad händer när den närstående trycker på [@subject_home_emergency_button]?",
+     "a": [
+      "Den närståendes mobil frågar en gång till om det verkligen ska skickas. Om den närstående bekräftar får <b>alla kontaktpersoner</b> med provperiod eller prenumeration en brådskande avisering med den närståendes aktuella plats. Den närstående kan också skriva ett kort meddelande.",
+      "Om den närstående även har lagt till personer att kontakta i ”Trygghetskoll för mig” kan den närstående välja vem som ska få det: kontaktpersonerna eller de personerna. De senare får ett mejl.",
+      "<b>Anbu är ingen räddningstjänst och larmar inte automatiskt.</b> I en nödsituation måste den närstående eller kontaktpersonen själv ringa det lokala nödnumret."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Knappen [@subject_home_emergency_button] på den närståendes mobil går inte att trycka på.",
+     "a": [
+      "Det betyder att det just nu inte finns någon kontaktperson som kan ta emot den närståendes hjälpbegäran. Antingen är ingen kontaktperson ihopkopplad än, eller så har provperioden eller prenumerationen gått ut för alla.",
+      "Om den närstående även använder ”Trygghetskoll för mig” och har lagt till personer att kontakta visas knappen <b>[@self_care_send_button]</b> där. När den närstående trycker på den får personerna ett mejl."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "Den brådskande aviseringen till kontaktpersonen saknar knappen [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Om platsbehörigheten för Anbu-appen är avstängd på den närståendes mobil får kontaktpersonen bara den brådskande aviseringen, utan plats.",
+      "Titta under knappen [@subject_home_emergency_button] på den närståendes mobil. Om det finns en röd text, tryck på den och tillåt åtkomst till platsen."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Jag är den närstående. Det är inte bråttom, men jag vill visa min kontaktperson var jag är nu.",
+     "a": [
+      "När den närståendes incheckning har nått kontaktpersonen visas aviseringen ”@nse_delivered_title” på den <b>närståendes mobil</b>. Om den närstående <b>håller den intryckt eller fäller ut den</b> visas knappen <b>@nse_delivered_action</b>. Den skickar den närståendes aktuella plats en gång till kontaktpersonen."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Följer Anbu den närståendes plats resten av tiden?",
+     "a": [
+      "Nej. Anbu kontrollerar den närståendes plats en enda gång, och bara när den närstående ber om hjälp eller själv skickar sin plats.",
+      "En skickad plats raderas från servern efter midnatt. Men om kontaktpersonen trycker på [@saved_location_save_button] på kartan sparas den närståendes senaste plats i den kontaktpersonens mobil.",
+      "Om den närstående även använder ”Trygghetskoll för mig” sparas den senast skickade platsen krypterad på servern i 30 dagar, så att den kan tas med i mejlet till personerna att kontakta. Så länge ingen har hört av den närstående sparas den längre än 30 dagar, tills det mejlet har skickats."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Tjänsten ”Trygghetskoll för mig”",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Vad är skillnaden mot att vara ihopkopplad med en kontaktperson?",
+     "a": [
+      "Om du är ihopkopplad med en kontaktperson får den personen din incheckning <b>varje dag</b>. Kontaktpersonen måste också installera Anbu-appen.",
+      "”Trygghetskoll för mig” meddelar ingen vanliga dagar. Personerna att kontakta får ett mejl <b>bara om ingen har hört av dig till den dag du valt</b>. Du kan använda båda samtidigt."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Måste personerna att kontakta också installera Anbu?",
+     "a": [
+      "Nej. Det räcker med en e-postadress. Inget skickas till dem när du lägger till dem.",
+      "Om någon som fått mejlet inte vill ha fler kan personen välja det längst ner i mejlet. Din Anbu-app visar det, så välj då någon annan."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Jag är orolig för att ett mejl ska skickas till personerna att kontakta fast allt är bra.",
+     "a": [
+      "Innan Anbu mejlar personerna att kontakta frågar appen <b>dig först</b>: varje dag med en avisering på mobilen och även via e-post. Om du använder mobilen som vanligt eller trycker på [@self_care_show_ok_button] i aviseringen skickas inget mejl, och dagarna börjar räknas om från början.",
+      "Om du inte kan använda mobilen på grund av en resa eller sjukhusvistelse, välj <b>[@self_care_pause_row]</b> i förväg. Det finns på sidan <b>@nav_connection</b> på din mobil, under redigeringsknappen på ditt eget kort."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Jag vill kontrollera att mejlet till personerna att kontakta fungerar.",
+     "a": [
+      "Tryck på redigeringsknappen på ditt eget kort på sidan <b>@nav_connection</b> i din mobil och sedan på <b>[@self_care_test_row]</b>. Samma mejl som personerna skulle få skickas till <b>din egen e-post</b>. Inget skickas till dem.",
+      "Om du inte ser det i inkorgen, titta även i skräpposten."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Hjälper det om jag plötsligt hamnar i en nödsituation?",
+     "a": [
+      "Nej. ”Trygghetskoll för mig” meddelar personerna du valt när ingen har hört av dig på flera dagar, så tjänsten passar inte för nödsituationer. Den är ingen räddningstjänst och larmar inte automatiskt. Ring själv det lokala nödnumret i en nödsituation."
+     ]
+    }
+   ],
+   "p": "<b>Du</b> är här den som använder tjänsten. <b>Personer att kontakta</b> är de som du i förväg har valt ska få ett mejl om ingen hör av dig.",
+   "since": "Finns från appversion <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Koppla ihop närstående och kontaktperson, och byta mobil",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Jag skrev in den närståendes säkerhetskod på kontaktpersonens mobil, men det går inte att koppla ihop.",
+     "a": [
+      "Kontaktpersonen kan kontrollera följande.",
+      {
+       "ul": [
+        "Om den närstående har raderat säkerhetskoden och skapat en ny måste kontaktpersonen skriva in den <b>nya koden</b>.",
+        "En kod som kontaktpersonen har skapat på sin egen mobil fungerar inte.",
+        "En kontaktperson kan koppla ihop sig med högst <b>5</b> närstående. Om kontaktpersonen använder ”Trygghetskoll för mig” räknas även hen som en av dem."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Måste jag börja om från början om jag raderar Anbu och installerar appen igen?",
+     "a": [
+      "Nej. På samma mobil blir allt som det var när du installerar appen igen.",
+      {
+       "ul": [
+        "<b>Den närståendes mobil</b>: säkerhetskoden och kopplingen till kontaktpersonerna kommer tillbaka.",
+        "<b>Kontaktpersonens mobil</b>: kopplingarna till närstående och prenumerationen kommer tillbaka. Namn och telefonnummer till de närstående måste kontaktpersonen dock skriva in igen på sidan <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Jag har bytt mobil.",
+     "a": [
+      {
+       "ul": [
+        "<b>Om den närstående har bytt mobil</b>: den närstående skapar en ny säkerhetskod på den nya mobilen och kontaktpersonen skriver in den på sin mobil. Kontaktpersonen bör sedan ta bort den gamla kopplingen på sidan <b>@nav_connection</b>. Annars fortsätter det komma aviseringar om att den närståendes incheckning uteblir.",
+        "<b>Om kontaktpersonen har bytt mobil</b>: kontaktpersonen skriver in den närståendes säkerhetskod igen på den nya mobilen. Prenumerationen fortsätter om kontaktpersonen där trycker på [@subscription_restore] med samma butikskonto som tidigare. En prenumeration kan inte flyttas mellan Android och iPhone.",
+        "<b>Om någon som använder ”Trygghetskoll för mig” har bytt mobil</b>: avsluta först tjänsten på den gamla mobilen och ställ sedan in den på den nya. Om den är kvar på den gamla mobilen kan personerna att kontakta få ett mejl."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Jag vill avsluta kopplingen mellan den närstående och kontaktpersonen.",
+     "a": [
+      {
+       "ul": [
+        "<b>Om kontaktpersonen avslutar den</b>: öppna sidan <b>@nav_connection</b> på kontaktpersonens mobil och koppla bort bara den närstående.",
+        "<b>Om den närstående avslutar den</b>: öppna <b>@nav_settings → @gs_safety_code_button</b> på den närståendes mobil och tryck på [@gs_delete_button]. Kopplingen till alla kontaktpersoner avslutas, och de får veta det."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Pris och att radera kontot",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Vem betalar?",
+     "a": [
+      {
+       "ul": [
+        "<b>Närstående</b>: gratis. Det kostar inget att skicka incheckningar till en kontaktperson.",
+        "<b>Kontaktpersoner</b> och <b>de som använder ”Trygghetskoll för mig”</b>: 3 månader gratis, därefter 9,99 USD per år. Den som använder båda behöver bara en prenumeration. Det exakta priset visas i butiken."
+       ]
+      },
+      "När provperioden är slut <b>dras inga pengar automatiskt.</b> Den som vill fortsätta måste själv starta en prenumeration i Anbu-appen."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Vad händer när kontaktpersonens provperiod eller prenumeration går ut?",
+     "a": [
+      "Den kontaktpersonens mobil får inte längre aviseringar om den närståendes incheckningar. <b>Även om den närstående trycker på [@subject_home_emergency_button] får den kontaktpersonen ingen avisering.</b> Om kontaktpersonen också använde ”Trygghetskoll för mig” stannar även den tjänsten. Allt fortsätter när kontaktpersonen prenumererar igen.",
+      "Den närståendes mobil fortsätter att skicka incheckningar varje dag, oavsett kontaktpersonens prenumeration."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Jag vill säga upp prenumerationen eller radera mitt konto.",
+     "a": [
+      "<b>Säga upp prenumerationen</b>: den som prenumererar trycker på <b>@nav_settings → @settings_manage_subscription</b> på sin egen mobil och kommer då till butiken. Uppsägningen görs där. Prenumerationen <b>sägs inte upp</b> när du tar bort appen eller kontot, så säg upp den först.",
+      "<b>Radera kontot</b>: det görs på den egna mobilen på sidan <b>@nav_settings</b>. Personens konto och alla uppgifter raderas, och det blir ingen ny provperiod om man registrerar sig igen."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Måste man ange namn eller telefonnummer i Anbu?",
+     "a": [
+      "Nej. Varken den närstående eller kontaktpersonen registrerar sig; de kopplas ihop enbart med säkerhetskoden.",
+      "Namnet som kontaktpersonen ger den närstående sparas även på servern så att det kan visas i aviseringar. Den närståendes telefonnummer skickas inte till servern utan sparas bara i kontaktpersonens mobil.",
+      "Den som använder ”Trygghetskoll för mig” anger e-post, smeknamn och ett meddelande till personerna att kontakta. Uppgifterna sparas krypterade på servern."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Resor utomlands",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Vad ska den närstående göra utomlands?",
+     "a": [
+      "Efter ankomsten bör den närstående <b>öppna Anbu-appen en gång på sin egen mobil.</b> Då följer incheckningen lokal tid. Öppna appen en gång till på samma sätt efter hemkomsten.",
+      "Om den närstående inte öppnar appen väntas incheckningen de första en eller två dagarna fortfarande enligt tiden hemma. Kontaktpersonen kan därför få en avisering på nivån <b>@notifications_level_caution</b> fast allt är bra. Det blir normalt av sig själv när den närståendes mobil skickar sin första incheckning enligt lokal tid."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Måste den närstående ställa in tiden igen under resan?",
+     "a": [
+      "Nej. Om incheckningen är inställd på 18.00 skickar den närståendes mobil den runt 18.00 lokal tid även på resmålet."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Vad ska kontaktpersonen göra utomlands?",
+     "a": [
+      "Om kontaktpersonen har ställt in Stör ej-tider bör hen efter ankomsten <b>öppna Anbu-appen en gång på sin mobil.</b> Då följer Stör ej-tiderna lokal tid. Annars kan mobilen låta mitt i natten där."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Hittade du inte svaret?",
+ "end_p": "Se <a href=\"/sv/guide.html\">användarguiden</a> eller <a href=\"/sv/#contactForm\">kontakta oss</a>.",
+ "footer_home": "Hem",
+ "footer_guide": "Användarguide",
+ "footer_privacy": "Integritetspolicy",
+ "footer_terms": "Användarvillkor",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

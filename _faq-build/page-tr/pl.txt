@@ -1,0 +1,217 @@
+# guide
+Jak korzystać z Anbu — łączenie kodem bezpieczeństwa i „Sprawdzanie, co u mnie”
+Jak połączyć się z bliskimi kodem bezpieczeństwa i jak „Sprawdzanie, co u mnie” dba o Ciebie, gdy mieszkasz samotnie — z filmami i prawdziwymi ekranami aplikacji.
+Instrukcja
+Jak korzystać z Anbu
+Zainstaluj aplikację na telefonie bliskiej osoby i na swoim, a potem połącz je jeden raz <strong>kodem bezpieczeństwa</strong>. Najpierw obejrzyj minutowy film, a potem wykonaj kroki poniżej.
+Jak korzystać z Anbu
+Usługa „Sprawdzanie, co u mnie”
+Łączenie kodem bezpieczeństwa
+Utwórz kod na telefonie bliskiej osoby, która będzie wysyłać znak życia, a potem wpisz go na swoim telefonie.
+Telefon bliskiej osoby
+Mój telefon
+W ustawieniach naciśnij [@gs_enable_button]
+Znajdziesz to na samej górze zakładki <b>@nav_settings</b> na dole ekranu.
+Naciśnij [@gs_enable_confirm]
+Kod bezpieczeństwa powstaje od razu.
+Wyślij kod na swój telefon
+Lewy przycisk kopiuje kod, prawy go udostępnia. Kod można też podyktować przez telefon.
+Zdecyduj, czy pokazywać kroki
+W <b>[@schedule_row_subtitle]</b> niżej jest przełącznik. Na początku jest wyłączony (kroki ukryte) i można to zmienić w każdej chwili.
+Tak to wygląda na Twoim telefonie
+Ukryte
+Zamiast liczby kroków widać tylko aktywność (na przykład „Wysoka” lub „Niska”).
+Widoczne
+Widać też kroki z każdego dnia i wykres.
+Na ekranie głównym naciśnij [@add_subject_button]
+Tutaj pojawi się karta bliskiej osoby.
+Wpisz otrzymany kod
+<b>Łącznik (-) dodaje się automatycznie.</b> Małe litery zamieniają się w wielkie.
+Wybierz nazwę
+Taką, po której rozpoznasz tę osobę, na przykład „Mama”. Pojawia się też w powiadomieniach.
+Wpisz numer telefonu i naciśnij [@add_subject_connect]
+Numer można pominąć. Dzięki niemu w razie potrzeby zadzwonisz od razu; zostaje tylko na Twoim telefonie.
+Połączono
+Na Twoim ekranie głównym pojawi się karta bliskiej osoby.
+Po połączeniu
+Bliska osoba nie musi robić nic więcej.
+Raz dziennie, samo z siebie
+Około ustawionej godziny znak życia bliskiej osoby dociera na Twój telefon. Godzinę zmienia się na telefonie bliskiej osoby w <b>[@schedule_row_subtitle]</b>.
+Gdy znak życia nie dotrze, damy Ci znać
+Jeśli 2 godziny po ustawionej godzinie nadal nie ma znaku życia w aplikacji Anbu, dostaniesz powiadomienie. Zadzwoń, a gdy wszystko jest dobrze, naciśnij <b>[@guardian_confirm_safety]</b>.
+W pilnej sytuacji: [@subject_home_emergency_button]
+Gdy bliska osoba naciśnie ten przycisk, od razu dostaniesz powiadomienie z jej aktualną lokalizacją.
+Usługa „Sprawdzanie, co u mnie”
+Nawet mieszkając samotnie, możesz zadbać o siebie. Nikt inny nie musi używać aplikacji, a w zwykłe dni nikt nie dostaje żadnej wiadomości.
+Dostępne od wersji aplikacji <b>2.0.0</b>.
+Tak usługa dba o Ciebie
+Gdy wszystko jest jak zwykle
+Gdy używasz telefonu lub jesteś w ruchu, <b>żadne powiadomienia nie są wysyłane.</b>
+Po całej dobie bez aktywności i bez używania telefonu
+<b>Twój własny telefon</b> codziennie pyta, czy wszystko dobrze.
+Zanim powiadomimy kogoś innego
+Najpierw pytamy Ciebie także <b>e-mailem</b> — na wypadek, gdyby telefon się zepsuł albo zgubił.
+Gdy do wybranego dnia nie ma od Ciebie wieści
+Następnego dnia o 9:00 wyślemy e-mailem Twoją wiadomość do <b>wybranych przez Ciebie osób</b>.
+Naciśnij <b>[@self_care_show_ok_button]</b> w powiadomieniu lub e-mailu, a wszystko będzie od razu potwierdzone i liczenie dni zacznie się od nowa.
+Jak zacząć
+W ustawieniach naciśnij [@self_care_title]
+Jeśli nie masz jeszcze nikogo połączonego, możesz też zacząć od koperty na ekranie głównym.
+Wybierz, po ilu dniach kogoś powiadomić
+Od 2 do 90 dni. Później można to zmienić.
+Podaj swój e-mail i osoby do powiadomienia
+Twój e-mail potwierdza się kodem. Osobami do powiadomienia mogą być rodzina, przyjaciele lub sąsiedzi, najwyżej 5.
+Wpisz swój pseudonim i wiadomość
+Zostanie wysłana dokładnie tak, jak ją napiszesz. Warto podać, gdzie Cię szukać lub jak się z Tobą skontaktować.
+Wyraź zgodę i naciśnij [@common_start]
+[@self_care_preview] pokaże, co dostałyby te osoby. Usługa dba o Ciebie już od dziś.
+Warto wiedzieć
+Osoby do powiadomienia dostają e-mail <b>tylko w dniu, gdy to naprawdę potrzebne</b>. Przy dodawaniu nic się do nich nie wysyła.
+Jeśli z powodu podróży lub pobytu w szpitalu nie możesz używać telefonu, wcześniej wybierz <b>[@self_care_pause_row]</b>.
+3 miesiące za darmo, potem 9,99 USD rocznie. To ta sama subskrypcja co przy otrzymywaniu znaku życia od bliskich, bez dopłat.
+E-mail, pseudonim i wiadomość są przechowywane w postaci zaszyfrowanej i usuwane od razu po wyłączeniu usługi.
+@self_care_not_emergency
+To prawdziwe ekrany aplikacji. Kod, imiona i adresy e-mail są przykładowe.
+Więcej znajdziesz w <a href="/ko/faq.html">częstych pytaniach</a>.
+# faq
+Częste pytania — Anbu
+Odpowiedzi o spóźnionym znaku życia, powiadomieniach Uwaga i Ostrzeżenie, krokach, prośbie o pomoc i lokalizacji, usłudze „Sprawdzanie, co u mnie”, zmianie telefonu, cenie i wyjazdach za granicę.
+Częste pytania
+Czego chcesz się dowiedzieć?
+Naciśnij pytanie, aby zobaczyć odpowiedź. Jak połączyć się po raz pierwszy, pokazuje <a href="/ko/guide.html">instrukcja</a> z filmem.
+Najpierw: tak nazywamy te dwie osoby
+Podopieczny
+Osoba, która <b>wysyła</b> znak życia. Telefon podopiecznego codziennie wysyła go sam. W instrukcji to osoba używająca „Telefonu bliskiej osoby”.
+Opiekun
+Osoba, która <b>otrzymuje</b> znak życia podopiecznego. Nie musi być z rodziny. W instrukcji to osoba używająca „Mojego telefonu”.
+Jedna osoba może być jednocześnie opiekunem i podopiecznym.
+Tematy
+Znak życia podopiecznego się spóźnia lub nie przychodzi
+Ustawiona godzina minęła, a znaku życia podopiecznego nie ma.
+Telefon podopiecznego wysyła znak życia <b>około</b> ustawionej godziny. Jeśli jest w trybie oszczędzania energii, może to potrwać nieco dłużej.
+Jeśli <b>2 godziny</b> po ustawionej godzinie nadal go nie ma, telefon opiekuna dostaje powiadomienie <b>@notifications_level_caution</b>. Wtedy opiekun powinien zadzwonić do podopiecznego.
+Jeśli telefon podopiecznego jest wyłączony lub nie ma internetu, nie może wysłać znaku życia. Gdy znów jest włączony i online, wysyła go sam.
+Na telefonie podopiecznego pojawiło się powiadomienie „@push_subject_safety_net_title”.
+To znaczy, że dzisiejszy znak życia podopiecznego nie dotarł jeszcze do opiekuna. <b>Gdy podopieczny raz naciśnie to powiadomienie</b>, jego telefon od razu wyśle znak życia. Tak samo jest z powiadomieniem „@offline_alarm_title”.
+Jeśli telefon podopiecznego nie miał internetu, najpierw połącz go z siecią, a potem naciśnij powiadomienie.
+Czy podopieczny musi mieć ciągle otwartą aplikację Anbu?
+Nie. Nawet gdy aplikacja Anbu jest zamknięta, telefon podopiecznego codziennie sam wysyła znak życia. Podopieczny nie musi niczego naciskać.
+Są jednak dwa przypadki, w których telefon podopiecznego nie może sam wysłać znaku życia.
+<b>Telefon z Androidem</b>: podopieczny wymusił zatrzymanie aplikacji Anbu w ustawieniach telefonu. Wysyłanie wraca, gdy ponownie otworzy aplikację Anbu.
+<b>iPhone</b>: podopieczny wyłączył powiadomienia aplikacji Anbu. Wysyłanie wraca, gdy je ponownie włączy.
+Na telefonie podopiecznego z Androidem widać napis „@stability_battery_warning_short”.
+Na telefonie podopiecznego naciśnij ten napis, w otwartym oknie naciśnij [@permission_hibernation_go_to_settings] i zmień ustawienia zgodnie z opisem. Potem napis znika.
+Dzięki temu telefon podopiecznego pewniej wysyła znak życia także w trybie oszczędzania energii. Nazwy ustawień różnią się nieco w zależności od telefonu.
+Jak zmienić godzinę wysyłania znaku życia?
+Można to zrobić tylko na <b>telefonie podopiecznego</b>. Otwórz na nim <b>@nav_settings → @gs_safety_code_button</b> i naciśnij <b>[@schedule_row_subtitle]</b>. Można wybrać dowolną godzinę przed 22:00.
+Na telefonie opiekuna nie da się zmienić godziny podopiecznego.
+Powiadomienia Uwaga, Ostrzeżenie i Pilne dla opiekuna
+Czym różnią się Uwaga, Ostrzeżenie i Pilne?
+Jeśli znak życia podopiecznego nie przychodzi albo przychodzi bez zapisanej aktywności i trwa to kilka dni z rzędu, powiadomienie na telefonie opiekuna codziennie przechodzi o jeden poziom wyżej.
+Pierwszy dzień: <b>@notifications_level_caution</b>
+Drugi dzień: <b>@notifications_level_warning</b>
+Od trzeciego dnia: <b>@notifications_level_urgent</b>. Opiekun dostaje powiadomienie codziennie, aż potwierdzi się, że u podopiecznego wszystko dobrze.
+Jeśli podopieczny sam naciśnie [@subject_home_emergency_button], opiekun od razu dostaje pilne powiadomienie, bez względu na dzień.
+Znak życia podopiecznego przyszedł, ale jest informacja o braku aktywności.
+Telefon podopiecznego wysłał znak życia, ale tego dnia nie zapisał ani kroków, ani używania telefonu. Zdarza się to też wtedy, gdy podopieczny wyszedł i zostawił telefon w domu. Opiekun powinien skontaktować się z podopiecznym.
+U podopiecznego wszystko dobrze, ale telefon opiekuna nadal pokazuje Uwaga, Ostrzeżenie lub Pilne. Jak to usunąć?
+Są trzy sposoby, by karta podopiecznego na telefonie opiekuna wróciła do normalnego stanu. Wystarczy <b>jeden z nich</b>.
+<b>Podopieczny</b> raz otwiera aplikację Anbu na swoim telefonie.
+<b>Opiekun</b> dzwoni do podopiecznego lub go odwiedza i upewnia się, że wszystko u niego dobrze, a potem na telefonie opiekuna naciska <b>[@guardian_confirm_safety]</b> na karcie podopiecznego. Jeśli opiekunów jest kilku, pozostali też dostają tę informację.
+<b>Można też zostawić to bez zmian.</b> Nawet jeśli widać Uwaga, Ostrzeżenie lub Pilne, wszystko samo wróci do normy, gdy następnego dnia znak życia podopiecznego przyjdzie jak zwykle.
+Inaczej jest, gdy podopieczny nacisnął [@subject_home_emergency_button]. Takie pilne powiadomienie nie znika tylko dlatego, że podopieczny otworzył aplikację Anbu. Nie czekaj na kolejny znak życia: opiekun powinien od razu skontaktować się z podopiecznym, upewnić się, że jest bezpieczny, i dopiero potem nacisnąć [@guardian_confirm_safety].
+Kiedy przychodzi informacja o słabej baterii podopiecznego?
+Opiekun dostaje ją, jeśli bateria ma mniej niż 20% w chwili, gdy telefon podopiecznego wysyła znak życia.
+Jeśli potem znak życia przestaje przychodzić, pierwszego dnia opiekun dowiaduje się, że telefon podopiecznego prawdopodobnie się rozładował i wyłączył. Jeśli następnego dnia nadal nic nie ma, opiekun dostaje powiadomienie <b>@notifications_level_caution</b>.
+Jestem opiekunem i nie chcę powiadomień w nocy.
+Na telefonie opiekuna otwórz <b>@nav_settings → @settings_notification</b> i włącz <b>[@notification_settings_dnd]</b>. W tym czasie telefon opiekuna nie dzwoni, a to, co przyszło, można zobaczyć na ekranie [@nav_notification].
+<b>Pilne powiadomienia dzwonią także w tych godzinach.</b>
+Lista na ekranie [@nav_notification] na telefonie opiekuna jest czyszczona codziennie o północy.
+Kroki podopiecznego
+Na telefonie opiekuna zamiast kroków podopiecznego widać „@guardian_steps_private”.
+Podopieczny nie pokazuje opiekunowi swoich kroków. Na początku u wszystkich są ukryte, a opiekun widzi tylko aktywność, na przykład „Wysoka”.
+<b>Tylko podopieczny</b> może zdecydować, czy je pokazywać. Na telefonie podopiecznego naciśnij <b>[@schedule_row_subtitle]</b> i włącz <b>„@share_steps_title”</b> — wtedy kroki pojawią się na telefonie opiekuna.
+Podopieczny pokazuje kroki, ale nie widać ich na telefonie opiekuna.
+Być może na telefonie podopiecznego dostęp do kroków jest wyłączony. Otwórz na nim <b>@nav_settings → @gs_safety_code_button</b>. Jeśli pod kodem bezpieczeństwa jest czerwony napis, naciśnij go i zezwól na dostęp do kroków.
+Nawet bez tego dostępu znak życia podopiecznego dociera do opiekuna.
+W powiadomieniu jest mniej kroków, niż podopieczny naprawdę zrobił.
+Powiadomienie dla opiekuna pokazuje kroki podopiecznego od północy <b>do chwili, gdy jego telefon wysłał znak życia</b>. Późniejsze kroki nie są w nim ujęte.
+Co opiekun widzi o podopiecznym?
+Opiekun widzi aktywność podopiecznego, poziom baterii jego telefonu i to, kiedy przyszedł ostatni znak życia. Jeśli podopieczny pokazuje kroki, opiekun widzi także je.
+Opiekun nie widzi, jakich aplikacji używał podopieczny, z kim się kontaktował ani gdzie był.
+Prośba podopiecznego o pomoc i jego lokalizacja
+Co się dzieje, gdy podopieczny naciśnie [@subject_home_emergency_button]?
+Telefon podopiecznego jeszcze raz pyta, czy na pewno wysłać. Jeśli podopieczny potwierdzi, <b>wszyscy opiekunowie</b> z okresem próbnym lub subskrypcją dostają pilne powiadomienie z jego aktualną lokalizacją. Podopieczny może też dopisać krótką wiadomość.
+Jeśli podopieczny dodał też osoby do powiadomienia w usłudze „Sprawdzanie, co u mnie”, może wybrać, kto dostanie prośbę: opiekunowie czy te osoby. Do nich trafia ona e-mailem.
+<b>Anbu nie jest służbą ratunkową i nie wzywa pomocy automatycznie.</b> W nagłym wypadku podopieczny lub opiekun musi sam zadzwonić pod lokalny numer alarmowy.
+Przycisku [@subject_home_emergency_button] na telefonie podopiecznego nie da się nacisnąć.
+To znaczy, że teraz nie ma opiekuna, który mógłby dostać prośbę podopiecznego o pomoc. Albo żaden opiekun nie jest jeszcze połączony, albo wszystkim skończył się okres próbny lub subskrypcja.
+Jeśli podopieczny korzysta też z usługi „Sprawdzanie, co u mnie” i dodał osoby do powiadomienia, w tym miejscu jest przycisk <b>[@self_care_send_button]</b>. Gdy podopieczny go naciśnie, te osoby dostaną e-mail.
+W pilnym powiadomieniu opiekuna nie ma przycisku [@notifications_view_location].
+Jeśli na telefonie podopiecznego aplikacja Anbu nie ma dostępu do lokalizacji, opiekun dostaje tylko pilne powiadomienie, bez lokalizacji podopiecznego.
+Na telefonie podopiecznego spójrz pod przycisk [@subject_home_emergency_button]. Jeśli jest tam czerwony napis, naciśnij go i zezwól na dostęp do lokalizacji.
+Jestem podopiecznym. To nic pilnego, ale chcę pokazać opiekunowi, gdzie teraz jestem.
+Gdy znak życia podopiecznego dotrze do opiekuna, na <b>telefonie podopiecznego</b> pojawia się powiadomienie „@nse_delivered_title”. Gdy podopieczny je <b>przytrzyma lub rozwinie</b>, pojawi się przycisk <b>@nse_delivered_action</b>. Wysyła on opiekunowi jeden raz aktualną lokalizację podopiecznego.
+Czy Anbu śledzi lokalizację podopiecznego także poza tym?
+Nie. Anbu sprawdza lokalizację podopiecznego jeden raz i tylko wtedy, gdy prosi on o pomoc lub sam ją wysyła.
+Wysłana lokalizacja jest usuwana z serwera po północy. Jeśli jednak opiekun naciśnie na mapie [@saved_location_save_button], ostatnia lokalizacja podopiecznego zostaje na telefonie tego opiekuna.
+Jeśli podopieczny korzysta też z usługi „Sprawdzanie, co u mnie”, ostatnia wysłana lokalizacja jest przechowywana na serwerze w postaci zaszyfrowanej przez 30 dni, aby można było ją podać w e-mailu do osób do powiadomienia. Dopóki nie ma wieści od podopiecznego, jest przechowywana dłużej niż 30 dni — do wysłania tego e-maila.
+Usługa „Sprawdzanie, co u mnie”
+Czym to się różni od połączenia z opiekunem?
+Gdy masz połączonego opiekuna, dostaje on Twój znak życia <b>codziennie</b>. Opiekun też musi zainstalować aplikację Anbu.
+„Sprawdzanie, co u mnie” w zwykłe dni nikogo nie powiadamia. E-mail do wybranych osób idzie <b>tylko wtedy, gdy do wybranego przez Ciebie dnia nie ma od Ciebie wieści</b>. Możesz korzystać z obu jednocześnie.
+Czy osoby do powiadomienia też muszą zainstalować Anbu?
+Nie. Wystarczy adres e-mail. Gdy je dodajesz, nic się do nich nie wysyła.
+Jeśli ktoś, kto dostał e-mail, nie chce kolejnych, może to zaznaczyć na samym dole wiadomości. Twoja aplikacja Anbu to pokaże — wybierz wtedy kogoś innego.
+Boję się, że osoby do powiadomienia dostaną e-mail, choć wszystko u mnie dobrze.
+Zanim Anbu napisze do wybranych osób, <b>najpierw pyta Ciebie</b>: codziennie powiadomieniem na telefonie, a także e-mailem. Jeśli używasz telefonu jak zwykle albo naciśniesz [@self_care_show_ok_button] w powiadomieniu, e-mail nie zostanie wysłany, a liczenie dni zacznie się od nowa.
+Jeśli z powodu podróży lub pobytu w szpitalu nie możesz używać telefonu, wcześniej wybierz <b>[@self_care_pause_row]</b>. Na Twoim telefonie znajdziesz to na ekranie <b>@nav_connection</b>, pod przyciskiem edycji na własnej karcie.
+Chcę sprawdzić, czy e-mail do wybranych osób działa.
+Na swoim telefonie na ekranie <b>@nav_connection</b> naciśnij przycisk edycji na własnej karcie, a potem <b>[@self_care_test_row]</b>. Taki sam e-mail, jaki dostałyby te osoby, przyjdzie na <b>Twój własny adres</b>. Do nich nic nie zostanie wysłane.
+Jeśli nie widzisz go w skrzynce odbiorczej, sprawdź też folder ze spamem.
+Czy to pomoże w nagłym wypadku?
+Nie. „Sprawdzanie, co u mnie” powiadamia wybrane osoby, gdy przez kilka dni nie ma od Ciebie wieści, więc nie nadaje się do nagłych wypadków. To nie jest służba ratunkowa i nie wzywa pomocy automatycznie. W nagłym wypadku zadzwoń bezpośrednio pod lokalny numer alarmowy.
+<b>Ty</b> oznacza tu osobę, która korzysta z usługi. <b>Osoby do powiadomienia</b> to ci, których wcześniej wybierasz, aby dostali e-mail, gdy nie będzie od Ciebie wieści.
+Dostępne od wersji aplikacji <b>2.0.0</b>.
+Połączenie podopiecznego z opiekunem i zmiana telefonu
+Kod bezpieczeństwa podopiecznego jest wpisany na telefonie opiekuna, ale nie łączy.
+Opiekun powinien sprawdzić, co następuje.
+Jeśli podopieczny usunął kod bezpieczeństwa i utworzył nowy, opiekun musi wpisać <b>nowy kod</b>.
+Kod utworzony przez opiekuna na jego własnym telefonie nie zadziała.
+Jeden opiekun może połączyć się z najwyżej <b>5</b> podopiecznymi. Jeśli korzysta z usługi „Sprawdzanie, co u mnie”, sam liczy się jako jeden z nich.
+Czy po usunięciu i ponownym zainstalowaniu Anbu trzeba zaczynać od początku?
+Nie. Na tym samym telefonie po ponownej instalacji wszystko wraca do poprzedniego stanu.
+<b>Telefon podopiecznego</b>: wracają kod bezpieczeństwa i połączenie z opiekunami.
+<b>Telefon opiekuna</b>: wracają połączenia z podopiecznymi i subskrypcja. Nazwy i numery telefonów podopiecznych opiekun musi jednak wpisać ponownie na ekranie <b>@nav_connection</b>.
+Mam nowy telefon.
+<b>Jeśli telefon zmienił podopieczny</b>: tworzy na nowym telefonie nowy kod bezpieczeństwa, a opiekun wpisuje go na swoim. Potem opiekun powinien rozłączyć stare połączenie na ekranie <b>@nav_connection</b>. Inaczej nadal będą przychodzić powiadomienia, że nie ma znaku życia podopiecznego.
+<b>Jeśli telefon zmienił opiekun</b>: ponownie wpisuje kod bezpieczeństwa podopiecznego na nowym telefonie. Subskrypcja trwa dalej, jeśli naciśnie tam [@subscription_restore] na tym samym koncie sklepu co wcześniej. Subskrypcji nie można przenieść między Androidem a iPhone’em.
+<b>Jeśli telefon zmieniła osoba korzystająca z usługi „Sprawdzanie, co u mnie”</b>: najpierw wyłącz usługę na starym telefonie, a potem ustaw ją na nowym. Jeśli zostanie włączona na starym, do wybranych osób może pójść e-mail.
+Chcę zakończyć połączenie między podopiecznym a opiekunem.
+<b>Gdy robi to opiekun</b>: na telefonie opiekuna otwórz ekran <b>@nav_connection</b> i rozłącz tylko tego podopiecznego.
+<b>Gdy robi to podopieczny</b>: na telefonie podopiecznego otwórz <b>@nav_settings → @gs_safety_code_button</b> i naciśnij [@gs_delete_button]. Połączenie ze wszystkimi opiekunami zostanie zakończone, a oni dostaną o tym powiadomienie.
+Cena i usunięcie konta
+Kto płaci?
+<b>Podopieczny</b>: za darmo. Wysyłanie znaku życia do opiekuna nic nie kosztuje.
+<b>Opiekunowie</b> i <b>osoby korzystające z usługi „Sprawdzanie, co u mnie”</b>: 3 miesiące za darmo, potem 9,99 USD rocznie. Kto korzysta z obu, potrzebuje tylko jednej subskrypcji. Dokładną cenę podaje sklep.
+Po okresie próbnym <b>nic nie jest pobierane automatycznie.</b> Kto chce korzystać dalej, musi sam wykupić subskrypcję w aplikacji Anbu.
+Co się dzieje, gdy opiekunowi skończy się okres próbny lub subskrypcja?
+Na telefon tego opiekuna nie przychodzą już powiadomienia o znaku życia podopiecznego. <b>Nawet jeśli podopieczny naciśnie [@subject_home_emergency_button], ten opiekun nie dostanie powiadomienia.</b> Jeśli korzystał też z usługi „Sprawdzanie, co u mnie”, ona również się zatrzymuje. Po ponownym wykupieniu subskrypcji wszystko działa dalej.
+Telefon podopiecznego nadal codziennie wysyła znak życia, niezależnie od subskrypcji opiekuna.
+Chcę anulować subskrypcję lub usunąć konto.
+<b>Anulowanie subskrypcji</b>: osoba, która ją wykupiła, naciska na swoim telefonie <b>@nav_settings → @settings_manage_subscription</b> i przechodzi do sklepu. Subskrypcję anuluje się w sklepie. Usunięcie aplikacji lub konta <b>nie anuluje subskrypcji</b>, więc najpierw ją anuluj.
+<b>Usunięcie konta</b>: robi się to na własnym telefonie, na ekranie <b>@nav_settings</b>. Konto i wszystkie dane tej osoby zostają usunięte, a ponowne założenie konta nie daje nowego okresu próbnego.
+Czy w Anbu trzeba podawać imię lub numer telefonu?
+Nie. Ani podopieczny, ani opiekun się nie rejestrują; łączą się wyłącznie kodem bezpieczeństwa.
+Nazwa, którą opiekun nadał podopiecznemu, jest też zapisywana na serwerze, aby pokazywać ją w powiadomieniach. Numer telefonu podopiecznego wpisany przez opiekuna nie trafia na serwer i jest tylko na telefonie opiekuna.
+Osoby korzystające z usługi „Sprawdzanie, co u mnie” podają e-mail, pseudonim i wiadomość dla wybranych osób. Dane te są przechowywane na serwerze w postaci zaszyfrowanej.
+Wyjazdy za granicę
+Co powinien zrobić podopieczny za granicą?
+Po przyjeździe podopieczny powinien <b>raz otworzyć aplikację Anbu na swoim telefonie.</b> Wtedy znak życia dostosuje się do czasu lokalnego. Po powrocie do domu należy tak samo otworzyć ją jeszcze raz.
+Jeśli podopieczny jej nie otworzy, przez pierwszy dzień lub dwa znak życia jest nadal oczekiwany według czasu kraju, z którego wyjechał. Opiekun może więc dostać powiadomienie <b>@notifications_level_caution</b>, choć u podopiecznego wszystko dobrze. Wszystko samo wróci do normy, gdy telefon podopiecznego wyśle pierwszy znak życia według czasu lokalnego.
+Czy podopieczny musi w podróży ustawić godzinę od nowa?
+Nie. Jeśli znak życia jest ustawiony na 18:00, telefon podopiecznego także na miejscu wyśle go około 18:00 czasu lokalnego.
+Co powinien zrobić opiekun za granicą?
+Jeśli opiekun ma ustawione godziny „Nie przeszkadzać”, po przyjeździe powinien <b>raz otworzyć aplikację Anbu na swoim telefonie.</b> Wtedy godziny te dostosują się do czasu lokalnego. Inaczej jego telefon może tam zadzwonić w środku nocy.
+Nie ma tu Twojej odpowiedzi?
+Zajrzyj do <a href="/ko/guide.html">instrukcji</a> lub <a href="/ko/#contactForm">napisz do nas</a>.

@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "nu",
+ "alias": "Mamma",
+ "push": {
+  "ok": [
+   "✅ Dagens incheckning mottagen",
+   "Mamma · Aktivitet i dag: Aktiv"
+  ],
+  "caution": [
+   "⚠ Observera",
+   "Mamma · Dagens planerade incheckning har inte kommit in än. Kontrollera själv hur det står till."
+  ],
+  "warning": [
+   "⚠ Varning",
+   "Mamma · Incheckningen har uteblivit flera dagar i rad. Kontrollera själv hur det står till."
+  ],
+  "urgent": [
+   "🚨 Brådskande",
+   "Mamma · Ingen incheckning på 3 dagar. Kontrollera omedelbart."
+  ],
+  "sos": [
+   "🚨 Akut hjälpbegäran",
+   "Mamma · Din närstående har bett om hjälp. Kontrollera omedelbart."
+  ]
+ },
+ "who": {
+  "family": "Närståendes mobil",
+  "mine": "Min mobil"
+ },
+ "cap": {
+  "t1": "Så använder du",
+  "t2": "Anbu",
+  "t3": "Installera på båda mobilerna, sen är det klart",
+  "c1": "I inställningarna på din närståendes mobil",
+  "c3": "Med den här koden",
+  "c4": "kopplas ni ihop",
+  "d1": "På din egen mobil",
+  "d3": "Skriv in kod och namn",
+  "d5": "Ihopkopplade!",
+  "e1": "Sedan en gång om dagen",
+  "e2": "kommer incheckningen av sig själv",
+  "e3": "Din närstående behöver inte trycka på något",
+  "f1": "Kommer ingen incheckning",
+  "f2": "säger vi till",
+  "f3": "Ring först, tryck sedan på",
+  "g1": "När det är bråttom",
+  "g3": "Med aktuell plats",
+  "g4": "får du en avisering direkt",
+  "z1": "I appbutiken",
+  "z2": "sök efter ”Anbu”",
+  "k1": "Visa stegen?",
+  "k2": "Din närstående bestämmer",
+  "k3": "Dolda från början",
+  "k4": "Bara aktivitetsnivån syns",
+  "k5": "Slå på reglaget",
+  "k6": "så syns stegen också",
+  "c2": "[Skapa min säkerhetskod]",
+  "d2": "[Lägg till närstående]",
+  "d4": "[Koppla ihop]",
+  "f4": "[Bekräfta säkerhet]",
+  "g2": "[Jag behöver hjälp]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Är allt bra i dag?",
+  "ask2": "Dag 2: vi är oroliga",
+  "ask3": "Dag 3: vi väntar än",
+  "family": "Familj",
+  "friend": "Vänner",
+  "neighbor": "Grannar",
+  "used": "Mobilen",
+  "steps": "@steps steg",
+  "todayOk": "Incheckning",
+  "noPhone": "Mobil ej använd",
+  "noSteps": "Inga steg",
+  "noNews": "Inget livstecken",
+  "confirmed": "Bekräftad",
+  "ok": "Allt är bra",
+  "mailAsk": "Är allt bra?",
+  "myNote": "Min text",
+  "myMail": "Min e-post",
+  "time": "9:00",
+  "days": [
+   "1 dag",
+   "2 dagar",
+   "3 dagar",
+   "4 dagar",
+   "5 dagar"
+  ],
+  "message": "Anna, ring mig om du inte har hört av mig på flera dagar. Svarar jag inte, titta förbi hemma.",
+  "cap": {
+   "a1": "Även när jag bor ensam",
+   "a2": "tar jag hand om mig",
+   "a3": "Tjänsten ”Trygghetskoll för mig”",
+   "e1": "Om du inte svarar",
+   "f1": "Inget livstecken till dagen du valt?",
+   "f2": "Då går din text",
+   "f3": "till personerna du valt",
+   "g1": "Så kommer du i gång",
+   "g2": "Bara 4 steg",
+   "h1": "Efter hur många dagar?",
+   "i1": "Vem ska vi kontakta?",
+   "j1": "Vad ska vi säga?",
+   "k1": "Kontrollera och starta!",
+   "b1": "När allt är som vanligt",
+   "b2": "skickas ingenting",
+   "c1": "Efter ett dygn utan livstecken",
+   "c2": "frågar vi varje dag på din mobil",
+   "d1": "Tryck på [Allt är bra]",
+   "d2": "så börjar räkningen av dagar om",
+   "e2": "frågar vi först dig via e-post",
+   "l1": "Från och med i dag håller vi koll på dig",
+   "h0": "Steg 1",
+   "i0": "Steg 2",
+   "j0": "Steg 3",
+   "k0": "Steg 4"
+  }
+ }
+}

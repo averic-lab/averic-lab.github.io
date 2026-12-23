@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "şimdi",
+ "alias": "Anne",
+ "push": {
+  "ok": [
+   "✅ Bugün haber alındı",
+   "Anne · Bugünkü etkinlik: Hareketli"
+  ],
+  "caution": [
+   "⚠ Dikkat",
+   "Anne · Bugün planlanan saatte beklenen haber henüz gelmedi. Lütfen kendiniz kontrol edin."
+  ],
+  "warning": [
+   "⚠ Uyarı",
+   "Anne · Art arda birkaç gündür haber alınamıyor. Kendiniz kontrol etmeniz gerekiyor."
+  ],
+  "urgent": [
+   "🚨 Acil",
+   "Anne · 3 gündür haber alınamadı. Lütfen hemen kontrol edin."
+  ],
+  "sos": [
+   "🚨 Acil yardım talebi",
+   "Anne · Yakınınız yardım istedi. Lütfen hemen kontrol edin."
+  ]
+ },
+ "who": {
+  "family": "Yakınımın telefonu",
+  "mine": "Benim telefonum"
+ },
+ "cap": {
+  "t1": "Anbu",
+  "t2": "böyle kullanılır",
+  "t3": "İki telefona da yükleyin, hepsi bu",
+  "c1": "Yakınınızın telefonunda Ayarlar",
+  "c3": "Bu kodla",
+  "c4": "bağlanırsınız",
+  "d1": "Kendi telefonunuzda",
+  "d3": "Kodu ve adı girin",
+  "d5": "Bağlandınız!",
+  "e1": "Artık günde bir kez",
+  "e2": "haber kendiliğinden gelir",
+  "e3": "Yakınınızın hiçbir şeye dokunması gerekmez",
+  "f1": "Haber gelmezse",
+  "f2": "size bildiririz",
+  "f3": "Arayın, sonra dokunun",
+  "g1": "Acil durumda",
+  "g3": "Konumuyla birlikte",
+  "g4": "hemen bildirim gelir",
+  "z1": "Uygulama mağazasında",
+  "z2": "“Anbu” aratın",
+  "k1": "Adımlar görünsün mü?",
+  "k2": "Yakınınız karar verir",
+  "k3": "Başta gizlidir",
+  "k4": "Yalnızca etkinlik düzeyi",
+  "k5": "Açılınca",
+  "k6": "adımlar da görünür",
+  "c2": "[Güvenlik kodumu oluştur]",
+  "d2": "[Yakın ekle]",
+  "d4": "[Bağlan]",
+  "f4": "[Güvende olduğunu onayla]",
+  "g2": "[Yardıma ihtiyacım var]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Bugün iyi misiniz?",
+  "ask2": "2. gün, merak ediyoruz",
+  "ask3": "3. gün, bekliyoruz",
+  "family": "Aile",
+  "friend": "Arkadaş",
+  "neighbor": "Komşu",
+  "used": "Telefon",
+  "steps": "@steps adım",
+  "todayOk": "Bugünkü haber",
+  "noPhone": "Kullanım yok",
+  "noSteps": "Adım yok",
+  "noNews": "Haber yok",
+  "confirmed": "Onaylandı",
+  "ok": "İyiyim",
+  "mailAsk": "İyi misiniz?",
+  "myNote": "Mesajım",
+  "myMail": "E-postam",
+  "time": "9:00",
+  "days": [
+   "1 gün",
+   "2 gün",
+   "3 gün",
+   "4 gün",
+   "5 gün"
+  ],
+  "message": "Ayşe, günlerdir benden haber yoksa beni ara. Açmazsam eve uğra.",
+  "cap": {
+   "a1": "Yalnız yaşasam da",
+   "a2": "kendime ben bakarım",
+   "a3": "“İyiyim haberi” hizmeti",
+   "e1": "Yine de yanıt yoksa",
+   "f1": "Seçtiğiniz güne kadar haber yoksa",
+   "f2": "yazdığınız mesajı",
+   "f3": "seçtiğiniz kişilere iletiriz",
+   "g1": "Nasıl başlanır?",
+   "g2": "Yalnızca 4 adım",
+   "h1": "Kaç gün sonra?",
+   "i1": "Kime haber verelim?",
+   "j1": "Ne diyelim?",
+   "k1": "Kontrol edin ve başlayın!",
+   "b1": "Her zamanki gibi yaşarken",
+   "b2": "hiçbir bildirim gönderilmez",
+   "c1": "Bir gün haber gelmezse",
+   "c2": "telefonunuzdan her gün sorarız",
+   "d1": "[İyiyim] düğmesine dokununca",
+   "d2": "gün sayımı baştan başlar",
+   "e2": "önce size e-postayla sorarız",
+   "l1": "Bugünden itibaren sizi yokluyoruz",
+   "h0": "1. adım",
+   "i0": "2. adım",
+   "j0": "3. adım",
+   "k0": "4. adım"
+  }
+ }
+}

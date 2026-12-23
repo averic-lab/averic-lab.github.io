@@ -460,25 +460,6 @@ def dawn_tail(code, strings):
     return f'<div class="dawn-shorts vlist">\n{figs}\n    </div>{more}'
 
 
-def guide_video(code, vid="how-to-use"):
-    """사용설명 페이지(/{언어}/guide.html)에 넣는 영상 한 편. 유튜브에 올라가 있으면 유튜브, 아니면 mp4.
-    제목·버튼 문구는 숏폼 문구(shorts.json langs)를 쓴다. 그 언어에 파일도 유튜브 ID 도 없으면 빈 문자열."""
-    path = os.path.join(ROOT, "_shorts-build", "shorts.json")
-    with open(path, encoding="utf-8") as f:
-        cfg = json.load(f)
-    v = next((x for x in cfg["videos"] if x["id"] == vid), None)
-    L = cfg["langs"].get(code)
-    if not v or not L or v["title"] not in L:
-        return ""
-    base = os.path.join(ROOT, "media", "shorts", code, media_name(code, vid))
-    if (vid, code) not in YOUTUBE and not os.path.exists(base + ".mp4"):
-        return ""
-    if waits_youtube(v) and (vid, code) not in YOUTUBE:   # 게이트 편은 유튜브에 올라간 언어만
-        return ""
-    figs = video_figs(code, [(vid, L[v["title"]])], L["play"], L["replay"], "    ", youtube=True)
-    return f'<div class="vlist guide-video">\n{figs}\n  </div>'
-
-
 def asset_ver():
     """style.css + site.js 내용 해시(8자). 주소에 ?v= 로 붙인다.
 

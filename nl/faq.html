@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Als de check-in niet aankomt — Anbu</title>
-<meta name="description" content="Wat u kunt nagaan als de check-in te laat binnenkomt of stappen en locatie ontbreken.">
+<title>Veelgestelde vragen — Anbu</title>
+<meta name="description" content="Antwoorden over late check-ins, de meldingen Let op en Waarschuwing, stappen, hulpverzoek en locatie, ‘Check-in voor mij’, een nieuwe telefoon, de prijs en reizen naar het buitenland.">
 <link rel="canonical" href="https://averic.co.kr/nl/faq.html">
   <link rel="alternate" hreflang="en" href="https://averic.co.kr/en/faq.html">
   <link rel="alternate" hreflang="ko" href="https://averic.co.kr/ko/faq.html">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://averic.co.kr/en/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anbu">
-<meta property="og:title" content="Als de check-in niet aankomt — Anbu">
-<meta property="og:description" content="Wat u kunt nagaan als de check-in te laat binnenkomt of stappen en locatie ontbreken.">
+<meta property="og:title" content="Veelgestelde vragen — Anbu">
+<meta property="og:description" content="Antwoorden over late check-ins, de meldingen Let op en Waarschuwing, stappen, hulpverzoek en locatie, ‘Check-in voor mij’, een nieuwe telefoon, de prijs en reizen naar het buitenland.">
 <meta property="og:url" content="https://averic.co.kr/nl/faq.html">
 <meta property="og:image" content="https://averic.co.kr/og-image-2.png">
 <meta property="og:image:type" content="image/png">
@@ -39,8 +39,8 @@
 <meta property="og:image:alt" content="안부 · Anbu">
 <meta property="og:locale" content="nl_NL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Als de check-in niet aankomt — Anbu">
-<meta name="twitter:description" content="Wat u kunt nagaan als de check-in te laat binnenkomt of stappen en locatie ontbreken.">
+<meta name="twitter:title" content="Veelgestelde vragen — Anbu">
+<meta name="twitter:description" content="Antwoorden over late check-ins, de meldingen Let op en Waarschuwing, stappen, hulpverzoek en locatie, ‘Check-in voor mij’, een nieuwe telefoon, de prijs en reizen naar het buitenland.">
 <meta name="twitter:image" content="https://averic.co.kr/og-image-2.png">
 <meta name="twitter:image:alt" content="안부 · Anbu">
 <style>
@@ -187,188 +187,54 @@ a{color:inherit}
     padding:6px 12px;white-space:nowrap}
   .ctxbar #ctx-back .ctxtitle{-webkit-line-clamp:1}
 }
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-/* ── 여기부터 앱 화면 복제. 값은 앱 소스와 동일 — 임의로 바꾸지 말 것 ── */
-.device{width:373px;box-sizing:border-box;margin:0 auto;border:1px solid var(--line);
-  border-radius:26px;background:#F9F9F9;overflow:hidden;
-  box-shadow:0 10px 30px rgba(80,50,40,.10)}
-.appbar{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
-  background:#F9F9F9;font-family:var(--device)}
-.appbar svg{width:22px;height:22px;fill:#1A1C1C}
-.appbar .brand{font-size:18px;font-weight:700;color:#1A1C1C}
-.screen{font-family:var(--device);padding:0 27px 26px;background:#F9F9F9;line-height:normal}
-.gap-lg{height:16px}
-/* 경고 여백은 페이지가 아니라 위젯 자신이 갖는다 (AppSpacing.md = 12)
-   배터리는 아래, 걸음수·위치는 위 — 방향이 다르다 */
-.pad-top{padding-top:12px}
-.pad-bottom{padding-bottom:12px}
-
-.spot{border-radius:14px;transition:opacity .3s ease,filter .3s ease}
-.dimmed .spot:not(.on){opacity:.26;filter:grayscale(.75)}
-.spot.on{position:relative;z-index:2}
-.dimmed .spot.on .ring{position:relative}
-.dimmed .spot.on .ring::after{content:"";position:absolute;inset:-7px;
-  border-radius:16px;border:2px solid #00685E;pointer-events:none;
-  animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
-@media(prefers-reduced-motion:reduce){.dimmed .spot.on .ring::after{animation:none}
-  .modal{animation:none}}
-
-.hdr{font-size:20px;font-weight:600;line-height:1.4;color:#00685E;margin:0 0 8px}
-.warn-row{width:100%;min-height:48px;box-sizing:border-box;display:flex;
-  align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid;
-  font-size:12px;font-weight:600;line-height:1.33}
-.warn-row svg{flex:none;width:20px;height:20px}
-.warn-row .txt{flex:1}
-.w-batt{background:#FFF8E1;border-color:rgba(249,168,37,.4);color:#B75A00}
-.w-batt .ico{fill:#E65100}.w-batt .chev{fill:#B75A00}
-.w-perm{background:#FFEBEE;border-color:rgba(183,28,28,.3);color:#B71C1C}
-.w-perm .ico{fill:#B71C1C}
-
-.hero{position:relative;border-radius:16px;overflow:hidden;padding:16px 22px 20px;
-  background:linear-gradient(135deg,#123C63,#1D6FA5)}
-.hero .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .c1{width:132px;height:132px;right:-34px;top:-46px}
-.hero .c2{width:118px;height:118px;right:46px;bottom:-56px;background:rgba(255,255,255,.05)}
-.hero .top{position:relative;display:flex;align-items:center;gap:8px}
-.hero .kicker{flex:1;font-size:11px;font-weight:700;letter-spacing:1.4px;
-  color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero .cbtn{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);
-  border:1.2px solid rgba(255,255,255,.4);display:flex;align-items:center;
-  justify-content:center;flex:none}
-.hero .cbtn svg{width:20px;height:20px;fill:#fff}
-.hero .code{position:relative;margin-top:12px;font-size:42px;font-weight:800;
-  color:#fff;letter-spacing:3px;line-height:1.1;white-space:nowrap}
-
-.state{display:flex;border-radius:12px;overflow:hidden;background:#FFFFFF}
-.state .bar{width:5px;flex:none;background:#00685E}
-.state .in{flex:1;padding:16px;display:flex;align-items:center;gap:16px;min-width:0}
-.state .badge{width:28px;height:28px;border-radius:50%;background:#FDECEC;flex:none;
-  display:flex;align-items:center;justify-content:center}
-.state .badge svg{width:16px;height:16px;fill:#1A1C1C}
-.state .t{font-size:12px;line-height:1.33;color:#757575}
-.state .b{font-size:18px;line-height:1.44;font-weight:700;color:#00685E;margin-top:2px}
-
-.action{width:100%;box-sizing:border-box;min-height:68px;border-radius:12px;
-  display:flex;align-items:center;gap:12px;padding:12px;border:1px solid}
-.action .badge{width:40px;height:40px;border-radius:50%;flex:none;display:flex;
-  align-items:center;justify-content:center}
-.action .badge svg{width:24px;height:24px}
-.action .txt{flex:1;min-width:0}
-.action .lbl{font-size:18px;font-weight:700;line-height:1.44}
-.action .dsc{font-size:12px;font-weight:600;line-height:1.33;margin-top:2px}
-.action .chev{width:24px;height:24px;flex:none}
-.a-tonal{background:#E0F2F1;border-color:rgba(0,104,94,.28);color:#00685E}
-.a-tonal .badge{background:rgba(0,104,94,.12)}.a-tonal svg{fill:#00685E}
-.a-emg{background:linear-gradient(135deg,#6E2020,#C07878);border-color:#571818;color:#fff}
-.a-emg .badge{background:rgba(255,255,255,.9)}.a-emg .badge svg{fill:#8F3030}
-.a-emg .dsc{color:rgba(255,255,255,.85)}
-
-/* 휴면 다이얼로그 — 실제 앱처럼 화면 위에 겹친다.
-   배리어 rgba(0,0,0,.54) = Flutter 기본 Colors.black54
-   좌우 40 = AlertDialog 기본 insetPadding */
-.modal{position:absolute;inset:0;border-radius:26px;background:rgba(0,0,0,.54);
-  display:flex;align-items:center;justify-content:center;padding:24px 40px;
-  box-sizing:border-box;z-index:5;animation:fade .28s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal[hidden]{display:none}
-.dlg{width:100%;background:#fff;border-radius:16px;padding:24px 24px 8px;
-  font-family:var(--device);box-shadow:0 8px 28px rgba(0,0,0,.2);line-height:normal}
-.dlg-title{font-size:18px;font-weight:700;color:#1A1C1C;line-height:1.35;margin:0 0 16px}
-.dlg-title mark{background:none;color:#B71C1C;font-weight:700}
-.dlg-body{font-size:14px;color:#3F4948;line-height:1.5}
-.dlg-body p{margin:0 0 14px}.dlg-body p:last-child{margin:0}
-.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin:16px -12px 0;
-  padding-bottom:8px}
-.dlg-btn{font:inherit;font-size:14px;font-weight:500;color:#00685E;background:none;
-  border:0;padding:10px 12px;border-radius:8px;cursor:default}
-.dlg-btn[disabled]{opacity:1}
-
-[dir="rtl"] .warn-row,[dir="rtl"] .action{flex-direction:row-reverse}
-[dir="rtl"] .state{flex-direction:row-reverse}
-[dir="rtl"] .screen,[dir="rtl"] .appbar{text-align:right}
-[dir="rtl"] .dlg-actions{justify-content:flex-start}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;
   font-size:13px;color:var(--ink-mute)}
@@ -376,134 +242,102 @@ footer a{color:var(--ink-soft);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{margin-left:auto}
 [dir="rtl"] footer .copy{margin-left:0;margin-right:auto}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="/nl/">Anbu</a>
   <span class="lang-wrap"><button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-current">NL</span><svg class="caret" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4z"/></svg></button><div class="lang-menu" id="langMenu" role="menu" aria-hidden="true"><a href="/en/faq.html" class="lang-option" role="menuitem" data-lang="en"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">English</span></a><a href="/ko/faq.html" class="lang-option" role="menuitem" data-lang="ko"><span class="lang-flag" aria-hidden="true">🇰🇷</span><span class="lang-name">한국어</span></a><a href="/ja/faq.html" class="lang-option" role="menuitem" data-lang="ja"><span class="lang-flag" aria-hidden="true">🇯🇵</span><span class="lang-name">日本語</span></a><a href="/zh-CN/faq.html" class="lang-option" role="menuitem" data-lang="zh-CN"><span class="lang-flag" aria-hidden="true">🇨🇳</span><span class="lang-name">简体中文</span></a><a href="/zh-TW/faq.html" class="lang-option" role="menuitem" data-lang="zh-TW"><span class="lang-flag" aria-hidden="true">🇹🇼</span><span class="lang-name">繁體中文</span></a><a href="/de/faq.html" class="lang-option" role="menuitem" data-lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></a><a href="/fr/faq.html" class="lang-option" role="menuitem" data-lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></a><a href="/es/faq.html" class="lang-option" role="menuitem" data-lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-name">Español</span></a><a href="/it/faq.html" class="lang-option" role="menuitem" data-lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span></a><a href="/pt-BR/faq.html" class="lang-option" role="menuitem" data-lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span></a><a href="/ru/faq.html" class="lang-option" role="menuitem" data-lang="ru"><span class="lang-flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></a><a href="/nl/faq.html" class="lang-option active" role="menuitem" data-lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-name">Nederlands</span></a><a href="/pl/faq.html" class="lang-option" role="menuitem" data-lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></a><a href="/tr/faq.html" class="lang-option" role="menuitem" data-lang="tr"><span class="lang-flag" aria-hidden="true">🇹🇷</span><span class="lang-name">Türkçe</span></a><a href="/vi/faq.html" class="lang-option" role="menuitem" data-lang="vi"><span class="lang-flag" aria-hidden="true">🇻🇳</span><span class="lang-name">Tiếng Việt</span></a><a href="/th/faq.html" class="lang-option" role="menuitem" data-lang="th"><span class="lang-flag" aria-hidden="true">🇹🇭</span><span class="lang-name">ไทย</span></a><a href="/id/faq.html" class="lang-option" role="menuitem" data-lang="id"><span class="lang-flag" aria-hidden="true">🇮🇩</span><span class="lang-name">Bahasa Indonesia</span></a><a href="/sv/faq.html" class="lang-option" role="menuitem" data-lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-name">Svenska</span></a><a href="/hi/faq.html" class="lang-option" role="menuitem" data-lang="hi"><span class="lang-flag" aria-hidden="true">🇮🇳</span><span class="lang-name">हिन्दी</span></a><a href="/ar/faq.html" class="lang-option" role="menuitem" data-lang="ar"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">العربية</span></a></div></span>
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">Veelgestelde vragen</p>
-    <h1>Als de check-in niet aankomt</h1>
-    <p class="lead">Soms komt de check-in te laat binnen, of ontbreken de stappen en de locatie. Meestal is het opgelost door <strong>op de telefoon van de verzender één toestemming aan te zetten</strong>.</p>
+    <h1>Wat wilt u weten?</h1>
+    <p class="lead">Tik op een vraag om het antwoord te zien. Hoe u voor het eerst verbinding maakt, ziet u in de <a href="/nl/guide.html">handleiding</a>, met video.</p>
+    <div class="fq-who">
+      <p class="fq-who-h">Eerst dit: zo noemen we de twee personen</p>
+      <dl><div><dt>Naaste</dt><dd>De persoon die de check-in <b>stuurt</b>. De telefoon van de naaste stuurt die elke dag vanzelf. In de handleiding gebruikt deze persoon de ‘Telefoon van mijn naaste’.</dd></div><div><dt>Contactpersoon</dt><dd>De persoon die de check-in van de naaste <b>ontvangt</b>. Dat hoeft geen familie te zijn. In de handleiding gebruikt deze persoon ‘Mijn telefoon’.</dd></div></dl>
+      <p>Iemand kan ook allebei zijn: contactpersoon én naaste.</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main><section class="topic" id="battery" data-spot="battery"><h2>De check-in komt te laat aan</h2><button class="show-me" type="button" data-show="battery" aria-expanded="false" data-open="Laat zien waar dit staat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Laat zien waar dit staat</span></button><div class="qa"><p class="q">Ik krijg vaak de melding “💗 Gaat alles goed?” op mijn telefoon. Het lijkt of er pas verzonden wordt als ik de app open.</p><p class="q">Mijn familie kreeg een melding <b>“Let op”</b> met de tekst <b>“De geplande check-in van vandaag is nog niet ontvangen. Ga zelf even na of alles goed is.”</b></p><div class="a"><p>Om accu te sparen vertraagt of stopt Android apps die weinig gebruikt worden. Anbu wordt eenmaal per dag rond het ingestelde tijdstip even uitgevoerd om de check-in te versturen; geldt die beperking, dan <strong>kan dat tijdstip gemist worden en komt de check-in veel te laat aan.</strong> De melding hierboven verschijnt in zulke gevallen.</p><p>Komt er <strong>twee uur na het ingestelde tijdstip</strong> nog geen check-in binnen, dan krijgt de familie bovenstaande melding. Dat kan ook gebeuren terwijl het met de verzender prima gaat en alleen de verzending vertraagd was.</p><p>Open op de telefoon van de verzender de app en kijk bovenaan of daar de gele melding <b>“Hef de batterijbeperking op”</b> staat. Tikken brengt u direct naar de instellingen; zodra de beperking eenmaal is opgeheven, verdwijnt de melding.</p></div></div><div class="qa"><p class="q">Waarom is alleen deze melding geel?</p><div class="a"><p>Het betekent dat de check-ins niet helemaal gestopt zijn, maar <strong>vertraging kunnen oplopen</strong>. Meldingen in rood betekenen dat een functie werkelijk geblokkeerd is.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Op de gele melding tikken opent dit venster meteen.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Batterijbeperking opheffen</p><div class="dlg-body"><p>Als de telefoon in energiebesparing gaat, kan de check-in te laat of helemaal niet bij uw contactpersonen aankomen.</p><p>Tik hieronder op [Instellingen openen] en zet „Batterij” op „Onbeperkt”. Dan komt de check-in elke dag betrouwbaarder aan, rond de geplande tijd.</p><p>※ De benamingen kunnen per fabrikant iets verschillen.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Later</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Instellingen openen</button></div></div></div></div></section>
-<section class="topic" id="activity" data-spot="activity"><h2>Het aantal stappen wordt niet getoond</h2><button class="show-me" type="button" data-show="activity" aria-expanded="false" data-open="Laat zien waar dit staat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Laat zien waar dit staat</span></button><div class="qa"><p class="q">Op de kaart van mijn familielid staat <b>“Stappen verborgen”</b> in plaats van het aantal stappen, en ook in de meldingen staan geen stappen.</p><div class="a"><p>De verzender heeft dan <strong>gekozen de stappen niet te tonen</strong>. Dit is geen probleem met toestemmingen, daarom verschijnt er ook geen rode melding. In plaats van de stappen ziet de familie alleen een activiteitsniveau, zoals <b>“Actief”</b>.</p><p>Wie de app voor het eerst gebruikt, begint zonder dat de stappen gedeeld worden. Om de stappen te tonen, tikt u op de telefoon van de verzender op <b>[Tijd · Stappen tonen]</b> en zet u <b>“Mijn stappen tonen aan contactpersonen”</b> aan. Vanaf de telefoon van de familie kan dit niet worden gewijzigd.</p></div></div><div class="qa"><p class="q">De stappen van mijn familielid worden niet getoond. De melding “Vandaag N stappen gelopen” komt nooit binnen.</p><div class="a"><p>De dagelijkse check-in brengt <strong>het aantal stappen van die dag</strong> mee, zodat de familie ziet hoeveel er bewogen is. Staat de toestemming uit op de telefoon van de verzender, dan <strong>komt de check-in nog steeds aan, maar ontbreken de stappen.</strong></p><p>Open op die telefoon de app en kijk onder de veiligheidscode of daar de rode melding <b>“Toestemming voor stappen tellen staat uit. Tik hier om toe te staan.”</b> staat. Tikken vraagt de toestemming opnieuw aan.</p></div></div><div class="qa"><p class="q">Wordt er behalve stappen nog iets bekeken?</p><div class="a"><p>Alleen het aantal stappen wordt doorgegeven. We kijken niet waar iemand is geweest of welke apps zijn gebruikt.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Op de rode melding tikken roept <strong>het toestemmingsverzoek van Android zelf</strong> op. Daar toestaan is genoeg.<br>Hebt u echter al meerdere keren geweigerd, dan toont Android dat verzoek niet meer. Dan verschijnt in plaats daarvan het venster hieronder.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Toestemming nodig</p><div class="dlg-body"><p>Sta „Fysieke activiteit” (Beweging en Fitness) toe in de app-instellingen.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Annuleren</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Instellingen openen</button></div></div></div></div></section>
-<section class="topic" id="location" data-spot="location"><h2>Het noodverzoek kwam zonder locatie</h2><button class="show-me" type="button" data-show="location" aria-expanded="false" data-open="Laat zien waar dit staat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Laat zien waar dit staat</span></button><div class="qa"><p class="q">Ik kreeg een dringend hulpverzoek, maar er staat geen knop [🗺️ Locatie bekijken] bij de melding.</p><div class="a"><p>Locatietoestemming is nodig <strong>om de huidige locatie mee te sturen</strong> wanneer op de noodknop wordt gedrukt. Zonder die toestemming bereikt de noodmelding nog steeds de hele familie, maar gaat de verblijfplaats niet mee.</p><p>Open op de telefoon van de verzender de app en kijk onder de knop [Ik heb hulp nodig] of daar een rode melding staat. Tikken vraagt de toestemming opnieuw aan.</p></div></div><div class="qa"><p class="q">Wordt mijn locatie voortdurend gevolgd?</p><div class="a"><p>Nee. In gewone omstandigheden verzamelen we helemaal geen locatie. Alleen bij het indrukken van [Ik heb hulp nodig], of als iemand op een check-inmelding tikt om de locatie zelf te sturen, wordt <strong>eenmalig de locatie van dat moment</strong> opgehaald en aan de familie doorgegeven; die locatie wordt om middernacht van diezelfde dag van onze server gewist. Gebruikt u echter de dienst ‘Check-in voor mij’, dan bewaren we de laatste locatie 30 dagen versleuteld om die op te nemen in de e-mail aan de gekozen personen (zolang dagen zonder check-in worden geteld, tot zij zijn benaderd). Tikt de familie op de kaart op [Deze locatie opslaan], dan blijft alleen die laatste locatie op hun telefoon bewaard.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Op de rode melding tikken roept <strong>het toestemmingsverzoek van Android zelf</strong> op. Daar toestaan is genoeg.<br>Hebt u echter al meerdere keren geweigerd, dan toont Android dat verzoek niet meer. Dan verschijnt in plaats daarvan het venster hieronder.</p><div class="pf-tabs"><button class="pf-tab" type="button" data-pf="0" aria-pressed="true">Android</button><button class="pf-tab" type="button" data-pf="1" aria-pressed="false">iPhone</button></div><div class="scrim"><div class="dlg"><p class="dlg-title">Locatietoestemming nodig</p><div class="dlg-body"><div class="pf-body" data-pf="0"><p>Kies „Rechten” → „Locatie” en daarna „Alleen toestaan bij gebruik van de app”.</p></div><div class="pf-body" data-pf="1" hidden><p>Kies „Anbu” en kies bij „Locatie” voor „Bij gebruik van de app”.</p></div></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Annuleren</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Instellingen openen</button></div></div></div></div></section>
-<section class="topic" id="etc"><h2>Overige</h2><div class="qa"><p class="q">Ik heb op de melding getikt, maar het instellingenscherm opent niet goed.</p><div class="a"><p>Naam en plaats van het instellingenscherm verschillen iets per fabrikant. Open Instellingen, zoek <b>Anbu</b> op en bekijk het onderdeel toestemmingen rechtstreeks.</p></div></div></section></main>
-
-    <aside class="sticky">
-      <div class="chips"><button class="chip" type="button" data-spot="all" aria-pressed="true">Hele scherm</button><button class="chip" type="button" data-spot="battery" aria-pressed="false">Check-in komt laat</button><button class="chip" type="button" data-spot="activity" aria-pressed="false">Geen stappen</button><button class="chip" type="button" data-spot="location" aria-pressed="false">Geen locatie</button></div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">Ter uitleg staan de drie meldingen hier samen op één scherm. In werkelijkheid verschijnen ze één voor één, alleen wanneer ze van toepassing zijn, en verdwijnen ze zodra het is opgelost.</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="Onderwerpen"><li><a class="fq-link" href="#late">De check-in van de naaste komt laat of helemaal niet</a></li><li><a class="fq-link" href="#alerts">Let op, Waarschuwing en Dringend: meldingen voor de contactpersoon</a></li><li><a class="fq-link" href="#steps">De stappen van de naaste</a></li><li><a class="fq-link" href="#help">Hulpverzoek en locatie van de naaste</a></li><li><a class="fq-link" href="#selfcare">De dienst ‘Check-in voor mij’</a></li><li><a class="fq-link" href="#phone">Verbinden en van telefoon wisselen</a></li><li><a class="fq-link" href="#fee">Prijs en account verwijderen</a></li><li><a class="fq-link" href="#travel">Op reis in het buitenland</a></li></ul>
+    <div>
+      <section class="fq-sec" id="late">
+        <h2>De check-in van de naaste komt laat of helemaal niet</h2>
+        <details class="fq" id="late-why"><summary>De ingestelde tijd is voorbij, maar de check-in van de naaste is er nog niet.</summary><div class="fq-a"><p>De telefoon van de naaste stuurt de check-in <b>rond</b> de ingestelde tijd. Staat die telefoon in de energiebesparende stand, dan kan het iets later worden.</p><p>Is er <b>2 uur</b> na de ingestelde tijd nog geen check-in, dan krijgt de telefoon van de contactpersoon een melding <b>Let op</b>. De contactpersoon kan de naaste dan het beste bellen.</p><p>Staat de telefoon van de naaste uit of heeft die geen internet, dan kan er geen check-in worden verstuurd. Zodra de telefoon weer aan en online is, stuurt die de check-in vanzelf.</p></div></details>
+        <details class="fq" id="late-tap"><summary>Op de telefoon van de naaste staat de melding ‘💗 Gaat alles goed?’.</summary><div class="fq-a"><p>Dat betekent dat de check-in van de naaste vandaag nog niet bij de contactpersoon is aangekomen. <b>Tikt de naaste één keer op deze melding</b>, dan stuurt de telefoon de check-in meteen. Hetzelfde geldt voor de melding ‘💗 Uw check-in is nog niet verstuurd’.</p><p>Had de telefoon van de naaste geen internet, maak dan eerst verbinding met internet en tik daarna op de melding.</p></div></details>
+        <details class="fq" id="late-close"><summary>Moet de naaste de Anbu-app steeds open laten staan?</summary><div class="fq-a"><p>Nee. Ook als de Anbu-app gesloten is, stuurt de telefoon van de naaste elke dag vanzelf een check-in. De naaste hoeft op geen enkele knop te drukken.</p><p>In deze twee gevallen kan de telefoon van de naaste de check-in niet vanzelf sturen:</p><ul><li><b>Android-telefoon</b>: de naaste heeft de Anbu-app in de telefooninstellingen gedwongen gestopt. Opent de naaste de Anbu-app weer, dan gaat het verder.</li><li><b>iPhone</b>: de naaste heeft de meldingen van de Anbu-app uitgezet. Zet de naaste de meldingen weer aan, dan gaat het verder.</li></ul></div></details>
+        <details class="fq" id="late-battery"><summary>Op de Android-telefoon van de naaste staat ‘Hef de batterijbeperking op’.</summary><div class="fq-a"><p>Tik op de telefoon van de naaste op deze tekst, tik in het venster op [Instellingen openen] en wijzig de instellingen zoals daar staat. Daarna verdwijnt de tekst.</p><p>Zo stuurt de telefoon van de naaste de check-in ook in de energiebesparende stand betrouwbaarder. De namen van de instellingen verschillen iets per telefoon.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/nl/q-battery.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:21.9%;width:87.6%;height:27.3%"></i></span></div></details>
+        <details class="fq" id="late-time"><summary>Hoe wijzig ik de tijd waarop de check-in wordt verstuurd?</summary><div class="fq-a"><p>Dat kan alleen op de <b>telefoon van de naaste</b>. Open daar <b>Instellingen → Mijn veiligheidscode bekijken</b> en tik op <b>[Tijd en weergave van stappen instellen]</b>. Elke tijd vóór 22.00 uur is mogelijk.</p><p>Op de telefoon van de contactpersoon kan de tijd van de naaste niet worden gewijzigd.</p></div></details>
+      </section>
+      <section class="fq-sec" id="alerts">
+        <h2>Let op, Waarschuwing en Dringend: meldingen voor de contactpersoon</h2>
+        <details class="fq" id="alert-levels"><summary>Wat is het verschil tussen Let op, Waarschuwing en Dringend?</summary><div class="fq-a"><p>Blijft de check-in van de naaste uit, of komt die wel maar zonder activiteit, en duurt dat meerdere dagen, dan gaat de melding op de telefoon van de contactpersoon elke dag één niveau omhoog.</p><ul><li>Eerste dag: <b>Let op</b></li><li>Tweede dag: <b>Waarschuwing</b></li><li>Vanaf de derde dag: <b>Dringend</b>. De contactpersoon krijgt elke dag een melding tot is bevestigd dat het goed gaat met de naaste.</li></ul><p>Tikt de naaste zelf op [Ik heb hulp nodig], dan krijgt de contactpersoon meteen een dringende melding, welke dag het ook is.</p></div></details>
+        <details class="fq" id="alert-inactive"><summary>De check-in van de naaste is binnen, maar er staat dat er geen activiteit is.</summary><div class="fq-a"><p>De telefoon van de naaste heeft de check-in verstuurd, maar die dag zijn er geen stappen of telefoongebruik vastgelegd. Dat kan ook gebeuren als de naaste zonder telefoon de deur uit is gegaan. De contactpersoon kan het beste even contact opnemen met de naaste.</p></div></details>
+        <details class="fq" id="alert-clear"><summary>Het gaat goed met de naaste, maar op de telefoon van de contactpersoon staat nog Let op, Waarschuwing of Dringend. Hoe krijg ik dat weg?</summary><div class="fq-a"><p>Er zijn drie manieren om de kaart van de naaste op de telefoon van de contactpersoon weer op normaal te zetten. <b>Eén ervan</b> is genoeg.</p><ul><li><b>De naaste</b> opent één keer de Anbu-app op de eigen telefoon.</li><li><b>De contactpersoon</b> belt of bezoekt de naaste om te zien of alles goed is en tikt daarna op de eigen telefoon, op de kaart van de naaste, op <b>[Veiligheid bevestigen]</b>. Zijn er meer contactpersonen, dan krijgen ook zij bericht dat het is nagegaan.</li><li><b>U kunt het ook gewoon zo laten.</b> Ook als er Let op, Waarschuwing of Dringend staat: komt de check-in van de naaste de volgende dag normaal binnen, dan wordt het vanzelf weer normaal.</li></ul><p>Een dringende melding die komt doordat de naaste op [Ik heb hulp nodig] heeft getikt, is anders. Die verdwijnt niet doordat de naaste alleen de Anbu-app opent. Wacht niet op de volgende check-in: de contactpersoon neemt meteen contact op met de naaste, gaat na of alles goed is en tikt daarna pas op [Veiligheid bevestigen].</p></div></details>
+        <details class="fq" id="alert-battery"><summary>Wanneer komt er een melding dat de batterij van de naaste bijna leeg is?</summary><div class="fq-a"><p>De contactpersoon krijgt bericht als de batterij onder de 20% is op het moment dat de telefoon van de naaste de check-in stuurt.</p><p>Blijven de check-ins daarna uit, dan krijgt de contactpersoon de eerste dag bericht dat de telefoon van de naaste waarschijnlijk leeg en uitgevallen is. Is er de volgende dag nog steeds niets, dan volgt een melding <b>Let op</b>.</p></div></details>
+        <details class="fq" id="alert-dnd"><summary>Ik ben contactpersoon en wil ’s nachts geen meldingen.</summary><div class="fq-a"><p>Open op de telefoon van de contactpersoon <b>Instellingen → Meldingen</b> en zet <b>[Niet storen-tijden]</b> aan. In die uren blijft de telefoon van de contactpersoon stil; wat er is binnengekomen, staat op het scherm [Meldingen].</p><p><b>Dringende meldingen gaan ook tijdens de Niet storen-tijden af.</b></p><p>De lijst op het scherm [Meldingen] op de telefoon van de contactpersoon wordt elke dag om middernacht gewist.</p></div></details>
+      </section>
+      <section class="fq-sec" id="steps">
+        <h2>De stappen van de naaste</h2>
+        <details class="fq" id="steps-private"><summary>Op de telefoon van de contactpersoon staat ‘Stappen verborgen’ in plaats van de stappen van de naaste.</summary><div class="fq-a"><p>De naaste laat de stappen niet zien aan de contactpersoon. In het begin zijn ze bij iedereen verborgen; de contactpersoon ziet dan alleen het activiteitsniveau, zoals ‘Actief’.</p><p><b>Alleen de naaste</b> bepaalt of de stappen te zien zijn. Tik op de telefoon van de naaste op <b>[Tijd en weergave van stappen instellen]</b> en zet <b>‘Mijn stappen tonen aan contactpersonen’</b> aan; dan staan de stappen op de telefoon van de contactpersoon.</p></div></details>
+        <details class="fq" id="steps-missing"><summary>De naaste laat de stappen zien, maar ze staan niet op de telefoon van de contactpersoon.</summary><div class="fq-a"><p>Misschien staat op de telefoon van de naaste de toestemming voor stappen uit. Open daar <b>Instellingen → Mijn veiligheidscode bekijken</b>. Staat er onder de veiligheidscode een rode tekst, tik daar dan op en geef toegang tot de stappen.</p><p>Ook zonder die toestemming komt de check-in van de naaste bij de contactpersoon aan.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/nl/q-steps.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:39.3%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="steps-less"><summary>In de melding staan minder stappen dan de naaste echt heeft gezet.</summary><div class="fq-a"><p>De melding aan de contactpersoon toont de stappen van de naaste vanaf middernacht <b>tot het moment waarop de telefoon van de naaste de check-in stuurde</b>. Stappen van daarna staan niet in die melding.</p></div></details>
+        <details class="fq" id="steps-what"><summary>Wat kan de contactpersoon over de naaste zien?</summary><div class="fq-a"><p>De contactpersoon ziet het activiteitsniveau van de naaste, hoe vol de batterij van diens telefoon is en wanneer de laatste check-in binnenkwam. Laat de naaste de stappen zien, dan ziet de contactpersoon die ook.</p><p>Welke apps de naaste heeft gebruikt, met wie er contact was en waar de naaste is geweest, ziet de contactpersoon niet.</p></div></details>
+      </section>
+      <section class="fq-sec" id="help">
+        <h2>Hulpverzoek en locatie van de naaste</h2>
+        <details class="fq" id="help-press"><summary>Wat gebeurt er als de naaste op [Ik heb hulp nodig] tikt?</summary><div class="fq-a"><p>De telefoon van de naaste vraagt nog een keer of het echt verstuurd moet worden. Bevestigt de naaste dat, dan krijgen <b>alle contactpersonen</b> met een proefperiode of abonnement een dringende melding met de huidige locatie van de naaste. De naaste kan ook een kort bericht meesturen.</p><p>Heeft de naaste in ‘Check-in voor mij’ ook te benaderen personen toegevoegd, dan kan de naaste kiezen wie het hulpverzoek krijgt: de contactpersonen of de te benaderen personen. Die laatsten krijgen een e-mail.</p><p><b>Anbu is geen hulpdienst en waarschuwt niet automatisch het alarmnummer.</b> Bij nood moet de naaste of de contactpersoon zelf het alarmnummer bellen.</p></div></details>
+        <details class="fq" id="help-off"><summary>De knop [Ik heb hulp nodig] op de telefoon van de naaste werkt niet.</summary><div class="fq-a"><p>Dat betekent dat er nu geen contactpersoon is die het hulpverzoek van de naaste kan ontvangen. Er is nog geen contactpersoon verbonden, of bij alle contactpersonen is de proefperiode of het abonnement afgelopen.</p><p>Gebruikt de naaste ook ‘Check-in voor mij’ en zijn daar te benaderen personen toegevoegd, dan staat op die plek de knop <b>[Bewaard bericht sturen]</b>. Tikt de naaste daarop, dan krijgen die personen een e-mail.</p></div></details>
+        <details class="fq" id="help-noloc"><summary>In de dringende melding aan de contactpersoon ontbreekt de knop [🗺️ Locatie bekijken].</summary><div class="fq-a"><p>Staat op de telefoon van de naaste de locatietoegang voor de Anbu-app uit, dan krijgt de contactpersoon alleen de dringende melding, zonder de locatie van de naaste.</p><p>Kijk op de telefoon van de naaste onder de knop [Ik heb hulp nodig]. Staat daar een rode tekst, tik er dan op en geef toegang tot de locatie.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/nl/q-location.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:64.0%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="help-share"><summary>Ik ben de naaste. Het is niet dringend, maar ik wil mijn contactpersoon laten weten waar ik nu ben.</summary><div class="fq-a"><p>Is de check-in van de naaste bij de contactpersoon aangekomen, dan verschijnt op de <b>telefoon van de naaste</b> de melding ‘✅ Check-in verstuurd’. Als de naaste die melding <b>ingedrukt houdt of uitklapt</b>, verschijnt de knop <b>[📍 Locatie sturen]</b>. Daarmee wordt de huidige locatie van de naaste één keer naar de contactpersoon gestuurd.</p></div></details>
+        <details class="fq" id="help-always"><summary>Volgt Anbu de locatie van de naaste ook op andere momenten?</summary><div class="fq-a"><p>Nee. Anbu bepaalt de locatie van de naaste alleen één keer als de naaste om hulp vraagt of zelf de locatie stuurt.</p><p>Een verstuurde locatie wordt na middernacht van de server gewist. Tikt de contactpersoon op de kaart op [Deze locatie opslaan], dan blijft alleen de laatste locatie van de naaste op de telefoon van die contactpersoon staan.</p><p>Gebruikt de naaste ook ‘Check-in voor mij’, dan wordt de laatst verstuurde locatie 30 dagen versleuteld op de server bewaard, zodat die in de e-mail aan de te benaderen personen kan staan. Zolang er niets van de naaste wordt gehoord, wordt die ook na 30 dagen niet gewist, tot de e-mail aan die personen is verstuurd.</p></div></details>
+      </section>
+      <section class="fq-sec" id="selfcare">
+        <h2>De dienst ‘Check-in voor mij’</h2>
+        <p class="fq-sec-p"><b>U</b> bent hier degene die de dienst gebruikt. <b>Te benaderen personen</b> zijn mensen die u vooraf hebt gekozen om een e-mail te krijgen als er niets meer van u wordt gehoord.</p>
+        <p class="fq-sec-p fq-since">Beschikbaar vanaf app-versie <b>2.0.0</b>.</p>
+        <details class="fq" id="care-diff"><summary>Wat is het verschil met een contactpersoon?</summary><div class="fq-a"><p>Bent u verbonden met een contactpersoon, dan krijgt die <b>elke dag</b> uw check-in. De contactpersoon moet de Anbu-app ook installeren.</p><p>‘Check-in voor mij’ laat op gewone dagen niemand iets weten. De te benaderen personen krijgen <b>alleen een e-mail als er op de door u gekozen dag nog niets van u is gehoord</b>. U kunt ook allebei gebruiken.</p></div></details>
+        <details class="fq" id="care-contact"><summary>Moeten de te benaderen personen Anbu ook installeren?</summary><div class="fq-a"><p>Nee. Een e-mailadres is genoeg. Als u iemand toevoegt, wordt die persoon niets gestuurd.</p><p>Wil iemand die later de e-mail krijgt dat niet meer, dan kan die onderaan de e-mail aangeven geen berichten meer te willen. Uw Anbu-app laat dat zien; kies dan iemand anders.</p></div></details>
+        <details class="fq" id="care-false"><summary>Ik ben bang dat de te benaderen personen een e-mail krijgen terwijl het goed met me gaat.</summary><div class="fq-a"><p>Voordat Anbu de te benaderen personen mailt, vraagt de app het <b>eerst aan u</b>: elke dag met een melding op uw telefoon en ook per e-mail. Gebruikt u uw telefoon zoals altijd of tikt u in de melding op [Het gaat goed], dan wordt er geen e-mail verstuurd en begint de telling van de dagen opnieuw.</p><p>Kunt u uw telefoon door een reis of ziekenhuisopname niet gebruiken, kies dan vooraf <b>[Pauzeren]</b>. U vindt dit op uw telefoon op het scherm <b>Verbindingen</b>, via de bewerkknop op uw eigen kaart.</p></div></details>
+        <details class="fq" id="care-mail"><summary>Ik wil nagaan of de e-mail aan de te benaderen personen goed werkt.</summary><div class="fq-a"><p>Tik op uw telefoon op het scherm <b>Verbindingen</b> op de bewerkknop op uw eigen kaart en daarna op <b>[Testmail naar mij sturen]</b>. Dezelfde e-mail als voor de te benaderen personen komt dan op <b>uw eigen e-mailadres</b>. Zij krijgen niets.</p><p>Ziet u de e-mail niet, kijk dan ook in de map met ongewenste e-mail.</p></div></details>
+        <details class="fq" id="care-emergency"><summary>Helpt het ook als ik plotseling in nood ben?</summary><div class="fq-a"><p>Nee. ‘Check-in voor mij’ laat het de te benaderen personen weten als er dagenlang niets van u is gehoord. Voor noodsituaties is het niet geschikt. Het is geen hulpdienst en waarschuwt niet automatisch het alarmnummer. Bel bij nood zelf het alarmnummer.</p></div></details>
+      </section>
+      <section class="fq-sec" id="phone">
+        <h2>Verbinden en van telefoon wisselen</h2>
+        <details class="fq" id="phone-code"><summary>Ik heb de veiligheidscode van de naaste ingevuld op de telefoon van de contactpersoon, maar het lukt niet.</summary><div class="fq-a"><p>De contactpersoon kan het volgende nagaan.</p><ul><li>Heeft de naaste de veiligheidscode verwijderd en een nieuwe gemaakt, dan moet de contactpersoon de <b>nieuwe code</b> invullen.</li><li>Een code die de contactpersoon op de eigen telefoon heeft gemaakt, werkt niet.</li><li>Eén contactpersoon kan maximaal <b>5</b> naasten toevoegen. Gebruikt de contactpersoon ‘Check-in voor mij’, dan telt die zelf ook als één.</li></ul></div></details>
+        <details class="fq" id="phone-re"><summary>Moet ik opnieuw beginnen als ik Anbu verwijder en weer installeer?</summary><div class="fq-a"><p>Nee. Op dezelfde telefoon is na opnieuw installeren alles weer zoals het was.</p><ul><li><b>Telefoon van de naaste</b>: de veiligheidscode en de verbinding met de contactpersonen zijn er weer.</li><li><b>Telefoon van de contactpersoon</b>: de naasten en het abonnement zijn er weer. De namen en telefoonnummers van de naasten moet de contactpersoon wel opnieuw invullen op het scherm <b>Verbindingen</b>.</li></ul></div></details>
+        <details class="fq" id="phone-new"><summary>Ik heb een nieuwe telefoon.</summary><div class="fq-a"><ul><li><b>Als de naaste een nieuwe telefoon heeft</b>: de naaste maakt daarop een nieuwe veiligheidscode en de contactpersoon vult die in op de eigen telefoon. Daarna verbreekt de contactpersoon de oude verbinding op het scherm <b>Verbindingen</b>. Anders blijft de contactpersoon meldingen krijgen dat de check-in van de naaste uitblijft.</li><li><b>Als de contactpersoon een nieuwe telefoon heeft</b>: de contactpersoon vult de veiligheidscode van de naaste opnieuw in op de nieuwe telefoon. Het abonnement loopt door als de contactpersoon daar met hetzelfde store-account als voorheen op [Aankoop herstellen] tikt. Tussen Android en iPhone kan een abonnement niet worden overgezet.</li><li><b>Als iemand ‘Check-in voor mij’ gebruikt en een nieuwe telefoon heeft</b>: stop de dienst eerst op de oude telefoon en stel hem daarna in op de nieuwe. Blijft hij op de oude telefoon aanstaan, dan kunnen de te benaderen personen een e-mail krijgen.</li></ul></div></details>
+        <details class="fq" id="phone-unlink"><summary>Ik wil de verbinding tussen de naaste en de contactpersoon verbreken.</summary><div class="fq-a"><ul><li><b>Als de contactpersoon dat doet</b>: open op de telefoon van de contactpersoon het scherm <b>Verbindingen</b> en verbreek alleen de verbinding met die naaste.</li><li><b>Als de naaste dat doet</b>: open op de telefoon van de naaste <b>Instellingen → Mijn veiligheidscode bekijken</b> en tik op [Veiligheidscode verwijderen]. De verbinding met alle contactpersonen wordt verbroken en zij krijgen daar bericht van.</li></ul></div></details>
+      </section>
+      <section class="fq-sec" id="fee">
+        <h2>Prijs en account verwijderen</h2>
+        <details class="fq" id="fee-how"><summary>Wie betaalt?</summary><div class="fq-a"><ul><li><b>Naaste</b>: gratis. Check-ins sturen naar een contactpersoon kost niets.</li><li><b>Contactpersonen</b> en <b>gebruikers van ‘Check-in voor mij’</b>: 3 maanden gratis, daarna $ 9,99 per jaar. Wie allebei gebruikt, heeft maar één abonnement nodig. De precieze prijs staat in de store.</li></ul><p>Na de proefperiode wordt er <b>niets automatisch afgeschreven.</b> Wie wil doorgaan, moet zelf in de Anbu-app een abonnement nemen.</p></div></details>
+        <details class="fq" id="fee-end"><summary>Wat gebeurt er als de proefperiode of het abonnement van de contactpersoon afloopt?</summary><div class="fq-a"><p>De telefoon van die contactpersoon krijgt geen meldingen meer over de check-ins van de naaste. <b>Ook als de naaste op [Ik heb hulp nodig] tikt, krijgt die contactpersoon geen melding.</b> Gebruikte die contactpersoon ook ‘Check-in voor mij’, dan stopt die dienst ook. Met een nieuw abonnement gaat alles weer verder.</p><p>De telefoon van de naaste blijft elke dag check-ins sturen, los van het abonnement van de contactpersoon.</p></div></details>
+        <details class="fq" id="fee-stop"><summary>Ik wil mijn abonnement opzeggen of mijn account verwijderen.</summary><div class="fq-a"><p><b>Abonnement opzeggen</b>: wie het abonnement heeft, tikt op de eigen telefoon op <b>Instellingen → Abonnement beheren</b>; dan opent de store. Daar zegt u op. Door de app of het account te verwijderen wordt het abonnement <b>niet opgezegd</b>, dus zeg het eerst op.</p><p><b>Account verwijderen</b>: dat kan op de eigen telefoon op het scherm <b>Instellingen</b>. Het account en alle gegevens van die persoon worden gewist. Bij opnieuw beginnen start er geen nieuwe proefperiode.</p></div></details>
+        <details class="fq" id="fee-info"><summary>Moet ik in Anbu een naam of telefoonnummer invullen?</summary><div class="fq-a"><p>Nee. De naaste en de contactpersoon hoeven zich niet te registreren; ze verbinden alleen met de veiligheidscode.</p><p>De naam die de contactpersoon aan de naaste geeft, wordt ook op de server opgeslagen om die in meldingen te tonen. Het telefoonnummer van de naaste gaat niet naar de server en staat alleen op de telefoon van de contactpersoon.</p><p>Gebruikers van ‘Check-in voor mij’ vullen een e-mailadres, een bijnaam en een bericht voor de te benaderen personen in. Dat wordt versleuteld op de server opgeslagen.</p></div></details>
+      </section>
+      <section class="fq-sec" id="travel">
+        <h2>Op reis in het buitenland</h2>
+        <details class="fq" id="travel-arrive"><summary>Wat moet de naaste doen in het buitenland?</summary><div class="fq-a"><p>Na aankomst opent de naaste <b>één keer de Anbu-app op de eigen telefoon.</b> De check-in volgt dan de plaatselijke tijd. Na thuiskomst opent de naaste de app op dezelfde manier nog een keer.</p><p>Opent de naaste de app niet, dan wordt de check-in de eerste een of twee dagen nog verwacht volgens de tijd thuis. De contactpersoon kan dan een melding <b>Let op</b> krijgen terwijl het goed gaat met de naaste. Zodra de telefoon van de naaste de eerste check-in volgens de plaatselijke tijd stuurt, wordt alles vanzelf weer normaal.</p></div></details>
+        <details class="fq" id="travel-time"><summary>Moet de naaste op reis de tijd opnieuw instellen?</summary><div class="fq-a"><p>Nee. Staat de check-in op 18.00 uur, dan stuurt de telefoon van de naaste die ook op de bestemming rond 18.00 uur plaatselijke tijd.</p></div></details>
+        <details class="fq" id="travel-dnd"><summary>Wat moet de contactpersoon doen in het buitenland?</summary><div class="fq-a"><p>Heeft de contactpersoon Niet storen-tijden ingesteld, dan opent die na aankomst <b>één keer de Anbu-app op de eigen telefoon.</b> De Niet storen-tijden volgen dan de plaatselijke tijd. Anders kan de telefoon van de contactpersoon daar midden in de nacht afgaan.</p></div></details>
+      </section>
+      <div class="fq-end"><p>Staat uw antwoord er niet bij?</p><p>Bekijk de <a href="/nl/guide.html">handleiding</a> of <a href="/nl/#contactForm">neem contact met ons op</a>.</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  <section class="topic travel" id="travel"><h2>Als u naar het buitenland reist</h2><div class="qa"><p class="q">Na aankomst in het buitenland kreeg mijn familie een melding ‘Let op’.</p><div class="a"><p>De check-in wordt verstuurd volgens de <strong>lokale tijd</strong> op uw telefoon. Maar de eerste dag of twee na aankomst in een ander land is de nieuwe tijd nog niet doorgegeven, dus wordt de check-in nog verwacht volgens de tijd van het land dat u verliet. Door het tijdsverschil <strong>lijkt het alsof de check-in niet is aangekomen</strong>: uw familie kan een melding krijgen en ook uw eigen telefoon kan midden in de nacht een herinnering tonen.</p><p>Met u is alles in orde, alleen de tijd klopt niet. Zodra de eerste check-in op lokale tijd wordt verstuurd, is alles vanzelf weer normaal.</p></div></div><div class="qa"><p class="q">Kan ik dit vooraf voorkomen?</p><div class="a"><p>Open na aankomst <strong>de Anbu-app één keer.</strong> Zodra u de app opent, wordt de nieuwe tijd doorgegeven en volgt de check-in vanaf dan de lokale tijd. Open de app ook één keer als u terug bent.</p><p>Hebt u ‘Niet storen’-tijden ingesteld, open de app dan ook één keer bij aankomst. Zo schuiven de uren waarin u geen meldingen wilt krijgen (bijvoorbeeld 22:00 tot 7:00) mee naar de lokale tijd. Doet u dat niet, dan blijft de tijd van het vertrekland gelden en kunnen meldingen midden in de nacht klinken of overdag stil blijven.</p></div></div><div class="qa"><p class="q">Moet ik de tijd van de check-in op reis aanpassen?</p><div class="a"><p>Nee. De ingestelde tijd geldt <strong>voor de plek waar u nu bent</strong>. Hebt u 18:00 ingesteld, dan wordt de check-in op reis ook rond 18:00 lokale tijd verstuurd.</p></div></div></section>
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="/nl/">Home</a>
+  <a href="/nl/guide.html">Handleiding</a>
   <a href="/nl/privacy-policy.html">Privacybeleid</a>
   <a href="/nl/terms-of-service.html">Gebruiksvoorwaarden</a>
   <span class="copy">© 2026 Averic Lab. All rights reserved.</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">Terug naar het antwoord</span>
-  </button>
-</div>
-
 <script>
 // ----- 언어 드롭다운 -----
 // 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
@@ -546,160 +380,16 @@ footer .copy{margin-left:auto}
     });
   });
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {"stability_battery_warning_short": "Hef de batterijbeperking op", "gs_activity_permission_denied_warning": "Toestemming voor stappen tellen staat uit. Tik hier om toe te staan.", "location_permission_warning": "Bij een hulpverzoek wordt geen locatie meegestuurd. Tik om toe te staan.", "permission_hibernation_title": "Schakel automatische verwijdering van rechten uit", "permission_hibernation_highlight": "automatische verwijdering van rechten", "permission_hibernation_message": "Android verwijdert automatisch rechten van apps die u lange tijd niet hebt gebruikt. Anbu draait meestal zonder geopend te worden, dus deze functie kan ervoor zorgen dat rechten na verloop van tijd verdwijnen en het welzijnssignaal stopt.\n\nTik hieronder op [Instellingen openen] — het scherm met de schakelaar verschijnt direct. Schakel de schakelaar uit.\n\n※ De exacte tekst kan per fabrikant verschillen.", "permission_hibernation_go_to_settings": "Instellingen openen", "common_later": "Later", "app_name": "Anbu", "subject_home_share_title": "Deel uw veiligheidscode", "subject_home_check_title_last": "Laatste check-in", "subject_home_check_body_reported": "Verstuurd om @time", "heartbeat_schedule_change": "Tijd wijzigen", "heartbeat_daily_time": "Elke dag om @time", "schedule_row_subtitle": "Tijd · Stappen tonen", "subject_home_report_button": "Nu laten weten dat het goed gaat", "subject_home_report_desc": "Laat uw contactpersonen weten dat ze zich geen zorgen hoeven te maken", "subject_home_emergency_button": "Ik heb hulp nodig", "subject_home_emergency_desc": "Meldt een noodsituatie aan uw contactpersonen", "saved_location_save_button": "Deze locatie opslaan", "notifications_level_caution": "Let op", "noti_caution_missing_body": "De geplande check-in van vandaag is nog niet ontvangen. Ga zelf even na of alles goed is.", "notifications_view_location": "🗺️ Locatie bekijken", "stability_battery_dialog_title": "Batterijbeperking opheffen", "stability_battery_dialog_message": "Als de telefoon in energiebesparing gaat, kan de check-in te laat of helemaal niet bij uw contactpersonen aankomen.\n\nTik hieronder op [Instellingen openen] en zet „Batterij” op „Onbeperkt”. Dan komt de check-in elke dag betrouwbaarder aan, rond de geplande tijd.\n\n※ De benamingen kunnen per fabrikant iets verschillen.", "gs_activity_permission_settings_title": "Toestemming nodig", "gs_activity_permission_settings_body": "Sta „Fysieke activiteit” (Beweging en Fitness) toe in de app-instellingen.", "gs_activity_permission_settings_go": "Instellingen openen", "location_permission_settings_title": "Locatietoestemming nodig", "location_permission_settings_body_android": "Kies „Rechten” → „Locatie” en daarna „Alleen toestaan bij gebruik van de app”.", "location_permission_settings_body_ios": "Kies „Anbu” en kies bij „Locatie” voor „Bij gebruik van de app”.", "common_cancel": "Annuleren", "settings_title": "Instellingen", "gs_enable_button": "Mijn veiligheidscode maken", "gs_enable_button_desc": "Ook uw familie kan uw check-in ontvangen", "settings_subscription_service": "Abonnement en diensten", "settings_current_membership": "Huidig abonnement", "settings_free_trial": "Gratis proefperiode", "subscription_subscribe": "Abonneren", "subscription_restore": "Aankoop herstellen", "settings_notification": "Meldingen", "settings_terms_section": "Juridisch", "settings_privacy_policy": "Privacybeleid", "settings_terms": "Gebruiksvoorwaarden", "gs_enable_dialog_title": "Mijn veiligheidscode maken", "gs_enable_dialog_body": "Er wordt een veiligheidscode gemaakt. Geef uw „veiligheidscode” aan de andere contactpersonen.", "gs_enable_confirm": "Maken", "gs_enable_dialog_ios_warning_title": "⚠ Hoe uw welzijnssignaal wordt verzonden", "gs_enable_dialog_ios_warning_body": "Elke dag op het ingestelde tijdstip verschijnt een \"welzijns-pushmelding\". U moet de melding aantikken of de app rond dat tijdstip zelf openen om uw welzijnssignaal te verzenden. Als u de app niet opent, kunnen uw beschermers een waarschuwing voor een gemiste controle ontvangen.", "gs_enable_dialog_ios_confirm": "Begrepen, activeren", "subject_home_code_copied": "Code gekopieerd", "add_subject_title": "Naaste toevoegen", "add_subject_button": "Naaste toevoegen", "add_subject_guide_title": "Voer de unieke code en een bijnaam in van de persoon die u wilt verbinden.", "add_subject_guide_subtitle": "Na het verbinden ziet u elke dag de check-in en de activiteit.", "add_subject_code_label": "Unieke code (7 tekens)", "add_subject_code_info": "De unieke code staat in de app van uw naaste.", "add_subject_alias_label": "Bijnaam", "add_subject_alias_hint": "bijv. Mama, Papa", "add_subject_phone_label": "Telefoonnummer (optioneel)", "add_subject_phone_hint": "0612345678", "add_subject_phone_info": "Vult u een telefoonnummer in, dan belt de belknop dit nummer meteen. Laat u het leeg, dan kiest u het contact zelf uit uw lijst.", "add_subject_connect": "Verbinden", "guardian_today_summary": "Overzicht van vandaag", "guardian_checking_subjects": "Naasten die u\nnu volgt: @count", "guardian_subject_list": "Uw naasten", "guardian_status_normal": "Alles goed", "guardian_status_caution": "Let op", "guardian_status_confirmed": "✅ Alles goed", "guardian_safety_needed": "Ga na of alles goed is", "guardian_call_now": "Nu bellen", "guardian_confirm_safety": "Veiligheid bevestigen", "guardian_last_check_hours": "Laatste check-in: @hours uur geleden", "guardian_activity_prefix": "Activiteit", "guardian_activity_active": "Actief", "guardian_steps_private": "Stappen verborgen", "share_steps_title": "Mijn stappen tonen aan contactpersonen", "guardian_chart_y_axis_steps": "Stappen", "guardian_chart_x_axis_last_7_days": "Afgelopen 7 dagen", "subject_home_emergency_confirm_title": "Dringend hulpverzoek", "subject_home_emergency_confirm_body": "Al uw contactpersonen krijgen een noodmelding,\nsamen met uw huidige locatie.\nWilt u echt om hulp vragen?", "subject_home_emergency_confirm_send": "Hulpverzoek versturen", "emergency_message_hint": "Bericht toevoegen (optioneel)", "noti_emergency_body": "Uw naaste heeft om hulp gevraagd. Ga direct na of alles goed is.", "emergency_map_title": "Locatie van de noodmelding", "emergency_map_subject_label": "Naaste", "emergency_map_accuracy_label": "Nauwkeurigheid", "emergency_map_open_external": "Openen in een kaarten-app", "notifications_title": "Meldingen", "notifications_level_health": "Normaal", "notifications_level_info": "Info", "notifications_level_warning": "Waarschuwing", "notifications_level_urgent": "Dringend", "noti_auto_report_body": "De check-in van uw naaste is zoals gewoonlijk ontvangen.", "noti_warning_body": "Er is meerdere dagen achter elkaar geen check-in ontvangen. Ga zelf na of alles goed is.", "noti_urgent_body": "Al @days dagen geen check-in. Ga direct na of alles goed is.", "noti_steps_body": "Vandaag @steps stappen gezet.", "connection_title": "Verbindingen", "connection_connected_subjects": "Verbonden naasten", "connection_managed_count_value": "@current / @max", "connection_heartbeat_schedule": "Elke dag om @time", "nav_home": "Start", "nav_connection": "Verbindingen", "nav_notification": "Meldingen", "nav_settings": "Instellingen"};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
+  addEventListener('hashchange', open); open();
+})();
 </script>
 </body>
 </html>

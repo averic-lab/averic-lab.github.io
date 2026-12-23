@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>İyilik haberi ulaşmadığında — Anbu</title>
-<meta name="description" content="Haber geç ulaştığında ya da adım ve konum onunla birlikte gelmediğinde nelere bakmalı.">
+<title>Sık sorulan sorular — Anbu</title>
+<meta name="description" content="Geciken haberler, Dikkat ve Uyarı bildirimleri, adımlar, yardım isteği ve konum, “İyiyim haberi”, telefon değiştirme, ücret ve yurt dışı seyahatleri hakkında yanıtlar.">
 <link rel="canonical" href="https://averic.co.kr/tr/faq.html">
   <link rel="alternate" hreflang="en" href="https://averic.co.kr/en/faq.html">
   <link rel="alternate" hreflang="ko" href="https://averic.co.kr/ko/faq.html">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://averic.co.kr/en/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anbu">
-<meta property="og:title" content="İyilik haberi ulaşmadığında — Anbu">
-<meta property="og:description" content="Haber geç ulaştığında ya da adım ve konum onunla birlikte gelmediğinde nelere bakmalı.">
+<meta property="og:title" content="Sık sorulan sorular — Anbu">
+<meta property="og:description" content="Geciken haberler, Dikkat ve Uyarı bildirimleri, adımlar, yardım isteği ve konum, “İyiyim haberi”, telefon değiştirme, ücret ve yurt dışı seyahatleri hakkında yanıtlar.">
 <meta property="og:url" content="https://averic.co.kr/tr/faq.html">
 <meta property="og:image" content="https://averic.co.kr/og-image-2.png">
 <meta property="og:image:type" content="image/png">
@@ -39,8 +39,8 @@
 <meta property="og:image:alt" content="안부 · Anbu">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="İyilik haberi ulaşmadığında — Anbu">
-<meta name="twitter:description" content="Haber geç ulaştığında ya da adım ve konum onunla birlikte gelmediğinde nelere bakmalı.">
+<meta name="twitter:title" content="Sık sorulan sorular — Anbu">
+<meta name="twitter:description" content="Geciken haberler, Dikkat ve Uyarı bildirimleri, adımlar, yardım isteği ve konum, “İyiyim haberi”, telefon değiştirme, ücret ve yurt dışı seyahatleri hakkında yanıtlar.">
 <meta name="twitter:image" content="https://averic.co.kr/og-image-2.png">
 <meta name="twitter:image:alt" content="안부 · Anbu">
 <style>
@@ -187,188 +187,54 @@ a{color:inherit}
     padding:6px 12px;white-space:nowrap}
   .ctxbar #ctx-back .ctxtitle{-webkit-line-clamp:1}
 }
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-/* ── 여기부터 앱 화면 복제. 값은 앱 소스와 동일 — 임의로 바꾸지 말 것 ── */
-.device{width:373px;box-sizing:border-box;margin:0 auto;border:1px solid var(--line);
-  border-radius:26px;background:#F9F9F9;overflow:hidden;
-  box-shadow:0 10px 30px rgba(80,50,40,.10)}
-.appbar{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
-  background:#F9F9F9;font-family:var(--device)}
-.appbar svg{width:22px;height:22px;fill:#1A1C1C}
-.appbar .brand{font-size:18px;font-weight:700;color:#1A1C1C}
-.screen{font-family:var(--device);padding:0 27px 26px;background:#F9F9F9;line-height:normal}
-.gap-lg{height:16px}
-/* 경고 여백은 페이지가 아니라 위젯 자신이 갖는다 (AppSpacing.md = 12)
-   배터리는 아래, 걸음수·위치는 위 — 방향이 다르다 */
-.pad-top{padding-top:12px}
-.pad-bottom{padding-bottom:12px}
-
-.spot{border-radius:14px;transition:opacity .3s ease,filter .3s ease}
-.dimmed .spot:not(.on){opacity:.26;filter:grayscale(.75)}
-.spot.on{position:relative;z-index:2}
-.dimmed .spot.on .ring{position:relative}
-.dimmed .spot.on .ring::after{content:"";position:absolute;inset:-7px;
-  border-radius:16px;border:2px solid #00685E;pointer-events:none;
-  animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
-@media(prefers-reduced-motion:reduce){.dimmed .spot.on .ring::after{animation:none}
-  .modal{animation:none}}
-
-.hdr{font-size:20px;font-weight:600;line-height:1.4;color:#00685E;margin:0 0 8px}
-.warn-row{width:100%;min-height:48px;box-sizing:border-box;display:flex;
-  align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid;
-  font-size:12px;font-weight:600;line-height:1.33}
-.warn-row svg{flex:none;width:20px;height:20px}
-.warn-row .txt{flex:1}
-.w-batt{background:#FFF8E1;border-color:rgba(249,168,37,.4);color:#B75A00}
-.w-batt .ico{fill:#E65100}.w-batt .chev{fill:#B75A00}
-.w-perm{background:#FFEBEE;border-color:rgba(183,28,28,.3);color:#B71C1C}
-.w-perm .ico{fill:#B71C1C}
-
-.hero{position:relative;border-radius:16px;overflow:hidden;padding:16px 22px 20px;
-  background:linear-gradient(135deg,#123C63,#1D6FA5)}
-.hero .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .c1{width:132px;height:132px;right:-34px;top:-46px}
-.hero .c2{width:118px;height:118px;right:46px;bottom:-56px;background:rgba(255,255,255,.05)}
-.hero .top{position:relative;display:flex;align-items:center;gap:8px}
-.hero .kicker{flex:1;font-size:11px;font-weight:700;letter-spacing:1.4px;
-  color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero .cbtn{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);
-  border:1.2px solid rgba(255,255,255,.4);display:flex;align-items:center;
-  justify-content:center;flex:none}
-.hero .cbtn svg{width:20px;height:20px;fill:#fff}
-.hero .code{position:relative;margin-top:12px;font-size:42px;font-weight:800;
-  color:#fff;letter-spacing:3px;line-height:1.1;white-space:nowrap}
-
-.state{display:flex;border-radius:12px;overflow:hidden;background:#FFFFFF}
-.state .bar{width:5px;flex:none;background:#00685E}
-.state .in{flex:1;padding:16px;display:flex;align-items:center;gap:16px;min-width:0}
-.state .badge{width:28px;height:28px;border-radius:50%;background:#FDECEC;flex:none;
-  display:flex;align-items:center;justify-content:center}
-.state .badge svg{width:16px;height:16px;fill:#1A1C1C}
-.state .t{font-size:12px;line-height:1.33;color:#757575}
-.state .b{font-size:18px;line-height:1.44;font-weight:700;color:#00685E;margin-top:2px}
-
-.action{width:100%;box-sizing:border-box;min-height:68px;border-radius:12px;
-  display:flex;align-items:center;gap:12px;padding:12px;border:1px solid}
-.action .badge{width:40px;height:40px;border-radius:50%;flex:none;display:flex;
-  align-items:center;justify-content:center}
-.action .badge svg{width:24px;height:24px}
-.action .txt{flex:1;min-width:0}
-.action .lbl{font-size:18px;font-weight:700;line-height:1.44}
-.action .dsc{font-size:12px;font-weight:600;line-height:1.33;margin-top:2px}
-.action .chev{width:24px;height:24px;flex:none}
-.a-tonal{background:#E0F2F1;border-color:rgba(0,104,94,.28);color:#00685E}
-.a-tonal .badge{background:rgba(0,104,94,.12)}.a-tonal svg{fill:#00685E}
-.a-emg{background:linear-gradient(135deg,#6E2020,#C07878);border-color:#571818;color:#fff}
-.a-emg .badge{background:rgba(255,255,255,.9)}.a-emg .badge svg{fill:#8F3030}
-.a-emg .dsc{color:rgba(255,255,255,.85)}
-
-/* 휴면 다이얼로그 — 실제 앱처럼 화면 위에 겹친다.
-   배리어 rgba(0,0,0,.54) = Flutter 기본 Colors.black54
-   좌우 40 = AlertDialog 기본 insetPadding */
-.modal{position:absolute;inset:0;border-radius:26px;background:rgba(0,0,0,.54);
-  display:flex;align-items:center;justify-content:center;padding:24px 40px;
-  box-sizing:border-box;z-index:5;animation:fade .28s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal[hidden]{display:none}
-.dlg{width:100%;background:#fff;border-radius:16px;padding:24px 24px 8px;
-  font-family:var(--device);box-shadow:0 8px 28px rgba(0,0,0,.2);line-height:normal}
-.dlg-title{font-size:18px;font-weight:700;color:#1A1C1C;line-height:1.35;margin:0 0 16px}
-.dlg-title mark{background:none;color:#B71C1C;font-weight:700}
-.dlg-body{font-size:14px;color:#3F4948;line-height:1.5}
-.dlg-body p{margin:0 0 14px}.dlg-body p:last-child{margin:0}
-.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin:16px -12px 0;
-  padding-bottom:8px}
-.dlg-btn{font:inherit;font-size:14px;font-weight:500;color:#00685E;background:none;
-  border:0;padding:10px 12px;border-radius:8px;cursor:default}
-.dlg-btn[disabled]{opacity:1}
-
-[dir="rtl"] .warn-row,[dir="rtl"] .action{flex-direction:row-reverse}
-[dir="rtl"] .state{flex-direction:row-reverse}
-[dir="rtl"] .screen,[dir="rtl"] .appbar{text-align:right}
-[dir="rtl"] .dlg-actions{justify-content:flex-start}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;
   font-size:13px;color:var(--ink-mute)}
@@ -376,134 +242,102 @@ footer a{color:var(--ink-soft);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{margin-left:auto}
 [dir="rtl"] footer .copy{margin-left:0;margin-right:auto}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="/tr/">Anbu</a>
   <span class="lang-wrap"><button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-current">TR</span><svg class="caret" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4z"/></svg></button><div class="lang-menu" id="langMenu" role="menu" aria-hidden="true"><a href="/en/faq.html" class="lang-option" role="menuitem" data-lang="en"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">English</span></a><a href="/ko/faq.html" class="lang-option" role="menuitem" data-lang="ko"><span class="lang-flag" aria-hidden="true">🇰🇷</span><span class="lang-name">한국어</span></a><a href="/ja/faq.html" class="lang-option" role="menuitem" data-lang="ja"><span class="lang-flag" aria-hidden="true">🇯🇵</span><span class="lang-name">日本語</span></a><a href="/zh-CN/faq.html" class="lang-option" role="menuitem" data-lang="zh-CN"><span class="lang-flag" aria-hidden="true">🇨🇳</span><span class="lang-name">简体中文</span></a><a href="/zh-TW/faq.html" class="lang-option" role="menuitem" data-lang="zh-TW"><span class="lang-flag" aria-hidden="true">🇹🇼</span><span class="lang-name">繁體中文</span></a><a href="/de/faq.html" class="lang-option" role="menuitem" data-lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></a><a href="/fr/faq.html" class="lang-option" role="menuitem" data-lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></a><a href="/es/faq.html" class="lang-option" role="menuitem" data-lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-name">Español</span></a><a href="/it/faq.html" class="lang-option" role="menuitem" data-lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span></a><a href="/pt-BR/faq.html" class="lang-option" role="menuitem" data-lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span></a><a href="/ru/faq.html" class="lang-option" role="menuitem" data-lang="ru"><span class="lang-flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></a><a href="/nl/faq.html" class="lang-option" role="menuitem" data-lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-name">Nederlands</span></a><a href="/pl/faq.html" class="lang-option" role="menuitem" data-lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></a><a href="/tr/faq.html" class="lang-option active" role="menuitem" data-lang="tr"><span class="lang-flag" aria-hidden="true">🇹🇷</span><span class="lang-name">Türkçe</span></a><a href="/vi/faq.html" class="lang-option" role="menuitem" data-lang="vi"><span class="lang-flag" aria-hidden="true">🇻🇳</span><span class="lang-name">Tiếng Việt</span></a><a href="/th/faq.html" class="lang-option" role="menuitem" data-lang="th"><span class="lang-flag" aria-hidden="true">🇹🇭</span><span class="lang-name">ไทย</span></a><a href="/id/faq.html" class="lang-option" role="menuitem" data-lang="id"><span class="lang-flag" aria-hidden="true">🇮🇩</span><span class="lang-name">Bahasa Indonesia</span></a><a href="/sv/faq.html" class="lang-option" role="menuitem" data-lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-name">Svenska</span></a><a href="/hi/faq.html" class="lang-option" role="menuitem" data-lang="hi"><span class="lang-flag" aria-hidden="true">🇮🇳</span><span class="lang-name">हिन्दी</span></a><a href="/ar/faq.html" class="lang-option" role="menuitem" data-lang="ar"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">العربية</span></a></div></span>
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">Sık sorulan sorular</p>
-    <h1>İyilik haberi ulaşmadığında</h1>
-    <p class="lead">Bazen haber geç ulaşır ya da adım ve konum onunla birlikte gelmez. Çoğu durumda <strong>haberi gönderen kişinin telefonunda tek bir izni açmak</strong> sorunu çözer.</p>
+    <h1>Ne öğrenmek istiyorsunuz?</h1>
+    <p class="lead">Yanıtı görmek için soruya dokunun. İlk bağlanma, videosuyla birlikte <a href="/tr/guide.html">kullanım kılavuzunda</a> anlatılıyor.</p>
+    <div class="fq-who">
+      <p class="fq-who-h">Önce, iki kişiyi şöyle adlandırıyoruz</p>
+      <dl><div><dt>Yakın</dt><dd>Haberi <b>gönderen</b> kişi. Yakının telefonu her gün haberi kendiliğinden gönderir. Kullanım kılavuzunda “Yakınımın telefonu”nu kullanan kişidir.</dd></div><div><dt>Koruyucu</dt><dd>Yakının haberini <b>alan</b> kişi. Aileden olması gerekmez. Kullanım kılavuzunda “Benim telefonum”u kullanan kişidir.</dd></div></dl>
+      <p>Bir kişi hem koruyucu hem yakın olabilir.</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main><section class="topic" id="battery" data-spot="battery"><h2>Haber geç ulaşıyor</h2><button class="show-me" type="button" data-show="battery" aria-expanded="false" data-open="Ekranda nerede olduğunu gör"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ekranda nerede olduğunu gör</span></button><div class="qa"><p class="q">Telefonuma sık sık “💗 İyi olduğunuzu bildirin” bildirimi geliyor. Sanki yalnızca uygulamayı açtığımda gönderiliyor.</p><p class="q">Aileme <b>“Dikkat”</b> uyarısı ile <b>“Bugün planlanan saatte beklenen haber henüz gelmedi. Lütfen kendiniz kontrol edin.”</b> mesajı geldi.</p><div class="a"><p>Pil tasarrufu için Android, seyrek kullanılan uygulamaları yavaşlatır veya durdurur. Anbu, haberi göndermek üzere günde bir kez belirlenen saat civarında kısa süreliğine çalışır; bu kısıtlama devredeyse <strong>belirlenen saat kaçırılabilir ve haber çok geç ulaşabilir.</strong> Yukarıdaki bildirim bu durumlarda gelir.</p><p>Belirlenen saatten <strong>iki saat sonra da haber ulaşmazsa</strong> aileye yukarıdaki uyarı gider. Gönderen kişi gayet iyiyken yalnızca gönderim geciktiğinde de bu uyarı gidebilir.</p><p>Gönderen kişinin telefonunda uygulamayı açın ve ekranın üst kısmında <b>“Pil kısıtlamasını kaldırın”</b> sarı uyarısının olup olmadığına bakın. Dokunduğunuzda doğrudan ayarlara gider; kısıtlamayı bir kez kaldırdığınızda uyarı kaybolur.</p></div></div><div class="qa"><p class="q">Neden yalnızca bu uyarı sarı?</p><div class="a"><p>Haberlerin tamamen durmadığı, yalnızca <strong>gecikebileceği</strong> anlamına gelir. Kırmızı gösterilen uyarılar bir işlevin gerçekten engellendiğini belirtir.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Sarı uyarıya dokunmak bu pencereyi hemen açar.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Pil kısıtlamasını kaldırma</p><div class="dlg-body"><p>Telefon güç tasarrufuna geçtiğinde, haberiniz koruyucularınıza geç ulaşabilir ya da hiç ulaşmayabilir.</p><p>Aşağıdaki [Ayarları aç] düğmesine dokunup "Pil" ayarını "Kısıtlama yok" yapın. Böylece haberiniz her gün planlanan saat civarında daha güvenilir şekilde ulaşır.</p><p>※ Ayar adları telefon üreticisine göre biraz farklı olabilir.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Sonra</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Ayarları aç</button></div></div></div></div></section>
-<section class="topic" id="activity" data-spot="activity"><h2>Adım sayısı görünmüyor</h2><button class="show-me" type="button" data-show="activity" aria-expanded="false" data-open="Ekranda nerede olduğunu gör"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ekranda nerede olduğunu gör</span></button><div class="qa"><p class="q">Yakınımın kartında adım sayısı yerine <b>“Adımlar gizli”</b> yazıyor; bildirimlerde de adım yok.</p><div class="a"><p>Bu, haber gönderen kişinin <strong>adım sayısını göstermemeyi seçtiği</strong> anlamına gelir. Bu bir izin sorunu değildir, bu yüzden kırmızı uyarı da çıkmaz. Aile adım sayısı yerine yalnızca <b>“Hareketli”</b> gibi bir etkinlik düzeyi görür.</p><p>Uygulamayı ilk kez kullanmaya başlayınca adımlar paylaşılmaz. Adımları göstermek için gönderen kişinin telefonunda <b>[Saat · Adım paylaşımı]</b> düğmesine dokunup <b>“Adımlarımı koruyuculara göster”</b> seçeneğini açın. Ailenin telefonundan değiştirilemez.</p></div></div><div class="qa"><p class="q">Yakınımın adım sayısı görünmüyor. “Bugün N adım yürüdünüz” bildirimi hiç gelmiyor.</p><div class="a"><p>Her günkü haber, <strong>o günün adım sayısını</strong> da taşır; böylece aile ne kadar hareket edildiğini görebilir. Gönderen kişinin telefonunda izin kapalıysa <strong>haber yine ulaşır, yalnızca adım sayısı eksik kalır.</strong></p><p>O telefonda uygulamayı açın ve güvenlik kodunun altında <b>“Adım sayma izni kapalı. İzin vermek için buraya dokunun.”</b> kırmızı uyarısının olup olmadığına bakın. Dokunduğunuzda izin yeniden istenir.</p></div></div><div class="qa"><p class="q">Adım dışında başka bir şeye bakılıyor mu?</p><div class="a"><p>Yalnızca adım sayısı gönderilir. Nereye gidildiğini veya hangi uygulamaların kullanıldığını incelemeyiz.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Kırmızı uyarıya dokunmak <strong>Android'in kendi izin isteğini</strong> açar. Orada izin vermek yeterlidir.<br>Ancak daha önce birkaç kez reddettiyseniz Android bu isteği artık göstermez. O durumda bunun yerine aşağıdaki pencere görünür.</p><div class="scrim"><div class="dlg"><p class="dlg-title">İzin gerekli</p><div class="dlg-body"><p>Lütfen uygulama ayarlarından "Fiziksel aktivite" (Hareket ve Fitness) iznini verin.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>İptal</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Ayarları aç</button></div></div></div></div></section>
-<section class="topic" id="location" data-spot="location"><h2>Acil yardım isteği konumsuz geldi</h2><button class="show-me" type="button" data-show="location" aria-expanded="false" data-open="Ekranda nerede olduğunu gör"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ekranda nerede olduğunu gör</span></button><div class="qa"><p class="q">Acil yardım isteği aldım ama bildirimde [🗺️ Konumu göster] düğmesi yok.</p><div class="a"><p>Acil düğmesine basıldığında <strong>mevcut konumun da gönderilebilmesi için</strong> konum izni gerekir. İzin yoksa acil bildirimin kendisi yine ailenin tamamına ulaşır, ancak nerede olunduğu bilgisi eklenmez.</p><p>Gönderen kişinin telefonunda uygulamayı açın ve [Yardıma ihtiyacım var] düğmesinin altında kırmızı bir uyarı olup olmadığına bakın. Dokunduğunuzda izin yeniden istenir.</p></div></div><div class="qa"><p class="q">Konumum sürekli takip ediliyor mu?</p><div class="a"><p>Hayır. Normal koşullarda hiçbir konum toplamıyoruz. Yalnızca [Yardıma ihtiyacım var] düğmesine basıldığında ya da kişi konumunu kendisi göndermek için bir haber bildirimine dokunduğunda <strong>o anki konum bir kez</strong> alınır ve aileye iletilir; bu konum o günün gece yarısı sunucumuzdan silinir. Ancak “İyiyim haberi” hizmetini kullanıyorsanız, seçtiğiniz kişilere gidecek e-postaya eklemek için son konum şifrelenerek 30 gün saklanır (haber alınamayan günler sayılırken, bu kişilere haber verilene kadar). Aile haritada [Bu konumu kaydet] düğmesine dokunursa yalnızca bu son konum ailenin telefonunda kalır.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Kırmızı uyarıya dokunmak <strong>Android'in kendi izin isteğini</strong> açar. Orada izin vermek yeterlidir.<br>Ancak daha önce birkaç kez reddettiyseniz Android bu isteği artık göstermez. O durumda bunun yerine aşağıdaki pencere görünür.</p><div class="pf-tabs"><button class="pf-tab" type="button" data-pf="0" aria-pressed="true">Android</button><button class="pf-tab" type="button" data-pf="1" aria-pressed="false">iPhone</button></div><div class="scrim"><div class="dlg"><p class="dlg-title">Konum izni gerekli</p><div class="dlg-body"><div class="pf-body" data-pf="0"><p>"İzinler" → "Konum" yolunu izleyin ve "Yalnızca uygulamayı kullanırken izin ver" seçeneğini seçin.</p></div><div class="pf-body" data-pf="1" hidden><p>"Anbu"yu bulup seçin, ardından "Konum" bölümünde "Uygulamayı kullanırken" seçeneğini seçin.</p></div></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>İptal</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Ayarları aç</button></div></div></div></div></section>
-<section class="topic" id="etc"><h2>Diğer</h2><div class="qa"><p class="q">Uyarıya dokundum ama ayarlar ekranı düzgün açılmadı.</p><div class="a"><p>Ayarlar ekranının adı ve yeri üreticiye göre biraz değişir. Ayarlar uygulamasını açıp <b>Anbu</b>'yu bulun ve izinler bölümünü doğrudan kontrol edin.</p></div></div></section></main>
-
-    <aside class="sticky">
-      <div class="chips"><button class="chip" type="button" data-spot="all" aria-pressed="true">Tüm ekran</button><button class="chip" type="button" data-spot="battery" aria-pressed="false">Haber gecikiyor</button><button class="chip" type="button" data-spot="activity" aria-pressed="false">Adım yok</button><button class="chip" type="button" data-spot="location" aria-pressed="false">Konum yok</button></div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">Anlatım kolaylığı için üç uyarı burada tek ekranda toplanmıştır. Gerçekte yalnızca ilgili durumlarda birer birer görünür ve sorun giderildiğinde kaybolur.</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="Konular"><li><a class="fq-link" href="#late">Yakının haberi geç geliyor veya hiç gelmiyor</a></li><li><a class="fq-link" href="#alerts">Koruyucuya gelen Dikkat, Uyarı ve Acil bildirimleri</a></li><li><a class="fq-link" href="#steps">Yakının adımları</a></li><li><a class="fq-link" href="#help">Yakının yardım isteği ve konumu</a></li><li><a class="fq-link" href="#selfcare">“İyiyim haberi” hizmeti</a></li><li><a class="fq-link" href="#phone">Yakın ile koruyucunun bağlanması ve telefon değiştirme</a></li><li><a class="fq-link" href="#fee">Ücret ve hesap silme</a></li><li><a class="fq-link" href="#travel">Yurt dışına çıkarken</a></li></ul>
+    <div>
+      <section class="fq-sec" id="late">
+        <h2>Yakının haberi geç geliyor veya hiç gelmiyor</h2>
+        <details class="fq" id="late-why"><summary>Belirlenen saat geçti ama yakının haberi gelmedi.</summary><div class="fq-a"><p>Yakının telefonu haberi belirlenen saat <b>civarında</b> gönderir. Telefon güç tasarrufundaysa biraz gecikebilir.</p><p>Belirlenen saatten <b>2 saat</b> sonra hâlâ haber yoksa koruyucunun telefonuna <b>Dikkat</b> bildirimi gelir. Bu durumda koruyucu yakını aramalıdır.</p><p>Yakının telefonu kapalıysa veya interneti yoksa haber gönderemez. Telefon açılıp yeniden internete bağlanınca haberi kendiliğinden gönderir.</p></div></details>
+        <details class="fq" id="late-tap"><summary>Yakının telefonunda “💗 İyi olduğunuzu bildirin” bildirimi çıktı.</summary><div class="fq-a"><p>Yakının bugünkü haberinin koruyucuya henüz ulaşmadığı anlamına gelir. <b>Yakın bu bildirime bir kez dokunursa</b> telefonu haberi hemen gönderir. “💗 Haberiniz henüz iletilmedi” bildirimi için de aynısı geçerlidir.</p><p>Yakının telefonunda internet yoksa önce internete bağlayın, sonra bildirime dokunun.</p></div></details>
+        <details class="fq" id="late-close"><summary>Yakının Anbu uygulamasını sürekli açık tutması gerekir mi?</summary><div class="fq-a"><p>Hayır. Anbu uygulaması kapalıyken de yakının telefonu her gün haberi kendiliğinden gönderir. Yakının hiçbir düğmeye dokunması gerekmez.</p><p>Ancak şu iki durumda yakının telefonu haberi kendiliğinden gönderemez.</p><ul><li><b>Android telefon</b>: Yakın, telefon ayarlarından Anbu uygulamasını zorla durdurmuşsa. Yakın Anbu uygulamasını yeniden açınca gönderim sürer.</li><li><b>iPhone</b>: Yakın, Anbu uygulamasının bildirimlerini kapatmışsa. Bildirimleri yeniden açınca gönderim sürer.</li></ul></div></details>
+        <details class="fq" id="late-battery"><summary>Yakının Android telefonunda “Pil kısıtlamasını kaldırın” yazısı görünüyor.</summary><div class="fq-a"><p>Yakının telefonunda bu yazıya, açılan pencerede de [Ayarları aç] düğmesine dokunun ve ayarları orada yazdığı gibi değiştirin. Sonra yazı kaybolur.</p><p>Böylece yakının telefonu güç tasarrufundayken bile haberi daha düzenli gönderir. Ayar adları telefona göre biraz değişebilir.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/tr/q-battery.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:21.9%;width:87.6%;height:27.3%"></i></span></div></details>
+        <details class="fq" id="late-time"><summary>Haberin gönderildiği saati nasıl değiştirebilirim?</summary><div class="fq-a"><p>Bu yalnızca <b>yakının telefonunda</b> yapılabilir. Yakının telefonunda <b>Ayarlar → Güvenlik kodumu göster</b> bölümünü açıp <b>[Saat ve adım paylaşımı ayarları]</b> seçeneğine dokunun. 22.00’den önceki herhangi bir saat seçilebilir.</p><p>Yakının haber saati koruyucunun telefonundan değiştirilemez.</p></div></details>
+      </section>
+      <section class="fq-sec" id="alerts">
+        <h2>Koruyucuya gelen Dikkat, Uyarı ve Acil bildirimleri</h2>
+        <details class="fq" id="alert-levels"><summary>Dikkat, Uyarı ve Acil bildirimleri arasında ne fark var?</summary><div class="fq-a"><p>Yakından haber gelmezse veya haber gelip de hareket kaydı bulunmazsa ve bu günlerce sürerse, koruyucunun telefonundaki bildirim her gün bir düzey yükselir.</p><ul><li>Birinci gün: <b>Dikkat</b></li><li>İkinci gün: <b>Uyarı</b></li><li>Üçüncü günden itibaren: <b>Acil</b>. Yakının iyi olduğu onaylanana kadar koruyucuya her gün bildirim gider.</li></ul><p>Yakın [Yardıma ihtiyacım var] düğmesine dokunursa, hangi gün olursa olsun koruyucuya hemen acil bildirim gider.</p></div></details>
+        <details class="fq" id="alert-inactive"><summary>Yakının haberi geldi ama hareket kaydı olmadığı yazıyor.</summary><div class="fq-a"><p>Yakının telefonu haberi gönderdi ama o gün yürüdüğüne veya telefonu kullandığına dair kayıt yok demektir. Yakın, telefonu evde bırakıp çıktığında da böyle olabilir. Koruyucu yakınla bir görüşmelidir.</p></div></details>
+        <details class="fq" id="alert-clear"><summary>Yakın iyi ama koruyucunun telefonunda hâlâ Dikkat, Uyarı veya Acil görünüyor. Nasıl kaldırılır?</summary><div class="fq-a"><p>Koruyucunun telefonunda yakının kartını normale döndürmenin üç yolu var. <b>Yalnızca biri</b> yeterlidir.</p><ul><li><b>Yakın</b>, kendi telefonunda Anbu uygulamasını bir kez açar.</li><li><b>Koruyucu</b>, yakını arayarak veya ziyaret ederek iyi olduğunu görür, sonra koruyucunun telefonunda yakının kartındaki <b>[Güvende olduğunu onayla]</b> düğmesine dokunur. Birden çok koruyucu varsa diğerlerine de bildirilir.</li><li><b>Olduğu gibi de bırakabilirsiniz.</b> Dikkat, Uyarı veya Acil görünse bile, ertesi gün yakının haberi normal şekilde gelirse kendiliğinden normale döner.</li></ul><p>Yakın [Yardıma ihtiyacım var] düğmesine dokunduğu için gelen acil bildirim farklıdır. Yakının Anbu uygulamasını açmasıyla kaybolmaz. Sonraki haberi beklemeyin: Koruyucu hemen yakınla görüşüp iyi olduğundan emin olmalı, ancak ondan sonra [Güvende olduğunu onayla] düğmesine dokunmalıdır.</p></div></details>
+        <details class="fq" id="alert-battery"><summary>Yakının telefonunda pilin azaldığı ne zaman bildirilir?</summary><div class="fq-a"><p>Yakının telefonu haberi gönderirken pil %20’nin altındaysa koruyucuya bildirilir.</p><p>Sonrasında haberler kesilirse, ilk gün koruyucuya yakının telefonunun büyük olasılıkla pili bitip kapandığı bildirilir. Ertesi gün de haber yoksa koruyucuya <b>Dikkat</b> bildirimi gider.</p></div></details>
+        <details class="fq" id="alert-dnd"><summary>Koruyucuyum ve gece bildirim almak istemiyorum.</summary><div class="fq-a"><p>Koruyucunun telefonunda <b>Ayarlar → Bildirimler</b> bölümünü açıp <b>[Rahatsız Etmeyin saatleri]</b> seçeneğini açın. Bu saatlerde koruyucunun telefonu çalmaz; gelenler [Bildirimler] ekranında görülebilir.</p><p><b>Acil bildirimler Rahatsız Etmeyin saatlerinde de çalar.</b></p><p>Koruyucunun telefonundaki [Bildirimler] ekranının listesi her gün gece yarısı silinir.</p></div></details>
+      </section>
+      <section class="fq-sec" id="steps">
+        <h2>Yakının adımları</h2>
+        <details class="fq" id="steps-private"><summary>Koruyucunun telefonunda yakının adımları yerine “Adımlar gizli” yazıyor.</summary><div class="fq-a"><p>Yakın, adımlarını koruyucuya göstermemeyi seçmiştir. Başta herkeste gizlidir ve koruyucu yalnızca “Hareketli” gibi hareket düzeyini görür.</p><p>Adımların gösterilip gösterilmeyeceğine <b>yalnızca yakın</b> karar verebilir. Yakının telefonunda <b>[Saat ve adım paylaşımı ayarları]</b> seçeneğine dokunup <b>“Adımlarımı koruyuculara göster”</b> seçeneğini açın; adımlar koruyucunun telefonunda görünür.</p></div></details>
+        <details class="fq" id="steps-missing"><summary>Yakın adımlarını gösteriyor ama koruyucunun telefonunda görünmüyor.</summary><div class="fq-a"><p>Yakının telefonunda adım izni kapalı olabilir. O telefonda <b>Ayarlar → Güvenlik kodumu göster</b> bölümünü açın. Güvenlik kodunun altında kırmızı bir yazı varsa ona dokunup adımlara izin verin.</p><p>Bu izin kapalı olsa da yakının haberi koruyucuya ulaşır.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/tr/q-steps.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:39.1%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="steps-less"><summary>Bildirimdeki adımlar, yakının gerçekte attığından az.</summary><div class="fq-a"><p>Koruyucuya gelen bildirimde yakının gece yarısından <b>telefonu haberi gönderene kadar</b> attığı adımlar yer alır. Sonradan atılan adımlar o bildirimde bulunmaz.</p></div></details>
+        <details class="fq" id="steps-what"><summary>Koruyucu yakın hakkında neleri görebilir?</summary><div class="fq-a"><p>Koruyucu; yakının hareket düzeyini, telefonunun pil durumunu ve son haberin ne zaman geldiğini görür. Yakın adımlarını gösteriyorsa onları da görür.</p><p>Yakının hangi uygulamaları kullandığını, kiminle görüştüğünü ve nerelere gittiğini koruyucu göremez.</p></div></details>
+      </section>
+      <section class="fq-sec" id="help">
+        <h2>Yakının yardım isteği ve konumu</h2>
+        <details class="fq" id="help-press"><summary>Yakın [Yardıma ihtiyacım var] düğmesine dokununca ne olur?</summary><div class="fq-a"><p>Yakının telefonu gerçekten gönderilsin mi diye bir kez daha sorar. Yakın onaylarsa, ücretsiz denemede veya abone olan <b>tüm koruyuculara</b> yakının o anki konumuyla birlikte acil bildirim gider. Yakın kısa bir mesaj da ekleyebilir.</p><p>Yakın, “İyiyim haberi” hizmetinde haber verilecek kişiler de eklediyse isteğin kime gideceğini seçebilir: koruyuculara mı, bu kişilere mi. Bu kişilere e-posta gider.</p><p><b>Anbu bir acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz.</b> Acil durumda yakın veya koruyucu, yerel acil yardım numarasını kendisi aramalıdır.</p></div></details>
+        <details class="fq" id="help-off"><summary>Yakının telefonunda [Yardıma ihtiyacım var] düğmesine dokunulmuyor.</summary><div class="fq-a"><p>Şu anda yakının yardım isteğini alabilecek bir koruyucu olmadığı anlamına gelir. Ya henüz bağlı bir koruyucu yoktur ya da bağlı koruyucuların hepsinin ücretsiz denemesi veya aboneliği bitmiştir.</p><p>Yakın “İyiyim haberi” hizmetini de kullanıyor ve haber verilecek kişiler eklediyse orada <b>[Kayıtlı mesajı gönder]</b> düğmesi görünür. Yakın buna dokununca bu kişilere e-posta gider.</p></div></details>
+        <details class="fq" id="help-noloc"><summary>Koruyucuya gelen acil bildirimde [🗺️ Konumu göster] düğmesi yok.</summary><div class="fq-a"><p>Yakının telefonunda Anbu uygulamasının konum izni kapalıysa koruyucuya yalnızca acil bildirim gider, yakının konumu yer almaz.</p><p>Yakının telefonunda [Yardıma ihtiyacım var] düğmesinin altına bakın. Kırmızı bir yazı varsa ona dokunup konum izni verin.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/tr/q-location.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:64.0%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="help-share"><summary>Ben yakınım. Acil bir şey yok ama koruyucuma şu an nerede olduğumu bildirmek istiyorum.</summary><div class="fq-a"><p>Yakının haberi koruyucuya ulaşınca <b>yakının telefonunda</b> “✅ Haber iletildi” bildirimi görünür. Yakın bu bildirimi <b>basılı tutar veya genişletirse</b> <b>[📍 Konumu gönder]</b> düğmesi çıkar. Buna dokununca yakının o anki konumu koruyucuya bir kez gönderilir.</p></div></details>
+        <details class="fq" id="help-always"><summary>Anbu diğer zamanlarda yakının konumunu izliyor mu?</summary><div class="fq-a"><p>Hayır. Anbu yakının konumunu yalnızca yakın yardım istediğinde veya konumunu kendisi gönderdiğinde, bir kez alır.</p><p>Gönderilen konum gece yarısından sonra sunucudan silinir. Ancak koruyucu haritada [Bu konumu kaydet] düğmesine dokunursa, yakının yalnızca son konumu o koruyucunun telefonunda kalır.</p><p>Yakın “İyiyim haberi” hizmetini de kullanıyorsa, haber verilecek kişilere gidecek e-postada yer alabilmesi için son gönderdiği konum sunucuda 30 gün şifreli saklanır. Yakından haber alınamadığı sürece, bu e-posta gönderilene kadar 30 günden sonra da silinmez.</p></div></details>
+      </section>
+      <section class="fq-sec" id="selfcare">
+        <h2>“İyiyim haberi” hizmeti</h2>
+        <p class="fq-sec-p">Buradaki <b>siz</b>, bu hizmeti kullanan kişidir. <b>Haber verilecek kişiler</b>, sizden haber alınamazsa e-posta almaları için önceden seçtiğiniz kişilerdir.</p>
+        <p class="fq-sec-p fq-since">Uygulamanın <b>2.0.0</b> sürümünden itibaren kullanılabilir.</p>
+        <details class="fq" id="care-diff"><summary>Bir koruyucuya bağlanmaktan farkı ne?</summary><div class="fq-a"><p>Bir koruyucuya bağlanırsanız haberiniz koruyucuya <b>her gün</b> gider. Koruyucunun da Anbu uygulamasını yüklemesi gerekir.</p><p>“İyiyim haberi” olağan günlerde kimseye haber vermez. Haber verilecek kişilere <b>yalnızca seçtiğiniz güne kadar sizden haber alınamazsa</b> e-posta gider. İkisini birlikte de kullanabilirsiniz.</p></div></details>
+        <details class="fq" id="care-contact"><summary>Haber verilecek kişilerin de Anbu’yu yüklemesi gerekir mi?</summary><div class="fq-a"><p>Hayır. Bir e-posta adresi yeterlidir. Onları eklediğinizde kendilerine hiçbir şey gönderilmez.</p><p>E-postayı alan kişi artık almak istemezse bunu e-postanın en altında belirtebilir. Anbu uygulamanız bunu gösterir; o zaman başka birini seçin.</p></div></details>
+        <details class="fq" id="care-false"><summary>İyi olduğum hâlde haber verilecek kişilere e-posta gitmesinden endişeleniyorum.</summary><div class="fq-a"><p>Anbu, haber verilecek kişilere yazmadan önce <b>size sorar</b>: her gün telefonunuzda bir bildirimle, ayrıca e-postayla. Telefonunuzu her zamanki gibi kullanır veya bildirimdeki [İyiyim] düğmesine dokunursanız e-posta gitmez ve günler baştan sayılır.</p><p>Seyahat veya hastane nedeniyle telefonunuzu kullanamayacaksanız önceden <b>[Duraklat]</b> seçeneğini kullanın. Telefonunuzda <b>Bağlantılar</b> ekranında, kendi kartınızdaki düzenleme düğmesinin içindedir.</p></div></details>
+        <details class="fq" id="care-mail"><summary>Haber verilecek kişilere giden e-postanın çalıştığını görmek istiyorum.</summary><div class="fq-a"><p>Telefonunuzda <b>Bağlantılar</b> ekranında kendi kartınızdaki düzenleme düğmesine, sonra <b>[Bana deneme e-postası gönder]</b> seçeneğine dokunun. Bu kişilere gidecek e-postanın aynısı <b>kendi e-postanıza</b> gelir. Onlara bir şey gitmez.</p><p>Gelen kutunuzda görmüyorsanız istenmeyen posta klasörüne de bakın.</p></div></details>
+        <details class="fq" id="care-emergency"><summary>Aniden acil bir durum yaşarsam da işe yarar mı?</summary><div class="fq-a"><p>Hayır. “İyiyim haberi”, sizden günlerce haber alınamadığında seçtiğiniz kişilere haber verir; bu yüzden acil durumlara uygun değildir. Acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz. Acil durumda yerel acil yardım numarasını kendiniz arayın.</p></div></details>
+      </section>
+      <section class="fq-sec" id="phone">
+        <h2>Yakın ile koruyucunun bağlanması ve telefon değiştirme</h2>
+        <details class="fq" id="phone-code"><summary>Yakının güvenlik kodunu koruyucunun telefonuna girdim ama bağlanmıyor.</summary><div class="fq-a"><p>Koruyucu şunları kontrol etmelidir.</p><ul><li>Yakın güvenlik kodunu silip yeniden oluşturduysa koruyucu <b>yeni kodu</b> girmelidir.</li><li>Koruyucunun kendi telefonunda oluşturduğu kod girilirse bağlanmaz.</li><li>Bir koruyucu en fazla <b>5</b> yakın bağlayabilir. Koruyucu “İyiyim haberi” hizmetini kullanıyorsa kendisi de bunlardan biri sayılır.</li></ul></div></details>
+        <details class="fq" id="phone-re"><summary>Anbu’yu silip yeniden yüklersem baştan mı başlamam gerekir?</summary><div class="fq-a"><p>Hayır. Aynı telefona yeniden yüklerseniz her şey eskisi gibi olur.</p><ul><li><b>Yakının telefonu</b>: Güvenlik kodu ve koruyucularla bağlantı geri gelir.</li><li><b>Koruyucunun telefonu</b>: Yakınlarla bağlantı ve abonelik geri gelir. Ancak koruyucunun yakınların adlarını ve telefon numaralarını <b>Bağlantılar</b> ekranında yeniden girmesi gerekir.</li></ul></div></details>
+        <details class="fq" id="phone-new"><summary>Telefonumu değiştirdim.</summary><div class="fq-a"><ul><li><b>Telefonu yakın değiştirdiyse</b>: Yakın yeni telefonda yeni bir güvenlik kodu oluşturur, koruyucu da bu kodu kendi telefonuna girer. Koruyucu sonra <b>Bağlantılar</b> ekranında yakının eski bağlantısını kaldırmalıdır. Kaldırmazsa yakından haber gelmediğine dair bildirimler sürer.</li><li><b>Telefonu koruyucu değiştirdiyse</b>: Koruyucu, yakının güvenlik kodunu yeni telefona yeniden girer. Yeni telefonda eskisiyle aynı mağaza hesabıyla [Satın alımı geri yükle] düğmesine dokunursa abonelik sürer. Abonelik Android ile iPhone arasında taşınamaz.</li><li><b>Telefonu “İyiyim haberi” hizmetini kullanan kişi değiştirdiyse</b>: Hizmeti önce eski telefonda bırakın, sonra yeni telefonda yeniden kurun. Eski telefonda açık kalırsa haber verilecek kişilere e-posta gidebilir.</li></ul></div></details>
+        <details class="fq" id="phone-unlink"><summary>Yakın ile koruyucu arasındaki bağlantıyı sonlandırmak istiyorum.</summary><div class="fq-a"><ul><li><b>Koruyucu sonlandıracaksa</b>: Koruyucunun telefonunda <b>Bağlantılar</b> ekranını açıp yalnızca o yakının bağlantısını kaldırın.</li><li><b>Yakın sonlandıracaksa</b>: Yakının telefonunda <b>Ayarlar → Güvenlik kodumu göster</b> bölümünü açıp [Güvenlik kodunu sil] düğmesine dokunun. Tüm koruyucularla bağlantı kesilir ve koruyuculara bildirilir.</li></ul></div></details>
+      </section>
+      <section class="fq-sec" id="fee">
+        <h2>Ücret ve hesap silme</h2>
+        <details class="fq" id="fee-how"><summary>Ücreti kim öder?</summary><div class="fq-a"><ul><li><b>Yakın</b>: Ücretsiz. Koruyucuya haber göndermenin bir bedeli yoktur.</li><li><b>Koruyucular</b> ve <b>“İyiyim haberi” hizmetini kullananlar</b>: 3 ay ücretsiz, sonra yılda 9,99 $. İkisini de kullanan kişiye tek abonelik yeter. Kesin fiyat mağazada gösterilir.</li></ul><p>Ücretsiz deneme bitince <b>kendiliğinden ücret alınmaz.</b> Devam etmek isteyen kişinin Anbu uygulamasında kendisinin abone olması gerekir.</p></div></details>
+        <details class="fq" id="fee-end"><summary>Koruyucunun ücretsiz denemesi veya aboneliği bitince ne olur?</summary><div class="fq-a"><p>O koruyucunun telefonuna yakının haberleriyle ilgili bildirim gelmez. <b>Yakın [Yardıma ihtiyacım var] düğmesine dokunsa bile o koruyucuya bildirim gitmez.</b> O koruyucu “İyiyim haberi” hizmetini de kullanıyorsa o hizmet de durur. Koruyucu yeniden abone olunca hepsi sürer.</p><p>Yakının telefonu, koruyucunun aboneliğinden bağımsız olarak her gün haber göndermeyi sürdürür.</p></div></details>
+        <details class="fq" id="fee-stop"><summary>Aboneliği iptal etmek veya hesabımı silmek istiyorum.</summary><div class="fq-a"><p><b>Abonelik iptali</b>: Abone olan kişi kendi telefonunda <b>Ayarlar → Aboneliği yönet</b> seçeneğine dokununca mağaza açılır. İptal mağazada yapılır. Uygulamayı veya hesabı silmek <b>aboneliği iptal etmez</b>; bu yüzden önce aboneliği iptal edin.</p><p><b>Hesap silme</b>: Kişi bunu kendi telefonundaki <b>Ayarlar</b> ekranında yapar. O kişinin hesabı ve tüm verileri silinir; yeniden kaydolunca yeni bir ücretsiz deneme başlamaz.</p></div></details>
+        <details class="fq" id="fee-info"><summary>Anbu’ya ad veya telefon numarası girmek gerekir mi?</summary><div class="fq-a"><p>Hayır. Ne yakın ne koruyucu üye olur; yalnızca güvenlik koduyla bağlanırlar.</p><p>Koruyucunun yakına verdiği ad, bildirimlerde gösterilmek üzere sunucuda da saklanır. Koruyucunun girdiği yakının telefon numarası sunucuya gönderilmez, yalnızca koruyucunun telefonunda saklanır.</p><p>“İyiyim haberi” hizmetini kullananlar e-posta, takma ad ve haber verilecek kişilere iletilecek mesajı girer. Bunlar sunucuda şifreli saklanır.</p></div></details>
+      </section>
+      <section class="fq-sec" id="travel">
+        <h2>Yurt dışına çıkarken</h2>
+        <details class="fq" id="travel-arrive"><summary>Yakın yurt dışına çıkınca ne yapmalı?</summary><div class="fq-a"><p>Yakın, vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece haber oranın saatine göre gelir. Eve dönünce de aynı şekilde bir kez açmalıdır.</p><p>Yakın uygulamayı açmazsa ilk bir iki gün haber hâlâ ayrıldığı ülkenin saatine göre beklenir. Bu yüzden yakın iyi olduğu hâlde koruyucuya <b>Dikkat</b> bildirimi gidebilir. Yakının telefonu yerel saate göre ilk haberi gönderince kendiliğinden normale döner.</p></div></details>
+        <details class="fq" id="travel-time"><summary>Yakının seyahatte saati yeniden ayarlaması gerekir mi?</summary><div class="fq-a"><p>Hayır. Haber saati 18.00 olarak ayarlıysa yakının telefonu gittiği yerde de oranın saatiyle 18.00 civarında gönderir.</p></div></details>
+        <details class="fq" id="travel-dnd"><summary>Koruyucu yurt dışına çıkınca ne yapmalı?</summary><div class="fq-a"><p>Koruyucu Rahatsız Etmeyin saatleri belirlediyse vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece bu saatler oranın saatine uyar. Açmazsa telefonu orada gece yarısı çalabilir.</p></div></details>
+      </section>
+      <div class="fq-end"><p>Yanıtı bulamadınız mı?</p><p><a href="/tr/guide.html">Kullanım kılavuzuna</a> bakın veya <a href="/tr/#contactForm">bize yazın</a>.</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  <section class="topic travel" id="travel"><h2>Yurt dışına seyahat ederken</h2><div class="qa"><p class="q">Yurt dışına vardıktan sonra aileme “Dikkat” uyarısı gitti.</p><div class="a"><p>Haber, telefonunuzda görünen <strong>yerel saate</strong> göre gönderilir. Ancak başka bir ülkeye vardıktan sonraki ilk bir iki gün yeni saat henüz iletilmediği için haber hâlâ ayrıldığınız ülkenin saatine göre beklenir. Saat farkı yüzünden <strong>haber henüz gelmemiş gibi görünür</strong>; ailenize uyarı gidebilir, sizin telefonunuzda da gece yarısı bir hatırlatma çıkabilir.</p><p>Siz iyisiniz, yalnızca saat kaymış durumda. Yerel saate göre ilk haber gönderildiğinde her şey kendiliğinden normale döner.</p></div></div><div class="qa"><p class="q">Bunu önceden önleyebilir miyim?</p><div class="a"><p>Vardıktan sonra <strong>Anbu uygulamasını bir kez açın.</strong> Açtığınız anda yeni saat iletilir ve o andan itibaren haber yerel saate göre gönderilir. Döndüğünüzde de aynı şekilde bir kez açın.</p><p>Rahatsız Etmeyin saatlerini ayarladıysanız, vardığınızda uygulamayı yine bir kez açın. Böylece uyarı almamayı seçtiğiniz saatler (örneğin 22:00 ile 07:00 arası) yerel saate göre ayarlanır. Açmazsanız ayrıldığınız ülkenin saati geçerli kalır; uyarılar gece yarısı çalabilir ya da gündüz sessiz kalabilir.</p></div></div><div class="qa"><p class="q">Seyahatte haber saatini değiştirmem gerekir mi?</p><div class="a"><p>Hayır. Belirlediğiniz saat <strong>şu an bulunduğunuz yerin saatine</strong> göre uygulanır. 18:00 olarak ayarladıysanız seyahatte de haber yerel saatle 18:00 civarında gönderilir.</p></div></div></section>
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="/tr/">Ana sayfa</a>
+  <a href="/tr/guide.html">Kullanım kılavuzu</a>
   <a href="/tr/privacy-policy.html">Gizlilik Politikası</a>
   <a href="/tr/terms-of-service.html">Kullanım Koşulları</a>
   <span class="copy">© 2026 Averic Lab. All rights reserved.</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">Açıklamaya dön</span>
-  </button>
-</div>
-
 <script>
 // ----- 언어 드롭다운 -----
 // 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
@@ -546,160 +380,16 @@ footer .copy{margin-left:auto}
     });
   });
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {"stability_battery_warning_short": "Pil kısıtlamasını kaldırın", "gs_activity_permission_denied_warning": "Adım sayma izni kapalı. İzin vermek için buraya dokunun.", "location_permission_warning": "Yardım istediğinizde konum gönderilmeyecek. İzin vermek için dokunun.", "permission_hibernation_title": "Otomatik izin kaldırmayı kapatın", "permission_hibernation_highlight": "Otomatik izin kaldırma", "permission_hibernation_message": "Android, uzun süre kullanılmayan uygulamaların izinlerini otomatik olarak kaldırır. Anbu genellikle açılmadan çalıştığı için, bu özellik bir süre sonra izinlerin kaybolmasına ve hal hatır sinyalinin gönderilmemesine neden olabilir.\n\nAşağıdaki [Ayarları Aç] düğmesine dokunduğunuzda, ilgili anahtar ekranı doğrudan açılır. Anahtarı kapatın.\n\n※ Tam ifade cihaz üreticisine göre değişebilir.", "permission_hibernation_go_to_settings": "Ayarları aç", "common_later": "Sonra", "app_name": "Anbu", "subject_home_share_title": "Güvenlik kodunuzu paylaşın", "subject_home_check_title_last": "Son haber", "subject_home_check_body_reported": "Gönderildi: @time", "heartbeat_schedule_change": "Saati değiştir", "heartbeat_daily_time": "Her gün @time", "schedule_row_subtitle": "Saat · Adım paylaşımı", "subject_home_report_button": "Şimdi iyi olduğumu bildir", "subject_home_report_desc": "Koruyucularınıza endişelenmemelerini söyleyin", "subject_home_emergency_button": "Yardıma ihtiyacım var", "subject_home_emergency_desc": "Koruyucularınıza acil durumu bildirir", "saved_location_save_button": "Bu konumu kaydet", "notifications_level_caution": "Dikkat", "noti_caution_missing_body": "Bugün planlanan saatte beklenen haber henüz gelmedi. Lütfen kendiniz kontrol edin.", "notifications_view_location": "🗺️ Konumu göster", "stability_battery_dialog_title": "Pil kısıtlamasını kaldırma", "stability_battery_dialog_message": "Telefon güç tasarrufuna geçtiğinde, haberiniz koruyucularınıza geç ulaşabilir ya da hiç ulaşmayabilir.\n\nAşağıdaki [Ayarları aç] düğmesine dokunup \"Pil\" ayarını \"Kısıtlama yok\" yapın. Böylece haberiniz her gün planlanan saat civarında daha güvenilir şekilde ulaşır.\n\n※ Ayar adları telefon üreticisine göre biraz farklı olabilir.", "gs_activity_permission_settings_title": "İzin gerekli", "gs_activity_permission_settings_body": "Lütfen uygulama ayarlarından \"Fiziksel aktivite\" (Hareket ve Fitness) iznini verin.", "gs_activity_permission_settings_go": "Ayarları aç", "location_permission_settings_title": "Konum izni gerekli", "location_permission_settings_body_android": "\"İzinler\" → \"Konum\" yolunu izleyin ve \"Yalnızca uygulamayı kullanırken izin ver\" seçeneğini seçin.", "location_permission_settings_body_ios": "\"Anbu\"yu bulup seçin, ardından \"Konum\" bölümünde \"Uygulamayı kullanırken\" seçeneğini seçin.", "common_cancel": "İptal", "settings_title": "Ayarlar", "gs_enable_button": "Güvenlik kodumu oluştur", "gs_enable_button_desc": "Aileniz de sizden haber alabilir", "settings_subscription_service": "Abonelik ve hizmetler", "settings_current_membership": "Mevcut plan", "settings_free_trial": "Ücretsiz deneme", "subscription_subscribe": "Abone ol", "subscription_restore": "Satın alımı geri yükle", "settings_notification": "Bildirimler", "settings_terms_section": "Yasal bilgiler", "settings_privacy_policy": "Gizlilik Politikası", "settings_terms": "Kullanım Koşulları", "gs_enable_dialog_title": "Güvenlik kodumu oluştur", "gs_enable_dialog_body": "Bir güvenlik kodu oluşturulacak. \"Güvenlik kodunuzu\" diğer koruyuculara verin.", "gs_enable_confirm": "Oluştur", "gs_enable_dialog_ios_warning_title": "⚠ Hal hatır sinyaliniz nasıl gönderilir", "gs_enable_dialog_ios_warning_body": "Her gün belirlenen saatte bir \"hal hatır bildirimi\" görünür. Hal hatır sinyalinizin gönderilmesi için bildirime dokunmanız veya o sırada uygulamayı kendiniz açmanız gerekir. Uygulamayı açmazsanız koruyucularınız kaçırılan kontrol uyarısı alabilir.", "gs_enable_dialog_ios_confirm": "Anladım, etkinleştir", "subject_home_code_copied": "Kod kopyalandı", "add_subject_title": "Yakın ekle", "add_subject_button": "Yakın ekle", "add_subject_guide_title": "Bağlanmak istediğiniz kişinin benzersiz kodunu ve bir takma ad girin.", "add_subject_guide_subtitle": "Bağlandıktan sonra her gün o kişiden gelen haberi ve etkinlik düzeyini görebilirsiniz.", "add_subject_code_label": "Benzersiz kod (7 karakter)", "add_subject_code_info": "Benzersiz kod, yakınınızın uygulamasında görünür.", "add_subject_alias_label": "Takma ad", "add_subject_alias_hint": "ör. Annem, Babam", "add_subject_phone_label": "Telefon numarası (isteğe bağlı)", "add_subject_phone_hint": "05321234567", "add_subject_phone_info": "Girerseniz arama düğmesi bu numarayı doğrudan arar. Boş bırakırsanız kişiyi rehberden seçmeniz gerekir.", "add_subject_connect": "Bağlan", "guardian_today_summary": "Bugünün özeti", "guardian_checking_subjects": "Şu an takip ettiğiniz\nkişi sayısı: @count", "guardian_subject_list": "Yakınlarınız", "guardian_status_normal": "Güvende", "guardian_status_caution": "Dikkat", "guardian_status_confirmed": "✅ Güvende", "guardian_safety_needed": "Kontrol gerekli", "guardian_call_now": "Hemen ara", "guardian_confirm_safety": "Güvende olduğunu onayla", "guardian_last_check_hours": "Son haber: @hours sa önce", "guardian_activity_prefix": "Etkinlik", "guardian_activity_active": "Hareketli", "guardian_steps_private": "Adımlar gizli", "share_steps_title": "Adımlarımı koruyuculara göster", "guardian_chart_y_axis_steps": "Adım", "guardian_chart_x_axis_last_7_days": "Son 7 gün", "subject_home_emergency_confirm_title": "Acil yardım talebi", "subject_home_emergency_confirm_body": "Tüm koruyucularınıza acil durum bildirimi gönderilecek,\nanlık konumunuz da iletilecek.\nYardım istemek istediğinize emin misiniz?", "subject_home_emergency_confirm_send": "Yardım iste", "emergency_message_hint": "Mesaj ekleyin (isteğe bağlı)", "noti_emergency_body": "Yakınınız yardım istedi. Lütfen hemen kontrol edin.", "emergency_map_title": "Acil durum konumu", "emergency_map_subject_label": "Yakın", "emergency_map_accuracy_label": "Doğruluk", "emergency_map_open_external": "Harita uygulamasında aç", "notifications_title": "Bildirimler", "notifications_level_health": "Normal", "notifications_level_info": "Bilgi", "notifications_level_warning": "Uyarı", "notifications_level_urgent": "Acil", "noti_auto_report_body": "Yakınınızdan her zamanki gibi haber alındı.", "noti_warning_body": "Art arda birkaç gündür haber alınamıyor. Kendiniz kontrol etmeniz gerekiyor.", "noti_urgent_body": "@days gündür haber alınamadı. Lütfen hemen kontrol edin.", "noti_steps_body": "Bugün @steps adım attı.", "connection_title": "Bağlantılar", "connection_connected_subjects": "Bağlı yakınlarınız", "connection_managed_count_value": "@current / @max", "connection_heartbeat_schedule": "Her gün @time", "nav_home": "Ana sayfa", "nav_connection": "Bağlantılar", "nav_notification": "Bildirimler", "nav_settings": "Ayarlar"};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
+  addEventListener('hashchange', open); open();
+})();
 </script>
 </body>
 </html>

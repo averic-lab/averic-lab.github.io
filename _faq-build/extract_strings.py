@@ -161,6 +161,22 @@ KEYS = [
     "nav_connection",
     "nav_notification",
     "nav_settings",
+    # 2.0.0 사용설명·FAQ 가 인용하는 문구(build_guide.py·build_faq.py 는 앱 번역 파일에서 바로 읽는다)
+    "common_start",
+    "gs_delete_button",
+    "gs_safety_code_button",
+    "notification_settings_dnd",
+    "nse_delivered_action",
+    "nse_delivered_title",
+    "offline_alarm_title",
+    "self_care_not_emergency",
+    "self_care_pause_row",
+    "self_care_preview",
+    "self_care_send_button",
+    "self_care_show_ok_button",
+    "self_care_test_row",
+    "self_care_title",
+    "settings_manage_subscription",
 ]
 
 # 값에 '@'(앱이 trParams로 채우는 자리표시자)가 들어가도 되는 키. 여기 있는 것만

@@ -1,152 +1,400 @@
 {
-  "lang_name": "Deutsch",
-  "meta_title": "Wenn das Lebenszeichen nicht ankommt — Anbu",
-  "meta_desc": "Was Sie prüfen können, wenn ein Lebenszeichen zu spät ankommt oder Schritte und Standort fehlen.",
-  "page_eyebrow": "Häufige Fragen",
-  "page_title": "Wenn das Lebenszeichen nicht ankommt",
-  "page_lead": "Manchmal kommt ein Lebenszeichen zu spät an, oder Schritte und Standort fehlen. In den meisten Fällen genügt es, <strong>auf dem Telefon der sendenden Person eine Berechtigung zu aktivieren</strong>.",
-  "mockup_caption": "Zur Erklärung sind hier alle drei Hinweise gemeinsam abgebildet. Tatsächlich erscheinen sie einzeln und nur dann, wenn sie zutreffen — und verschwinden, sobald das Problem behoben ist.",
-  "mockup_hint": "Auf dem Bildschirm zeigen",
-  "back_to_answer": "Zurück zur Antwort",
-
-  "spot_all": "Ganzer Bildschirm",
-  "spot_battery": "Lebenszeichen verspätet",
-  "spot_activity": "Keine Schritte",
-  "spot_location": "Kein Standort",
-
-  "sections": [
+ "meta_title": "Häufige Fragen — Anbu",
+ "meta_desc": "Antworten zu verspäteten Lebenszeichen, den Stufen Achtung und Warnung, Schritten, Hilferuf und Standort, „Mein Lebenszeichen“, Handywechsel, Preis und Auslandsreisen.",
+ "eyebrow": "Häufige Fragen",
+ "title": "Was möchten Sie wissen?",
+ "lead": "Tippen Sie auf eine Frage, um die Antwort zu sehen. Wie Sie sich zum ersten Mal verbinden, zeigt die <a href=\"/de/guide.html\">Anleitung</a> mit Video.",
+ "who_h": "Vorab: So nennen wir die beiden Seiten",
+ "who_1_t": "Verbundene Person",
+ "who_1_d": "Die Person, die das Lebenszeichen <b>sendet</b>. Ihr Handy sendet es jeden Tag von selbst. In der Anleitung benutzt sie das „Handy der Angehörigen“.",
+ "who_2_t": "Kontaktperson",
+ "who_2_d": "Die Person, die das Lebenszeichen der verbundenen Person <b>empfängt</b>. Sie muss nicht zur Familie gehören. In der Anleitung benutzt sie „Mein Handy“.",
+ "who_note": "Man kann auch beides zugleich sein: Kontaktperson und verbundene Person.",
+ "toc_h": "Themen",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Das Lebenszeichen der verbundenen Person kommt spät oder gar nicht",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Lebenszeichen kommen verspätet an",
-      "dialog": {
-        "lead": "Ein Tippen auf den gelben Hinweis öffnet sofort dieses Fenster.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": ["@common_later", "@permission_hibernation_go_to_settings"]
-      },
-      "items": [
-        {
-          "q": "Auf meinem Telefon erscheint oft die Benachrichtigung „💗 Bitte kurz melden“. Es wirkt, als käme das Lebenszeichen nur an, wenn ich die App öffne.",
-          "q2": "Meine Familie hat die Benachrichtigung <b>„@notifications_level_caution“</b> mit dem Text <b>„@noti_caution_missing_body“</b> erhalten.",
-          "a": [
-            "Um Akku zu sparen, verlangsamt oder stoppt Android Apps, die selten genutzt werden. Anbu wird einmal täglich rund um die eingestellte Uhrzeit kurz ausgeführt, um das Lebenszeichen zu senden. Greift diese Einschränkung, <strong>kann die eingestellte Uhrzeit verpasst werden und das Lebenszeichen erst deutlich später ankommen.</strong> Genau dann erscheint die oben genannte Benachrichtigung.",
-            "Ist <strong>zwei Stunden nach der eingestellten Uhrzeit noch kein Lebenszeichen angekommen</strong>, erhält die Familie die oben genannte Benachrichtigung. Das kann auch passieren, wenn es der sendenden Person gut geht und sich nur die Übermittlung verzögert hat.",
-            "Öffnen Sie die App auf dem Telefon der sendenden Person und prüfen Sie oben im Bildschirm, ob dort der gelbe Hinweis <b>„@stability_battery_warning_short“</b> steht. Ein Tippen führt direkt zu den Einstellungen; nach einmaligem Aufheben verschwindet der Hinweis."
-          ]
-        },
-        {
-          "q": "Warum ist nur dieser Hinweis gelb?",
-          "a": [
-            "Gelb bedeutet, dass die Lebenszeichen nicht ganz ausbleiben, sondern <strong>sich nur verzögern können</strong>. Rote Hinweise bedeuten, dass eine Funktion tatsächlich blockiert ist."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Die eingestellte Zeit ist vorbei, aber das Lebenszeichen der verbundenen Person ist nicht da.",
+     "a": [
+      "Das Handy der verbundenen Person sendet das Lebenszeichen <b>etwa</b> zur eingestellten Zeit. Ist es im Energiesparmodus, kann es etwas später kommen.",
+      "Ist <b>2 Stunden</b> nach der eingestellten Zeit noch kein Lebenszeichen da, erhält das Handy der Kontaktperson eine Mitteilung der Stufe <b>@notifications_level_caution</b>. Dann sollte die Kontaktperson die verbundene Person anrufen.",
+      "Ist das Handy der verbundenen Person aus oder ohne Internet, kann es kein Lebenszeichen senden. Sobald es wieder an und online ist, sendet es das Lebenszeichen von selbst."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Die Schrittzahl wird nicht angezeigt",
-      "dialog": {
-        "lead": "Ein Tippen auf den roten Hinweis öffnet <strong>die Berechtigungsanfrage von Android</strong>. Dort zustimmen genügt.<br>Wurde die Anfrage jedoch bereits mehrmals abgelehnt, zeigt Android sie nicht mehr an. Dann erscheint stattdessen das Fenster unten.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": ["@common_cancel", "@gs_activity_permission_settings_go"]
-      },
-      "items": [
-        {
-          "q": "Auf der Karte meines Familienmitglieds steht statt der Schrittzahl <b>„@guardian_steps_private“</b>, und auch die Benachrichtigungen enthalten keine Schritte.",
-          "a": [
-            "Die sendende Person hat <strong>entschieden, ihre Schrittzahl nicht zu zeigen</strong>. Das ist kein Berechtigungsproblem, deshalb erscheint auch kein roter Hinweis. Statt der Schritte sieht die Familie nur eine Aktivitätsstufe wie <b>„@guardian_activity_active“</b>.",
-            "Wer die App neu einrichtet, startet mit nicht geteilten Schritten. Um die Schritte zu zeigen, tippen Sie auf dem Telefon der sendenden Person auf <b>[@schedule_row_subtitle]</b> und schalten <b>„@share_steps_title“</b> ein. Vom Telefon der Familie aus lässt sich das nicht ändern."
-          ]
-        },
-        {
-          "q": "Die Schrittzahl meines Familienmitglieds wird nicht angezeigt. Die Benachrichtigung „Heute N Schritte gegangen.“ kommt nicht an.",
-          "a": [
-            "Mit jedem täglichen Lebenszeichen wird auch <strong>die Schrittzahl des Tages</strong> übermittelt, sodass die Familie sieht, wie viel Bewegung es gab. Ist die Schrittzählung auf dem Telefon der sendenden Person nicht erlaubt, <strong>kommt das Lebenszeichen trotzdem an, nur die Schrittzahl fehlt.</strong>",
-            "Öffnen Sie auf diesem Telefon die App und prüfen Sie unterhalb des Sicherheitscodes, ob dort der rote Hinweis <b>„@gs_activity_permission_denied_warning“</b> steht. Ein Tippen fordert die Berechtigung erneut an."
-          ]
-        },
-        {
-          "q": "Wird außer den Schritten noch etwas erfasst?",
-          "a": [
-            "Es wird ausschließlich die Schrittzahl übermittelt. Wir prüfen weder, wo jemand war, noch welche Apps genutzt wurden."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Auf dem Handy der verbundenen Person erscheint die Mitteilung „@push_subject_safety_net_title“.",
+     "a": [
+      "Das heißt: Das heutige Lebenszeichen der verbundenen Person ist noch nicht bei der Kontaktperson angekommen. <b>Tippt die verbundene Person einmal auf diese Mitteilung</b>, sendet ihr Handy das Lebenszeichen sofort. Dasselbe gilt für die Mitteilung „@offline_alarm_title“.",
+      "War das Handy der verbundenen Person offline, verbinden Sie es zuerst mit dem Internet und tippen Sie dann auf die Mitteilung."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Beim Hilferuf fehlt der Standort",
-      "dialog": {
-        "lead": "Ein Tippen auf den roten Hinweis öffnet <strong>die Berechtigungsanfrage von Android</strong>. Dort zustimmen genügt.<br>Wurde die Anfrage jedoch bereits mehrmals abgelehnt, zeigt Android sie nicht mehr an. Dann erscheint stattdessen das Fenster unten.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          { "label": "Android", "body": "@location_permission_settings_body_android" },
-          { "label": "iPhone", "body": "@location_permission_settings_body_ios" }
-        ],
-        "buttons": ["@common_cancel", "@gs_activity_permission_settings_go"]
-      },
-      "items": [
-        {
-          "q": "Ich habe einen Hilferuf erhalten, aber in der Benachrichtigung fehlt die Schaltfläche [@notifications_view_location].",
-          "a": [
-            "Damit beim Drücken der Hilferuf-Taste <strong>der aktuelle Standort mitgesendet wird</strong>, ist die Standortberechtigung nötig. Ohne sie erreicht der Hilferuf zwar weiterhin die gesamte Familie, der Aufenthaltsort wird jedoch nicht mitgeschickt.",
-            "Öffnen Sie die App auf dem Telefon der sendenden Person und prüfen Sie unterhalb der Schaltfläche [@subject_home_emergency_button], ob dort ein roter Hinweis steht. Ein Tippen fordert die Berechtigung erneut an."
-          ]
-        },
-        {
-          "q": "Wird mein Standort auch sonst verfolgt?",
-          "a": [
-            "Nein. Im Normalbetrieb erfassen wir überhaupt keinen Standort. Nur beim Drücken von [@subject_home_emergency_button] oder wenn die Person auf eine Lebenszeichen-Benachrichtigung tippt, um ihn selbst zu senden, wird <strong>einmalig der Standort dieses Moments</strong> ermittelt und an die Familie weitergegeben; dieser Standort wird um Mitternacht desselben Tages von unserem Server gelöscht. Wenn Sie jedoch den Dienst „Mein Lebenszeichen“ nutzen, speichern wir den letzten Standort 30 Tage lang verschlüsselt, damit er in die E-Mail an die gewählten Personen aufgenommen werden kann (solange Tage ohne Lebenszeichen gezählt werden, bis diese benachrichtigt wurden). Tippt die Familie auf der Karte auf [@saved_location_save_button], bleibt nur dieser letzte Standort auf ihrem Handy gespeichert."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Sonstiges",
-      "items": [
-        {
-          "q": "Ich habe den Hinweis angetippt, aber die Einstellungen öffnen sich nicht richtig.",
-          "a": [
-            "Name und Ort des Einstellungsbildschirms unterscheiden sich je nach Hersteller etwas. Öffnen Sie bitte die Einstellungen, suchen Sie <b>Anbu</b> und prüfen Sie den Bereich Berechtigungen direkt."
-          ]
-        }
-      ]
-    }
-  ],
-
-  "travel": {
-    "heading": "Wenn Sie ins Ausland reisen",
-    "items": [
+     "id": "late-close",
+     "q": "Muss die verbundene Person die Anbu-App ständig geöffnet lassen?",
+     "a": [
+      "Nein. Auch wenn die Anbu-App geschlossen ist, sendet das Handy der verbundenen Person das Lebenszeichen jeden Tag von selbst. Die verbundene Person muss keine Taste drücken.",
+      "In diesen beiden Fällen kann das Handy der verbundenen Person das Lebenszeichen aber nicht von selbst senden:",
       {
-        "q": "Nach der Ankunft im Ausland hat meine Familie einen Hinweis „@notifications_level_caution“ erhalten.",
-        "a": [
-          "Das Lebenszeichen richtet sich nach der <strong>Ortszeit</strong>, die Ihr Telefon anzeigt. In den ersten ein, zwei Tagen nach der Ankunft in einem anderen Land ist die neue Zeit aber noch nicht übermittelt, sodass das Lebenszeichen weiterhin nach der Zeit des Landes erwartet wird, aus dem Sie abgereist sind. Wegen der Zeitverschiebung <strong>sieht es so aus, als sei noch kein Lebenszeichen angekommen</strong>: Die Familie kann eine Benachrichtigung erhalten, und auch auf Ihrem eigenen Telefon kann mitten in der Nacht eine Erinnerung erscheinen.",
-          "Ihnen geht es gut – nur die Uhrzeit passt nicht. Sobald das erste Lebenszeichen nach Ortszeit gesendet wurde, ist alles von selbst wieder normal."
-        ]
-      },
-      {
-        "q": "Kann ich das vorher verhindern?",
-        "a": [
-          "Öffnen Sie nach der Ankunft <strong>die Anbu-App einmal.</strong> Sobald Sie sie öffnen, wird die neue Zeit übermittelt, und ab dann richtet sich das Lebenszeichen nach der Ortszeit. Öffnen Sie sie auch nach Ihrer Rückkehr noch einmal.",
-          "Haben Sie „Ruhezeiten“ eingestellt, öffnen Sie die App nach der Ankunft bitte ebenfalls einmal. Nur so wird die Zeit, in der Sie keine Benachrichtigungen erhalten möchten (zum Beispiel 22:00 bis 7:00), an die Ortszeit angepasst. Sonst gilt weiter die Zeit des Abreiselandes, und Benachrichtigungen können mitten in der Nacht klingeln oder tagsüber stumm bleiben."
-        ]
-      },
-      {
-        "q": "Muss ich die Uhrzeit des Lebenszeichens auf Reisen ändern?",
-        "a": [
-          "Nein. Die eingestellte Uhrzeit gilt <strong>für den Ort, an dem Sie gerade sind</strong>. Haben Sie 18:00 eingestellt, wird das Lebenszeichen auch auf Reisen gegen 18:00 Ortszeit gesendet."
-        ]
+       "ul": [
+        "<b>Android-Handy</b>: Die verbundene Person hat in den Handy-Einstellungen das Beenden der Anbu-App erzwungen. Öffnet sie die Anbu-App wieder, geht es weiter.",
+        "<b>iPhone</b>: Die verbundene Person hat die Mitteilungen der Anbu-App ausgeschaltet. Schaltet sie die Mitteilungen wieder ein, geht es weiter."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Auf dem Android-Handy der verbundenen Person steht der Hinweis „@stability_battery_warning_short“.",
+     "img": "battery",
+     "a": [
+      "Tippen Sie auf dem Handy der verbundenen Person auf diesen Hinweis, dann im Fenster auf [@permission_hibernation_go_to_settings], und stellen Sie alles so ein, wie es dort steht. Danach verschwindet der Hinweis.",
+      "So sendet das Handy der verbundenen Person das Lebenszeichen auch im Energiesparmodus zuverlässiger. Die Namen der Einstellungen unterscheiden sich je nach Handy ein wenig."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Wie lässt sich die Uhrzeit des Lebenszeichens ändern?",
+     "a": [
+      "Das geht nur auf dem <b>Handy der verbundenen Person</b>. Öffnen Sie dort <b>@nav_settings → @gs_safety_code_button</b> und tippen Sie auf <b>[@schedule_row_subtitle]</b>. Möglich ist jede Uhrzeit vor 22:00 Uhr.",
+      "Auf dem Handy der Kontaktperson lässt sich die Uhrzeit der verbundenen Person nicht ändern."
+     ]
+    }
+   ]
   },
-  "footer_home": "Startseite",
-  "footer_privacy": "Datenschutzerklärung",
-  "footer_terms": "Nutzungsbedingungen",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Achtung, Warnung und Dringend: Mitteilungen an die Kontaktperson",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Was ist der Unterschied zwischen Achtung, Warnung und Dringend?",
+     "a": [
+      "Bleibt das Lebenszeichen der verbundenen Person aus oder kommt es ohne erkennbare Aktivität, und das mehrere Tage in Folge, steigt die Stufe der Mitteilung auf dem Handy der Kontaktperson jeden Tag um eins.",
+      {
+       "ul": [
+        "Erster Tag: <b>@notifications_level_caution</b>",
+        "Zweiter Tag: <b>@notifications_level_warning</b>",
+        "Ab dem dritten Tag: <b>@notifications_level_urgent</b>. Die Kontaktperson wird täglich benachrichtigt, bis bestätigt ist, dass es der verbundenen Person gut geht."
+       ]
+      },
+      "Tippt die verbundene Person selbst auf [@subject_home_emergency_button], erhält die Kontaktperson unabhängig vom Tag sofort eine dringende Mitteilung."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Das Lebenszeichen der verbundenen Person ist da, aber es wird keine Aktivität angezeigt.",
+     "a": [
+      "Das Handy der verbundenen Person hat das Lebenszeichen gesendet, aber an diesem Tag wurden weder Schritte noch Handynutzung erfasst. Das kann auch passieren, wenn die verbundene Person ohne Handy aus dem Haus gegangen ist. Die Kontaktperson sollte sich bei ihr melden."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Der verbundenen Person geht es gut, aber auf dem Handy der Kontaktperson steht weiter Achtung, Warnung oder Dringend. Wie geht das weg?",
+     "a": [
+      "Es gibt drei Wege, die Karte der verbundenen Person auf dem Handy der Kontaktperson wieder auf normal zu setzen. <b>Einer davon</b> genügt.",
+      {
+       "ul": [
+        "<b>Die verbundene Person</b> öffnet auf ihrem eigenen Handy einmal die Anbu-App.",
+        "<b>Die Kontaktperson</b> ruft die verbundene Person an oder besucht sie, vergewissert sich, dass es ihr gut geht, und tippt dann auf ihrem eigenen Handy in der Karte der verbundenen Person auf <b>[@guardian_confirm_safety]</b>. Gibt es mehrere Kontaktpersonen, werden auch die anderen darüber informiert.",
+        "<b>Sie können es auch einfach so lassen.</b> Selbst wenn Achtung, Warnung oder Dringend angezeigt wird: Kommt das Lebenszeichen der verbundenen Person am nächsten Tag normal an, steht die Karte von selbst wieder auf normal."
+       ]
+      },
+      "Anders ist es, wenn die verbundene Person auf [@subject_home_emergency_button] getippt hat. Diese dringende Mitteilung verschwindet nicht schon dadurch, dass sie die Anbu-App öffnet. Warten Sie nicht auf das nächste Lebenszeichen: Die Kontaktperson sollte sich sofort bei der verbundenen Person melden, sich vergewissern, dass es ihr gut geht, und erst danach auf [@guardian_confirm_safety] tippen."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Wann wird gemeldet, dass der Akku der verbundenen Person schwach ist?",
+     "a": [
+      "Die Kontaktperson wird informiert, wenn der Akku unter 20 % liegt, während das Handy der verbundenen Person das Lebenszeichen sendet.",
+      "Bleibt das Lebenszeichen danach aus, erfährt die Kontaktperson am ersten Tag, dass das Handy der verbundenen Person vermutlich wegen leeren Akkus ausgegangen ist. Kommt auch am nächsten Tag nichts, erhält sie eine Mitteilung der Stufe <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Ich bin Kontaktperson und möchte nachts keine Mitteilungen.",
+     "a": [
+      "Öffnen Sie auf dem Handy der Kontaktperson <b>@nav_settings → @settings_notification</b> und schalten Sie <b>[@notification_settings_dnd]</b> ein. In dieser Zeit klingelt das Handy der Kontaktperson nicht; was inzwischen eingegangen ist, steht unter [@nav_notification].",
+      "<b>Dringende Mitteilungen klingeln auch während der Ruhezeiten.</b>",
+      "Die Liste unter [@nav_notification] auf dem Handy der Kontaktperson wird jeden Tag um Mitternacht geleert."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Schritte der verbundenen Person",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Auf dem Handy der Kontaktperson steht „@guardian_steps_private“ statt der Schritte der verbundenen Person.",
+     "a": [
+      "Die verbundene Person zeigt der Kontaktperson ihre Schritte nicht. Anfangs sind sie bei allen verborgen; die Kontaktperson sieht dann nur die Aktivität, z. B. „Aktiv“.",
+      "<b>Nur die verbundene Person</b> kann entscheiden, ob ihre Schritte gezeigt werden. Auf ihrem Handy auf <b>[@schedule_row_subtitle]</b> tippen und <b>„@share_steps_title“</b> einschalten, dann sind die Schritte auf dem Handy der Kontaktperson zu sehen."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "Die verbundene Person zeigt ihre Schritte, aber auf dem Handy der Kontaktperson erscheinen sie nicht.",
+     "img": "steps",
+     "a": [
+      "Vielleicht ist auf dem Handy der verbundenen Person die Berechtigung für Schritte ausgeschaltet. Öffnen Sie dort <b>@nav_settings → @gs_safety_code_button</b>. Steht unter dem Sicherheitscode ein roter Hinweis, tippen Sie darauf und erlauben Sie den Zugriff auf die Schritte.",
+      "Auch ohne diese Berechtigung kommt das Lebenszeichen der verbundenen Person bei der Kontaktperson an."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "In der Mitteilung stehen weniger Schritte, als die verbundene Person tatsächlich gegangen ist.",
+     "a": [
+      "Die Mitteilung an die Kontaktperson zeigt die Schritte der verbundenen Person von Mitternacht bis zu dem Moment, <b>in dem ihr Handy das Lebenszeichen gesendet hat</b>. Spätere Schritte sind in dieser Mitteilung nicht enthalten."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Was sieht die Kontaktperson über die verbundene Person?",
+     "a": [
+      "Die Kontaktperson sieht die Aktivität der verbundenen Person, den Akkustand ihres Handys und wann ihr Lebenszeichen zuletzt eingegangen ist. Zeigt die verbundene Person ihre Schritte, sieht die Kontaktperson auch diese.",
+      "Welche Apps die verbundene Person benutzt hat, mit wem sie Kontakt hatte und wo sie war, sieht die Kontaktperson nicht."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Hilferuf und Standort der verbundenen Person",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Was passiert, wenn die verbundene Person auf [@subject_home_emergency_button] tippt?",
+     "a": [
+      "Ihr Handy fragt noch einmal nach, ob wirklich gesendet werden soll. Bestätigt sie das, erhalten <b>alle Kontaktpersonen</b> mit Testphase oder Abo eine dringende Mitteilung mit dem aktuellen Standort der verbundenen Person. Sie kann auch eine kurze Nachricht dazuschreiben.",
+      "Hat die verbundene Person in „Mein Lebenszeichen“ auch zu kontaktierende Personen eingetragen, kann sie wählen, wer den Hilferuf erhält: die Kontaktpersonen oder die dort eingetragenen Personen. Letztere werden per E-Mail benachrichtigt.",
+      "<b>Anbu ist kein Notdienst und alarmiert nicht automatisch den Notruf.</b> Im Notfall müssen die verbundene Person oder die Kontaktperson selbst den örtlichen Notruf wählen."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Die Taste [@subject_home_emergency_button] auf dem Handy der verbundenen Person lässt sich nicht antippen.",
+     "a": [
+      "Das heißt, dass es zurzeit keine Kontaktperson gibt, die den Hilferuf der verbundenen Person erhalten würde. Entweder ist noch keine Kontaktperson verbunden, oder bei allen sind Testphase oder Abo abgelaufen.",
+      "Nutzt die verbundene Person auch „Mein Lebenszeichen“ und hat dort zu kontaktierende Personen eingetragen, steht an dieser Stelle die Taste <b>[@self_care_send_button]</b>. Tippt sie darauf, erhalten diese Personen eine E-Mail."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "In der dringenden Mitteilung an die Kontaktperson fehlt die Taste [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Ist auf dem Handy der verbundenen Person der Standortzugriff für die Anbu-App ausgeschaltet, erhält die Kontaktperson nur die dringende Mitteilung, ohne Standort.",
+      "Sehen Sie auf dem Handy der verbundenen Person unter der Taste [@subject_home_emergency_button] nach. Steht dort ein roter Hinweis, tippen Sie darauf und erlauben Sie den Standortzugriff."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Ich bin die verbundene Person und möchte meiner Kontaktperson zeigen, wo ich gerade bin, obwohl es nicht dringend ist.",
+     "a": [
+      "Ist das Lebenszeichen der verbundenen Person bei der Kontaktperson angekommen, erscheint auf dem <b>Handy der verbundenen Person</b> die Mitteilung „@nse_delivered_title“. Hält sie diese Mitteilung <b>gedrückt oder klappt sie auf</b>, erscheint die Taste <b>@nse_delivered_action</b>. Damit wird ihr aktueller Standort einmal an die Kontaktperson gesendet."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Verfolgt Anbu auch sonst den Standort der verbundenen Person?",
+     "a": [
+      "Nein. Anbu ermittelt den Standort nur dann einmal, wenn die verbundene Person um Hilfe bittet oder ihn selbst sendet.",
+      "Ein gesendeter Standort wird nach Mitternacht vom Server gelöscht. Tippt die Kontaktperson aber in der Karte auf [@saved_location_save_button], bleibt der letzte Standort der verbundenen Person auf dem Handy dieser Kontaktperson gespeichert.",
+      "Nutzt die verbundene Person auch „Mein Lebenszeichen“, bleibt ihr zuletzt gesendeter Standort 30 Tage lang verschlüsselt auf dem Server, damit er in der E-Mail an die zu kontaktierenden Personen stehen kann. Solange kein Lebenszeichen von ihr kommt, wird er auch nach 30 Tagen nicht gelöscht, bis diese E-Mail verschickt ist."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Der Dienst „Mein Lebenszeichen“",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Was ist der Unterschied zur Verbindung mit einer Kontaktperson?",
+     "a": [
+      "Sind Sie mit einer Kontaktperson verbunden, erhält sie <b>jeden Tag</b> Ihr Lebenszeichen. Auch die Kontaktperson muss die Anbu-App installieren.",
+      "„Mein Lebenszeichen“ informiert an normalen Tagen niemanden. Eine E-Mail an die zu kontaktierenden Personen geht <b>nur dann raus, wenn bis zu dem von Ihnen gewählten Tag nichts von Ihnen kommt</b>. Sie können auch beides zusammen nutzen."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Müssen die zu kontaktierenden Personen Anbu auch installieren?",
+     "a": [
+      "Nein. Eine E-Mail-Adresse genügt. Wenn Sie jemanden eintragen, wird dieser Person nichts geschickt.",
+      "Möchte jemand nach Erhalt der E-Mail keine weiteren bekommen, kann er oder sie das ganz unten in der E-Mail angeben. Ihre Anbu-App zeigt Ihnen das an; tragen Sie dann bitte jemand anderen ein."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Ich habe Sorge, dass die zu kontaktierenden Personen eine E-Mail bekommen, obwohl es mir gut geht.",
+     "a": [
+      "Bevor Anbu den zu kontaktierenden Personen schreibt, fragt die App <b>zuerst Sie</b>: jeden Tag per Mitteilung auf Ihrem Handy und auch per E-Mail. Benutzen Sie Ihr Handy wie gewohnt oder tippen Sie in der Mitteilung auf [@self_care_show_ok_button], geht keine E-Mail raus, und die Zählung der Tage beginnt von vorn.",
+      "Wenn Sie Ihr Handy wegen einer Reise oder eines Krankenhausaufenthalts nicht nutzen können, wählen Sie vorher <b>[@self_care_pause_row]</b>. Sie finden das auf Ihrem Handy unter <b>@nav_connection</b> über die Bearbeiten-Taste auf Ihrer eigenen Karte."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Ich möchte prüfen, ob die E-Mail an die zu kontaktierenden Personen funktioniert.",
+     "a": [
+      "Öffnen Sie auf Ihrem Handy <b>@nav_connection</b>, tippen Sie auf Ihrer eigenen Karte auf die Bearbeiten-Taste und dann auf <b>[@self_care_test_row]</b>. Sie erhalten dieselbe E-Mail wie die zu kontaktierenden Personen an <b>Ihre eigene Adresse</b>. An die Personen selbst geht nichts.",
+      "Wenn Sie die E-Mail nicht finden, sehen Sie bitte auch im Spam-Ordner nach."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Hilft mir der Dienst auch bei einem plötzlichen Notfall?",
+     "a": [
+      "Nein. „Mein Lebenszeichen“ informiert die zu kontaktierenden Personen, wenn mehrere Tage lang nichts von Ihnen kommt. Für Notfälle ist das nicht geeignet. Es ist kein Notdienst und alarmiert nicht automatisch den Notruf. Wählen Sie im Notfall bitte selbst den örtlichen Notruf."
+     ]
+    }
+   ],
+   "p": "<b>Sie</b> sind hier die Person, die den Dienst nutzt. <b>Zu kontaktierende Personen</b> sind Menschen, die Sie vorab ausgewählt haben und die eine E-Mail erhalten, wenn nichts mehr von Ihnen kommt.",
+   "since": "Verfügbar ab App-Version <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Verbindung und Handywechsel",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Ich habe den Sicherheitscode der verbundenen Person auf dem Handy der Kontaktperson eingegeben, aber es klappt nicht.",
+     "a": [
+      "Die Kontaktperson sollte Folgendes prüfen:",
+      {
+       "ul": [
+        "Hat die verbundene Person ihren Sicherheitscode gelöscht und neu erstellt, muss die Kontaktperson den <b>neuen Code</b> eingeben.",
+        "Ein Code, den die Kontaktperson auf ihrem eigenen Handy erstellt hat, funktioniert dort nicht.",
+        "Eine Kontaktperson kann bis zu <b>5</b> Personen verbinden. Nutzt sie „Mein Lebenszeichen“, zählt sie selbst als eine davon."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Muss ich von vorn beginnen, wenn ich Anbu lösche und neu installiere?",
+     "a": [
+      "Nein. Auf demselben Handy ist nach der Neuinstallation alles wieder wie vorher.",
+      {
+       "ul": [
+        "<b>Handy der verbundenen Person</b>: Sicherheitscode und Verbindung zu den Kontaktpersonen sind wieder da.",
+        "<b>Handy der Kontaktperson</b>: Die verbundenen Personen und das Abo sind wieder da. Namen und Telefonnummern der verbundenen Personen muss die Kontaktperson aber unter <b>@nav_connection</b> neu eingeben."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Ich habe ein neues Handy.",
+     "a": [
+      {
+       "ul": [
+        "<b>Wenn die verbundene Person das Handy gewechselt hat</b>: Sie erstellt auf dem neuen Handy einen neuen Sicherheitscode, und die Kontaktperson gibt ihn auf ihrem Handy ein. Danach sollte die Kontaktperson die alte Verbindung unter <b>@nav_connection</b> trennen. Sonst erhält sie weiter Mitteilungen, dass kein Lebenszeichen kommt.",
+        "<b>Wenn die Kontaktperson das Handy gewechselt hat</b>: Sie gibt den Sicherheitscode der verbundenen Person auf dem neuen Handy noch einmal ein. Das Abo läuft weiter, wenn sie dort mit demselben Store-Konto wie zuvor auf [@subscription_restore] tippt. Zwischen Android und iPhone lässt sich ein Abo nicht übertragen.",
+        "<b>Wenn jemand „Mein Lebenszeichen“ nutzt und das Handy gewechselt hat</b>: Beenden Sie den Dienst zuerst auf dem alten Handy und richten Sie ihn dann auf dem neuen ein. Läuft er auf dem alten Handy weiter, kann eine E-Mail an die zu kontaktierenden Personen gehen."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Ich möchte die Verbindung zwischen verbundener Person und Kontaktperson trennen.",
+     "a": [
+      {
+       "ul": [
+        "<b>Wenn die Kontaktperson trennt</b>: Auf ihrem Handy <b>@nav_connection</b> öffnen und nur die gewünschte Person trennen.",
+        "<b>Wenn die verbundene Person trennt</b>: Auf ihrem Handy <b>@nav_settings → @gs_safety_code_button</b> öffnen und auf [@gs_delete_button] tippen. Die Verbindung zu allen Kontaktpersonen wird getrennt, und die Kontaktpersonen werden darüber informiert."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Preis und Konto löschen",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Wer bezahlt?",
+     "a": [
+      {
+       "ul": [
+        "<b>Verbundene Person</b>: kostenlos. Das Senden des Lebenszeichens an eine Kontaktperson kostet nichts.",
+        "<b>Kontaktpersonen</b> und <b>alle, die „Mein Lebenszeichen“ nutzen</b>: 3 Monate kostenlos, danach 9,99 $ pro Jahr. Wer beides nutzt, braucht nur ein Abo. Den genauen Preis zeigt der Store."
+       ]
+      },
+      "Nach der Testphase wird <b>nichts automatisch abgebucht.</b> Wer weitermachen möchte, muss das Abo selbst in der Anbu-App abschließen."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Was passiert, wenn Testphase oder Abo der Kontaktperson enden?",
+     "a": [
+      "Das Handy dieser Kontaktperson erhält keine Mitteilungen zum Lebenszeichen der verbundenen Person mehr. <b>Auch wenn die verbundene Person auf [@subject_home_emergency_button] tippt, wird diese Kontaktperson nicht benachrichtigt.</b> Hat sie selbst „Mein Lebenszeichen“ genutzt, stoppt auch dieser Dienst. Mit einem neuen Abo läuft alles weiter.",
+      "Das Handy der verbundenen Person sendet das Lebenszeichen unabhängig vom Abo der Kontaktperson jeden Tag weiter."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Ich möchte das Abo kündigen oder mein Konto löschen.",
+     "a": [
+      "<b>Abo kündigen</b>: Wer das Abo abgeschlossen hat, tippt auf dem eigenen Handy auf <b>@nav_settings → @settings_manage_subscription</b> und gelangt so zum Store. Gekündigt wird dort. Durch Löschen der App oder des Kontos wird das Abo <b>nicht gekündigt</b>; bitte kündigen Sie es zuerst.",
+      "<b>Konto löschen</b>: Das geht auf dem eigenen Handy unter <b>@nav_settings</b>. Konto und Daten dieser Person werden vollständig gelöscht. Bei einer erneuten Anmeldung beginnt keine neue Testphase."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Muss ich in Anbu einen Namen oder eine Telefonnummer angeben?",
+     "a": [
+      "Nein. Weder die verbundene Person noch die Kontaktperson registriert sich; die Verbindung läuft nur über den Sicherheitscode.",
+      "Der Name, den die Kontaktperson der verbundenen Person gibt, wird auch auf dem Server gespeichert, damit er in Mitteilungen erscheint. Die Telefonnummer der verbundenen Person wird nicht an den Server gesendet, sondern nur auf dem Handy der Kontaktperson gespeichert.",
+      "Wer „Mein Lebenszeichen“ nutzt, gibt E-Mail, Spitznamen und einen Text für die zu kontaktierenden Personen ein. Das wird verschlüsselt auf dem Server gespeichert."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Bei Auslandsreisen",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Was muss die verbundene Person im Ausland tun?",
+     "a": [
+      "Nach der Ankunft sollte die verbundene Person <b>einmal die Anbu-App auf ihrem eigenen Handy öffnen.</b> Dann richtet sich ihr Lebenszeichen nach der Ortszeit. Nach der Rückkehr bitte ebenso einmal öffnen.",
+      "Öffnet sie die App nicht, wird ihr Lebenszeichen in den ersten ein, zwei Tagen noch nach der Zeit zu Hause erwartet. Die Kontaktperson kann dann eine Mitteilung der Stufe <b>@notifications_level_caution</b> erhalten, obwohl alles in Ordnung ist. Sobald das Handy der verbundenen Person das erste Lebenszeichen nach Ortszeit sendet, ist alles von selbst wieder normal."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Muss die verbundene Person die Uhrzeit auf Reisen neu einstellen?",
+     "a": [
+      "Nein. Ist ihr Lebenszeichen auf 18:00 Uhr eingestellt, sendet ihr Handy es auch am Reiseziel gegen 18:00 Uhr Ortszeit."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Was muss die Kontaktperson im Ausland tun?",
+     "a": [
+      "Hat die Kontaktperson Ruhezeiten eingestellt, sollte sie nach der Ankunft <b>einmal die Anbu-App auf ihrem Handy öffnen.</b> Dann richten sich die Ruhezeiten nach der Ortszeit. Sonst kann ihr Handy dort mitten in der Nacht klingeln."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Keine Antwort gefunden?",
+ "end_p": "Sehen Sie in die <a href=\"/de/guide.html\">Anleitung</a> oder <a href=\"/de/#contactForm\">schreiben Sie uns</a>.",
+ "footer_home": "Startseite",
+ "footer_guide": "Anleitung",
+ "footer_privacy": "Datenschutzerklärung",
+ "footer_terms": "Nutzungsbedingungen",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

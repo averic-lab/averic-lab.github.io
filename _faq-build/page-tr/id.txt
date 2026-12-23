@@ -1,0 +1,217 @@
+# guide
+Cara memakai Anbu — terhubung dengan kode keamanan dan layanan “Cek kabar saya”
+Lihat cara terhubung dengan keluarga lewat kode keamanan, dan cara “Cek kabar saya” menjaga Anda yang tinggal sendiri, lewat video dan layar asli aplikasi.
+Panduan
+Cara memakai Anbu
+Pasang aplikasi di ponsel orang tersayang dan di ponsel Anda, lalu hubungkan satu kali saja dengan <strong>kode keamanan</strong>. Tonton dulu video 1 menit, lalu ikuti langkah-langkah di bawah.
+Cara memakai Anbu
+Layanan “Cek kabar saya”
+Terhubung dengan kode keamanan
+Buat kode di ponsel orang tersayang yang akan mengirim kabar, lalu masukkan kode itu di ponsel Anda.
+Ponsel orang tersayang
+Ponsel saya
+Di pengaturan, ketuk [@gs_enable_button]
+Letaknya paling atas di tab <b>@nav_settings</b> di bagian bawah layar.
+Ketuk [@gs_enable_confirm]
+Kode keamanan langsung dibuat.
+Kirim kode ke ponsel Anda
+Tombol kiri untuk menyalin, tombol kanan untuk membagikan. Kodenya juga bisa dibacakan lewat telepon.
+Tentukan apakah langkah ditampilkan
+Buka <b>[@schedule_row_subtitle]</b>, di bagian bawah ada tombol geser. Awalnya mati (langkah disembunyikan) dan bisa diubah kapan saja.
+Begini tampilannya di ponsel Anda
+Disembunyikan
+Yang terlihat hanya tingkat aktivitas (seperti “Aktif” atau “Kurang gerak”), bukan jumlah langkah.
+Ditampilkan
+Langkah harian dan grafiknya juga terlihat.
+Di beranda, ketuk [@add_subject_button]
+Di sinilah kartu orang tersayang akan muncul.
+Masukkan kode yang diterima
+<b>Tanda hubung (-) ditambahkan otomatis.</b> Huruf kecil diubah menjadi huruf besar.
+Tentukan nama panggilan
+Nama yang mudah Anda kenali, seperti “Ibu”. Nama ini juga muncul di notifikasi.
+Masukkan nomor telepon dan ketuk [@add_subject_connect]
+Nomor telepon boleh dikosongkan. Jika diisi, Anda bisa langsung menelepon saat perlu; nomornya hanya tersimpan di ponsel Anda.
+Terhubung
+Kartu orang tersayang muncul di beranda Anda.
+Setelah terhubung
+Orang tersayang tidak perlu melakukan apa-apa lagi.
+Sekali sehari, dengan sendirinya
+Sekitar jam yang diatur, kabar dari orang tersayang tiba di ponsel Anda. Jamnya diubah di ponsel orang tersayang, di <b>[@schedule_row_subtitle]</b>.
+Jika kabar tidak datang, kami beri tahu Anda
+Jika sudah lewat 2 jam dari jam yang diatur dan belum ada kabar, Anda menerima notifikasi. Teleponlah, dan jika semuanya baik, ketuk <b>[@guardian_confirm_safety]</b>.
+Saat darurat: [@subject_home_emergency_button]
+Jika orang tersayang mengetuknya sendiri, Anda langsung menerima notifikasi beserta lokasinya saat itu.
+Layanan “Cek kabar saya”
+Meski tinggal sendiri, Anda bisa menjaga diri sendiri. Orang lain tidak perlu memakai aplikasi, dan pada hari biasa tidak ada yang dihubungi.
+Tersedia mulai aplikasi versi <b>2.0.0</b>.
+Begini cara layanan ini menjaga Anda
+Jika Anda beraktivitas seperti biasa
+Jika Anda memakai ponsel atau bergerak, <b>tidak ada notifikasi yang dikirim.</b>
+Jika seharian penuh tidak ada aktivitas maupun pemakaian ponsel
+<b>Ponsel Anda sendiri</b> menanyakan setiap hari apakah Anda baik-baik saja.
+Sebelum menghubungi orang lain
+Kami juga bertanya dulu lewat <b>email Anda sendiri</b>, untuk berjaga-jaga jika ponsel rusak atau hilang.
+Jika sampai hari yang Anda pilih belum ada kabar
+Pukul 09.00 keesokan harinya, pesan yang Anda tulis dikirim lewat email ke <b>orang yang Anda pilih</b>.
+Ketuk <b>[@self_care_show_ok_button]</b> di notifikasi atau email, maka langsung terkonfirmasi dan hitungan hari dimulai lagi dari awal.
+Cara memulai
+Di pengaturan, ketuk [@self_care_title]
+Jika Anda belum terhubung dengan siapa pun, Anda juga bisa mulai dari amplop di beranda.
+Pilih setelah berapa hari kami menghubungi
+Antara 2 dan 90 hari. Bisa diubah nanti.
+Masukkan email Anda dan orang yang dihubungi
+Email Anda dikonfirmasi dengan kode verifikasi. Orang yang dihubungi boleh keluarga, teman, atau tetangga, maksimal 5 orang.
+Tulis nama panggilan dan pesan Anda
+Pesan dikirim persis seperti yang Anda tulis. Sebaiknya tulis di mana Anda bisa ditemui atau cara menghubungi Anda.
+Setujui dan ketuk [@common_start]
+Lewat [@self_care_preview] Anda bisa melihat apa yang akan diterima orang yang dihubungi. Layanan mulai menjaga Anda hari ini juga.
+Perlu diketahui
+Orang yang dihubungi menerima email <b>hanya pada hari yang benar-benar diperlukan</b>. Saat Anda menambahkan mereka, tidak ada yang dikirim.
+Jika Anda tidak bisa memakai ponsel karena bepergian atau dirawat di rumah sakit, pilih <b>[@self_care_pause_row]</b> terlebih dahulu.
+Gratis 3 bulan, lalu 9,99 USD per tahun. Langganannya sama dengan untuk menerima kabar keluarga, jadi tidak ada biaya tambahan.
+Email, nama panggilan, dan pesan Anda disimpan terenkripsi, dan langsung dihapus saat Anda berhenti memakai layanan.
+@self_care_not_emergency
+Ini layar asli aplikasi. Kode, nama, dan email hanya contoh.
+Untuk info lebih lanjut, lihat <a href="/ko/faq.html">pertanyaan umum</a>.
+# faq
+Pertanyaan umum — Anbu
+Jawaban tentang kabar yang terlambat, notifikasi Perhatian dan Peringatan, langkah, permintaan bantuan dan lokasi, “Cek kabar saya”, ganti ponsel, biaya, dan bepergian ke luar negeri.
+Pertanyaan umum
+Apa yang ingin Anda ketahui?
+Ketuk pertanyaan untuk melihat jawabannya. Cara terhubung pertama kali ada di <a href="/ko/guide.html">panduan</a>, lengkap dengan video.
+Pertama, begini kami menyebut kedua orang
+Orang tersayang
+Orang yang <b>mengirim</b> kabar. Ponsel orang tersayang mengirimnya sendiri setiap hari. Di panduan, ini orang yang memakai “Ponsel orang tersayang”.
+Pendamping
+Orang yang <b>menerima</b> kabar dari orang tersayang. Tidak harus keluarga. Di panduan, ini orang yang memakai “Ponsel saya”.
+Satu orang bisa menjadi pendamping sekaligus orang tersayang.
+Topik
+Kabar dari orang tersayang terlambat atau tidak datang
+Jam yang diatur sudah lewat, tetapi kabar dari orang tersayang belum datang.
+Ponsel orang tersayang mengirim kabar <b>sekitar</b> jam yang diatur. Jika ponselnya sedang dalam mode hemat daya, kabar bisa sedikit terlambat.
+Jika sudah lewat <b>2 jam</b> dari jam yang diatur dan belum ada kabar, ponsel pendamping menerima notifikasi <b>@notifications_level_caution</b>. Setelah menerimanya, pendamping sebaiknya menelepon orang tersayang.
+Jika ponsel orang tersayang mati atau tidak terhubung ke internet, kabar tidak bisa dikirim. Setelah ponsel menyala dan kembali terhubung ke internet, ponsel mengirimnya sendiri.
+Di ponsel orang tersayang muncul notifikasi “@push_subject_safety_net_title”.
+Artinya kabar hari ini dari orang tersayang belum sampai ke pendamping. <b>Jika orang tersayang mengetuk notifikasi ini satu kali</b>, ponselnya langsung mengirim kabar. Notifikasi “@offline_alarm_title” juga sama.
+Jika ponsel orang tersayang tidak terhubung ke internet, sambungkan dulu lalu ketuk notifikasinya.
+Apakah orang tersayang harus terus membuka aplikasi Anbu?
+Tidak. Meski aplikasi Anbu ditutup, ponsel orang tersayang mengirim kabar sendiri setiap hari. Tidak ada tombol yang perlu ditekan orang tersayang.
+Namun, dalam dua keadaan berikut ponsel orang tersayang tidak bisa mengirim kabar sendiri.
+<b>Ponsel Android</b>: orang tersayang menghentikan paksa aplikasi Anbu di pengaturan ponsel. Pengiriman berlanjut saat orang tersayang membuka aplikasi Anbu lagi.
+<b>iPhone</b>: orang tersayang mematikan notifikasi aplikasi Anbu. Pengiriman berlanjut saat orang tersayang menyalakan notifikasi lagi.
+Di ponsel Android orang tersayang muncul tulisan “@stability_battery_warning_short”.
+Di ponsel orang tersayang, ketuk tulisan ini, ketuk [@permission_hibernation_go_to_settings] di jendela yang terbuka, lalu ubah sesuai petunjuk di sana. Setelah diubah, tulisan itu hilang.
+Dengan begitu, ponsel orang tersayang mengirim kabar dengan lebih stabil meski dalam mode hemat daya. Nama menu pengaturan sedikit berbeda di tiap ponsel.
+Bagaimana cara mengubah jam pengiriman kabar?
+Hanya bisa diubah di <b>ponsel orang tersayang</b>. Di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b> lalu ketuk <b>[@schedule_row_subtitle]</b>. Bisa diatur ke jam berapa pun sebelum pukul 22.00.
+Jam kabar orang tersayang tidak bisa diubah dari ponsel pendamping.
+Notifikasi Perhatian, Peringatan, dan Mendesak untuk pendamping
+Apa bedanya notifikasi Perhatian, Peringatan, dan Mendesak?
+Jika kabar dari orang tersayang tidak datang, atau datang tetapi tanpa catatan aktivitas, dan ini berlangsung berhari-hari, notifikasi di ponsel pendamping naik satu tingkat setiap hari.
+Hari pertama: <b>@notifications_level_caution</b>
+Hari kedua: <b>@notifications_level_warning</b>
+Mulai hari ketiga: <b>@notifications_level_urgent</b>. Pendamping diberi tahu setiap hari sampai dipastikan orang tersayang baik-baik saja.
+Jika orang tersayang sendiri mengetuk [@subject_home_emergency_button], pendamping langsung menerima notifikasi mendesak, hari apa pun itu.
+Kabar dari orang tersayang sudah datang, tetapi tertulis tidak ada catatan aktivitas.
+Artinya ponsel orang tersayang sudah mengirim kabar, tetapi hari itu tidak ada catatan orang tersayang berjalan atau memakai ponsel. Ini juga bisa terjadi jika orang tersayang pergi dan meninggalkan ponselnya di rumah. Pendamping sebaiknya menghubungi orang tersayang.
+Orang tersayang baik-baik saja, tetapi ponsel pendamping masih menampilkan Perhatian, Peringatan, atau Mendesak. Bagaimana menghilangkannya?
+Ada tiga cara mengembalikan kartu orang tersayang di ponsel pendamping ke keadaan normal. <b>Cukup satu saja</b>.
+<b>Orang tersayang</b> membuka aplikasi Anbu satu kali di ponselnya sendiri.
+<b>Pendamping</b> menelepon atau mengunjungi orang tersayang untuk memastikan ia baik-baik saja, lalu mengetuk <b>[@guardian_confirm_safety]</b> di kartu orang tersayang di ponsel pendamping. Jika ada beberapa pendamping, yang lain juga diberi tahu bahwa sudah dipastikan.
+<b>Boleh juga dibiarkan saja.</b> Meski tertulis Perhatian, Peringatan, atau Mendesak, jika kabar orang tersayang datang normal keesokan harinya, semuanya kembali normal dengan sendirinya.
+Notifikasi mendesak karena orang tersayang mengetuk [@subject_home_emergency_button] berbeda. Notifikasi itu tidak hilang hanya karena orang tersayang membuka aplikasi Anbu. Jangan menunggu kabar berikutnya: pendamping sebaiknya segera menghubungi orang tersayang untuk memastikan keadaannya, baru mengetuk [@guardian_confirm_safety].
+Kapan muncul pemberitahuan baterai ponsel orang tersayang lemah?
+Pendamping diberi tahu jika baterai di bawah 20% saat ponsel orang tersayang mengirim kabar.
+Jika setelah itu kabar terputus, pada hari pertama pendamping diberi tahu bahwa ponsel orang tersayang kemungkinan mati karena kehabisan baterai. Jika keesokan harinya tetap tidak ada kabar, pendamping menerima notifikasi <b>@notifications_level_caution</b>.
+Saya pendamping dan tidak ingin menerima notifikasi pada malam hari.
+Di ponsel pendamping, buka <b>@nav_settings → @settings_notification</b> lalu nyalakan <b>[@notification_settings_dnd]</b>. Selama jam itu ponsel pendamping tidak berbunyi, dan notifikasi yang masuk bisa dilihat di layar [@nav_notification].
+<b>Notifikasi mendesak tetap berbunyi selama Jam Jangan Ganggu.</b>
+Daftar di layar [@nav_notification] pada ponsel pendamping dihapus setiap tengah malam.
+Langkah orang tersayang
+Di ponsel pendamping tertulis “@guardian_steps_private”, bukan jumlah langkah orang tersayang.
+Artinya orang tersayang memilih tidak menampilkan langkahnya kepada pendamping. Awalnya semua orang disembunyikan, dan pendamping hanya melihat tingkat aktivitas seperti “Aktif”.
+<b>Hanya orang tersayang</b> yang bisa memutuskan apakah langkah ditampilkan. Di ponsel orang tersayang, ketuk <b>[@schedule_row_subtitle]</b> lalu nyalakan <b>“@share_steps_title”</b>; langkahnya akan muncul di ponsel pendamping.
+Orang tersayang sudah menampilkan langkahnya, tetapi tidak muncul di ponsel pendamping.
+Mungkin izin langkah di ponsel orang tersayang sedang mati. Di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b>. Jika ada tulisan merah di bawah kode keamanan, ketuk tulisan itu dan izinkan akses langkah.
+Meski izin langkah mati, kabar dari orang tersayang tetap sampai ke pendamping.
+Jumlah langkah di notifikasi lebih sedikit dari yang sebenarnya ditempuh orang tersayang.
+Notifikasi untuk pendamping menampilkan langkah orang tersayang sejak pukul 00.00 <b>sampai ponsel orang tersayang mengirim kabar</b>. Langkah setelah itu tidak termasuk dalam notifikasi tersebut.
+Apa saja yang bisa dilihat pendamping tentang orang tersayang?
+Pendamping melihat tingkat aktivitas orang tersayang, sisa baterai ponselnya, dan kapan terakhir kali kabarnya diterima. Jika orang tersayang menampilkan langkahnya, pendamping juga melihatnya.
+Pendamping tidak bisa melihat aplikasi apa yang dipakai orang tersayang, siapa yang dihubungi, atau ke mana ia pergi.
+Permintaan bantuan dan lokasi orang tersayang
+Apa yang terjadi jika orang tersayang mengetuk [@subject_home_emergency_button]?
+Ponsel orang tersayang bertanya sekali lagi apakah benar-benar ingin mengirim. Jika orang tersayang setuju, <b>semua pendamping</b> yang sedang masa uji coba gratis atau berlangganan menerima notifikasi mendesak beserta lokasi orang tersayang saat itu. Orang tersayang juga bisa menambahkan pesan singkat.
+Jika orang tersayang juga menambahkan orang yang dihubungi di “Cek kabar saya”, ia bisa memilih siapa yang menerimanya: pendamping atau orang yang dihubungi. Orang yang dihubungi menerimanya lewat email.
+<b>Anbu bukan layanan darurat dan tidak otomatis menghubungi layanan darurat.</b> Dalam keadaan darurat, orang tersayang atau pendamping harus menelepon sendiri nomor darurat setempat.
+Tombol [@subject_home_emergency_button] di ponsel orang tersayang tidak bisa diketuk.
+Artinya saat ini tidak ada pendamping yang bisa menerima permintaan bantuan orang tersayang. Mungkin belum ada pendamping yang terhubung, atau masa uji coba maupun langganan semua pendamping sudah berakhir.
+Jika orang tersayang juga memakai “Cek kabar saya” dan sudah menambahkan orang yang dihubungi, di tempat itu muncul tombol <b>[@self_care_send_button]</b>. Saat orang tersayang mengetuknya, orang yang dihubungi menerima email.
+Notifikasi mendesak yang diterima pendamping tidak punya tombol [@notifications_view_location].
+Jika izin lokasi aplikasi Anbu di ponsel orang tersayang mati, pendamping hanya menerima notifikasi mendesak tanpa lokasi orang tersayang.
+Di ponsel orang tersayang, lihat di bawah tombol [@subject_home_emergency_button]. Jika ada tulisan merah, ketuk tulisan itu dan izinkan akses lokasi.
+Saya orang tersayang. Tidak ada yang mendesak, tetapi saya ingin memberi tahu pendamping di mana saya sekarang.
+Saat kabar orang tersayang sampai ke pendamping, di <b>ponsel orang tersayang</b> muncul notifikasi “@nse_delivered_title”. Jika orang tersayang <b>menekan lama atau membentangkan</b> notifikasi itu, muncul tombol <b>@nse_delivered_action</b>. Dengan mengetuknya, lokasi orang tersayang saat itu dikirim satu kali ke pendamping.
+Apakah Anbu juga memantau lokasi orang tersayang di waktu lain?
+Tidak. Anbu hanya memeriksa lokasi orang tersayang satu kali, yaitu saat ia meminta bantuan atau mengirim lokasinya sendiri.
+Lokasi yang dikirim orang tersayang dihapus dari server setelah tengah malam. Namun, jika pendamping mengetuk [@saved_location_save_button] di peta, satu lokasi terakhir orang tersayang tetap tersimpan di ponsel pendamping itu.
+Jika orang tersayang juga memakai “Cek kabar saya”, satu lokasi terakhir yang dikirimnya disimpan terenkripsi di server selama 30 hari agar bisa dicantumkan dalam email untuk orang yang dihubungi. Selama belum ada kabar dari orang tersayang, lokasi itu tetap disimpan lebih dari 30 hari, sampai email tersebut dikirim.
+Layanan “Cek kabar saya”
+Apa bedanya dengan terhubung dengan pendamping?
+Jika Anda terhubung dengan pendamping, kabar Anda dikirim ke pendamping <b>setiap hari</b>. Pendamping juga harus memasang aplikasi Anbu.
+“Cek kabar saya” tidak memberi tahu siapa pun pada hari biasa. Email dikirim ke orang yang dihubungi <b>hanya jika sampai hari yang Anda pilih belum ada kabar dari Anda</b>. Keduanya bisa dipakai bersamaan.
+Apakah orang yang dihubungi juga harus memasang Anbu?
+Tidak. Mereka cukup punya alamat email. Saat Anda menambahkan mereka, tidak ada yang dikirim kepada mereka.
+Jika nanti penerima email tidak ingin menerimanya lagi, ia bisa memilih berhenti di bagian paling bawah email. Aplikasi Anbu Anda akan menampilkannya, jadi silakan ganti dengan orang lain.
+Saya khawatir email terkirim ke orang yang dihubungi padahal saya baik-baik saja.
+Sebelum mengirim email ke orang yang dihubungi, Anbu <b>bertanya dulu kepada Anda</b>: setiap hari lewat notifikasi di ponsel, dan juga lewat email. Jika Anda memakai ponsel seperti biasa atau mengetuk [@self_care_show_ok_button] di notifikasi, email tidak dikirim dan hitungan hari dimulai lagi dari awal.
+Jika Anda tidak bisa memakai ponsel karena bepergian atau dirawat di rumah sakit, pilih <b>[@self_care_pause_row]</b> terlebih dahulu. Di ponsel Anda, pilihan ini ada di layar <b>@nav_connection</b>, pada tombol edit di kartu Anda sendiri.
+Saya ingin memastikan email ke orang yang dihubungi berfungsi.
+Di layar <b>@nav_connection</b> pada ponsel Anda, ketuk tombol edit di kartu Anda sendiri, lalu ketuk <b>[@self_care_test_row]</b>. Email yang sama dengan yang akan diterima orang yang dihubungi dikirim ke <b>email Anda sendiri</b>. Kepada mereka tidak ada yang dikirim.
+Jika tidak ada di kotak masuk, periksa juga folder spam.
+Apakah ini membantu jika saya tiba-tiba dalam keadaan darurat?
+Tidak. “Cek kabar saya” memberi tahu orang yang dihubungi jika berhari-hari tidak ada kabar dari Anda, jadi tidak cocok untuk keadaan darurat. Ini bukan layanan darurat dan tidak otomatis menghubungi layanan darurat. Dalam keadaan darurat, teleponlah sendiri nomor darurat setempat.
+Di sini, <b>Anda</b> adalah orang yang memakai layanan ini. <b>Orang yang dihubungi</b> adalah orang yang sudah Anda pilih sebelumnya untuk menerima email jika tidak ada kabar dari Anda.
+Tersedia mulai aplikasi versi <b>2.0.0</b>.
+Menghubungkan orang tersayang dan pendamping, serta ganti ponsel
+Kode keamanan orang tersayang sudah dimasukkan di ponsel pendamping, tetapi tidak terhubung.
+Pendamping sebaiknya memeriksa hal berikut.
+Jika orang tersayang menghapus kode keamanan lalu membuatnya lagi, pendamping harus memasukkan <b>kode yang baru</b>.
+Kode yang dibuat pendamping di ponselnya sendiri tidak akan terhubung.
+Satu pendamping bisa terhubung dengan paling banyak <b>5</b> orang tersayang. Jika pendamping memakai “Cek kabar saya”, ia sendiri dihitung sebagai satu orang.
+Jika Anbu dihapus lalu dipasang lagi, apakah harus mulai dari awal?
+Tidak. Jika dipasang lagi di ponsel yang sama, semuanya kembali seperti semula.
+<b>Ponsel orang tersayang</b>: kode keamanan dan hubungan dengan pendamping kembali.
+<b>Ponsel pendamping</b>: hubungan dengan orang tersayang dan langganan kembali. Namun, nama panggilan dan nomor telepon orang tersayang perlu dimasukkan lagi oleh pendamping di layar <b>@nav_connection</b>.
+Saya ganti ponsel baru.
+<b>Jika orang tersayang yang ganti ponsel</b>: orang tersayang membuat kode keamanan baru di ponsel baru, lalu pendamping memasukkan kode itu di ponselnya untuk terhubung lagi. Setelah itu, pendamping perlu memutus koneksi lama di layar <b>@nav_connection</b>. Jika tidak, pendamping terus menerima notifikasi bahwa kabar orang tersayang tidak datang.
+<b>Jika pendamping yang ganti ponsel</b>: pendamping memasukkan lagi kode keamanan orang tersayang di ponsel baru. Langganan berlanjut jika pendamping mengetuk [@subscription_restore] di ponsel baru dengan akun toko yang sama seperti sebelumnya. Langganan tidak bisa dipindahkan antara Android dan iPhone.
+<b>Jika pemakai “Cek kabar saya” yang ganti ponsel</b>: hentikan dulu layanan di ponsel lama, lalu daftarkan lagi di ponsel baru. Jika dibiarkan aktif di ponsel lama, orang yang dihubungi bisa menerima email.
+Saya ingin memutus hubungan antara orang tersayang dan pendamping.
+<b>Jika pendamping yang memutus</b>: buka layar <b>@nav_connection</b> di ponsel pendamping dan putuskan hanya orang tersayang itu.
+<b>Jika orang tersayang yang memutus</b>: di ponsel orang tersayang, buka <b>@nav_settings → @gs_safety_code_button</b> lalu ketuk [@gs_delete_button]. Hubungan dengan semua pendamping terputus, dan para pendamping diberi tahu.
+Biaya dan penghapusan akun
+Siapa yang membayar?
+<b>Orang tersayang</b>: gratis. Mengirim kabar ke pendamping tidak dikenai biaya.
+<b>Pendamping</b> dan <b>pemakai “Cek kabar saya”</b>: gratis 3 bulan, lalu 9,99 USD per tahun. Orang yang memakai keduanya cukup punya satu langganan. Harga pastinya tertera di toko aplikasi.
+Setelah masa uji coba gratis berakhir, <b>tidak ada biaya yang ditagih otomatis.</b> Yang ingin melanjutkan harus berlangganan sendiri di aplikasi Anbu.
+Apa yang terjadi jika masa uji coba atau langganan pendamping berakhir?
+Ponsel pendamping itu tidak lagi menerima notifikasi tentang kabar orang tersayang. <b>Meski orang tersayang mengetuk [@subject_home_emergency_button], pendamping itu tidak menerima notifikasi.</b> Jika pendamping itu juga memakai “Cek kabar saya”, layanan itu ikut berhenti. Semuanya berlanjut saat pendamping berlangganan lagi.
+Ponsel orang tersayang tetap mengirim kabar setiap hari, terlepas dari langganan pendamping.
+Saya ingin membatalkan langganan atau menghapus akun.
+<b>Membatalkan langganan</b>: orang yang berlangganan mengetuk <b>@nav_settings → @settings_manage_subscription</b> di ponselnya sendiri, lalu toko aplikasi terbuka. Pembatalan dilakukan di toko. Menghapus aplikasi atau akun <b>tidak membatalkan langganan</b>, jadi batalkan langganan terlebih dahulu.
+<b>Menghapus akun</b>: dilakukan di layar <b>@nav_settings</b> pada ponsel sendiri. Akun dan semua data orang itu dihapus, dan mendaftar lagi tidak memulai uji coba gratis yang baru.
+Apakah harus memasukkan nama atau nomor telepon di Anbu?
+Tidak. Orang tersayang maupun pendamping tidak perlu mendaftar; keduanya terhubung hanya dengan kode keamanan.
+Nama panggilan yang diberikan pendamping kepada orang tersayang juga disimpan di server agar bisa muncul di notifikasi. Nomor telepon orang tersayang yang dimasukkan pendamping tidak dikirim ke server dan hanya tersimpan di ponsel pendamping.
+Pemakai “Cek kabar saya” memasukkan email, nama panggilan, dan pesan untuk orang yang dihubungi. Isinya disimpan terenkripsi di server.
+Saat bepergian ke luar negeri
+Apa yang perlu dilakukan orang tersayang di luar negeri?
+Setelah tiba, orang tersayang perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu kabarnya mengikuti waktu setempat. Setelah pulang, buka lagi satu kali dengan cara yang sama.
+Jika tidak dibuka, selama satu atau dua hari pertama kabar masih ditunggu menurut waktu negara asal. Karena itu pendamping bisa menerima notifikasi <b>@notifications_level_caution</b> meski orang tersayang baik-baik saja. Semuanya kembali normal dengan sendirinya setelah ponsel orang tersayang mengirim kabar pertama menurut waktu setempat.
+Apakah orang tersayang harus mengatur ulang jamnya di tempat tujuan?
+Tidak. Jika jamnya diatur pukul 18.00, di tempat tujuan pun ponsel orang tersayang mengirimnya sekitar pukul 18.00 waktu setempat.
+Apa yang perlu dilakukan pendamping di luar negeri?
+Jika pendamping mengatur Jam Jangan Ganggu, setelah tiba pendamping perlu <b>membuka aplikasi Anbu satu kali di ponselnya sendiri.</b> Dengan begitu jam itu mengikuti waktu setempat. Jika tidak, ponselnya bisa berbunyi tengah malam di sana.
+Belum menemukan jawabannya?
+Lihat <a href="/ko/guide.html">panduan</a> atau <a href="/ko/#contactForm">hubungi kami</a>.

@@ -1,69 +1,167 @@
 {
-  "lang_name": "Português",
-  "meta_title": "Conectar-se à família com o código de segurança — Anbu",
-  "meta_desc": "Passo a passo pelas telas reais: criar o código de segurança, compartilhá-lo e deixar a família se conectar.",
-  "page_eyebrow": "Como usar",
-  "page_title": "Conectar-se à família com o código de segurança",
-  "page_lead": "O Anbu liga as pessoas por um único <strong>código de segurança</strong>. Você cria o código no seu celular e o repassa; sua família digita esse código no aparelho dela.",
-  "phone_me": "Meu celular — onde o código é criado",
-  "phone_family": "Celular da família — quem cuida de mim",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mãe",
-    "alias2": "Pai",
-    "phone": "11961234567"
+ "meta_title": "Como usar o Anbu — conectar com o código de segurança e o “Check-in para mim”",
+ "meta_desc": "Veja como se conectar à família com um código de segurança e como o “Check-in para mim” cuida de você se você mora só, com vídeos e telas reais do aplicativo.",
+ "eyebrow": "Guia de uso",
+ "title": "Como usar o Anbu",
+ "lead": "Instale o aplicativo no celular do familiar e no seu e conecte os dois uma única vez com um <strong>código de segurança</strong>. Veja primeiro o vídeo de 1 minuto e depois siga os passos abaixo.",
+ "video_howto": "Como usar o Anbu",
+ "video_care": "O serviço “Check-in para mim”",
+ "connect_h": "Conectar com o código de segurança",
+ "connect_p": "Crie o código no celular do familiar que vai enviar o check-in e depois digite esse código no seu celular.",
+ "who_family": "Celular do familiar",
+ "who_mine": "Meu celular",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Nas configurações, toque em [@gs_enable_button]",
+   "d": "Fica bem no topo da aba <b>@nav_settings</b>, na parte de baixo da tela."
   },
-  "ctrl_prev": "Anterior",
-  "ctrl_next": "Próximo",
-  "ctrl_replay": "Do começo",
-  "mockup_caption": "São as telas reais do aplicativo, recriadas. Código, apelido e telefone são valores de exemplo.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Toque em [@gs_enable_confirm]",
+   "d": "O código de segurança é criado na hora."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Envie o código para o seu celular",
+   "d": "O botão da esquerda copia o código e o da direita compartilha. O familiar também pode ditar por telefone."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Escolha se os passos vão aparecer",
+   "d": "Em <b>[@schedule_row_subtitle]</b> há uma chave na parte de baixo. No começo ela fica desligada (passos ocultos) e pode ser mudada a qualquer momento.",
+   "compare_h": "É assim que aparece no seu celular",
+   "compare": [
     {
-      "h": "Nas configurações, toque em [@gs_enable_button]",
-      "d": "Abra a aba <b>@nav_settings</b> na parte de baixo — o botão fica bem no topo. Você passa de apenas cuidar da família para <b>também enviar o próprio check-in</b>."
+     "img": "h2",
+     "h": "Ocultos",
+     "d": "Em vez dos passos, só aparece o nível de atividade (como “Ativa” ou “Pouca atividade”)."
     },
     {
-      "h": "Toque em [@gs_enable_confirm] na janela de confirmação",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "O código de segurança é criado",
-      "d": "O espaço vazio se preenche com um <b>código de 7 caracteres</b>. É emitido um por aparelho e, mesmo desinstalando e instalando de novo, volta o mesmo código."
-    },
-    {
-      "h": "Copie ou compartilhe o código com a família",
-      "d": "O botão da esquerda copia; o da direita compartilha. Ao copiar aparece <b>@subject_home_code_copied</b>. Envie por mensagem — são 7 caracteres, dá até para ditar por telefone."
-    },
-    {
-      "h": "Daqui em diante é o celular da família",
-      "d": "Quem recebeu o código abre a aba <b>@nav_connection</b> no próprio aplicativo e toca em [<b>@add_subject_button</b>]. São três campos a preencher."
-    },
-    {
-      "h": "Digite o código recebido",
-      "d": "@add_subject_code_info Minúsculas viram maiúsculas. <b>Mantenha o hífen (-) do meio</b> — sem ele entre os 3 e os 4 caracteres o código não é reconhecido."
-    },
-    {
-      "h": "Escolha um apelido",
-      "d": "É assim que essa pessoa aparecerá na tela da família. Ao contrário do telefone abaixo, <b>não pode ficar em branco.</b>"
-    },
-    {
-      "h": "Informe um telefone (opcional)",
-      "d": "É assim que o cartão dessa pessoa aparece na tela inicial da família. O número é <b>opcional</b> e, mesmo preenchido, não chega ao nosso servidor: fica <b>apenas no telefone da família</b>.",
-      "illus": "cards",
-      "d_after": [
-        "O gráfico de passos só aparece se quem envia tiver escolhido compartilhar os passos. No início isso fica desativado, então, em vez do gráfico, aparece apenas o nível de atividade; você pode mudar a qualquer momento no botão <b>[@schedule_row_subtitle]</b> do seu celular.",
-        "Depois de ligar e confirmar pessoalmente que está tudo bem, toque em <b>[@guardian_confirm_safety]</b>. O alerta é encerrado, o estado volta ao normal e <b>os outros cuidadores</b> recebem um aviso de confirmação."
-      ]
-    },
-    {
-      "h": "Toque em [@add_subject_connect] e pronto",
-      "d": "O botão ganha cor assim que código e apelido estiverem preenchidos. Um toque conecta, e o cartão visto acima aparece na tela inicial da família."
+     "img": "h3",
+     "h": "Visíveis",
+     "d": "Aparecem também os passos de cada dia e o gráfico."
     }
-  ],
-  "note": "Depois de conectado não há mais nada a fazer. O Anbu envia o check-in <strong>sozinho, todo dia por volta do horário definido</strong>, e avisa a família se passarem duas horas desse horário sem que ele chegue. Se o check-in atrasar ou os passos aparecerem vazios, veja as <a href=\"faq.html\">perguntas frequentes</a>.",
-  "footer_home": "Início",
-  "footer_faq": "Perguntas frequentes",
-  "footer_privacy": "Política de Privacidade",
-  "footer_terms": "Termos de Serviço",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Na tela inicial, toque em [@add_subject_button]",
+   "d": "É aqui que vai aparecer o cartão do familiar."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Digite o código recebido",
+   "d": "<b>O hífen (-) entra automaticamente.</b> Letras minúsculas viram maiúsculas."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Escolha um nome",
+   "d": "Um nome que você reconheça, como “Mãe”. Ele também aparece nas notificações."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Coloque um telefone e toque em [@add_subject_connect]",
+   "d": "O telefone é opcional. Com ele, você pode ligar na hora quando precisar, e o número fica só no seu celular."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Conectados",
+   "d": "O cartão do familiar aparece na sua tela inicial."
+  }
+ ],
+ "daily_h": "Depois de conectar",
+ "daily_p": "O familiar não precisa fazer mais nada.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Uma vez por dia, sozinho",
+   "d": "Por volta do horário definido, o check-in do familiar chega ao seu celular. O horário é mudado no celular do familiar, em <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Se o check-in não chegar, avisamos você",
+   "d": "Se passarem 2 horas do horário definido sem check-in, você recebe uma notificação. Ligue para o familiar e, se estiver tudo bem, toque em <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "Em uma urgência: [@subject_home_emergency_button]",
+   "d": "Quando o familiar toca nele, você recebe na hora uma notificação com a localização atual."
+  }
+ ],
+ "care_h": "O serviço “Check-in para mim”",
+ "care_p": "Mesmo morando só, você pode cuidar de si. Ninguém mais precisa usar o aplicativo e, em dias normais, ninguém é avisado.",
+ "care_since": "Disponível a partir da versão <b>2.0.0</b> do aplicativo.",
+ "care_flow_h": "Como ele cuida de você",
+ "care_flow": [
+  {
+   "h": "Quando está tudo como sempre",
+   "d": "Se você usa o celular ou se movimenta, <b>nenhuma notificação é enviada.</b>"
+  },
+  {
+   "h": "Depois de um dia inteiro sem atividade nem uso do celular",
+   "d": "<b>O seu próprio celular</b> pergunta todos os dias se você está bem."
+  },
+  {
+   "h": "Antes de avisar outras pessoas",
+   "d": "Também perguntamos primeiro a você <b>por e-mail</b>, caso o celular tenha quebrado ou se perdido."
+  },
+  {
+   "h": "Se chegar o dia que você escolheu e não houver notícias suas",
+   "d": "No dia seguinte, às 9h, enviamos por e-mail o que você escreveu para <b>as pessoas que você escolheu</b>."
+  }
+ ],
+ "care_ok": "Toque em <b>[@self_care_show_ok_button]</b> na notificação ou no e-mail e fica confirmado na hora. A contagem dos dias começa de novo.",
+ "care_steps_h": "Como começar",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Nas configurações, toque em [@self_care_title]",
+   "d": "Se você ainda não conectou ninguém, também dá para começar pelo envelope na tela inicial."
+  },
+  {
+   "img": "s2",
+   "h": "Escolha depois de quantos dias avisar alguém",
+   "d": "De 2 a 90 dias. Você pode mudar depois."
+  },
+  {
+   "img": "s3",
+   "h": "Coloque o seu e-mail e as pessoas a serem avisadas",
+   "d": "O seu e-mail é confirmado com um código. As pessoas a serem avisadas podem ser da família, amigos ou vizinhos, até 5."
+  },
+  {
+   "img": "s4",
+   "h": "Escreva o seu apelido e a mensagem",
+   "d": "Ela é enviada exatamente como você escreveu. Vale dizer onde encontrar você ou como entrar em contato."
+  },
+  {
+   "img": "s5",
+   "h": "Aceite e toque em [@common_start]",
+   "d": "Em [@self_care_preview] você vê o que essas pessoas receberiam. O serviço cuida de você a partir de hoje."
+  }
+ ],
+ "care_notes_h": "Bom saber",
+ "care_notes": [
+  "As pessoas a serem avisadas recebem um e-mail <b>só no dia em que é realmente necessário</b>. Nada é enviado quando você as adiciona.",
+  "Se uma viagem ou internação impedir você de usar o celular, escolha antes <b>[@self_care_pause_row]</b>.",
+  "3 meses grátis e depois US$ 9,99 por ano. É a mesma assinatura usada para receber os check-ins da família, sem custo extra.",
+  "E-mail, apelido e mensagem são guardados com criptografia e apagados assim que você para de usar o serviço.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "São telas reais do aplicativo. O código, os nomes e os e-mails são exemplos.",
+ "note": "Se tiver mais dúvidas, veja as <a href=\"/pt-BR/faq.html\">perguntas frequentes</a>.",
+ "footer_home": "Início",
+ "footer_faq": "Perguntas frequentes",
+ "footer_privacy": "Política de Privacidade",
+ "footer_terms": "Termos de Serviço",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

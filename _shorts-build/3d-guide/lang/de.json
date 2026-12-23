@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "jetzt",
+ "alias": "Mama",
+ "push": {
+  "ok": [
+   "✅ Heutiges Lebenszeichen erhalten",
+   "Mama · Aktivität heute: Aktiv"
+  ],
+  "caution": [
+   "⚠ Achtung",
+   "Mama · Das für heute geplante Lebenszeichen ist noch nicht eingegangen. Bitte vergewissern Sie sich selbst, ob alles in Ordnung ist."
+  ],
+  "warning": [
+   "⚠ Warnung",
+   "Mama · An mehreren Tagen in Folge ist über Anbu kein Lebenszeichen eingegangen. Bitte vergewissern Sie sich selbst, ob alles in Ordnung ist."
+  ],
+  "urgent": [
+   "🚨 Dringend",
+   "Mama · Seit 3 Tagen ist über Anbu kein Lebenszeichen eingegangen. Bitte prüfen Sie sofort, ob alles in Ordnung ist."
+  ],
+  "sos": [
+   "🚨 Hilferuf",
+   "Mama · Über die App wurde direkt um Hilfe gebeten. Bitte prüfen Sie sofort, ob alles in Ordnung ist."
+  ]
+ },
+ "who": {
+  "family": "Handy der Angehörigen",
+  "mine": "Mein Handy"
+ },
+ "cap": {
+  "t1": "So funktioniert",
+  "t2": "Anbu",
+  "t3": "Auf beiden Handys installieren und los",
+  "c1": "Einstellungen auf dem Handy der Angehörigen",
+  "c3": "Mit diesem Code",
+  "c4": "sind Sie verbunden",
+  "d1": "Auf Ihrem Handy",
+  "d3": "Code und Namen eingeben",
+  "d5": "Verbunden!",
+  "e1": "Ab jetzt einmal am Tag",
+  "e2": "ganz von selbst",
+  "e3": "Angehörige müssen nichts antippen",
+  "f1": "Kein Lebenszeichen über Anbu?",
+  "f2": "Wir sagen Bescheid",
+  "f3": "Anrufen und dann",
+  "g1": "Wenn es dringend ist",
+  "g3": "Samt Standort",
+  "g4": "erfahren Sie es sofort",
+  "z1": "Im App-Store",
+  "z2": "nach „Anbu“ suchen",
+  "k1": "Schritte zeigen?",
+  "k2": "Das bestimmen die Angehörigen",
+  "k3": "Anfangs ausgeblendet",
+  "k4": "Nur das Aktivitätsniveau",
+  "k5": "Schalter an,",
+  "k6": "und Sie sehen die Schritte",
+  "c2": "[Meinen Sicherheitscode erstellen]",
+  "d2": "[Person verbinden]",
+  "d4": "[Verbinden]",
+  "f4": "[Sicher bestätigt]",
+  "g2": "[Ich brauche Hilfe]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Geht es Ihnen gut?",
+  "ask2": "Tag 2: Wir sorgen uns",
+  "ask3": "Tag 3: Wir warten noch",
+  "family": "Familie",
+  "friend": "Freunde",
+  "neighbor": "Nachbarn",
+  "used": "Handy",
+  "steps": "@steps Schritte",
+  "todayOk": "Lebenszeichen",
+  "noPhone": "Nicht genutzt",
+  "noSteps": "Keine Schritte",
+  "noNews": "Keine Nachricht",
+  "confirmed": "Bestätigt",
+  "ok": "Mir geht es gut",
+  "mailAsk": "Alles in Ordnung?",
+  "myNote": "Mein Text",
+  "myMail": "Meine E-Mail",
+  "time": "9:00 Uhr",
+  "days": [
+   "1 Tag",
+   "2 Tage",
+   "3 Tage",
+   "4 Tage",
+   "5 Tage"
+  ],
+  "message": "Anna, wenn du tagelang nichts von mir hörst, ruf mich bitte an. Wenn ich nicht rangehe, schau bitte vorbei.",
+  "cap": {
+   "a1": "Auch wenn ich allein lebe,",
+   "a2": "achte ich auf mich",
+   "a3": "Der Dienst „Mein Lebenszeichen“",
+   "e1": "Antworten Sie weiterhin nicht,",
+   "f1": "Bis zum gewählten Tag keine Nachricht?",
+   "f2": "Dann geht Ihr Text",
+   "f3": "an die Personen Ihrer Wahl",
+   "g1": "So starten Sie",
+   "g2": "Nur 4 Schritte",
+   "h1": "Nach wie vielen Tagen?",
+   "i1": "Wen kontaktieren wir?",
+   "j1": "Was sollen wir ausrichten?",
+   "k1": "Prüfen und starten!",
+   "b1": "Wenn alles ist wie immer,",
+   "b2": "wird nichts verschickt",
+   "c1": "Nach einem Tag ohne Nachricht",
+   "c2": "fragen wir täglich auf Ihrem Handy",
+   "d1": "Tippen Sie auf [Mir geht es gut]",
+   "d2": "und die Zählung beginnt von vorn",
+   "e2": "fragen wir zuerst Sie per E-Mail",
+   "l1": "Ab heute achten wir auf Sie",
+   "h0": "Schritt 1",
+   "i0": "Schritt 2",
+   "j0": "Schritt 3",
+   "k0": "Schritt 4"
+  }
+ }
+}

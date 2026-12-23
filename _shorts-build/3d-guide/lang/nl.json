@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "nu",
+ "alias": "Mama",
+ "push": {
+  "ok": [
+   "✅ Check-in van vandaag ontvangen",
+   "Mama · Activiteit vandaag: Actief"
+  ],
+  "caution": [
+   "⚠ Let op",
+   "Mama · De geplande check-in van vandaag is nog niet ontvangen. Ga zelf even na of alles goed is."
+  ],
+  "warning": [
+   "⚠ Waarschuwing",
+   "Mama · Er is meerdere dagen achter elkaar geen check-in ontvangen. Ga zelf na of alles goed is."
+  ],
+  "urgent": [
+   "🚨 Dringend",
+   "Mama · Al 3 dagen geen check-in. Ga direct na of alles goed is."
+  ],
+  "sos": [
+   "🚨 Dringend hulpverzoek",
+   "Mama · Uw naaste heeft om hulp gevraagd. Ga direct na of alles goed is."
+  ]
+ },
+ "who": {
+  "family": "Telefoon van mijn naaste",
+  "mine": "Mijn telefoon"
+ },
+ "cap": {
+  "t1": "Zo gebruikt u",
+  "t2": "Anbu",
+  "t3": "Installeer de app op beide telefoons",
+  "c1": "Instellingen op de telefoon van uw naaste",
+  "c3": "Met deze code",
+  "c4": "bent u verbonden",
+  "d1": "Op uw eigen telefoon",
+  "d3": "Vul de code en een naam in",
+  "d5": "Verbonden!",
+  "e1": "Daarna één keer per dag",
+  "e2": "gaat het vanzelf",
+  "e3": "Uw naaste hoeft nergens op te tikken",
+  "f1": "Komt er geen check-in?",
+  "f2": "Dan laten we het weten",
+  "f3": "Bel even en tik op",
+  "g1": "Als het dringend is",
+  "g3": "Met de huidige locatie",
+  "g4": "krijgt u meteen een melding",
+  "z1": "Zoek in de appstore",
+  "z2": "naar “Anbu”",
+  "k1": "Stappen laten zien?",
+  "k2": "Uw naaste beslist",
+  "k3": "Eerst verborgen",
+  "k4": "Alleen het activiteitsniveau",
+  "k5": "Zet de schakelaar aan",
+  "k6": "en u ziet ook de stappen",
+  "c2": "[Mijn veiligheidscode maken]",
+  "d2": "[Naaste toevoegen]",
+  "d4": "[Verbinden]",
+  "f4": "[Veiligheid bevestigen]",
+  "g2": "[Ik heb hulp nodig]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Gaat het vandaag goed?",
+  "ask2": "Dag 2: we zijn bezorgd",
+  "ask3": "Dag 3: we wachten nog",
+  "family": "Familie",
+  "friend": "Vrienden",
+  "neighbor": "Buren",
+  "used": "Telefoon",
+  "steps": "@steps stappen",
+  "todayOk": "Check-in",
+  "noPhone": "Niet gebruikt",
+  "noSteps": "Geen stappen",
+  "noNews": "Geen bericht",
+  "confirmed": "Bevestigd",
+  "ok": "Het gaat goed",
+  "mailAsk": "Gaat het goed?",
+  "myNote": "Mijn bericht",
+  "myMail": "Mijn e-mail",
+  "time": "9:00",
+  "days": [
+   "1 dag",
+   "2 dagen",
+   "3 dagen",
+   "4 dagen",
+   "5 dagen"
+  ],
+  "message": "Anna, als je dagen niets van me hoort, bel me dan. Neem ik niet op, kom dan even langs.",
+  "cap": {
+   "a1": "Ook als ik alleen woon,",
+   "a2": "let ik op mezelf",
+   "a3": "De dienst ‘Check-in voor mij’",
+   "e1": "Als u niet antwoordt,",
+   "f1": "Niets gehoord op de gekozen dag?",
+   "f2": "Dan gaat uw bericht",
+   "f3": "naar de gekozen personen",
+   "g1": "Zo begint u",
+   "g2": "In 4 stappen klaar",
+   "h1": "Na hoeveel dagen?",
+   "i1": "Wie benaderen we?",
+   "j1": "Wat zullen we zeggen?",
+   "k1": "Controleren en starten!",
+   "b1": "Als alles is zoals altijd,",
+   "b2": "wordt er niets verstuurd",
+   "c1": "Na een dag stilte",
+   "c2": "vragen we elke dag op uw telefoon",
+   "d1": "Tikt u op [Het gaat goed]",
+   "d2": "dan begint het tellen opnieuw",
+   "e2": "vragen we het eerst u per e-mail",
+   "l1": "Vanaf vandaag letten we op u",
+   "h0": "Stap 1",
+   "i0": "Stap 2",
+   "j0": "Stap 3",
+   "k0": "Stap 4"
+  }
+ }
+}

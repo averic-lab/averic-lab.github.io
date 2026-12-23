@@ -1,164 +1,400 @@
 {
-  "lang_name": "Tiếng Việt",
-  "meta_title": "Khi tin báo bình an không đến — Anbu",
-  "meta_desc": "Những điều cần kiểm tra khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm.",
-  "page_eyebrow": "Câu hỏi thường gặp",
-  "page_title": "Khi tin báo bình an không đến",
-  "page_lead": "Đôi khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm. Trong hầu hết trường hợp, chỉ cần <strong>bật một quyền trên điện thoại của người gửi</strong> là xong.",
-  "mockup_caption": "Để dễ giải thích, ba thông báo được đặt chung trên một màn hình. Trên thực tế, chúng chỉ xuất hiện từng cái một khi đúng trường hợp và sẽ biến mất sau khi xử lý xong.",
-  "mockup_hint": "Xem vị trí trên màn hình",
-  "back_to_answer": "Quay lại phần giải thích",
-  "spot_all": "Toàn màn hình",
-  "spot_battery": "Tin báo đến muộn",
-  "spot_activity": "Không có số bước",
-  "spot_location": "Không có vị trí",
-  "sections": [
+ "meta_title": "Câu hỏi thường gặp — Anbu",
+ "meta_desc": "Giải đáp về tin bình an đến muộn, thông báo Chú ý và Cảnh báo, số bước, yêu cầu giúp đỡ và vị trí, “Tự báo bình an”, đổi điện thoại, chi phí và đi nước ngoài.",
+ "eyebrow": "Câu hỏi thường gặp",
+ "title": "Bạn muốn biết điều gì?",
+ "lead": "Nhấn vào câu hỏi để xem câu trả lời. Cách kết nối lần đầu có trong <a href=\"/vi/guide.html\">hướng dẫn sử dụng</a>, kèm video.",
+ "who_h": "Trước hết, chúng tôi gọi hai người như sau",
+ "who_1_t": "Người thân",
+ "who_1_d": "Người <b>gửi</b> tin bình an. Điện thoại của người thân tự động báo bình an mỗi ngày. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại người thân”.",
+ "who_2_t": "Người chăm sóc",
+ "who_2_d": "Người <b>nhận</b> tin bình an của người thân. Không nhất thiết phải là người trong gia đình. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại của tôi”.",
+ "who_note": "Một người có thể vừa là người chăm sóc vừa là người thân.",
+ "toc_h": "Chủ đề",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Tin bình an của người thân đến muộn hoặc không đến",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Tin báo đến muộn",
-      "dialog": {
-        "lead": "Chạm vào thông báo màu vàng sẽ mở ngay cửa sổ này.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Điện thoại của tôi thường xuyên nhận thông báo “💗 Vui lòng báo bình an”. Có vẻ chỉ khi mở ứng dụng thì tin báo mới được gửi.",
-          "q2": "Gia đình tôi nhận được cảnh báo <b>“@notifications_level_caution”</b> với nội dung <b>“@noti_caution_missing_body”</b>",
-          "a": [
-            "Để tiết kiệm pin, Android làm chậm hoặc dừng các ứng dụng ít dùng. Anbu chỉ chạy trong chốc lát mỗi ngày một lần vào khoảng giờ đã đặt để gửi tin báo, nên nếu bị hạn chế này, <strong>giờ đã đặt có thể bị bỏ lỡ và tin báo đến rất muộn.</strong> Thông báo ở trên xuất hiện trong những trường hợp như vậy.",
-            "Nếu <strong>quá hai giờ so với giờ đã đặt</strong> mà vẫn chưa có tin báo, gia đình sẽ nhận được cảnh báo ở trên. Điều này có thể xảy ra ngay cả khi người gửi hoàn toàn bình an và chỉ là việc gửi bị chậm.",
-            "Trên điện thoại của người gửi, hãy mở ứng dụng và xem phía trên màn hình có thông báo màu vàng <b>“@stability_battery_warning_short”</b> hay không. Chạm vào đó sẽ đi thẳng đến màn hình cài đặt; sau khi gỡ bỏ hạn chế một lần, thông báo sẽ biến mất."
-          ]
-        },
-        {
-          "q": "Vì sao chỉ thông báo này có màu vàng?",
-          "a": [
-            "Điều đó có nghĩa là tin báo chưa dừng hẳn, mà <strong>chỉ có thể bị chậm</strong>. Các thông báo màu đỏ cho biết một chức năng thực sự đang bị chặn."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Đã quá giờ đã đặt mà chưa thấy tin bình an của người thân.",
+     "a": [
+      "Điện thoại của người thân gửi tin bình an vào <b>khoảng</b> giờ đã đặt. Nếu điện thoại đang tiết kiệm pin thì có thể muộn hơn một chút.",
+      "Nếu quá giờ đã đặt <b>2 tiếng</b> mà vẫn chưa có, điện thoại của người chăm sóc sẽ nhận thông báo <b>@notifications_level_caution</b>. Khi đó, người chăm sóc hãy gọi điện cho người thân.",
+      "Nếu điện thoại của người thân tắt nguồn hoặc mất mạng, điện thoại không thể gửi tin bình an. Khi được bật và có mạng trở lại, điện thoại sẽ tự gửi."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Không thấy số bước",
-      "dialog": {
-        "lead": "Chạm vào thông báo màu đỏ sẽ hiện <strong>yêu cầu cấp quyền của chính Android</strong>. Chỉ cần cho phép ở đó là xong.<br>Tuy nhiên, nếu trước đây đã từ chối nhiều lần, Android sẽ không hiện yêu cầu đó nữa. Khi ấy cửa sổ bên dưới sẽ xuất hiện thay thế.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Trên thẻ của người thân hiện <b>“@guardian_steps_private”</b> thay cho số bước, và thông báo cũng không có số bước.",
-          "a": [
-            "Điều này nghĩa là người gửi đã <strong>chọn không hiển thị số bước</strong>. Đây không phải lỗi quyền, nên cũng không có thông báo màu đỏ. Thay cho số bước, gia đình chỉ thấy mức hoạt động như <b>“@guardian_activity_active”</b>.",
-            "Khi mới bắt đầu dùng ứng dụng, số bước chưa được chia sẻ. Để hiển thị số bước, trên điện thoại của người gửi hãy chạm <b>[@schedule_row_subtitle]</b> rồi bật <b>“@share_steps_title”</b>. Không thể thay đổi từ điện thoại của gia đình."
-          ]
-        },
-        {
-          "q": "Không thấy số bước của người thân. Thông báo “Hôm nay đã đi N bước” cũng không đến.",
-          "a": [
-            "Tin bình an mỗi ngày được gửi kèm <strong>số bước của ngày hôm đó</strong> để gia đình biết đã vận động bao nhiêu. Nếu quyền bị tắt trên điện thoại của người gửi, <strong>tin bình an vẫn đến bình thường, chỉ thiếu số bước.</strong>",
-            "Trên điện thoại đó, hãy mở ứng dụng và xem bên dưới mã an toàn có thông báo màu đỏ <b>“@gs_activity_permission_denied_warning”</b> hay không. Chạm vào đó sẽ yêu cầu cấp quyền lại."
-          ]
-        },
-        {
-          "q": "Ngoài số bước còn xem gì khác không?",
-          "a": [
-            "Chỉ số bước được gửi đi. Chúng tôi không kiểm tra đã đi những đâu hay đã dùng ứng dụng nào."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Điện thoại của người thân hiện thông báo “@push_subject_safety_net_title”.",
+     "a": [
+      "Nghĩa là tin bình an hôm nay của người thân chưa đến được người chăm sóc. <b>Khi người thân nhấn vào thông báo này một lần</b>, điện thoại của người thân sẽ gửi ngay. Thông báo “@offline_alarm_title” cũng vậy.",
+      "Nếu điện thoại của người thân đang mất mạng, hãy kết nối internet trước rồi nhấn vào thông báo."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Yêu cầu khẩn cấp không kèm vị trí",
-      "dialog": {
-        "lead": "Chạm vào thông báo màu đỏ sẽ hiện <strong>yêu cầu cấp quyền của chính Android</strong>. Chỉ cần cho phép ở đó là xong.<br>Tuy nhiên, nếu trước đây đã từ chối nhiều lần, Android sẽ không hiện yêu cầu đó nữa. Khi ấy cửa sổ bên dưới sẽ xuất hiện thay thế.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Tôi nhận được yêu cầu trợ giúp khẩn cấp nhưng trên thông báo không có nút [@notifications_view_location].",
-          "a": [
-            "Cần quyền vị trí <strong>để gửi kèm vị trí hiện tại</strong> khi nhấn nút khẩn cấp. Không có quyền này thì thông báo khẩn cấp vẫn đến với toàn bộ gia đình, nhưng nơi đang ở sẽ không được gửi kèm.",
-            "Trên điện thoại của người gửi, hãy mở ứng dụng và xem bên dưới nút [@subject_home_emergency_button] có thông báo màu đỏ hay không. Chạm vào đó sẽ yêu cầu cấp quyền lại."
-          ]
-        },
-        {
-          "q": "Bình thường có theo dõi vị trí của tôi không?",
-          "a": [
-            "Không. Bình thường chúng tôi hoàn toàn không thu thập vị trí. Chỉ khi nhấn [@subject_home_emergency_button], hoặc khi tự chạm vào thông báo báo bình an để gửi vị trí, vị trí <strong>tại đúng thời điểm đó được lấy một lần</strong> và chuyển đến gia đình; vị trí này sẽ bị xóa khỏi máy chủ vào nửa đêm của ngày hôm đó. Tuy nhiên, nếu bạn dùng dịch vụ “Tự báo bình an”, vị trí cuối cùng sẽ được mã hóa và lưu trong 30 ngày để đưa vào email gửi những người bạn chọn (trong lúc đang đếm số ngày không có tin bình an thì lưu cho đến khi đã liên hệ xong). Nếu gia đình chạm [@saved_location_save_button] trên bản đồ, chỉ vị trí cuối cùng đó được giữ lại trên điện thoại của họ."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Khác",
-      "items": [
-        {
-          "q": "Tôi đã chạm vào thông báo nhưng màn hình cài đặt không mở đúng.",
-          "a": [
-            "Tên và vị trí của màn hình cài đặt hơi khác nhau tùy nhà sản xuất. Hãy mở ứng dụng Cài đặt, tìm <b>Anbu</b> và kiểm tra trực tiếp mục quyền."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Khi bạn đi du lịch nước ngoài",
-    "items": [
+     "id": "late-close",
+     "q": "Người thân có phải luôn mở ứng dụng Anbu không?",
+     "a": [
+      "Không. Dù ứng dụng Anbu đã đóng, điện thoại của người thân vẫn tự động báo bình an mỗi ngày. Người thân không phải nhấn nút nào cả.",
+      "Tuy nhiên, trong hai trường hợp sau, điện thoại của người thân không thể tự gửi.",
       {
-        "q": "Sau khi đến nước ngoài, gia đình tôi nhận được cảnh báo “@notifications_level_caution”.",
-        "a": [
-          "Tin báo được gửi theo <strong>giờ địa phương</strong> hiển thị trên điện thoại. Nhưng trong một hai ngày đầu sau khi đến một nước khác, giờ mới chưa được chuyển đi, nên tin báo vẫn được chờ theo giờ của nước bạn vừa rời đi. Do chênh lệch múi giờ, <strong>trông như thể tin báo chưa đến</strong>: gia đình có thể nhận được cảnh báo, và điện thoại của chính bạn cũng có thể hiện lời nhắc vào lúc nửa đêm.",
-          "Bạn vẫn bình an, chỉ có giờ bị lệch. Khi tin báo đầu tiên được gửi theo giờ địa phương, mọi thứ sẽ tự trở lại bình thường."
-        ]
-      },
-      {
-        "q": "Tôi có thể ngăn điều này trước không?",
-        "a": [
-          "Sau khi đến nơi, <strong>hãy mở ứng dụng Anbu một lần.</strong> Ngay khi bạn mở, giờ mới được chuyển đi và từ đó tin báo sẽ theo giờ địa phương. Khi trở về, bạn cũng hãy mở một lần như vậy.",
-          "Nếu bạn đã đặt giờ Không làm phiền, khi đến nơi bạn cũng hãy mở ứng dụng một lần. Nhờ vậy, khoảng thời gian bạn chọn không nhận cảnh báo (ví dụ từ 22:00 đến 7:00) sẽ được điều chỉnh theo giờ địa phương. Nếu không mở, giờ của nước bạn đã rời đi vẫn được áp dụng, nên cảnh báo có thể reo lúc nửa đêm hoặc im lặng vào ban ngày."
-        ]
-      },
-      {
-        "q": "Khi đi du lịch, tôi có cần đổi giờ gửi tin báo không?",
-        "a": [
-          "Không. Giờ đã đặt được áp dụng <strong>theo nơi bạn đang ở</strong>. Nếu bạn đặt 18:00 thì khi đi du lịch, tin báo cũng được gửi vào khoảng 18:00 giờ địa phương."
-        ]
+       "ul": [
+        "<b>Điện thoại Android</b>: người thân đã “buộc dừng” ứng dụng Anbu trong phần cài đặt điện thoại. Khi người thân mở lại ứng dụng Anbu, việc gửi sẽ tiếp tục.",
+        "<b>iPhone</b>: người thân đã tắt thông báo của ứng dụng Anbu. Khi người thân bật lại thông báo, điện thoại sẽ tự gửi trở lại."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Điện thoại Android của người thân hiện dòng “@stability_battery_warning_short”.",
+     "img": "battery",
+     "a": [
+      "Trên điện thoại của người thân, nhấn vào dòng này, nhấn [@permission_hibernation_go_to_settings] trong cửa sổ hiện ra rồi thay đổi theo hướng dẫn ở đó. Sau khi đổi xong, dòng này sẽ biến mất.",
+      "Làm vậy thì điện thoại của người thân báo bình an ổn định hơn, kể cả khi đang tiết kiệm pin. Tên các mục cài đặt có thể hơi khác nhau tùy điện thoại."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Tôi muốn đổi giờ gửi tin bình an.",
+     "a": [
+      "Chỉ đổi được trên <b>điện thoại của người thân</b>. Trên điện thoại của người thân, mở <b>@nav_settings → @gs_safety_code_button</b> rồi nhấn <b>[@schedule_row_subtitle]</b>. Có thể chọn giờ bất kỳ trước 10 giờ tối.",
+      "Điện thoại của người chăm sóc không đổi được giờ báo bình an của người thân."
+     ]
+    }
+   ]
   },
-  "footer_home": "Trang chủ",
-  "footer_privacy": "Chính sách bảo mật",
-  "footer_terms": "Điều khoản dịch vụ",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Thông báo Chú ý, Cảnh báo, Khẩn cấp gửi cho người chăm sóc",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Thông báo Chú ý, Cảnh báo và Khẩn cấp khác nhau thế nào?",
+     "a": [
+      "Nếu không có tin bình an của người thân, hoặc có tin nhưng không có ghi nhận vận động, và việc này kéo dài nhiều ngày, thông báo trên điện thoại của người chăm sóc sẽ tăng một mức mỗi ngày.",
+      {
+       "ul": [
+        "Ngày đầu: <b>@notifications_level_caution</b>",
+        "Ngày thứ hai: <b>@notifications_level_warning</b>",
+        "Từ ngày thứ ba: <b>@notifications_level_urgent</b>. Người chăm sóc được báo mỗi ngày cho đến khi xác nhận người thân bình an."
+       ]
+      },
+      "Nếu người thân tự nhấn [@subject_home_emergency_button], người chăm sóc sẽ nhận thông báo khẩn cấp ngay, bất kể ngày nào."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Đã có tin bình an của người thân nhưng lại ghi là không có vận động.",
+     "a": [
+      "Nghĩa là điện thoại của người thân đã gửi tin bình an, nhưng hôm đó không có ghi nhận người thân đi bộ hay dùng điện thoại. Điều này cũng có thể xảy ra khi người thân ra ngoài mà để điện thoại ở nhà. Người chăm sóc hãy liên lạc thử với người thân."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Người thân vẫn ổn mà điện thoại của người chăm sóc vẫn hiện Chú ý, Cảnh báo hoặc Khẩn cấp. Làm sao để hết?",
+     "a": [
+      "Có ba cách để thẻ của người thân trên điện thoại của người chăm sóc trở lại bình thường. <b>Chỉ cần làm một cách</b>.",
+      {
+       "ul": [
+        "<b>Người thân</b> mở ứng dụng Anbu một lần trên điện thoại của mình.",
+        "<b>Người chăm sóc</b> gọi điện hoặc đến thăm để biết chắc người thân bình an, rồi nhấn <b>[@guardian_confirm_safety]</b> trên thẻ của người thân ở điện thoại của người chăm sóc. Nếu có nhiều người chăm sóc, những người khác cũng được báo là đã xác nhận.",
+        "<b>Cũng có thể để nguyên như vậy.</b> Dù đang hiện Chú ý, Cảnh báo hay Khẩn cấp, nếu hôm sau tin bình an của người thân đến bình thường thì mọi thứ sẽ tự trở lại bình thường."
+       ]
+      },
+      "Thông báo khẩn cấp do người thân nhấn [@subject_home_emergency_button] thì khác. Thông báo đó không mất đi chỉ vì người thân mở ứng dụng Anbu. Đừng chờ tin bình an tiếp theo: người chăm sóc hãy liên lạc ngay với người thân để xác nhận, rồi mới nhấn [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Khi nào có thông báo điện thoại của người thân sắp hết pin?",
+     "a": [
+      "Khi điện thoại của người thân gửi tin bình an mà pin dưới 20%, người chăm sóc sẽ được báo.",
+      "Nếu sau đó tin bình an bị gián đoạn, ngày đầu người chăm sóc được báo rằng điện thoại của người thân có lẽ đã hết pin và tắt nguồn. Nếu hôm sau vẫn không có tin, người chăm sóc sẽ nhận thông báo <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Tôi là người chăm sóc và không muốn nhận thông báo ban đêm.",
+     "a": [
+      "Trên điện thoại của người chăm sóc, mở <b>@nav_settings → @settings_notification</b> rồi bật <b>[@notification_settings_dnd]</b>. Trong khoảng giờ đã đặt, điện thoại của người chăm sóc không đổ chuông, và các thông báo đến trong lúc đó có thể xem ở màn hình [@nav_notification].",
+      "<b>Thông báo khẩn cấp vẫn đổ chuông trong giờ không làm phiền.</b>",
+      "Danh sách ở màn hình [@nav_notification] trên điện thoại của người chăm sóc được xóa vào nửa đêm mỗi ngày."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Số bước của người thân",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Điện thoại của người chăm sóc hiện “@guardian_steps_private” thay cho số bước của người thân.",
+     "a": [
+      "Nghĩa là người thân đang chọn không cho người chăm sóc xem số bước. Lúc đầu ai cũng ở chế độ ẩn, và người chăm sóc chỉ thấy mức vận động như “Năng động”.",
+      "<b>Chỉ người thân</b> mới quyết định được có cho xem số bước hay không. Trên điện thoại của người thân, nhấn <b>[@schedule_row_subtitle]</b> rồi bật <b>“@share_steps_title”</b>, số bước sẽ hiện trên điện thoại của người chăm sóc."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "Người thân đã cho xem số bước nhưng điện thoại của người chăm sóc không hiện.",
+     "img": "steps",
+     "a": [
+      "Có thể quyền truy cập số bước đang tắt trên điện thoại của người thân. Trên điện thoại của người thân, hãy mở <b>@nav_settings → @gs_safety_code_button</b>. Nếu có dòng chữ đỏ bên dưới mã an toàn, hãy nhấn vào đó và cho phép truy cập số bước.",
+      "Dù quyền này đang tắt, tin bình an của người thân vẫn đến được người chăm sóc."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "Số bước trong thông báo ít hơn số bước người thân thật sự đã đi.",
+     "a": [
+      "Thông báo gửi cho người chăm sóc ghi số bước của người thân từ 0 giờ hôm đó <b>đến lúc điện thoại của người thân gửi tin bình an</b>. Số bước đi sau đó không nằm trong thông báo này."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Người chăm sóc xem được những gì về người thân?",
+     "a": [
+      "Người chăm sóc xem được mức vận động của người thân, lượng pin điện thoại của người thân và lần cuối xác nhận bình an. Nếu người thân cho xem số bước thì thấy cả số bước.",
+      "Người chăm sóc không thấy người thân đã dùng ứng dụng nào, liên lạc với ai hay đã đi đâu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Yêu cầu giúp đỡ và vị trí của người thân",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Khi người thân nhấn [@subject_home_emergency_button] thì chuyện gì xảy ra?",
+     "a": [
+      "Điện thoại của người thân sẽ hỏi lại một lần nữa có thật sự muốn gửi không. Khi người thân đồng ý, <b>tất cả người chăm sóc</b> đang dùng thử miễn phí hoặc đang đăng ký sẽ nhận thông báo khẩn cấp kèm vị trí hiện tại của người thân. Người thân cũng có thể viết thêm một lời nhắn ngắn.",
+      "Nếu người thân cũng đã thêm người sẽ được liên hệ trong “Tự báo bình an”, người thân có thể chọn gửi cho người chăm sóc hay cho những người đó. Những người đó sẽ nhận qua email.",
+      "<b>Anbu không phải dịch vụ cấp cứu và không tự động gọi cấp cứu.</b> Khi nguy cấp, người thân hoặc người chăm sóc hãy trực tiếp gọi số khẩn cấp tại địa phương."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Nút [@subject_home_emergency_button] trên điện thoại của người thân không nhấn được.",
+     "a": [
+      "Nghĩa là hiện không có người chăm sóc nào nhận được yêu cầu giúp đỡ của người thân. Có thể chưa có người chăm sóc nào được kết nối, hoặc thời gian dùng thử hay gói đăng ký của tất cả người chăm sóc đã hết.",
+      "Nếu người thân cũng dùng “Tự báo bình an” và đã thêm người sẽ được liên hệ, ở vị trí đó sẽ có nút <b>[@self_care_send_button]</b>. Khi người thân nhấn nút này, những người đó sẽ nhận được email."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "Thông báo khẩn cấp mà người chăm sóc nhận được không có nút [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Nếu quyền vị trí của ứng dụng Anbu đang tắt trên điện thoại của người thân, người chăm sóc chỉ nhận được thông báo khẩn cấp, không có vị trí của người thân.",
+      "Trên điện thoại của người thân, hãy xem bên dưới nút [@subject_home_emergency_button]. Nếu có dòng chữ đỏ, hãy nhấn vào đó và cho phép truy cập vị trí."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Tôi là người thân. Không có gì gấp nhưng tôi muốn cho người chăm sóc biết mình đang ở đâu.",
+     "a": [
+      "Khi tin bình an của người thân đến được người chăm sóc, <b>điện thoại của người thân</b> sẽ hiện thông báo “@nse_delivered_title”. Khi người thân <b>nhấn giữ hoặc mở rộng</b> thông báo đó, nút <b>@nse_delivered_action</b> sẽ hiện ra. Nhấn nút này thì vị trí hiện tại của người thân được gửi một lần cho người chăm sóc."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Những lúc khác, Anbu có theo dõi vị trí của người thân không?",
+     "a": [
+      "Không. Anbu chỉ lấy vị trí của người thân một lần khi người thân yêu cầu giúp đỡ hoặc tự gửi vị trí.",
+      "Vị trí người thân đã gửi sẽ bị xóa khỏi máy chủ sau nửa đêm. Tuy nhiên, nếu người chăm sóc nhấn [@saved_location_save_button] trên bản đồ, một vị trí gần nhất của người thân sẽ được giữ lại trên điện thoại của người chăm sóc đó.",
+      "Nếu người thân cũng dùng “Tự báo bình an”, vị trí gần nhất người thân đã gửi được mã hóa và lưu trên máy chủ 30 ngày để đưa vào email gửi người sẽ được liên hệ. Trong lúc chưa có tin của người thân, vị trí này được giữ quá 30 ngày, cho đến khi email đó được gửi đi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Dịch vụ “Tự báo bình an”",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Dịch vụ này khác gì với việc kết nối với người chăm sóc?",
+     "a": [
+      "Khi kết nối với người chăm sóc, tin bình an của bạn được gửi cho người chăm sóc <b>mỗi ngày</b>. Người chăm sóc cũng phải cài ứng dụng Anbu.",
+      "“Tự báo bình an” ngày thường không báo cho ai cả. Email chỉ được gửi đến người sẽ được liên hệ <b>khi đến ngày bạn chọn mà vẫn không có tin của bạn</b>. Bạn có thể dùng cả hai cùng lúc."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Người sẽ được liên hệ có phải cài Anbu không?",
+     "a": [
+      "Không. Họ chỉ cần có địa chỉ email. Khi bạn thêm họ, không có gì được gửi đến họ.",
+      "Nếu sau này có người nhận email và không muốn nhận nữa, họ có thể chọn ngừng nhận ở cuối email. Ứng dụng Anbu của bạn sẽ hiện điều đó, khi ấy bạn hãy chọn người khác."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Tôi lo email sẽ được gửi đến người sẽ được liên hệ dù tôi vẫn ổn.",
+     "a": [
+      "Trước khi gửi email cho người sẽ được liên hệ, Anbu <b>hỏi bạn trước</b>: mỗi ngày bằng thông báo trên điện thoại, và cả qua email. Nếu bạn dùng điện thoại như thường ngày hoặc nhấn [@self_care_show_ok_button] trong thông báo, sẽ không có email nào được gửi và số ngày được đếm lại từ đầu.",
+      "Khi không dùng được điện thoại vì đi xa hoặc nằm viện, hãy chọn trước <b>[@self_care_pause_row]</b>. Trên điện thoại của bạn, mục này nằm ở màn hình <b>@nav_connection</b>, trong nút chỉnh sửa trên thẻ của chính bạn."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Tôi muốn kiểm tra email gửi người sẽ được liên hệ có hoạt động không.",
+     "a": [
+      "Ở màn hình <b>@nav_connection</b> trên điện thoại của bạn, nhấn nút chỉnh sửa trên thẻ của chính bạn rồi nhấn <b>[@self_care_test_row]</b>. Email giống hệt email họ sẽ nhận được gửi đến <b>email của chính bạn</b>. Họ không nhận được gì.",
+      "Nếu không thấy trong hộp thư đến, hãy xem cả thư mục thư rác."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Khi tôi đột ngột gặp nguy cấp, dịch vụ này có giúp được không?",
+     "a": [
+      "Không. “Tự báo bình an” báo cho người bạn đã chọn khi nhiều ngày liền không có tin của bạn, nên không phù hợp với tình huống nguy cấp. Đây không phải dịch vụ cấp cứu và không tự động gọi cấp cứu. Khi nguy cấp, hãy trực tiếp gọi số khẩn cấp tại địa phương."
+     ]
+    }
+   ],
+   "p": "Ở đây, <b>bạn</b> là người dùng dịch vụ này. <b>Người sẽ được liên hệ</b> là những người bạn đã chọn trước để nhận email khi không có tin của bạn.",
+   "since": "Dùng được từ phiên bản ứng dụng <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Kết nối người thân với người chăm sóc và đổi điện thoại",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Đã nhập mã an toàn của người thân vào điện thoại của người chăm sóc nhưng không kết nối được.",
+     "a": [
+      "Người chăm sóc hãy kiểm tra những điều sau.",
+      {
+       "ul": [
+        "Nếu người thân đã xóa mã an toàn rồi tạo lại, người chăm sóc phải nhập <b>mã mới</b> của người thân.",
+        "Nếu nhập mã do người chăm sóc tự tạo trên điện thoại của mình thì sẽ không kết nối được.",
+        "Một người chăm sóc có thể kết nối tối đa <b>5</b> người thân. Nếu người chăm sóc dùng “Tự báo bình an”, chính người đó cũng được tính là một người."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Nếu xóa Anbu rồi cài lại thì có phải làm lại từ đầu không?",
+     "a": [
+      "Không. Nếu cài lại trên cùng điện thoại, mọi thứ sẽ trở lại như trước.",
+      {
+       "ul": [
+        "<b>Điện thoại của người thân</b>: mã an toàn và kết nối với người chăm sóc được giữ nguyên.",
+        "<b>Điện thoại của người chăm sóc</b>: kết nối với người thân và gói đăng ký được giữ nguyên. Tuy nhiên, người chăm sóc cần nhập lại tên gọi và số điện thoại của người thân ở màn hình <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Tôi đã đổi điện thoại mới.",
+     "a": [
+      {
+       "ul": [
+        "<b>Nếu người thân đổi điện thoại</b>: người thân tạo mã an toàn mới trên điện thoại mới, và người chăm sóc nhập mã đó vào điện thoại của mình để kết nối lại. Người chăm sóc hãy ngắt kết nối cũ của người thân ở màn hình <b>@nav_connection</b>. Nếu không, người chăm sóc sẽ tiếp tục nhận thông báo là không có tin bình an của người thân.",
+        "<b>Nếu người chăm sóc đổi điện thoại</b>: người chăm sóc nhập lại mã an toàn của người thân trên điện thoại mới. Gói đăng ký được tiếp tục khi người chăm sóc nhấn [@subscription_restore] trên điện thoại mới với cùng tài khoản cửa hàng như trước. Không thể chuyển gói đăng ký giữa Android và iPhone.",
+        "<b>Nếu người dùng “Tự báo bình an” đổi điện thoại</b>: hãy ngừng dịch vụ trên điện thoại cũ trước, rồi thiết lập lại dịch vụ trên điện thoại mới. Nếu để nguyên trên điện thoại cũ, email có thể được gửi đến người sẽ được liên hệ."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Tôi muốn ngắt kết nối giữa người thân và người chăm sóc.",
+     "a": [
+      {
+       "ul": [
+        "<b>Khi người chăm sóc ngắt</b>: mở màn hình <b>@nav_connection</b> trên điện thoại của người chăm sóc và chỉ ngắt kết nối với người thân đó.",
+        "<b>Khi người thân ngắt</b>: trên điện thoại của người thân, mở <b>@nav_settings → @gs_safety_code_button</b> rồi nhấn [@gs_delete_button]. Kết nối với tất cả người chăm sóc sẽ bị ngắt, và họ được báo là kết nối đã bị ngắt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Chi phí và xóa tài khoản",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Ai là người trả phí?",
+     "a": [
+      {
+       "ul": [
+        "<b>Người thân</b>: miễn phí. Báo bình an cho người chăm sóc không tốn tiền.",
+        "<b>Người chăm sóc</b> và <b>người dùng “Tự báo bình an”</b>: miễn phí 3 tháng, sau đó 9,99 USD mỗi năm. Một người dùng cả hai cũng chỉ cần một gói đăng ký. Số tiền chính xác được hiển thị trên cửa hàng."
+       ]
+      },
+      "Khi hết thời gian dùng thử, <b>không có khoản tiền nào tự động bị trừ.</b> Ai muốn dùng tiếp phải tự đăng ký trong ứng dụng Anbu."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Khi thời gian dùng thử hoặc gói đăng ký của người chăm sóc hết thì sao?",
+     "a": [
+      "Điện thoại của người chăm sóc đó không còn nhận thông báo về tin bình an của người thân. <b>Dù người thân nhấn [@subject_home_emergency_button], người chăm sóc đó cũng không nhận được thông báo.</b> Nếu người chăm sóc đó cũng đang dùng “Tự báo bình an” thì dịch vụ đó cũng dừng. Khi đăng ký lại, tất cả sẽ tiếp tục.",
+      "Điện thoại của người thân vẫn báo bình an mỗi ngày, không phụ thuộc vào gói đăng ký của người chăm sóc."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Tôi muốn hủy gói đăng ký hoặc xóa tài khoản.",
+     "a": [
+      "<b>Hủy gói đăng ký</b>: người đã đăng ký nhấn <b>@nav_settings → @settings_manage_subscription</b> trên điện thoại của mình để mở cửa hàng. Việc hủy được thực hiện ở cửa hàng. Xóa ứng dụng hoặc tài khoản <b>không hủy gói đăng ký</b>, vì vậy hãy hủy gói trước.",
+      "<b>Xóa tài khoản</b>: người muốn xóa thực hiện ở màn hình <b>@nav_settings</b> trên điện thoại của mình. Tài khoản và toàn bộ dữ liệu của người đó bị xóa, và khi đăng ký lại sẽ không có thêm thời gian dùng thử."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Có phải nhập tên hay số điện thoại vào Anbu không?",
+     "a": [
+      "Không. Cả người thân lẫn người chăm sóc đều không cần đăng ký thành viên, chỉ kết nối bằng mã an toàn.",
+      "Tên gọi mà người chăm sóc đặt cho người thân cũng được lưu trên máy chủ để hiện trong thông báo. Số điện thoại của người thân do người chăm sóc nhập không được gửi lên máy chủ mà chỉ lưu trên điện thoại của người chăm sóc.",
+      "Người dùng “Tự báo bình an” nhập email, biệt danh và lời nhắn cho người sẽ được liên hệ. Nội dung này được mã hóa khi lưu trên máy chủ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Khi đi nước ngoài",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Người thân đi nước ngoài thì cần làm gì?",
+     "a": [
+      "Khi đến nơi, người thân hãy <b>mở ứng dụng Anbu một lần trên điện thoại của mình.</b> Sau đó tin bình an sẽ theo giờ địa phương. Khi về nhà, người thân cũng hãy mở một lần như vậy.",
+      "Nếu người thân không mở, một hai ngày đầu tin bình an vẫn được chờ theo giờ của nước xuất phát. Vì vậy người chăm sóc có thể nhận thông báo <b>@notifications_level_caution</b> dù người thân vẫn bình an. Khi điện thoại của người thân gửi tin bình an đầu tiên theo giờ địa phương, mọi thứ sẽ tự trở lại bình thường."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Người thân có phải đặt lại giờ ở nơi đến không?",
+     "a": [
+      "Không. Nếu đã đặt 6 giờ tối thì ở nơi đến, điện thoại của người thân cũng gửi vào khoảng 6 giờ tối theo giờ địa phương."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Người chăm sóc đi nước ngoài thì cần làm gì?",
+     "a": [
+      "Nếu người chăm sóc đã đặt giờ không làm phiền, khi đến nơi hãy <b>mở ứng dụng Anbu một lần trên điện thoại của người chăm sóc.</b> Khi đó giờ không làm phiền sẽ theo giờ địa phương. Nếu không mở, điện thoại có thể đổ chuông giữa đêm ở nơi đến."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Bạn chưa tìm thấy câu trả lời?",
+ "end_p": "Hãy xem <a href=\"/vi/guide.html\">hướng dẫn sử dụng</a> hoặc <a href=\"/vi/#contactForm\">liên hệ với chúng tôi</a>.",
+ "footer_home": "Trang chủ",
+ "footer_guide": "Hướng dẫn sử dụng",
+ "footer_privacy": "Chính sách bảo mật",
+ "footer_terms": "Điều khoản dịch vụ",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

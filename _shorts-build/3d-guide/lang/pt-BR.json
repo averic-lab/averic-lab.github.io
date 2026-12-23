@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "agora",
+ "alias": "Mãe",
+ "push": {
+  "ok": [
+   "✅ Check-in de hoje recebido",
+   "Mãe · Atividade de hoje: Ativa"
+  ],
+  "caution": [
+   "⚠ Atenção",
+   "Mãe · O check-in previsto para hoje ainda não chegou. Recomendamos verificar diretamente."
+  ],
+  "warning": [
+   "⚠ Alerta",
+   "Mãe · O check-in não chega há vários dias seguidos. É preciso verificar diretamente."
+  ],
+  "urgent": [
+   "🚨 Urgente",
+   "Mãe · Sem check-in há 3 dias. Verifique imediatamente."
+  ],
+  "sos": [
+   "🚨 Pedido de ajuda urgente",
+   "Mãe · Seu ente querido pediu ajuda. Verifique imediatamente."
+  ]
+ },
+ "who": {
+  "family": "Celular do familiar",
+  "mine": "Meu celular"
+ },
+ "cap": {
+  "t1": "Como usar",
+  "t2": "o Anbu",
+  "t3": "Instale nos dois celulares e pronto",
+  "c1": "Nos ajustes do celular do familiar",
+  "c3": "Com este código",
+  "c4": "vocês se conectam",
+  "d1": "No seu celular",
+  "d3": "Digite o código e um nome",
+  "d5": "Conectado!",
+  "e1": "Depois, uma vez por dia,",
+  "e2": "chega sozinho",
+  "e3": "Seu familiar não precisa tocar em nada",
+  "f1": "Se o check-in não chegar,",
+  "f2": "avisamos você",
+  "f3": "Ligue e depois toque em",
+  "g1": "Em caso de urgência",
+  "g3": "Com a localização atual,",
+  "g4": "o alerta chega na hora",
+  "z1": "Na loja de apps",
+  "z2": "procure “Anbu”",
+  "k1": "Mostrar os passos?",
+  "k2": "Seu familiar decide",
+  "k3": "No início, ocultos",
+  "k4": "Só o nível de atividade",
+  "k5": "Ao ativar,",
+  "k6": "você vê os passos também",
+  "c2": "[Criar meu código de segurança]",
+  "d2": "[Adicionar ente querido]",
+  "d4": "[Conectar]",
+  "f4": "[Confirmar segurança]",
+  "g2": "[Preciso de ajuda]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Tudo bem hoje?",
+  "ask2": "2º dia, preocupados",
+  "ask3": "3º dia, esperando você",
+  "family": "Família",
+  "friend": "Amigos",
+  "neighbor": "Vizinhos",
+  "used": "Celular",
+  "steps": "@steps passos",
+  "todayOk": "Check-in de hoje",
+  "noPhone": "Celular sem uso",
+  "noSteps": "Sem passos",
+  "noNews": "Sem notícias",
+  "confirmed": "Confirmado",
+  "ok": "Estou bem",
+  "mailAsk": "Está tudo bem?",
+  "myNote": "Meu recado",
+  "myMail": "Meu e-mail",
+  "time": "9:00",
+  "days": [
+   "1 dia",
+   "2 dias",
+   "3 dias",
+   "4 dias",
+   "5 dias"
+  ],
+  "message": "Ana, se você ficar dias sem notícias minhas, me ligue. Se eu não atender, passe em casa.",
+  "cap": {
+   "a1": "Mesmo morando só,",
+   "a2": "eu cuido de mim",
+   "a3": "Serviço “Check-in para mim”",
+   "e1": "Se continuar sem resposta,",
+   "f1": "Sem notícias até o dia escolhido?",
+   "f2": "O recado que você escreveu",
+   "f3": "vai para quem você escolheu",
+   "g1": "Como começar",
+   "g2": "São só 4 etapas",
+   "h1": "Depois de quantos dias?",
+   "i1": "Quem devemos avisar?",
+   "j1": "O que devemos dizer?",
+   "k1": "Confira e comece!",
+   "b1": "Se você segue sua rotina,",
+   "b2": "nenhum aviso é enviado",
+   "c1": "Após um dia sem notícias,",
+   "c2": "perguntamos todo dia no seu celular",
+   "d1": "Se você tocar em [Estou bem]",
+   "d2": "a contagem de dias recomeça",
+   "e2": "perguntamos primeiro a você por e-mail",
+   "l1": "A partir de hoje, cuidamos de você",
+   "h0": "Etapa 1",
+   "i0": "Etapa 2",
+   "j0": "Etapa 3",
+   "k0": "Etapa 4"
+  }
+ }
+}

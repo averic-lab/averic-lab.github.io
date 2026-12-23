@@ -1,69 +1,167 @@
 {
-  "lang_name": "Svenska",
-  "meta_title": "Koppla ihop familjen med säkerhetskoden — Anbu",
-  "meta_desc": "Steg för steg genom appens verkliga skärmar: skapa en säkerhetskod, dela den och låt familjen ansluta med den.",
-  "page_eyebrow": "Så fungerar det",
-  "page_title": "Koppla ihop familjen med säkerhetskoden",
-  "page_lead": "Anbu kopplar ihop människor med en enda <strong>säkerhetskod</strong>. Du skapar koden i din egen telefon och lämnar den vidare; familjen skriver in den i sin.",
-  "phone_me": "Min telefon — där koden skapas",
-  "phone_family": "Familjens telefon — de som ser efter mig",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mamma",
-    "alias2": "Pappa",
-    "phone": "0701234567"
+ "meta_title": "Så använder du Anbu — koppla ihop med säkerhetskoden och ”Trygghetskoll för mig”",
+ "meta_desc": "Så kopplar du ihop dig med familjen med en säkerhetskod, och så håller ”Trygghetskoll för mig” koll på dig när du bor ensam – med videor och riktiga skärmbilder från appen.",
+ "eyebrow": "Användarguide",
+ "title": "Så använder du Anbu",
+ "lead": "Installera appen på din närståendes mobil och på din egen och koppla ihop dem en enda gång med en <strong>säkerhetskod</strong>. Se först videon på 1 minut och följ sedan stegen nedan.",
+ "video_howto": "Så använder du Anbu",
+ "video_care": "Tjänsten ”Trygghetskoll för mig”",
+ "connect_h": "Koppla ihop med säkerhetskoden",
+ "connect_p": "Skapa koden på mobilen hos den närstående som ska skicka incheckningen och skriv sedan in den på din egen mobil.",
+ "who_family": "Närståendes mobil",
+ "who_mine": "Min mobil",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Tryck på [@gs_enable_button] i inställningarna",
+   "d": "Den finns högst upp på fliken <b>@nav_settings</b> längst ner på skärmen."
   },
-  "ctrl_prev": "Tillbaka",
-  "ctrl_next": "Nästa",
-  "ctrl_replay": "Från början",
-  "mockup_caption": "Det här är appens verkliga skärmar, återskapade. Kod, namn och telefonnummer är exempelvärden.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Tryck på [@gs_enable_confirm]",
+   "d": "Säkerhetskoden skapas direkt."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Skicka koden till din mobil",
+   "d": "Den vänstra knappen kopierar koden och den högra delar den. Den går också bra att läsa upp i telefon."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Välj om stegen ska visas",
+   "d": "Under <b>[@schedule_row_subtitle]</b> finns ett reglage längre ner. Det är av från början (stegen dolda) och kan ändras när som helst.",
+   "compare_h": "Så här ser det ut på din mobil",
+   "compare": [
     {
-      "h": "Tryck på [@gs_enable_button] i inställningarna",
-      "d": "Öppna fliken <b>@nav_settings</b> längst ned — knappen ligger allra överst. Du går från att bara se efter familjen till att <b>även skicka din egen incheckning</b>."
+     "img": "h2",
+     "h": "Dolda",
+     "d": "I stället för steg visas bara aktivitetsnivån (till exempel ”Aktiv” eller ”Låg aktivitet”)."
     },
     {
-      "h": "Tryck på [@gs_enable_confirm] i bekräftelsefönstret",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Säkerhetskoden skapas",
-      "d": "Den tomma platsen fylls med en <b>kod på 7 tecken</b>. En kod per enhet, och samma kod kommer tillbaka även om du avinstallerar och installerar om appen."
-    },
-    {
-      "h": "Kopiera eller dela koden med familjen",
-      "d": "Vänstra knappen kopierar, den högra delar. Vid kopiering visas <b>@subject_home_code_copied</b>. Skicka den som meddelande — sju tecken går lika bra att läsa upp i telefon."
-    },
-    {
-      "h": "Härifrån är det familjens telefon",
-      "d": "Den som fått koden öppnar fliken <b>@nav_connection</b> i sin egen app och trycker på [<b>@add_subject_button</b>]. Tre fält ska fyllas i."
-    },
-    {
-      "h": "Skriv in koden du fått",
-      "d": "@add_subject_code_info Små bokstäver blir versaler. <b>Behåll bindestrecket (-) i mitten</b> — utan det mellan de 3 och de 4 tecknen känns koden inte igen."
-    },
-    {
-      "h": "Välj ett namn",
-      "d": "Så kommer personen att heta på familjens skärm. Till skillnad från telefonnumret nedanför <b>får fältet inte lämnas tomt.</b>"
-    },
-    {
-      "h": "Fyll i ett telefonnummer (valfritt)",
-      "d": "Så här ser personens kort ut på familjens startskärm. Numret är <b>valfritt</b>, och även ifyllt når det aldrig vår server — det stannar <b>bara i familjens telefon</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Stegdiagrammet visas bara om avsändaren har valt att dela sina steg. Från början är det avstängt, så i stället för diagrammet syns bara aktivitetsnivån; du kan ändra det när som helst med knappen <b>[@schedule_row_subtitle]</b> i din telefon.",
-        "När du har ringt och själv förvissat dig om att allt står rätt till, tryck på <b>[@guardian_confirm_safety]</b>. Varningen hävs, läget återgår till normalt och <b>de övriga kontaktpersonerna</b> får en bekräftelse."
-      ]
-    },
-    {
-      "h": "Tryck på [@add_subject_connect] så är det klart",
-      "d": "Knappen tänds så snart kod och namn är ifyllda. En tryckning kopplar ihop er, och kortet du såg ovan dyker upp på familjens startskärm."
+     "img": "h3",
+     "h": "Synliga",
+     "d": "Även stegen per dag och diagrammet visas."
     }
-  ],
-  "note": "När kopplingen är gjord finns inget mer att göra. Anbu skickar incheckningen <strong>av sig självt, varje dag omkring den inställda tiden</strong>, och hör av sig till familjen om det går två timmar utan att den kommit fram. Kommer incheckningen sent eller ser stegen tomma ut, se <a href=\"faq.html\">vanliga frågor</a>.",
-  "footer_home": "Hem",
-  "footer_faq": "Vanliga frågor",
-  "footer_privacy": "Integritetspolicy",
-  "footer_terms": "Användarvillkor",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Tryck på [@add_subject_button] på startsidan",
+   "d": "Här hamnar din närståendes kort."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Skriv in koden du fått",
+   "d": "<b>Bindestrecket (-) läggs till automatiskt.</b> Små bokstäver blir stora."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Välj ett namn",
+   "d": "Ett namn du känner igen, till exempel ”Mamma”. Det syns också i aviseringarna."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Skriv in ett telefonnummer och tryck på [@add_subject_connect]",
+   "d": "Telefonnumret kan lämnas tomt. Med ett nummer kan du ringa direkt när det behövs, och det sparas bara i din mobil."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Ihopkopplade",
+   "d": "Din närståendes kort visas på din startsida."
+  }
+ ],
+ "daily_h": "När ni är ihopkopplade",
+ "daily_p": "Din närstående behöver inte göra något mer.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "En gång om dagen, av sig själv",
+   "d": "Runt den inställda tiden kommer din närståendes incheckning till din mobil. Tiden ändras på din närståendes mobil under <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Kommer ingen incheckning säger vi till",
+   "d": "Har det gått 2 timmar efter den inställda tiden utan incheckning får du en avisering. Ring din närstående, och om allt är bra trycker du på <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "När det är bråttom: [@subject_home_emergency_button]",
+   "d": "När din närstående trycker på den får du direkt en avisering med aktuell plats."
+  }
+ ],
+ "care_h": "Tjänsten ”Trygghetskoll för mig”",
+ "care_p": "Även om du bor ensam kan du ta hand om dig själv. Ingen annan behöver använda appen, och vanliga dagar kontaktas ingen.",
+ "care_since": "Finns från appversion <b>2.0.0</b>.",
+ "care_flow_h": "Så håller tjänsten koll på dig",
+ "care_flow": [
+  {
+   "h": "När allt är som vanligt",
+   "d": "Om du använder mobilen eller rör på dig <b>skickas inga aviseringar.</b>"
+  },
+  {
+   "h": "Efter ett helt dygn utan aktivitet och utan att mobilen använts",
+   "d": "<b>Din egen mobil</b> frågar varje dag om allt är bra."
+  },
+  {
+   "h": "Innan någon annan kontaktas",
+   "d": "Vi frågar dig först även <b>via e-post</b>, ifall mobilen är trasig eller borttappad."
+  },
+  {
+   "h": "Om vi inte hört av dig till den dag du valt",
+   "d": "Klockan 9.00 dagen därpå mejlar vi det du har skrivit till <b>personerna du valt</b>."
+  }
+ ],
+ "care_ok": "Tryck på <b>[@self_care_show_ok_button]</b> i aviseringen eller mejlet så är det bekräftat direkt, och dagarna börjar räknas om från början.",
+ "care_steps_h": "Så kommer du i gång",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Tryck på [@self_care_title] i inställningarna",
+   "d": "Om du inte har kopplat ihop dig med någon än kan du också börja från kuvertet på startsidan."
+  },
+  {
+   "img": "s2",
+   "h": "Välj efter hur många dagar någon ska kontaktas",
+   "d": "Mellan 2 och 90 dagar. Du kan ändra det senare."
+  },
+  {
+   "img": "s3",
+   "h": "Skriv in din e-post och personerna att kontakta",
+   "d": "Din egen e-post bekräftas med en kod. Personer att kontakta kan vara familj, vänner eller grannar, högst 5."
+  },
+  {
+   "img": "s4",
+   "h": "Skriv ditt smeknamn och ditt meddelande",
+   "d": "Det skickas precis som du skrivit det. Skriv gärna var du finns eller hur man når dig."
+  },
+  {
+   "img": "s5",
+   "h": "Godkänn och tryck på [@common_start]",
+   "d": "Med [@self_care_preview] ser du vad personerna skulle få. Tjänsten håller koll på dig redan från i dag."
+  }
+ ],
+ "care_notes_h": "Bra att veta",
+ "care_notes": [
+  "Personerna att kontakta får mejl <b>bara den dag det verkligen behövs</b>. Inget skickas till dem när du lägger till dem.",
+  "Om du inte kan använda mobilen på grund av en resa eller sjukhusvistelse, välj <b>[@self_care_pause_row]</b> i förväg.",
+  "3 månader gratis, därefter 9,99 USD per år. Det är samma prenumeration som för att få närståendes incheckningar, så det kostar inget extra.",
+  "E-post, smeknamn och meddelande sparas krypterat och raderas direkt när du slutar använda tjänsten.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Det här är riktiga skärmbilder från appen. Kod, namn och e-postadresser är exempel.",
+ "note": "Läs mer i <a href=\"/sv/faq.html\">vanliga frågor</a>.",
+ "footer_home": "Hem",
+ "footer_faq": "Vanliga frågor",
+ "footer_privacy": "Integritetspolicy",
+ "footer_terms": "Användarvillkor",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

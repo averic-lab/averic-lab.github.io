@@ -1,69 +1,167 @@
 {
-  "lang_name": "Deutsch",
-  "meta_title": "Mit dem Sicherheitscode die Familie verbinden — Anbu",
-  "meta_desc": "Schritt für Schritt durch die echten App-Bildschirme: Code erstellen, weitergeben und die Familie verbindet sich damit.",
-  "page_eyebrow": "Anleitung",
-  "page_title": "Mit dem Sicherheitscode die Familie verbinden",
-  "page_lead": "Anbu verbindet Menschen über einen einzigen <strong>Sicherheitscode</strong>. Sie erstellen den Code auf Ihrem Gerät und geben ihn weiter; Ihre Familie trägt ihn auf ihrem Gerät ein.",
-  "phone_me": "Mein Gerät — hier entsteht der Code",
-  "phone_family": "Gerät der Familie — hier wird nach mir gesehen",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mama",
-    "alias2": "Papa",
-    "phone": "015123456789"
+ "meta_title": "So funktioniert Anbu — mit dem Sicherheitscode verbinden und „Mein Lebenszeichen“",
+ "meta_desc": "So verbinden Sie sich per Sicherheitscode mit Ihren Angehörigen, und so achtet „Mein Lebenszeichen“ auf Sie, wenn Sie allein leben — mit Videos und echten App-Bildern.",
+ "eyebrow": "Anleitung",
+ "title": "So funktioniert Anbu",
+ "lead": "Installieren Sie die App auf dem Handy Ihrer Angehörigen und auf Ihrem eigenen und verbinden Sie beide einmalig mit einem <strong>Sicherheitscode</strong>. Sehen Sie sich zuerst das Video an (1 Minute) und folgen Sie dann den Schritten unten.",
+ "video_howto": "So funktioniert Anbu",
+ "video_care": "Der Dienst „Mein Lebenszeichen“",
+ "connect_h": "Mit dem Sicherheitscode verbinden",
+ "connect_p": "Erstellen Sie den Code auf dem Handy der Angehörigen, von denen das Lebenszeichen kommen soll, und geben Sie ihn dann auf Ihrem Handy ein.",
+ "who_family": "Handy der Angehörigen",
+ "who_mine": "Mein Handy",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "In den Einstellungen auf [@gs_enable_button] tippen",
+   "d": "Sie finden den Punkt ganz oben im Tab <b>@nav_settings</b> am unteren Bildschirmrand."
   },
-  "ctrl_prev": "Zurück",
-  "ctrl_next": "Weiter",
-  "ctrl_replay": "Von vorn",
-  "mockup_caption": "Die echten App-Bildschirme, originalgetreu nachgebaut. Code, Name und Telefonnummer sind Beispielwerte.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Auf [@gs_enable_confirm] tippen",
+   "d": "Der Sicherheitscode wird sofort erstellt."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Den Code an Ihr Handy schicken",
+   "d": "Die linke Taste kopiert den Code, die rechte teilt ihn. Der Code kann auch am Telefon durchgesagt werden."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Festlegen, ob die Schritte gezeigt werden",
+   "d": "Unter <b>[@schedule_row_subtitle]</b> gibt es weiter unten einen Schalter. Er ist anfangs aus (verborgen) und lässt sich jederzeit ändern.",
+   "compare_h": "So sieht es auf Ihrem Handy aus",
+   "compare": [
     {
-      "h": "In den Einstellungen auf [@gs_enable_button] tippen",
-      "d": "Öffnen Sie in der Ansicht für Kontaktpersonen unten den Reiter <b>@nav_settings</b> — die Schaltfläche steht ganz oben. Statt nur nach Ihrer Familie zu sehen, <b>senden Sie dann auch selbst ein Lebenszeichen</b>."
+     "img": "h2",
+     "h": "Verborgen",
+     "d": "Statt der Schrittzahl ist nur die Aktivität zu sehen (z. B. „Aktiv“ oder „Mehr Bewegung wäre gut“)."
     },
     {
-      "h": "Im Bestätigungsfenster auf [@gs_enable_confirm] tippen",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Der Sicherheitscode entsteht",
-      "d": "Die leere Stelle füllt sich mit einem <b>Code aus 7 Zeichen</b>. Pro Gerät wird genau ein Code vergeben, und wird die App gelöscht und neu installiert, kommt derselbe Code zurück."
-    },
-    {
-      "h": "Code kopieren oder teilen und der Familie mitteilen",
-      "d": "Die linke Schaltfläche kopiert, die rechte teilt. Beim Kopieren erscheint <b>@subject_home_code_copied</b>. Per SMS oder Messenger verschicken — oder die 7 Zeichen einfach am Telefon vorlesen."
-    },
-    {
-      "h": "Ab hier ist es das Gerät der Familie",
-      "d": "Wer den Code erhalten hat, öffnet in der eigenen App den Reiter <b>@nav_connection</b> und tippt auf [<b>@add_subject_button</b>]. Drei Felder sind auszufüllen."
-    },
-    {
-      "h": "Den erhaltenen Code eintragen",
-      "d": "@add_subject_code_info Kleinbuchstaben werden in Großbuchstaben umgewandelt. <b>Den Bindestrich (-) in der Mitte bitte mit eingeben</b> — ohne ihn zwischen den 3 und den 4 Zeichen wird der Code nicht erkannt."
-    },
-    {
-      "h": "Einen Namen festlegen",
-      "d": "So wird diese Person auf dem Bildschirm der Familie genannt. Anders als die Telefonnummer darunter <b>darf dieses Feld nicht leer bleiben.</b>"
-    },
-    {
-      "h": "Telefonnummer eintragen (optional)",
-      "d": "So sieht die Karte dieser Person auf dem Startbildschirm der Familie aus. Die Nummer ist <b>freiwillig</b> — und selbst wenn sie eingetragen wird, gelangt sie nicht auf unseren Server, sondern bleibt <b>nur auf dem Telefon der Familie</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Das Schrittdiagramm erscheint nur, wenn die sendende Person ihre Schritte teilt. Anfangs ist das ausgeschaltet, daher sieht man statt des Diagramms nur die Aktivitätsstufe; ändern lässt es sich jederzeit über die Schaltfläche <b>[@schedule_row_subtitle]</b> auf Ihrem Telefon.",
-        "Wenn Sie angerufen und sich selbst vergewissert haben, dass alles in Ordnung ist, tippen Sie auf <b>[@guardian_confirm_safety]</b>. Die Warnung wird aufgehoben, die Karte zeigt wieder „Normal“, und <b>die anderen Kontaktpersonen, die ebenfalls nach dieser Person sehen,</b> werden benachrichtigt, dass alles in Ordnung ist."
-      ]
-    },
-    {
-      "h": "Auf [@add_subject_connect] tippen — fertig",
-      "d": "Sobald Code und Name ausgefüllt sind, färbt sich die Schaltfläche. Ein Tippen verbindet, und die oben gezeigte Karte erscheint auf dem Startbildschirm der Familie."
+     "img": "h3",
+     "h": "Sichtbar",
+     "d": "Auch die täglichen Schritte und das Diagramm sind zu sehen."
     }
-  ],
-  "note": "Nach der Verbindung ist nichts weiter zu tun. Das Lebenszeichen kommt <strong>jeden Tag rund um die eingestellte Uhrzeit von selbst</strong> an. Ist es zwei Stunden nach dieser Uhrzeit noch nicht angekommen, wird die Familie benachrichtigt. Kommt das Lebenszeichen spät oder fehlen die Schritte, hilft die Seite <a href=\"faq.html\">Häufige Fragen</a> weiter.",
-  "footer_home": "Startseite",
-  "footer_faq": "Häufige Fragen",
-  "footer_privacy": "Datenschutzerklärung",
-  "footer_terms": "Nutzungsbedingungen",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Auf der Startseite auf [@add_subject_button] tippen",
+   "d": "Hier erscheint später die Karte Ihrer Angehörigen."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Den erhaltenen Code eingeben",
+   "d": "<b>Der Bindestrich (-) wird automatisch eingefügt.</b> Kleinbuchstaben werden in Großbuchstaben umgewandelt."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Einen Namen festlegen",
+   "d": "Wählen Sie einen Namen, den Sie wiedererkennen, z. B. „Mama“. Er erscheint auch in den Mitteilungen."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Telefonnummer eingeben und auf [@add_subject_connect] tippen",
+   "d": "Die Telefonnummer können Sie auch weglassen. Mit Nummer können Sie im Ernstfall sofort anrufen; sie bleibt nur auf Ihrem Handy."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Verbunden",
+   "d": "Auf Ihrer Startseite erscheint die Karte Ihrer Angehörigen."
+  }
+ ],
+ "daily_h": "Nach dem Verbinden",
+ "daily_p": "Ihre Angehörigen müssen nichts weiter tun.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Einmal am Tag, ganz von selbst",
+   "d": "Etwa zur eingestellten Zeit kommt das Lebenszeichen Ihrer Angehörigen auf Ihrem Handy an. Die Uhrzeit ändern Sie auf dem Handy der Angehörigen unter <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Kommt kein Lebenszeichen, sagen wir Ihnen Bescheid",
+   "d": "Ist 2 Stunden nach der eingestellten Zeit noch kein Lebenszeichen über Anbu da, erhalten Sie eine Mitteilung. Rufen Sie an, und wenn alles in Ordnung ist, tippen Sie auf <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "Wenn es dringend ist: [@subject_home_emergency_button]",
+   "d": "Tippen Ihre Angehörigen darauf, erhalten Sie sofort eine Mitteilung mit dem aktuellen Standort."
+  }
+ ],
+ "care_h": "Der Dienst „Mein Lebenszeichen“",
+ "care_p": "Auch wenn Sie allein leben, können Sie selbst auf sich achten. Niemand sonst muss die App nutzen, und an normalen Tagen wird niemand kontaktiert.",
+ "care_since": "Verfügbar ab App-Version <b>2.0.0</b>.",
+ "care_flow_h": "So achtet der Dienst auf Sie",
+ "care_flow": [
+  {
+   "h": "Wenn alles ist wie immer",
+   "d": "Wenn Sie Ihr Handy benutzen oder sich bewegen, <b>wird nichts verschickt.</b>"
+  },
+  {
+   "h": "Nach einem ganzen Tag ohne Aktivität und ohne Handynutzung",
+   "d": "<b>Ihr eigenes Handy</b> fragt jeden Tag, ob es Ihnen gut geht."
+  },
+  {
+   "h": "Bevor jemand anderes kontaktiert wird",
+   "d": "Wir fragen Sie zuerst auch <b>per E-Mail</b>, falls Ihr Handy kaputt oder verloren ist."
+  },
+  {
+   "h": "Wenn bis zum gewählten Tag keine Nachricht kommt",
+   "d": "Am Tag darauf um 9:00 Uhr schicken wir Ihren Text per E-Mail an <b>die Personen Ihrer Wahl</b>."
+  }
+ ],
+ "care_ok": "Tippen Sie in der Mitteilung oder E-Mail auf <b>[@self_care_show_ok_button]</b>, ist sofort alles bestätigt, und die Zählung der Tage beginnt von vorn.",
+ "care_steps_h": "So starten Sie",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "In den Einstellungen auf [@self_care_title] tippen",
+   "d": "Wenn Sie noch niemanden verbunden haben, können Sie auch über den Briefumschlag auf der Startseite beginnen."
+  },
+  {
+   "img": "s2",
+   "h": "Festlegen, nach wie vielen Tagen wir jemanden kontaktieren",
+   "d": "Wählen Sie 2 bis 90 Tage. Sie können das später ändern."
+  },
+  {
+   "img": "s3",
+   "h": "Ihre E-Mail und die zu kontaktierenden Personen eingeben",
+   "d": "Ihre eigene E-Mail wird mit einem Code bestätigt. Als zu kontaktierende Personen eignen sich Familie, Freunde oder Nachbarn, bis zu 5."
+  },
+  {
+   "img": "s4",
+   "h": "Spitznamen und Ihren Text schreiben",
+   "d": "Der Text wird genau so gesendet, wie Sie ihn schreiben. Hilfreich ist, wo man Sie findet oder wie man Sie erreicht."
+  },
+  {
+   "img": "s5",
+   "h": "Zustimmen und auf [@common_start] tippen",
+   "d": "Über [@self_care_preview] sehen Sie, was die Personen erhalten würden. Der Dienst achtet ab heute auf Sie."
+  }
+ ],
+ "care_notes_h": "Gut zu wissen",
+ "care_notes": [
+  "Die zu kontaktierenden Personen erhalten <b>nur dann eine E-Mail, wenn es wirklich nötig ist</b>. Beim Hinzufügen wird ihnen nichts geschickt.",
+  "Wenn Sie Ihr Handy wegen einer Reise oder eines Krankenhausaufenthalts nicht nutzen können, wählen Sie vorher <b>[@self_care_pause_row]</b>.",
+  "3 Monate kostenlos, danach 9,99 $ pro Jahr. Es ist dasselbe Abo wie für das Lebenszeichen Ihrer Angehörigen, es kommen keine Kosten hinzu.",
+  "E-Mail, Spitzname und Text werden verschlüsselt gespeichert und sofort gelöscht, wenn Sie den Dienst beenden.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Das sind echte Bilder aus der App. Code, Namen und E-Mail-Adressen sind Beispiele.",
+ "note": "Mehr dazu in den <a href=\"/de/faq.html\">häufigen Fragen</a>.",
+ "footer_home": "Startseite",
+ "footer_faq": "Häufige Fragen",
+ "footer_privacy": "Datenschutzerklärung",
+ "footer_terms": "Nutzungsbedingungen",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

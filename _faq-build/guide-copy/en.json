@@ -1,69 +1,167 @@
 {
-  "lang_name": "English",
-  "meta_title": "Connecting with family using your safety code — Anbu",
-  "meta_desc": "Follow the real app screens: create a safety code, share it, and let your family connect with it.",
-  "page_eyebrow": "How it works",
-  "page_title": "Connecting with family using your safety code",
-  "page_lead": "Anbu connects people with a single <strong>safety code</strong>. You create the code on your phone and pass it on; your family enters it on theirs.",
-  "phone_me": "Your phone — where the code is created",
-  "phone_family": "Your family's phone — where they watch over you",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mom",
-    "alias2": "Dad",
-    "phone": "2015550123"
+ "meta_title": "How to use Anbu — connect with a safety code, and Wellness Check for Me",
+ "meta_desc": "See how to connect with your family using a safety code, and how Wellness Check for Me looks after you when you live alone, with videos and real app screens.",
+ "eyebrow": "User guide",
+ "title": "How to use Anbu",
+ "lead": "Install the app on your loved one’s phone and on yours, then connect them once with a <strong>safety code</strong>. Watch the 1-minute video first, then follow the steps below.",
+ "video_howto": "How to use Anbu",
+ "video_care": "Wellness Check for Me",
+ "connect_h": "Connect with a safety code",
+ "connect_p": "Create the code on the phone of the loved one who will send wellness checks, then enter it on your phone.",
+ "who_family": "Loved one’s phone",
+ "who_mine": "My phone",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "In Settings, tap [@gs_enable_button]",
+   "d": "It’s at the very top of the <b>@nav_settings</b> tab at the bottom of the screen."
   },
-  "ctrl_prev": "Back",
-  "ctrl_next": "Next",
-  "ctrl_replay": "From the start",
-  "mockup_caption": "These are the real app screens, recreated. The code, nickname and phone number are sample values.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Tap [@gs_enable_confirm]",
+   "d": "The safety code is created right away."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Send the code to your phone",
+   "d": "The left button copies it, and the right one shares it. Your loved one can also read it out over the phone."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Choose whether to share steps",
+   "d": "Open <b>[@schedule_row_subtitle]</b> and you’ll find a switch near the bottom. It is off (private) at first and can be changed at any time.",
+   "compare_h": "This is how it looks on your phone",
+   "compare": [
     {
-      "h": "Tap [@gs_enable_button] in settings",
-      "d": "Open the <b>@nav_settings</b> tab at the bottom of the guardian screen — it sits right at the top. You go from only watching over your family to <b>sending your own wellness check as well</b>."
+     "img": "h2",
+     "h": "Private",
+     "d": "Only the activity level is shown instead of steps (such as “Active” or “Could move more”)."
     },
     {
-      "h": "Tap [@gs_enable_confirm] in the confirmation window",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Your safety code appears",
-      "d": "The empty slot fills with a <b>7-character code</b>. One code is issued per device, and the same code comes back even if you delete and reinstall the app."
-    },
-    {
-      "h": "Copy or share the code with your family",
-      "d": "The left button copies, the right one shares. Copying shows <b>@subject_home_code_copied</b>. Send it by text or messenger — or just read the 7 characters out over the phone."
-    },
-    {
-      "h": "From here on, this is your family's phone",
-      "d": "Whoever received the code opens the <b>@nav_connection</b> tab in their own app and taps [<b>@add_subject_button</b>] to reach this screen. Three fields to fill in."
-    },
-    {
-      "h": "Enter the code you received",
-      "d": "@add_subject_code_info Lower case is converted to upper case. <b>Keep the hyphen (-) in the middle</b> — the code is only recognised with a hyphen between the 3 and the 4 characters."
-    },
-    {
-      "h": "Choose a nickname",
-      "d": "This is what this person will be called on your family's screen. Unlike the phone number below, <b>it cannot be left empty.</b>"
-    },
-    {
-      "h": "Add a phone number (optional)",
-      "d": "This is how the person's card looks on your family's home screen. The number is <b>optional</b>, and even when it is filled in it never reaches our server — it stays <b>only on the family's phone</b>.",
-      "illus": "cards",
-      "d_after": [
-        "The step chart appears only if the sender has chosen to share their step count. Sharing starts off, so at first only the activity level shows instead of the chart; you can change it at any time with the <b>[@schedule_row_subtitle]</b> button on your phone.",
-        "Once you have called and confirmed that everything is fine, tap <b>[@guardian_confirm_safety]</b>. The alert clears, the status returns to normal, and <b>the other guardians watching along</b> receive a confirmation notice."
-      ]
-    },
-    {
-      "h": "Tap [@add_subject_connect] and you are done",
-      "d": "The button lights up once the code and nickname are filled in. Tapping it connects you, and the card you saw above appears on your family's home screen."
+     "img": "h3",
+     "h": "Shared",
+     "d": "Daily steps and the chart are shown too."
     }
-  ],
-  "note": "Once connected there is nothing left to do. Anbu sends the wellness check <strong>on its own, every day around the set time</strong>, and lets your family know if none arrives within two hours of that time. If it's late or the step count looks empty, see the <a href=\"faq.html\">FAQ</a>.",
-  "footer_home": "Home",
-  "footer_faq": "Frequently asked",
-  "footer_privacy": "Privacy Policy",
-  "footer_terms": "Terms of Service",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "On the home screen, tap [@add_subject_button]",
+   "d": "This is where your loved one’s card will appear."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Enter the code you received",
+   "d": "<b>The hyphen (-) is added automatically.</b> Lowercase letters are changed to capitals."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Choose a nickname",
+   "d": "Use a name you’ll recognize, such as “Mom”. It also appears in notifications."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Add a phone number and tap [@add_subject_connect]",
+   "d": "You can leave the phone number blank. If you add it, you can call right away when it matters, and the number stays only on your phone."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "You’re connected",
+   "d": "Your loved one’s card appears on your home screen."
+  }
+ ],
+ "daily_h": "After you connect",
+ "daily_p": "Your loved one doesn’t have to do anything else.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Once a day, all by itself",
+   "d": "Around the set time, your loved one’s wellness check arrives on your phone. The time can be changed on your loved one’s phone under <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "If no wellness check comes, we let you know",
+   "d": "If there is still no wellness check 2 hours after the set time, you get a notification. Call your loved one, and if everything is fine, tap <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "In an emergency: [@subject_home_emergency_button]",
+   "d": "When your loved one taps it, you are notified right away with their current location."
+  }
+ ],
+ "care_h": "Wellness Check for Me",
+ "care_p": "Even if you live alone, you can look after yourself. Nobody else needs to use the app, and on ordinary days no one is contacted.",
+ "care_since": "Available from app version <b>2.0.0</b>.",
+ "care_flow_h": "How it looks after you",
+ "care_flow": [
+  {
+   "h": "When you go about your day",
+   "d": "If you use your phone or move around, <b>no notifications are sent.</b>"
+  },
+  {
+   "h": "After a full day with no activity and no sign of phone use",
+   "d": "<b>Your own phone</b> asks every day whether you’re okay."
+  },
+  {
+   "h": "Before anyone else is contacted",
+   "d": "We also ask you first <b>by email</b>, in case your phone is broken or lost."
+  },
+  {
+   "h": "If there’s no news by the day you chose",
+   "d": "At 9 AM the next day, we email what you wrote to <b>the people you chose</b>."
+  }
+ ],
+ "care_ok": "Tap <b>[@self_care_show_ok_button]</b> in the notification or email to confirm on the spot. The day count then starts over.",
+ "care_steps_h": "How to get started",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "In Settings, tap [@self_care_title]",
+   "d": "If you haven’t connected anyone yet, you can also start from the envelope on the home screen."
+  },
+  {
+   "img": "s2",
+   "h": "Choose after how many days to contact someone",
+   "d": "Pick anywhere from 2 to 90 days. You can change it later."
+  },
+  {
+   "img": "s3",
+   "h": "Add your email and the people to contact",
+   "d": "Your own email is verified with a code. The people to contact can be family, friends or neighbors, up to 5."
+  },
+  {
+   "img": "s4",
+   "h": "Write your nickname and your message",
+   "d": "It is sent exactly as you write it. It helps to say where to find you or how to reach you."
+  },
+  {
+   "img": "s5",
+   "h": "Agree and tap [@common_start]",
+   "d": "Tap [@self_care_preview] to see what the people to contact would receive. It starts looking after you today."
+  }
+ ],
+ "care_notes_h": "Good to know",
+ "care_notes": [
+  "The people to contact get an email <b>only on a day it’s truly needed</b>. Nothing is sent to them when you add them.",
+  "If you won’t be able to use your phone because of a trip or a hospital stay, use <b>[@self_care_pause_row]</b> beforehand.",
+  "Free for 3 months, then $9.99 per year. It’s the same subscription as watching over your family, so there is no extra charge.",
+  "Your email, nickname and message are stored encrypted, and are deleted right away when you stop.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "These are real app screens. The code, names and emails are examples.",
+ "note": "For more, see the <a href=\"/en/faq.html\">FAQ</a>.",
+ "footer_home": "Home",
+ "footer_faq": "Frequently asked",
+ "footer_privacy": "Privacy Policy",
+ "footer_terms": "Terms of Service",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

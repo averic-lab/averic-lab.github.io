@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "teraz",
+ "alias": "Mama",
+ "push": {
+  "ok": [
+   "✅ Dzisiejszy znak życia otrzymany",
+   "Mama · Dzisiejsza aktywność: Wysoka"
+  ],
+  "caution": [
+   "⚠ Uwaga",
+   "Mama · Zaplanowany na dziś znak życia jeszcze nie dotarł. Sprawdź to bezpośrednio."
+  ],
+  "warning": [
+   "⚠ Ostrzeżenie",
+   "Mama · Kolejny dzień z rzędu aplikacja Anbu nie otrzymała znaku życia. Sprawdź to bezpośrednio."
+  ],
+  "urgent": [
+   "🚨 Pilne",
+   "Mama · Od 3 dni aplikacja Anbu nie otrzymała znaku życia. Sprawdź natychmiast."
+  ],
+  "sos": [
+   "🚨 Prośba o pilną pomoc",
+   "Mama · Podopieczny poprosił o pomoc. Sprawdź natychmiast."
+  ]
+ },
+ "who": {
+  "family": "Telefon bliskiej osoby",
+  "mine": "Mój telefon"
+ },
+ "cap": {
+  "t1": "Jak korzystać",
+  "t2": "z Anbu",
+  "t3": "Zainstaluj na obu telefonach i gotowe",
+  "c1": "W ustawieniach telefonu bliskiej osoby",
+  "c3": "Ten kod",
+  "c4": "Was połączy",
+  "d1": "Na swoim telefonie",
+  "d3": "Wpisz kod i nazwę",
+  "d5": "Połączono!",
+  "e1": "Odtąd raz dziennie",
+  "e2": "znak życia przychodzi sam",
+  "e3": "Bliska osoba nie musi nic naciskać",
+  "f1": "Brak znaku życia w aplikacji Anbu?",
+  "f2": "Damy Ci znać",
+  "f3": "Zadzwoń, a potem",
+  "g1": "W pilnej sytuacji",
+  "g3": "Razem z lokalizacją",
+  "g4": "od razu dostajesz alert",
+  "z1": "W sklepie z aplikacjami",
+  "z2": "wyszukaj „Anbu”",
+  "k1": "Pokazywać kroki?",
+  "k2": "Decyduje bliska osoba",
+  "k3": "Na początku ukryte",
+  "k4": "Widać tylko aktywność",
+  "k5": "Po włączeniu",
+  "k6": "widać też kroki",
+  "c2": "[Utwórz mój kod bezpieczeństwa]",
+  "d2": "[Dodaj podopiecznego]",
+  "d4": "[Połącz]",
+  "f4": "[Potwierdź bezpieczeństwo]",
+  "g2": "[Potrzebuję pomocy]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Wszystko dziś dobrze?",
+  "ask2": "Dzień 2: martwimy się",
+  "ask3": "Dzień 3: wciąż czekamy",
+  "family": "Rodzina",
+  "friend": "Przyjaciele",
+  "neighbor": "Sąsiedzi",
+  "used": "Telefon",
+  "steps": "Kroki: @steps",
+  "todayOk": "Znak życia",
+  "noPhone": "Nieużywany",
+  "noSteps": "Brak kroków",
+  "noNews": "Brak wieści",
+  "confirmed": "Potwierdzone",
+  "ok": "Wszystko dobrze",
+  "mailAsk": "Wszystko dobrze?",
+  "myNote": "Moja treść",
+  "myMail": "Mój e-mail",
+  "time": "9:00",
+  "days": [
+   "1 dzień",
+   "2 dni",
+   "3 dni",
+   "4 dni",
+   "5 dni"
+  ],
+  "message": "Anno, jeśli od kilku dni nie masz ode mnie wieści, zadzwoń. Jeśli nie odbiorę, zajrzyj do mnie.",
+  "cap": {
+   "a1": "Nawet mieszkając samotnie,",
+   "a2": "dbam o siebie",
+   "a3": "Usługa „Sprawdzanie, co u mnie”",
+   "e1": "Jeśli nadal nie odpowiadasz,",
+   "f1": "Brak wieści do wybranego dnia?",
+   "f2": "Twoja wiadomość",
+   "f3": "trafi do wybranych osób",
+   "g1": "Jak zacząć",
+   "g2": "Tylko 4 kroki",
+   "h1": "Po ilu dniach?",
+   "i1": "Kogo powiadomić?",
+   "j1": "Co przekazać?",
+   "k1": "Sprawdź i zacznij!",
+   "b1": "Gdy wszystko jest jak zwykle,",
+   "b2": "nic nie jest wysyłane",
+   "c1": "Po dniu bez wieści",
+   "c2": "pytamy codziennie na Twoim telefonie",
+   "d1": "Dotknij [Wszystko dobrze],",
+   "d2": "a liczenie dni zacznie się od nowa",
+   "e2": "najpierw zapytamy Cię e-mailem",
+   "l1": "Od dziś czuwamy nad Tobą",
+   "h0": "Krok 1",
+   "i0": "Krok 2",
+   "j0": "Krok 3",
+   "k0": "Krok 4"
+  }
+ }
+}

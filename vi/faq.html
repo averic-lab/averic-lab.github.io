@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Khi tin báo bình an không đến — Anbu</title>
-<meta name="description" content="Những điều cần kiểm tra khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm.">
+<title>Câu hỏi thường gặp — Anbu</title>
+<meta name="description" content="Giải đáp về tin bình an đến muộn, thông báo Chú ý và Cảnh báo, số bước, yêu cầu giúp đỡ và vị trí, “Tự báo bình an”, đổi điện thoại, chi phí và đi nước ngoài.">
 <link rel="canonical" href="https://averic.co.kr/vi/faq.html">
   <link rel="alternate" hreflang="en" href="https://averic.co.kr/en/faq.html">
   <link rel="alternate" hreflang="ko" href="https://averic.co.kr/ko/faq.html">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://averic.co.kr/en/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anbu">
-<meta property="og:title" content="Khi tin báo bình an không đến — Anbu">
-<meta property="og:description" content="Những điều cần kiểm tra khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm.">
+<meta property="og:title" content="Câu hỏi thường gặp — Anbu">
+<meta property="og:description" content="Giải đáp về tin bình an đến muộn, thông báo Chú ý và Cảnh báo, số bước, yêu cầu giúp đỡ và vị trí, “Tự báo bình an”, đổi điện thoại, chi phí và đi nước ngoài.">
 <meta property="og:url" content="https://averic.co.kr/vi/faq.html">
 <meta property="og:image" content="https://averic.co.kr/og-image-2.png">
 <meta property="og:image:type" content="image/png">
@@ -39,8 +39,8 @@
 <meta property="og:image:alt" content="안부 · Anbu">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Khi tin báo bình an không đến — Anbu">
-<meta name="twitter:description" content="Những điều cần kiểm tra khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm.">
+<meta name="twitter:title" content="Câu hỏi thường gặp — Anbu">
+<meta name="twitter:description" content="Giải đáp về tin bình an đến muộn, thông báo Chú ý và Cảnh báo, số bước, yêu cầu giúp đỡ và vị trí, “Tự báo bình an”, đổi điện thoại, chi phí và đi nước ngoài.">
 <meta name="twitter:image" content="https://averic.co.kr/og-image-2.png">
 <meta name="twitter:image:alt" content="안부 · Anbu">
 <style>
@@ -187,188 +187,54 @@ a{color:inherit}
     padding:6px 12px;white-space:nowrap}
   .ctxbar #ctx-back .ctxtitle{-webkit-line-clamp:1}
 }
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-/* ── 여기부터 앱 화면 복제. 값은 앱 소스와 동일 — 임의로 바꾸지 말 것 ── */
-.device{width:373px;box-sizing:border-box;margin:0 auto;border:1px solid var(--line);
-  border-radius:26px;background:#F9F9F9;overflow:hidden;
-  box-shadow:0 10px 30px rgba(80,50,40,.10)}
-.appbar{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
-  background:#F9F9F9;font-family:var(--device)}
-.appbar svg{width:22px;height:22px;fill:#1A1C1C}
-.appbar .brand{font-size:18px;font-weight:700;color:#1A1C1C}
-.screen{font-family:var(--device);padding:0 27px 26px;background:#F9F9F9;line-height:normal}
-.gap-lg{height:16px}
-/* 경고 여백은 페이지가 아니라 위젯 자신이 갖는다 (AppSpacing.md = 12)
-   배터리는 아래, 걸음수·위치는 위 — 방향이 다르다 */
-.pad-top{padding-top:12px}
-.pad-bottom{padding-bottom:12px}
-
-.spot{border-radius:14px;transition:opacity .3s ease,filter .3s ease}
-.dimmed .spot:not(.on){opacity:.26;filter:grayscale(.75)}
-.spot.on{position:relative;z-index:2}
-.dimmed .spot.on .ring{position:relative}
-.dimmed .spot.on .ring::after{content:"";position:absolute;inset:-7px;
-  border-radius:16px;border:2px solid #00685E;pointer-events:none;
-  animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
-@media(prefers-reduced-motion:reduce){.dimmed .spot.on .ring::after{animation:none}
-  .modal{animation:none}}
-
-.hdr{font-size:20px;font-weight:600;line-height:1.4;color:#00685E;margin:0 0 8px}
-.warn-row{width:100%;min-height:48px;box-sizing:border-box;display:flex;
-  align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid;
-  font-size:12px;font-weight:600;line-height:1.33}
-.warn-row svg{flex:none;width:20px;height:20px}
-.warn-row .txt{flex:1}
-.w-batt{background:#FFF8E1;border-color:rgba(249,168,37,.4);color:#B75A00}
-.w-batt .ico{fill:#E65100}.w-batt .chev{fill:#B75A00}
-.w-perm{background:#FFEBEE;border-color:rgba(183,28,28,.3);color:#B71C1C}
-.w-perm .ico{fill:#B71C1C}
-
-.hero{position:relative;border-radius:16px;overflow:hidden;padding:16px 22px 20px;
-  background:linear-gradient(135deg,#123C63,#1D6FA5)}
-.hero .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .c1{width:132px;height:132px;right:-34px;top:-46px}
-.hero .c2{width:118px;height:118px;right:46px;bottom:-56px;background:rgba(255,255,255,.05)}
-.hero .top{position:relative;display:flex;align-items:center;gap:8px}
-.hero .kicker{flex:1;font-size:11px;font-weight:700;letter-spacing:1.4px;
-  color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero .cbtn{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);
-  border:1.2px solid rgba(255,255,255,.4);display:flex;align-items:center;
-  justify-content:center;flex:none}
-.hero .cbtn svg{width:20px;height:20px;fill:#fff}
-.hero .code{position:relative;margin-top:12px;font-size:42px;font-weight:800;
-  color:#fff;letter-spacing:3px;line-height:1.1;white-space:nowrap}
-
-.state{display:flex;border-radius:12px;overflow:hidden;background:#FFFFFF}
-.state .bar{width:5px;flex:none;background:#00685E}
-.state .in{flex:1;padding:16px;display:flex;align-items:center;gap:16px;min-width:0}
-.state .badge{width:28px;height:28px;border-radius:50%;background:#FDECEC;flex:none;
-  display:flex;align-items:center;justify-content:center}
-.state .badge svg{width:16px;height:16px;fill:#1A1C1C}
-.state .t{font-size:12px;line-height:1.33;color:#757575}
-.state .b{font-size:18px;line-height:1.44;font-weight:700;color:#00685E;margin-top:2px}
-
-.action{width:100%;box-sizing:border-box;min-height:68px;border-radius:12px;
-  display:flex;align-items:center;gap:12px;padding:12px;border:1px solid}
-.action .badge{width:40px;height:40px;border-radius:50%;flex:none;display:flex;
-  align-items:center;justify-content:center}
-.action .badge svg{width:24px;height:24px}
-.action .txt{flex:1;min-width:0}
-.action .lbl{font-size:18px;font-weight:700;line-height:1.44}
-.action .dsc{font-size:12px;font-weight:600;line-height:1.33;margin-top:2px}
-.action .chev{width:24px;height:24px;flex:none}
-.a-tonal{background:#E0F2F1;border-color:rgba(0,104,94,.28);color:#00685E}
-.a-tonal .badge{background:rgba(0,104,94,.12)}.a-tonal svg{fill:#00685E}
-.a-emg{background:linear-gradient(135deg,#6E2020,#C07878);border-color:#571818;color:#fff}
-.a-emg .badge{background:rgba(255,255,255,.9)}.a-emg .badge svg{fill:#8F3030}
-.a-emg .dsc{color:rgba(255,255,255,.85)}
-
-/* 휴면 다이얼로그 — 실제 앱처럼 화면 위에 겹친다.
-   배리어 rgba(0,0,0,.54) = Flutter 기본 Colors.black54
-   좌우 40 = AlertDialog 기본 insetPadding */
-.modal{position:absolute;inset:0;border-radius:26px;background:rgba(0,0,0,.54);
-  display:flex;align-items:center;justify-content:center;padding:24px 40px;
-  box-sizing:border-box;z-index:5;animation:fade .28s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal[hidden]{display:none}
-.dlg{width:100%;background:#fff;border-radius:16px;padding:24px 24px 8px;
-  font-family:var(--device);box-shadow:0 8px 28px rgba(0,0,0,.2);line-height:normal}
-.dlg-title{font-size:18px;font-weight:700;color:#1A1C1C;line-height:1.35;margin:0 0 16px}
-.dlg-title mark{background:none;color:#B71C1C;font-weight:700}
-.dlg-body{font-size:14px;color:#3F4948;line-height:1.5}
-.dlg-body p{margin:0 0 14px}.dlg-body p:last-child{margin:0}
-.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin:16px -12px 0;
-  padding-bottom:8px}
-.dlg-btn{font:inherit;font-size:14px;font-weight:500;color:#00685E;background:none;
-  border:0;padding:10px 12px;border-radius:8px;cursor:default}
-.dlg-btn[disabled]{opacity:1}
-
-[dir="rtl"] .warn-row,[dir="rtl"] .action{flex-direction:row-reverse}
-[dir="rtl"] .state{flex-direction:row-reverse}
-[dir="rtl"] .screen,[dir="rtl"] .appbar{text-align:right}
-[dir="rtl"] .dlg-actions{justify-content:flex-start}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;
   font-size:13px;color:var(--ink-mute)}
@@ -376,134 +242,102 @@ footer a{color:var(--ink-soft);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{margin-left:auto}
 [dir="rtl"] footer .copy{margin-left:0;margin-right:auto}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="/vi/">Anbu</a>
   <span class="lang-wrap"><button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-current">VI</span><svg class="caret" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4z"/></svg></button><div class="lang-menu" id="langMenu" role="menu" aria-hidden="true"><a href="/en/faq.html" class="lang-option" role="menuitem" data-lang="en"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">English</span></a><a href="/ko/faq.html" class="lang-option" role="menuitem" data-lang="ko"><span class="lang-flag" aria-hidden="true">🇰🇷</span><span class="lang-name">한국어</span></a><a href="/ja/faq.html" class="lang-option" role="menuitem" data-lang="ja"><span class="lang-flag" aria-hidden="true">🇯🇵</span><span class="lang-name">日本語</span></a><a href="/zh-CN/faq.html" class="lang-option" role="menuitem" data-lang="zh-CN"><span class="lang-flag" aria-hidden="true">🇨🇳</span><span class="lang-name">简体中文</span></a><a href="/zh-TW/faq.html" class="lang-option" role="menuitem" data-lang="zh-TW"><span class="lang-flag" aria-hidden="true">🇹🇼</span><span class="lang-name">繁體中文</span></a><a href="/de/faq.html" class="lang-option" role="menuitem" data-lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></a><a href="/fr/faq.html" class="lang-option" role="menuitem" data-lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></a><a href="/es/faq.html" class="lang-option" role="menuitem" data-lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-name">Español</span></a><a href="/it/faq.html" class="lang-option" role="menuitem" data-lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span></a><a href="/pt-BR/faq.html" class="lang-option" role="menuitem" data-lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span></a><a href="/ru/faq.html" class="lang-option" role="menuitem" data-lang="ru"><span class="lang-flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></a><a href="/nl/faq.html" class="lang-option" role="menuitem" data-lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-name">Nederlands</span></a><a href="/pl/faq.html" class="lang-option" role="menuitem" data-lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></a><a href="/tr/faq.html" class="lang-option" role="menuitem" data-lang="tr"><span class="lang-flag" aria-hidden="true">🇹🇷</span><span class="lang-name">Türkçe</span></a><a href="/vi/faq.html" class="lang-option active" role="menuitem" data-lang="vi"><span class="lang-flag" aria-hidden="true">🇻🇳</span><span class="lang-name">Tiếng Việt</span></a><a href="/th/faq.html" class="lang-option" role="menuitem" data-lang="th"><span class="lang-flag" aria-hidden="true">🇹🇭</span><span class="lang-name">ไทย</span></a><a href="/id/faq.html" class="lang-option" role="menuitem" data-lang="id"><span class="lang-flag" aria-hidden="true">🇮🇩</span><span class="lang-name">Bahasa Indonesia</span></a><a href="/sv/faq.html" class="lang-option" role="menuitem" data-lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-name">Svenska</span></a><a href="/hi/faq.html" class="lang-option" role="menuitem" data-lang="hi"><span class="lang-flag" aria-hidden="true">🇮🇳</span><span class="lang-name">हिन्दी</span></a><a href="/ar/faq.html" class="lang-option" role="menuitem" data-lang="ar"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">العربية</span></a></div></span>
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">Câu hỏi thường gặp</p>
-    <h1>Khi tin báo bình an không đến</h1>
-    <p class="lead">Đôi khi tin báo đến muộn, hoặc số bước và vị trí không được gửi kèm. Trong hầu hết trường hợp, chỉ cần <strong>bật một quyền trên điện thoại của người gửi</strong> là xong.</p>
+    <h1>Bạn muốn biết điều gì?</h1>
+    <p class="lead">Nhấn vào câu hỏi để xem câu trả lời. Cách kết nối lần đầu có trong <a href="/vi/guide.html">hướng dẫn sử dụng</a>, kèm video.</p>
+    <div class="fq-who">
+      <p class="fq-who-h">Trước hết, chúng tôi gọi hai người như sau</p>
+      <dl><div><dt>Người thân</dt><dd>Người <b>gửi</b> tin bình an. Điện thoại của người thân tự động báo bình an mỗi ngày. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại người thân”.</dd></div><div><dt>Người chăm sóc</dt><dd>Người <b>nhận</b> tin bình an của người thân. Không nhất thiết phải là người trong gia đình. Trong hướng dẫn sử dụng, đây là người dùng “Điện thoại của tôi”.</dd></div></dl>
+      <p>Một người có thể vừa là người chăm sóc vừa là người thân.</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main><section class="topic" id="battery" data-spot="battery"><h2>Tin báo đến muộn</h2><button class="show-me" type="button" data-show="battery" aria-expanded="false" data-open="Xem vị trí trên màn hình"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Xem vị trí trên màn hình</span></button><div class="qa"><p class="q">Điện thoại của tôi thường xuyên nhận thông báo “💗 Vui lòng báo bình an”. Có vẻ chỉ khi mở ứng dụng thì tin báo mới được gửi.</p><p class="q">Gia đình tôi nhận được cảnh báo <b>“Chú ý”</b> với nội dung <b>“Tin bình an theo lịch hôm nay vẫn chưa đến. Vui lòng tự kiểm tra trực tiếp.”</b></p><div class="a"><p>Để tiết kiệm pin, Android làm chậm hoặc dừng các ứng dụng ít dùng. Anbu chỉ chạy trong chốc lát mỗi ngày một lần vào khoảng giờ đã đặt để gửi tin báo, nên nếu bị hạn chế này, <strong>giờ đã đặt có thể bị bỏ lỡ và tin báo đến rất muộn.</strong> Thông báo ở trên xuất hiện trong những trường hợp như vậy.</p><p>Nếu <strong>quá hai giờ so với giờ đã đặt</strong> mà vẫn chưa có tin báo, gia đình sẽ nhận được cảnh báo ở trên. Điều này có thể xảy ra ngay cả khi người gửi hoàn toàn bình an và chỉ là việc gửi bị chậm.</p><p>Trên điện thoại của người gửi, hãy mở ứng dụng và xem phía trên màn hình có thông báo màu vàng <b>“Hãy bỏ giới hạn pin”</b> hay không. Chạm vào đó sẽ đi thẳng đến màn hình cài đặt; sau khi gỡ bỏ hạn chế một lần, thông báo sẽ biến mất.</p></div></div><div class="qa"><p class="q">Vì sao chỉ thông báo này có màu vàng?</p><div class="a"><p>Điều đó có nghĩa là tin báo chưa dừng hẳn, mà <strong>chỉ có thể bị chậm</strong>. Các thông báo màu đỏ cho biết một chức năng thực sự đang bị chặn.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Chạm vào thông báo màu vàng sẽ mở ngay cửa sổ này.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Bỏ giới hạn pin</p><div class="dlg-body"><p>Khi điện thoại chuyển sang chế độ tiết kiệm pin, tin bình an có thể đến người chăm sóc muộn hoặc không đến.</p><p>Chạm [Mở Cài đặt] bên dưới, rồi đặt "Pin" thành "Không giới hạn". Khi đó tin bình an sẽ đến ổn định hơn mỗi ngày, vào khoảng giờ đã hẹn.</p><p>※ Tên mục có thể hơi khác tùy hãng điện thoại.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Để sau</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Mở Cài đặt</button></div></div></div></div></section>
-<section class="topic" id="activity" data-spot="activity"><h2>Không thấy số bước</h2><button class="show-me" type="button" data-show="activity" aria-expanded="false" data-open="Xem vị trí trên màn hình"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Xem vị trí trên màn hình</span></button><div class="qa"><p class="q">Trên thẻ của người thân hiện <b>“Ẩn số bước”</b> thay cho số bước, và thông báo cũng không có số bước.</p><div class="a"><p>Điều này nghĩa là người gửi đã <strong>chọn không hiển thị số bước</strong>. Đây không phải lỗi quyền, nên cũng không có thông báo màu đỏ. Thay cho số bước, gia đình chỉ thấy mức hoạt động như <b>“Năng động”</b>.</p><p>Khi mới bắt đầu dùng ứng dụng, số bước chưa được chia sẻ. Để hiển thị số bước, trên điện thoại của người gửi hãy chạm <b>[Giờ · Hiển thị số bước]</b> rồi bật <b>“Cho người chăm sóc xem số bước”</b>. Không thể thay đổi từ điện thoại của gia đình.</p></div></div><div class="qa"><p class="q">Không thấy số bước của người thân. Thông báo “Hôm nay đã đi N bước” cũng không đến.</p><div class="a"><p>Tin bình an mỗi ngày được gửi kèm <strong>số bước của ngày hôm đó</strong> để gia đình biết đã vận động bao nhiêu. Nếu quyền bị tắt trên điện thoại của người gửi, <strong>tin bình an vẫn đến bình thường, chỉ thiếu số bước.</strong></p><p>Trên điện thoại đó, hãy mở ứng dụng và xem bên dưới mã an toàn có thông báo màu đỏ <b>“Quyền đếm bước đang bị tắt. Chạm vào đây để cho phép.”</b> hay không. Chạm vào đó sẽ yêu cầu cấp quyền lại.</p></div></div><div class="qa"><p class="q">Ngoài số bước còn xem gì khác không?</p><div class="a"><p>Chỉ số bước được gửi đi. Chúng tôi không kiểm tra đã đi những đâu hay đã dùng ứng dụng nào.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Chạm vào thông báo màu đỏ sẽ hiện <strong>yêu cầu cấp quyền của chính Android</strong>. Chỉ cần cho phép ở đó là xong.<br>Tuy nhiên, nếu trước đây đã từ chối nhiều lần, Android sẽ không hiện yêu cầu đó nữa. Khi ấy cửa sổ bên dưới sẽ xuất hiện thay thế.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Cần cấp quyền</p><div class="dlg-body"><p>Vui lòng cho phép "Hoạt động thể chất" (Chuyển động và Thể hình) trong cài đặt ứng dụng.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Hủy</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Mở Cài đặt</button></div></div></div></div></section>
-<section class="topic" id="location" data-spot="location"><h2>Yêu cầu khẩn cấp không kèm vị trí</h2><button class="show-me" type="button" data-show="location" aria-expanded="false" data-open="Xem vị trí trên màn hình"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Xem vị trí trên màn hình</span></button><div class="qa"><p class="q">Tôi nhận được yêu cầu trợ giúp khẩn cấp nhưng trên thông báo không có nút [🗺️ Xem vị trí].</p><div class="a"><p>Cần quyền vị trí <strong>để gửi kèm vị trí hiện tại</strong> khi nhấn nút khẩn cấp. Không có quyền này thì thông báo khẩn cấp vẫn đến với toàn bộ gia đình, nhưng nơi đang ở sẽ không được gửi kèm.</p><p>Trên điện thoại của người gửi, hãy mở ứng dụng và xem bên dưới nút [Tôi cần giúp đỡ] có thông báo màu đỏ hay không. Chạm vào đó sẽ yêu cầu cấp quyền lại.</p></div></div><div class="qa"><p class="q">Bình thường có theo dõi vị trí của tôi không?</p><div class="a"><p>Không. Bình thường chúng tôi hoàn toàn không thu thập vị trí. Chỉ khi nhấn [Tôi cần giúp đỡ], hoặc khi tự chạm vào thông báo báo bình an để gửi vị trí, vị trí <strong>tại đúng thời điểm đó được lấy một lần</strong> và chuyển đến gia đình; vị trí này sẽ bị xóa khỏi máy chủ vào nửa đêm của ngày hôm đó. Tuy nhiên, nếu bạn dùng dịch vụ “Tự báo bình an”, vị trí cuối cùng sẽ được mã hóa và lưu trong 30 ngày để đưa vào email gửi những người bạn chọn (trong lúc đang đếm số ngày không có tin bình an thì lưu cho đến khi đã liên hệ xong). Nếu gia đình chạm [Lưu vị trí này] trên bản đồ, chỉ vị trí cuối cùng đó được giữ lại trên điện thoại của họ.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Chạm vào thông báo màu đỏ sẽ hiện <strong>yêu cầu cấp quyền của chính Android</strong>. Chỉ cần cho phép ở đó là xong.<br>Tuy nhiên, nếu trước đây đã từ chối nhiều lần, Android sẽ không hiện yêu cầu đó nữa. Khi ấy cửa sổ bên dưới sẽ xuất hiện thay thế.</p><div class="pf-tabs"><button class="pf-tab" type="button" data-pf="0" aria-pressed="true">Android</button><button class="pf-tab" type="button" data-pf="1" aria-pressed="false">iPhone</button></div><div class="scrim"><div class="dlg"><p class="dlg-title">Cần quyền vị trí</p><div class="dlg-body"><div class="pf-body" data-pf="0"><p>Chọn "Quyền" → "Vị trí", sau đó chọn "Chỉ cho phép khi đang sử dụng ứng dụng".</p></div><div class="pf-body" data-pf="1" hidden><p>Tìm và chọn "Anbu", sau đó trong "Vị trí" chọn "Khi đang sử dụng ứng dụng".</p></div></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Hủy</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Mở Cài đặt</button></div></div></div></div></section>
-<section class="topic" id="etc"><h2>Khác</h2><div class="qa"><p class="q">Tôi đã chạm vào thông báo nhưng màn hình cài đặt không mở đúng.</p><div class="a"><p>Tên và vị trí của màn hình cài đặt hơi khác nhau tùy nhà sản xuất. Hãy mở ứng dụng Cài đặt, tìm <b>Anbu</b> và kiểm tra trực tiếp mục quyền.</p></div></div></section></main>
-
-    <aside class="sticky">
-      <div class="chips"><button class="chip" type="button" data-spot="all" aria-pressed="true">Toàn màn hình</button><button class="chip" type="button" data-spot="battery" aria-pressed="false">Tin báo đến muộn</button><button class="chip" type="button" data-spot="activity" aria-pressed="false">Không có số bước</button><button class="chip" type="button" data-spot="location" aria-pressed="false">Không có vị trí</button></div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">Để dễ giải thích, ba thông báo được đặt chung trên một màn hình. Trên thực tế, chúng chỉ xuất hiện từng cái một khi đúng trường hợp và sẽ biến mất sau khi xử lý xong.</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="Chủ đề"><li><a class="fq-link" href="#late">Tin bình an của người thân đến muộn hoặc không đến</a></li><li><a class="fq-link" href="#alerts">Thông báo Chú ý, Cảnh báo, Khẩn cấp gửi cho người chăm sóc</a></li><li><a class="fq-link" href="#steps">Số bước của người thân</a></li><li><a class="fq-link" href="#help">Yêu cầu giúp đỡ và vị trí của người thân</a></li><li><a class="fq-link" href="#selfcare">Dịch vụ “Tự báo bình an”</a></li><li><a class="fq-link" href="#phone">Kết nối người thân với người chăm sóc và đổi điện thoại</a></li><li><a class="fq-link" href="#fee">Chi phí và xóa tài khoản</a></li><li><a class="fq-link" href="#travel">Khi đi nước ngoài</a></li></ul>
+    <div>
+      <section class="fq-sec" id="late">
+        <h2>Tin bình an của người thân đến muộn hoặc không đến</h2>
+        <details class="fq" id="late-why"><summary>Đã quá giờ đã đặt mà chưa thấy tin bình an của người thân.</summary><div class="fq-a"><p>Điện thoại của người thân gửi tin bình an vào <b>khoảng</b> giờ đã đặt. Nếu điện thoại đang tiết kiệm pin thì có thể muộn hơn một chút.</p><p>Nếu quá giờ đã đặt <b>2 tiếng</b> mà vẫn chưa có, điện thoại của người chăm sóc sẽ nhận thông báo <b>Chú ý</b>. Khi đó, người chăm sóc hãy gọi điện cho người thân.</p><p>Nếu điện thoại của người thân tắt nguồn hoặc mất mạng, điện thoại không thể gửi tin bình an. Khi được bật và có mạng trở lại, điện thoại sẽ tự gửi.</p></div></details>
+        <details class="fq" id="late-tap"><summary>Điện thoại của người thân hiện thông báo “💗 Vui lòng báo bình an”.</summary><div class="fq-a"><p>Nghĩa là tin bình an hôm nay của người thân chưa đến được người chăm sóc. <b>Khi người thân nhấn vào thông báo này một lần</b>, điện thoại của người thân sẽ gửi ngay. Thông báo “💗 Chưa gửi được tin bình an” cũng vậy.</p><p>Nếu điện thoại của người thân đang mất mạng, hãy kết nối internet trước rồi nhấn vào thông báo.</p></div></details>
+        <details class="fq" id="late-close"><summary>Người thân có phải luôn mở ứng dụng Anbu không?</summary><div class="fq-a"><p>Không. Dù ứng dụng Anbu đã đóng, điện thoại của người thân vẫn tự động báo bình an mỗi ngày. Người thân không phải nhấn nút nào cả.</p><p>Tuy nhiên, trong hai trường hợp sau, điện thoại của người thân không thể tự gửi.</p><ul><li><b>Điện thoại Android</b>: người thân đã “buộc dừng” ứng dụng Anbu trong phần cài đặt điện thoại. Khi người thân mở lại ứng dụng Anbu, việc gửi sẽ tiếp tục.</li><li><b>iPhone</b>: người thân đã tắt thông báo của ứng dụng Anbu. Khi người thân bật lại thông báo, điện thoại sẽ tự gửi trở lại.</li></ul></div></details>
+        <details class="fq" id="late-battery"><summary>Điện thoại Android của người thân hiện dòng “Hãy bỏ giới hạn pin”.</summary><div class="fq-a"><p>Trên điện thoại của người thân, nhấn vào dòng này, nhấn [Mở Cài đặt] trong cửa sổ hiện ra rồi thay đổi theo hướng dẫn ở đó. Sau khi đổi xong, dòng này sẽ biến mất.</p><p>Làm vậy thì điện thoại của người thân báo bình an ổn định hơn, kể cả khi đang tiết kiệm pin. Tên các mục cài đặt có thể hơi khác nhau tùy điện thoại.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/vi/q-battery.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:21.9%;width:87.6%;height:27.3%"></i></span></div></details>
+        <details class="fq" id="late-time"><summary>Tôi muốn đổi giờ gửi tin bình an.</summary><div class="fq-a"><p>Chỉ đổi được trên <b>điện thoại của người thân</b>. Trên điện thoại của người thân, mở <b>Cài đặt → Xem mã an toàn của tôi</b> rồi nhấn <b>[Cài đặt giờ và hiển thị số bước]</b>. Có thể chọn giờ bất kỳ trước 10 giờ tối.</p><p>Điện thoại của người chăm sóc không đổi được giờ báo bình an của người thân.</p></div></details>
+      </section>
+      <section class="fq-sec" id="alerts">
+        <h2>Thông báo Chú ý, Cảnh báo, Khẩn cấp gửi cho người chăm sóc</h2>
+        <details class="fq" id="alert-levels"><summary>Thông báo Chú ý, Cảnh báo và Khẩn cấp khác nhau thế nào?</summary><div class="fq-a"><p>Nếu không có tin bình an của người thân, hoặc có tin nhưng không có ghi nhận vận động, và việc này kéo dài nhiều ngày, thông báo trên điện thoại của người chăm sóc sẽ tăng một mức mỗi ngày.</p><ul><li>Ngày đầu: <b>Chú ý</b></li><li>Ngày thứ hai: <b>Cảnh báo</b></li><li>Từ ngày thứ ba: <b>Khẩn cấp</b>. Người chăm sóc được báo mỗi ngày cho đến khi xác nhận người thân bình an.</li></ul><p>Nếu người thân tự nhấn [Tôi cần giúp đỡ], người chăm sóc sẽ nhận thông báo khẩn cấp ngay, bất kể ngày nào.</p></div></details>
+        <details class="fq" id="alert-inactive"><summary>Đã có tin bình an của người thân nhưng lại ghi là không có vận động.</summary><div class="fq-a"><p>Nghĩa là điện thoại của người thân đã gửi tin bình an, nhưng hôm đó không có ghi nhận người thân đi bộ hay dùng điện thoại. Điều này cũng có thể xảy ra khi người thân ra ngoài mà để điện thoại ở nhà. Người chăm sóc hãy liên lạc thử với người thân.</p></div></details>
+        <details class="fq" id="alert-clear"><summary>Người thân vẫn ổn mà điện thoại của người chăm sóc vẫn hiện Chú ý, Cảnh báo hoặc Khẩn cấp. Làm sao để hết?</summary><div class="fq-a"><p>Có ba cách để thẻ của người thân trên điện thoại của người chăm sóc trở lại bình thường. <b>Chỉ cần làm một cách</b>.</p><ul><li><b>Người thân</b> mở ứng dụng Anbu một lần trên điện thoại của mình.</li><li><b>Người chăm sóc</b> gọi điện hoặc đến thăm để biết chắc người thân bình an, rồi nhấn <b>[Xác nhận an toàn]</b> trên thẻ của người thân ở điện thoại của người chăm sóc. Nếu có nhiều người chăm sóc, những người khác cũng được báo là đã xác nhận.</li><li><b>Cũng có thể để nguyên như vậy.</b> Dù đang hiện Chú ý, Cảnh báo hay Khẩn cấp, nếu hôm sau tin bình an của người thân đến bình thường thì mọi thứ sẽ tự trở lại bình thường.</li></ul><p>Thông báo khẩn cấp do người thân nhấn [Tôi cần giúp đỡ] thì khác. Thông báo đó không mất đi chỉ vì người thân mở ứng dụng Anbu. Đừng chờ tin bình an tiếp theo: người chăm sóc hãy liên lạc ngay với người thân để xác nhận, rồi mới nhấn [Xác nhận an toàn].</p></div></details>
+        <details class="fq" id="alert-battery"><summary>Khi nào có thông báo điện thoại của người thân sắp hết pin?</summary><div class="fq-a"><p>Khi điện thoại của người thân gửi tin bình an mà pin dưới 20%, người chăm sóc sẽ được báo.</p><p>Nếu sau đó tin bình an bị gián đoạn, ngày đầu người chăm sóc được báo rằng điện thoại của người thân có lẽ đã hết pin và tắt nguồn. Nếu hôm sau vẫn không có tin, người chăm sóc sẽ nhận thông báo <b>Chú ý</b>.</p></div></details>
+        <details class="fq" id="alert-dnd"><summary>Tôi là người chăm sóc và không muốn nhận thông báo ban đêm.</summary><div class="fq-a"><p>Trên điện thoại của người chăm sóc, mở <b>Cài đặt → Thông báo</b> rồi bật <b>[Giờ không làm phiền]</b>. Trong khoảng giờ đã đặt, điện thoại của người chăm sóc không đổ chuông, và các thông báo đến trong lúc đó có thể xem ở màn hình [Thông báo].</p><p><b>Thông báo khẩn cấp vẫn đổ chuông trong giờ không làm phiền.</b></p><p>Danh sách ở màn hình [Thông báo] trên điện thoại của người chăm sóc được xóa vào nửa đêm mỗi ngày.</p></div></details>
+      </section>
+      <section class="fq-sec" id="steps">
+        <h2>Số bước của người thân</h2>
+        <details class="fq" id="steps-private"><summary>Điện thoại của người chăm sóc hiện “Ẩn số bước” thay cho số bước của người thân.</summary><div class="fq-a"><p>Nghĩa là người thân đang chọn không cho người chăm sóc xem số bước. Lúc đầu ai cũng ở chế độ ẩn, và người chăm sóc chỉ thấy mức vận động như “Năng động”.</p><p><b>Chỉ người thân</b> mới quyết định được có cho xem số bước hay không. Trên điện thoại của người thân, nhấn <b>[Cài đặt giờ và hiển thị số bước]</b> rồi bật <b>“Cho người chăm sóc xem số bước”</b>, số bước sẽ hiện trên điện thoại của người chăm sóc.</p></div></details>
+        <details class="fq" id="steps-missing"><summary>Người thân đã cho xem số bước nhưng điện thoại của người chăm sóc không hiện.</summary><div class="fq-a"><p>Có thể quyền truy cập số bước đang tắt trên điện thoại của người thân. Trên điện thoại của người thân, hãy mở <b>Cài đặt → Xem mã an toàn của tôi</b>. Nếu có dòng chữ đỏ bên dưới mã an toàn, hãy nhấn vào đó và cho phép truy cập số bước.</p><p>Dù quyền này đang tắt, tin bình an của người thân vẫn đến được người chăm sóc.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/vi/q-steps.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:39.3%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="steps-less"><summary>Số bước trong thông báo ít hơn số bước người thân thật sự đã đi.</summary><div class="fq-a"><p>Thông báo gửi cho người chăm sóc ghi số bước của người thân từ 0 giờ hôm đó <b>đến lúc điện thoại của người thân gửi tin bình an</b>. Số bước đi sau đó không nằm trong thông báo này.</p></div></details>
+        <details class="fq" id="steps-what"><summary>Người chăm sóc xem được những gì về người thân?</summary><div class="fq-a"><p>Người chăm sóc xem được mức vận động của người thân, lượng pin điện thoại của người thân và lần cuối xác nhận bình an. Nếu người thân cho xem số bước thì thấy cả số bước.</p><p>Người chăm sóc không thấy người thân đã dùng ứng dụng nào, liên lạc với ai hay đã đi đâu.</p></div></details>
+      </section>
+      <section class="fq-sec" id="help">
+        <h2>Yêu cầu giúp đỡ và vị trí của người thân</h2>
+        <details class="fq" id="help-press"><summary>Khi người thân nhấn [Tôi cần giúp đỡ] thì chuyện gì xảy ra?</summary><div class="fq-a"><p>Điện thoại của người thân sẽ hỏi lại một lần nữa có thật sự muốn gửi không. Khi người thân đồng ý, <b>tất cả người chăm sóc</b> đang dùng thử miễn phí hoặc đang đăng ký sẽ nhận thông báo khẩn cấp kèm vị trí hiện tại của người thân. Người thân cũng có thể viết thêm một lời nhắn ngắn.</p><p>Nếu người thân cũng đã thêm người sẽ được liên hệ trong “Tự báo bình an”, người thân có thể chọn gửi cho người chăm sóc hay cho những người đó. Những người đó sẽ nhận qua email.</p><p><b>Anbu không phải dịch vụ cấp cứu và không tự động gọi cấp cứu.</b> Khi nguy cấp, người thân hoặc người chăm sóc hãy trực tiếp gọi số khẩn cấp tại địa phương.</p></div></details>
+        <details class="fq" id="help-off"><summary>Nút [Tôi cần giúp đỡ] trên điện thoại của người thân không nhấn được.</summary><div class="fq-a"><p>Nghĩa là hiện không có người chăm sóc nào nhận được yêu cầu giúp đỡ của người thân. Có thể chưa có người chăm sóc nào được kết nối, hoặc thời gian dùng thử hay gói đăng ký của tất cả người chăm sóc đã hết.</p><p>Nếu người thân cũng dùng “Tự báo bình an” và đã thêm người sẽ được liên hệ, ở vị trí đó sẽ có nút <b>[Gửi lời nhắn đã lưu]</b>. Khi người thân nhấn nút này, những người đó sẽ nhận được email.</p></div></details>
+        <details class="fq" id="help-noloc"><summary>Thông báo khẩn cấp mà người chăm sóc nhận được không có nút [🗺️ Xem vị trí].</summary><div class="fq-a"><p>Nếu quyền vị trí của ứng dụng Anbu đang tắt trên điện thoại của người thân, người chăm sóc chỉ nhận được thông báo khẩn cấp, không có vị trí của người thân.</p><p>Trên điện thoại của người thân, hãy xem bên dưới nút [Tôi cần giúp đỡ]. Nếu có dòng chữ đỏ, hãy nhấn vào đó và cho phép truy cập vị trí.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/vi/q-location.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:64.0%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="help-share"><summary>Tôi là người thân. Không có gì gấp nhưng tôi muốn cho người chăm sóc biết mình đang ở đâu.</summary><div class="fq-a"><p>Khi tin bình an của người thân đến được người chăm sóc, <b>điện thoại của người thân</b> sẽ hiện thông báo “✅ Đã gửi tin bình an”. Khi người thân <b>nhấn giữ hoặc mở rộng</b> thông báo đó, nút <b>[📍 Gửi vị trí]</b> sẽ hiện ra. Nhấn nút này thì vị trí hiện tại của người thân được gửi một lần cho người chăm sóc.</p></div></details>
+        <details class="fq" id="help-always"><summary>Những lúc khác, Anbu có theo dõi vị trí của người thân không?</summary><div class="fq-a"><p>Không. Anbu chỉ lấy vị trí của người thân một lần khi người thân yêu cầu giúp đỡ hoặc tự gửi vị trí.</p><p>Vị trí người thân đã gửi sẽ bị xóa khỏi máy chủ sau nửa đêm. Tuy nhiên, nếu người chăm sóc nhấn [Lưu vị trí này] trên bản đồ, một vị trí gần nhất của người thân sẽ được giữ lại trên điện thoại của người chăm sóc đó.</p><p>Nếu người thân cũng dùng “Tự báo bình an”, vị trí gần nhất người thân đã gửi được mã hóa và lưu trên máy chủ 30 ngày để đưa vào email gửi người sẽ được liên hệ. Trong lúc chưa có tin của người thân, vị trí này được giữ quá 30 ngày, cho đến khi email đó được gửi đi.</p></div></details>
+      </section>
+      <section class="fq-sec" id="selfcare">
+        <h2>Dịch vụ “Tự báo bình an”</h2>
+        <p class="fq-sec-p">Ở đây, <b>bạn</b> là người dùng dịch vụ này. <b>Người sẽ được liên hệ</b> là những người bạn đã chọn trước để nhận email khi không có tin của bạn.</p>
+        <p class="fq-sec-p fq-since">Dùng được từ phiên bản ứng dụng <b>2.0.0</b>.</p>
+        <details class="fq" id="care-diff"><summary>Dịch vụ này khác gì với việc kết nối với người chăm sóc?</summary><div class="fq-a"><p>Khi kết nối với người chăm sóc, tin bình an của bạn được gửi cho người chăm sóc <b>mỗi ngày</b>. Người chăm sóc cũng phải cài ứng dụng Anbu.</p><p>“Tự báo bình an” ngày thường không báo cho ai cả. Email chỉ được gửi đến người sẽ được liên hệ <b>khi đến ngày bạn chọn mà vẫn không có tin của bạn</b>. Bạn có thể dùng cả hai cùng lúc.</p></div></details>
+        <details class="fq" id="care-contact"><summary>Người sẽ được liên hệ có phải cài Anbu không?</summary><div class="fq-a"><p>Không. Họ chỉ cần có địa chỉ email. Khi bạn thêm họ, không có gì được gửi đến họ.</p><p>Nếu sau này có người nhận email và không muốn nhận nữa, họ có thể chọn ngừng nhận ở cuối email. Ứng dụng Anbu của bạn sẽ hiện điều đó, khi ấy bạn hãy chọn người khác.</p></div></details>
+        <details class="fq" id="care-false"><summary>Tôi lo email sẽ được gửi đến người sẽ được liên hệ dù tôi vẫn ổn.</summary><div class="fq-a"><p>Trước khi gửi email cho người sẽ được liên hệ, Anbu <b>hỏi bạn trước</b>: mỗi ngày bằng thông báo trên điện thoại, và cả qua email. Nếu bạn dùng điện thoại như thường ngày hoặc nhấn [Tôi ổn] trong thông báo, sẽ không có email nào được gửi và số ngày được đếm lại từ đầu.</p><p>Khi không dùng được điện thoại vì đi xa hoặc nằm viện, hãy chọn trước <b>[Tạm dừng]</b>. Trên điện thoại của bạn, mục này nằm ở màn hình <b>Kết nối</b>, trong nút chỉnh sửa trên thẻ của chính bạn.</p></div></details>
+        <details class="fq" id="care-mail"><summary>Tôi muốn kiểm tra email gửi người sẽ được liên hệ có hoạt động không.</summary><div class="fq-a"><p>Ở màn hình <b>Kết nối</b> trên điện thoại của bạn, nhấn nút chỉnh sửa trên thẻ của chính bạn rồi nhấn <b>[Gửi email thử cho tôi]</b>. Email giống hệt email họ sẽ nhận được gửi đến <b>email của chính bạn</b>. Họ không nhận được gì.</p><p>Nếu không thấy trong hộp thư đến, hãy xem cả thư mục thư rác.</p></div></details>
+        <details class="fq" id="care-emergency"><summary>Khi tôi đột ngột gặp nguy cấp, dịch vụ này có giúp được không?</summary><div class="fq-a"><p>Không. “Tự báo bình an” báo cho người bạn đã chọn khi nhiều ngày liền không có tin của bạn, nên không phù hợp với tình huống nguy cấp. Đây không phải dịch vụ cấp cứu và không tự động gọi cấp cứu. Khi nguy cấp, hãy trực tiếp gọi số khẩn cấp tại địa phương.</p></div></details>
+      </section>
+      <section class="fq-sec" id="phone">
+        <h2>Kết nối người thân với người chăm sóc và đổi điện thoại</h2>
+        <details class="fq" id="phone-code"><summary>Đã nhập mã an toàn của người thân vào điện thoại của người chăm sóc nhưng không kết nối được.</summary><div class="fq-a"><p>Người chăm sóc hãy kiểm tra những điều sau.</p><ul><li>Nếu người thân đã xóa mã an toàn rồi tạo lại, người chăm sóc phải nhập <b>mã mới</b> của người thân.</li><li>Nếu nhập mã do người chăm sóc tự tạo trên điện thoại của mình thì sẽ không kết nối được.</li><li>Một người chăm sóc có thể kết nối tối đa <b>5</b> người thân. Nếu người chăm sóc dùng “Tự báo bình an”, chính người đó cũng được tính là một người.</li></ul></div></details>
+        <details class="fq" id="phone-re"><summary>Nếu xóa Anbu rồi cài lại thì có phải làm lại từ đầu không?</summary><div class="fq-a"><p>Không. Nếu cài lại trên cùng điện thoại, mọi thứ sẽ trở lại như trước.</p><ul><li><b>Điện thoại của người thân</b>: mã an toàn và kết nối với người chăm sóc được giữ nguyên.</li><li><b>Điện thoại của người chăm sóc</b>: kết nối với người thân và gói đăng ký được giữ nguyên. Tuy nhiên, người chăm sóc cần nhập lại tên gọi và số điện thoại của người thân ở màn hình <b>Kết nối</b>.</li></ul></div></details>
+        <details class="fq" id="phone-new"><summary>Tôi đã đổi điện thoại mới.</summary><div class="fq-a"><ul><li><b>Nếu người thân đổi điện thoại</b>: người thân tạo mã an toàn mới trên điện thoại mới, và người chăm sóc nhập mã đó vào điện thoại của mình để kết nối lại. Người chăm sóc hãy ngắt kết nối cũ của người thân ở màn hình <b>Kết nối</b>. Nếu không, người chăm sóc sẽ tiếp tục nhận thông báo là không có tin bình an của người thân.</li><li><b>Nếu người chăm sóc đổi điện thoại</b>: người chăm sóc nhập lại mã an toàn của người thân trên điện thoại mới. Gói đăng ký được tiếp tục khi người chăm sóc nhấn [Khôi phục giao dịch mua] trên điện thoại mới với cùng tài khoản cửa hàng như trước. Không thể chuyển gói đăng ký giữa Android và iPhone.</li><li><b>Nếu người dùng “Tự báo bình an” đổi điện thoại</b>: hãy ngừng dịch vụ trên điện thoại cũ trước, rồi thiết lập lại dịch vụ trên điện thoại mới. Nếu để nguyên trên điện thoại cũ, email có thể được gửi đến người sẽ được liên hệ.</li></ul></div></details>
+        <details class="fq" id="phone-unlink"><summary>Tôi muốn ngắt kết nối giữa người thân và người chăm sóc.</summary><div class="fq-a"><ul><li><b>Khi người chăm sóc ngắt</b>: mở màn hình <b>Kết nối</b> trên điện thoại của người chăm sóc và chỉ ngắt kết nối với người thân đó.</li><li><b>Khi người thân ngắt</b>: trên điện thoại của người thân, mở <b>Cài đặt → Xem mã an toàn của tôi</b> rồi nhấn [Xóa mã an toàn]. Kết nối với tất cả người chăm sóc sẽ bị ngắt, và họ được báo là kết nối đã bị ngắt.</li></ul></div></details>
+      </section>
+      <section class="fq-sec" id="fee">
+        <h2>Chi phí và xóa tài khoản</h2>
+        <details class="fq" id="fee-how"><summary>Ai là người trả phí?</summary><div class="fq-a"><ul><li><b>Người thân</b>: miễn phí. Báo bình an cho người chăm sóc không tốn tiền.</li><li><b>Người chăm sóc</b> và <b>người dùng “Tự báo bình an”</b>: miễn phí 3 tháng, sau đó 9,99 USD mỗi năm. Một người dùng cả hai cũng chỉ cần một gói đăng ký. Số tiền chính xác được hiển thị trên cửa hàng.</li></ul><p>Khi hết thời gian dùng thử, <b>không có khoản tiền nào tự động bị trừ.</b> Ai muốn dùng tiếp phải tự đăng ký trong ứng dụng Anbu.</p></div></details>
+        <details class="fq" id="fee-end"><summary>Khi thời gian dùng thử hoặc gói đăng ký của người chăm sóc hết thì sao?</summary><div class="fq-a"><p>Điện thoại của người chăm sóc đó không còn nhận thông báo về tin bình an của người thân. <b>Dù người thân nhấn [Tôi cần giúp đỡ], người chăm sóc đó cũng không nhận được thông báo.</b> Nếu người chăm sóc đó cũng đang dùng “Tự báo bình an” thì dịch vụ đó cũng dừng. Khi đăng ký lại, tất cả sẽ tiếp tục.</p><p>Điện thoại của người thân vẫn báo bình an mỗi ngày, không phụ thuộc vào gói đăng ký của người chăm sóc.</p></div></details>
+        <details class="fq" id="fee-stop"><summary>Tôi muốn hủy gói đăng ký hoặc xóa tài khoản.</summary><div class="fq-a"><p><b>Hủy gói đăng ký</b>: người đã đăng ký nhấn <b>Cài đặt → Quản lý gói đăng ký</b> trên điện thoại của mình để mở cửa hàng. Việc hủy được thực hiện ở cửa hàng. Xóa ứng dụng hoặc tài khoản <b>không hủy gói đăng ký</b>, vì vậy hãy hủy gói trước.</p><p><b>Xóa tài khoản</b>: người muốn xóa thực hiện ở màn hình <b>Cài đặt</b> trên điện thoại của mình. Tài khoản và toàn bộ dữ liệu của người đó bị xóa, và khi đăng ký lại sẽ không có thêm thời gian dùng thử.</p></div></details>
+        <details class="fq" id="fee-info"><summary>Có phải nhập tên hay số điện thoại vào Anbu không?</summary><div class="fq-a"><p>Không. Cả người thân lẫn người chăm sóc đều không cần đăng ký thành viên, chỉ kết nối bằng mã an toàn.</p><p>Tên gọi mà người chăm sóc đặt cho người thân cũng được lưu trên máy chủ để hiện trong thông báo. Số điện thoại của người thân do người chăm sóc nhập không được gửi lên máy chủ mà chỉ lưu trên điện thoại của người chăm sóc.</p><p>Người dùng “Tự báo bình an” nhập email, biệt danh và lời nhắn cho người sẽ được liên hệ. Nội dung này được mã hóa khi lưu trên máy chủ.</p></div></details>
+      </section>
+      <section class="fq-sec" id="travel">
+        <h2>Khi đi nước ngoài</h2>
+        <details class="fq" id="travel-arrive"><summary>Người thân đi nước ngoài thì cần làm gì?</summary><div class="fq-a"><p>Khi đến nơi, người thân hãy <b>mở ứng dụng Anbu một lần trên điện thoại của mình.</b> Sau đó tin bình an sẽ theo giờ địa phương. Khi về nhà, người thân cũng hãy mở một lần như vậy.</p><p>Nếu người thân không mở, một hai ngày đầu tin bình an vẫn được chờ theo giờ của nước xuất phát. Vì vậy người chăm sóc có thể nhận thông báo <b>Chú ý</b> dù người thân vẫn bình an. Khi điện thoại của người thân gửi tin bình an đầu tiên theo giờ địa phương, mọi thứ sẽ tự trở lại bình thường.</p></div></details>
+        <details class="fq" id="travel-time"><summary>Người thân có phải đặt lại giờ ở nơi đến không?</summary><div class="fq-a"><p>Không. Nếu đã đặt 6 giờ tối thì ở nơi đến, điện thoại của người thân cũng gửi vào khoảng 6 giờ tối theo giờ địa phương.</p></div></details>
+        <details class="fq" id="travel-dnd"><summary>Người chăm sóc đi nước ngoài thì cần làm gì?</summary><div class="fq-a"><p>Nếu người chăm sóc đã đặt giờ không làm phiền, khi đến nơi hãy <b>mở ứng dụng Anbu một lần trên điện thoại của người chăm sóc.</b> Khi đó giờ không làm phiền sẽ theo giờ địa phương. Nếu không mở, điện thoại có thể đổ chuông giữa đêm ở nơi đến.</p></div></details>
+      </section>
+      <div class="fq-end"><p>Bạn chưa tìm thấy câu trả lời?</p><p>Hãy xem <a href="/vi/guide.html">hướng dẫn sử dụng</a> hoặc <a href="/vi/#contactForm">liên hệ với chúng tôi</a>.</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  <section class="topic travel" id="travel"><h2>Khi bạn đi du lịch nước ngoài</h2><div class="qa"><p class="q">Sau khi đến nước ngoài, gia đình tôi nhận được cảnh báo “Chú ý”.</p><div class="a"><p>Tin báo được gửi theo <strong>giờ địa phương</strong> hiển thị trên điện thoại. Nhưng trong một hai ngày đầu sau khi đến một nước khác, giờ mới chưa được chuyển đi, nên tin báo vẫn được chờ theo giờ của nước bạn vừa rời đi. Do chênh lệch múi giờ, <strong>trông như thể tin báo chưa đến</strong>: gia đình có thể nhận được cảnh báo, và điện thoại của chính bạn cũng có thể hiện lời nhắc vào lúc nửa đêm.</p><p>Bạn vẫn bình an, chỉ có giờ bị lệch. Khi tin báo đầu tiên được gửi theo giờ địa phương, mọi thứ sẽ tự trở lại bình thường.</p></div></div><div class="qa"><p class="q">Tôi có thể ngăn điều này trước không?</p><div class="a"><p>Sau khi đến nơi, <strong>hãy mở ứng dụng Anbu một lần.</strong> Ngay khi bạn mở, giờ mới được chuyển đi và từ đó tin báo sẽ theo giờ địa phương. Khi trở về, bạn cũng hãy mở một lần như vậy.</p><p>Nếu bạn đã đặt giờ Không làm phiền, khi đến nơi bạn cũng hãy mở ứng dụng một lần. Nhờ vậy, khoảng thời gian bạn chọn không nhận cảnh báo (ví dụ từ 22:00 đến 7:00) sẽ được điều chỉnh theo giờ địa phương. Nếu không mở, giờ của nước bạn đã rời đi vẫn được áp dụng, nên cảnh báo có thể reo lúc nửa đêm hoặc im lặng vào ban ngày.</p></div></div><div class="qa"><p class="q">Khi đi du lịch, tôi có cần đổi giờ gửi tin báo không?</p><div class="a"><p>Không. Giờ đã đặt được áp dụng <strong>theo nơi bạn đang ở</strong>. Nếu bạn đặt 18:00 thì khi đi du lịch, tin báo cũng được gửi vào khoảng 18:00 giờ địa phương.</p></div></div></section>
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="/vi/">Trang chủ</a>
+  <a href="/vi/guide.html">Hướng dẫn sử dụng</a>
   <a href="/vi/privacy-policy.html">Chính sách bảo mật</a>
   <a href="/vi/terms-of-service.html">Điều khoản dịch vụ</a>
   <span class="copy">© 2026 Averic Lab. All rights reserved.</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">Quay lại phần giải thích</span>
-  </button>
-</div>
-
 <script>
 // ----- 언어 드롭다운 -----
 // 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
@@ -546,160 +380,16 @@ footer .copy{margin-left:auto}
     });
   });
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {"stability_battery_warning_short": "Hãy bỏ giới hạn pin", "gs_activity_permission_denied_warning": "Quyền đếm bước đang bị tắt. Chạm vào đây để cho phép.", "location_permission_warning": "Vị trí sẽ không được gửi khi bạn yêu cầu trợ giúp. Chạm để cho phép.", "permission_hibernation_title": "Hãy tắt tính năng tự động xóa quyền", "permission_hibernation_highlight": "tự động xóa quyền", "permission_hibernation_message": "Android tự động xóa quyền của các ứng dụng bạn không sử dụng trong thời gian dài. Anbu thường hoạt động mà không cần bạn mở, nên tính năng này có thể khiến quyền biến mất sau một thời gian và làm ngưng việc gửi tín hiệu bình an.\n\nNhấn [Mở cài đặt] bên dưới — màn hình công tắc tương ứng sẽ xuất hiện trực tiếp. Hãy tắt công tắc.\n\n※ Cách hiển thị có thể khác nhau tùy theo nhà sản xuất thiết bị.", "permission_hibernation_go_to_settings": "Mở Cài đặt", "common_later": "Để sau", "app_name": "Anbu", "subject_home_share_title": "Chia sẻ mã an toàn của bạn", "subject_home_check_title_last": "Tin bình an gần nhất", "subject_home_check_body_reported": "Đã gửi lúc @time", "heartbeat_schedule_change": "Đổi giờ", "heartbeat_daily_time": "Mỗi ngày lúc @time", "schedule_row_subtitle": "Giờ · Hiển thị số bước", "subject_home_report_button": "Báo bình an ngay", "subject_home_report_desc": "Cho người chăm sóc biết không cần lo lắng", "subject_home_emergency_button": "Tôi cần giúp đỡ", "subject_home_emergency_desc": "Báo tình huống khẩn cấp cho người chăm sóc", "saved_location_save_button": "Lưu vị trí này", "notifications_level_caution": "Chú ý", "noti_caution_missing_body": "Tin bình an theo lịch hôm nay vẫn chưa đến. Vui lòng tự kiểm tra trực tiếp.", "notifications_view_location": "🗺️ Xem vị trí", "stability_battery_dialog_title": "Bỏ giới hạn pin", "stability_battery_dialog_message": "Khi điện thoại chuyển sang chế độ tiết kiệm pin, tin bình an có thể đến người chăm sóc muộn hoặc không đến.\n\nChạm [Mở Cài đặt] bên dưới, rồi đặt \"Pin\" thành \"Không giới hạn\". Khi đó tin bình an sẽ đến ổn định hơn mỗi ngày, vào khoảng giờ đã hẹn.\n\n※ Tên mục có thể hơi khác tùy hãng điện thoại.", "gs_activity_permission_settings_title": "Cần cấp quyền", "gs_activity_permission_settings_body": "Vui lòng cho phép \"Hoạt động thể chất\" (Chuyển động và Thể hình) trong cài đặt ứng dụng.", "gs_activity_permission_settings_go": "Mở Cài đặt", "location_permission_settings_title": "Cần quyền vị trí", "location_permission_settings_body_android": "Chọn \"Quyền\" → \"Vị trí\", sau đó chọn \"Chỉ cho phép khi đang sử dụng ứng dụng\".", "location_permission_settings_body_ios": "Tìm và chọn \"Anbu\", sau đó trong \"Vị trí\" chọn \"Khi đang sử dụng ứng dụng\".", "common_cancel": "Hủy", "settings_title": "Cài đặt", "gs_enable_button": "Tạo mã an toàn của tôi", "gs_enable_button_desc": "Gia đình cũng có thể nhận tin bình an của bạn", "settings_subscription_service": "Gói đăng ký và dịch vụ", "settings_current_membership": "Gói hiện tại", "settings_free_trial": "Đang dùng thử miễn phí", "subscription_subscribe": "Đăng ký gói", "subscription_restore": "Khôi phục giao dịch mua", "settings_notification": "Thông báo", "settings_terms_section": "Điều khoản", "settings_privacy_policy": "Chính sách quyền riêng tư", "settings_terms": "Điều khoản sử dụng", "gs_enable_dialog_title": "Tạo mã an toàn của tôi", "gs_enable_dialog_body": "Một mã an toàn sẽ được tạo. Hãy gửi \"mã an toàn\" của bạn cho những người chăm sóc khác.", "gs_enable_confirm": "Tạo", "gs_enable_dialog_ios_warning_title": "⚠ Cách gửi tín hiệu bình an của bạn", "gs_enable_dialog_ios_warning_body": "\"Thông báo đẩy bình an\" sẽ hiển thị mỗi ngày vào thời điểm đã định. Bạn phải chạm vào thông báo hoặc tự mở ứng dụng quanh thời điểm đó để tín hiệu bình an được gửi đi. Nếu bạn không mở ứng dụng, người bảo vệ của bạn có thể nhận được cảnh báo bỏ lỡ kiểm tra.", "gs_enable_dialog_ios_confirm": "Đã hiểu, kích hoạt", "subject_home_code_copied": "Đã sao chép mã", "add_subject_title": "Thêm người thân", "add_subject_button": "Thêm người thân", "add_subject_guide_title": "Nhập mã riêng và tên gọi của người bạn muốn kết nối.", "add_subject_guide_subtitle": "Sau khi kết nối, mỗi ngày bạn sẽ thấy tin bình an và mức hoạt động của người đó.", "add_subject_code_label": "Mã riêng (7 ký tự)", "add_subject_code_info": "Mã riêng hiển thị trong ứng dụng của người thân.", "add_subject_alias_label": "Tên gọi", "add_subject_alias_hint": "VD: Mẹ, Bố", "add_subject_phone_label": "Số điện thoại (không bắt buộc)", "add_subject_phone_hint": "0912345678", "add_subject_phone_info": "Nếu nhập số, nút gọi sẽ gọi thẳng số này. Nếu để trống, bạn sẽ chọn liên hệ trong danh bạ.", "add_subject_connect": "Kết nối", "guardian_today_summary": "Tóm tắt hôm nay", "guardian_checking_subjects": "Đang theo dõi bình an\ncủa @count người.", "guardian_subject_list": "Danh sách người thân", "guardian_status_normal": "Bình an", "guardian_status_caution": "Chú ý", "guardian_status_confirmed": "✅ Bình an", "guardian_safety_needed": "Cần kiểm tra", "guardian_call_now": "Gọi ngay", "guardian_confirm_safety": "Xác nhận an toàn", "guardian_last_check_hours": "Lần cuối: @hours giờ trước", "guardian_activity_prefix": "Mức hoạt động", "guardian_activity_active": "Năng động", "guardian_steps_private": "Ẩn số bước", "share_steps_title": "Cho người chăm sóc xem số bước", "guardian_chart_y_axis_steps": "Số bước", "guardian_chart_x_axis_last_7_days": "7 ngày qua", "subject_home_emergency_confirm_title": "Yêu cầu trợ giúp khẩn cấp", "subject_home_emergency_confirm_body": "Cảnh báo khẩn cấp sẽ được gửi cho tất cả người chăm sóc,\nkèm vị trí hiện tại của bạn.\nBạn có chắc muốn yêu cầu trợ giúp?", "subject_home_emergency_confirm_send": "Gửi yêu cầu trợ giúp", "emergency_message_hint": "Thêm lời nhắn (không bắt buộc)", "noti_emergency_body": "Người thân của bạn đã yêu cầu trợ giúp. Vui lòng kiểm tra ngay.", "emergency_map_title": "Vị trí khẩn cấp", "emergency_map_subject_label": "Người thân", "emergency_map_accuracy_label": "Độ chính xác", "emergency_map_open_external": "Mở bằng ứng dụng bản đồ", "notifications_title": "Thông báo", "notifications_level_health": "Bình thường", "notifications_level_info": "Thông tin", "notifications_level_warning": "Cảnh báo", "notifications_level_urgent": "Khẩn cấp", "noti_auto_report_body": "Đã nhận tin bình an của người thân bạn như thường lệ.", "noti_warning_body": "Đã nhiều ngày liên tiếp không nhận được tin bình an. Bạn cần tự kiểm tra trực tiếp.", "noti_urgent_body": "Đã @days ngày không có tin bình an. Vui lòng kiểm tra ngay.", "noti_steps_body": "Hôm nay đã đi @steps bước.", "connection_title": "Quản lý kết nối", "connection_connected_subjects": "Người thân đã kết nối", "connection_managed_count_value": "@current / @max", "connection_heartbeat_schedule": "Mỗi ngày lúc @time", "nav_home": "Trang chủ", "nav_connection": "Kết nối", "nav_notification": "Thông báo", "nav_settings": "Cài đặt"};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
+  addEventListener('hashchange', open); open();
+})();
 </script>
 </body>
 </html>

@@ -1,69 +1,167 @@
 {
-  "lang_name": "Nederlands",
-  "meta_title": "Verbinden met familie via de veiligheidscode — Anbu",
-  "meta_desc": "Stap voor stap langs de echte app-schermen: een veiligheidscode maken, doorgeven en de familie verbindt zich ermee.",
-  "page_eyebrow": "Zo werkt het",
-  "page_title": "Verbinden met familie via de veiligheidscode",
-  "page_lead": "Anbu verbindt mensen met één <strong>veiligheidscode</strong>. U maakt de code op uw eigen telefoon en geeft hem door; uw familie voert hem in op de hunne.",
-  "phone_me": "Mijn telefoon — hier ontstaat de code",
-  "phone_family": "Telefoon van de familie — wie op mij let",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mama",
-    "alias2": "Papa",
-    "phone": "0612345678"
+ "meta_title": "Zo gebruikt u Anbu — verbinden met de veiligheidscode en ‘Check-in voor mij’",
+ "meta_desc": "Bekijk hoe u met een veiligheidscode verbinding maakt met uw familie en hoe ‘Check-in voor mij’ op u let als u alleen woont, met video’s en echte schermen uit de app.",
+ "eyebrow": "Handleiding",
+ "title": "Zo gebruikt u Anbu",
+ "lead": "Installeer de app op de telefoon van uw naaste en op die van uzelf, en koppel ze één keer met een <strong>veiligheidscode</strong>. Bekijk eerst de video van 1 minuut en volg daarna de stappen hieronder.",
+ "video_howto": "Zo gebruikt u Anbu",
+ "video_care": "De dienst ‘Check-in voor mij’",
+ "connect_h": "Verbinden met de veiligheidscode",
+ "connect_p": "Maak de code op de telefoon van de naaste die de check-in gaat sturen en vul hem daarna in op uw eigen telefoon.",
+ "who_family": "Telefoon van mijn naaste",
+ "who_mine": "Mijn telefoon",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Tik in de instellingen op [@gs_enable_button]",
+   "d": "U vindt dit helemaal bovenaan op het tabblad <b>@nav_settings</b> onder in het scherm."
   },
-  "ctrl_prev": "Vorige",
-  "ctrl_next": "Volgende",
-  "ctrl_replay": "Vanaf het begin",
-  "mockup_caption": "Dit zijn de echte app-schermen, nagebouwd. Code, naam en telefoonnummer zijn voorbeeldwaarden.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Tik op [@gs_enable_confirm]",
+   "d": "De veiligheidscode wordt meteen gemaakt."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Stuur de code naar uw telefoon",
+   "d": "Met de linkerknop kopieert u de code, met de rechterknop deelt u hem. De code kan ook telefonisch worden doorgegeven."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Kies of de stappen te zien zijn",
+   "d": "Open <b>[@schedule_row_subtitle]</b>; onderaan staat een schakelaar. Die staat eerst uit (verborgen) en kan altijd worden gewijzigd.",
+   "compare_h": "Zo ziet het eruit op uw telefoon",
+   "compare": [
     {
-      "h": "Tik in de instellingen op [@gs_enable_button]",
-      "d": "Open onderaan het tabblad <b>@nav_settings</b> — de knop staat helemaal bovenaan. U gaat van alleen op de familie letten naar <b>ook zelf een check-in sturen</b>."
+     "img": "h2",
+     "h": "Verborgen",
+     "d": "In plaats van de stappen is alleen het activiteitsniveau te zien (zoals ‘Actief’ of ‘Weinig actief’)."
     },
     {
-      "h": "Tik in het bevestigingsvenster op [@gs_enable_confirm]",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "De veiligheidscode verschijnt",
-      "d": "De lege plek vult zich met een <b>code van 7 tekens</b>. Per apparaat wordt er één uitgegeven, en na verwijderen en opnieuw installeren komt dezelfde code terug."
-    },
-    {
-      "h": "Kopieer of deel de code met uw familie",
-      "d": "De linkerknop kopieert, de rechter deelt. Bij kopiëren verschijnt <b>@subject_home_code_copied</b>. Stuur hem per bericht — het zijn 7 tekens, u kunt ze ook door de telefoon voorlezen."
-    },
-    {
-      "h": "Vanaf hier is dit de telefoon van de familie",
-      "d": "Wie de code heeft gekregen, opent in de eigen app het tabblad <b>@nav_connection</b> en tikt op [<b>@add_subject_button</b>]. Er zijn drie velden in te vullen."
-    },
-    {
-      "h": "Voer de ontvangen code in",
-      "d": "@add_subject_code_info Kleine letters worden hoofdletters. <b>Neem het koppelteken (-) in het midden mee</b> — zonder dat teken tussen de 3 en de 4 tekens wordt de code niet herkend."
-    },
-    {
-      "h": "Kies een naam",
-      "d": "Zo heet deze persoon op het scherm van de familie. Anders dan het nummer hieronder <b>mag dit veld niet leeg blijven.</b>"
-    },
-    {
-      "h": "Vul een telefoonnummer in (optioneel)",
-      "d": "Zo ziet de kaart van deze persoon eruit op het beginscherm van de familie. Het nummer is <b>optioneel</b> en komt zelfs ingevuld niet op onze server terecht: het blijft <b>alleen op de telefoon van de familie</b>.",
-      "illus": "cards",
-      "d_after": [
-        "De stappengrafiek verschijnt alleen als de verzender ervoor kiest de stappen te delen. In het begin staat dit uit, dus ziet men in plaats van de grafiek alleen het activiteitsniveau; u kunt dit altijd wijzigen met de knop <b>[@schedule_row_subtitle]</b> op uw telefoon.",
-        "Hebt u gebeld en zelf vastgesteld dat alles in orde is, tik dan op <b>[@guardian_confirm_safety]</b>. De waarschuwing vervalt, de weergave staat weer op normaal en <b>de andere contactpersonen</b> krijgen een bevestiging."
-      ]
-    },
-    {
-      "h": "Tik op [@add_subject_connect] en klaar",
-      "d": "De knop kleurt zodra code en naam zijn ingevuld. Eén tik verbindt, en de kaart van hierboven verschijnt op het beginscherm van de familie."
+     "img": "h3",
+     "h": "Zichtbaar",
+     "d": "Ook de dagelijkse stappen en de grafiek zijn te zien."
     }
-  ],
-  "note": "Na het verbinden hoeft u niets meer te doen. Anbu stuurt de check-in <strong>vanzelf, elke dag rond het ingestelde tijdstip</strong>, en waarschuwt de familie als er twee uur na dat tijdstip nog niets is aangekomen. Komt de check-in laat of blijven de stappen leeg, kijk dan bij de <a href=\"faq.html\">veelgestelde vragen</a>.",
-  "footer_home": "Home",
-  "footer_faq": "Veelgestelde vragen",
-  "footer_privacy": "Privacybeleid",
-  "footer_terms": "Gebruiksvoorwaarden",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Tik op het startscherm op [@add_subject_button]",
+   "d": "Hier komt de kaart van uw naaste te staan."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Vul de ontvangen code in",
+   "d": "<b>Het streepje (-) wordt automatisch ingevoegd.</b> Kleine letters worden hoofdletters."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Kies een naam",
+   "d": "Een naam die u herkent, zoals ‘Mama’. Die naam staat ook in de meldingen."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Vul een telefoonnummer in en tik op [@add_subject_connect]",
+   "d": "Het telefoonnummer mag u leeg laten. Met een nummer kunt u als het nodig is meteen bellen; het blijft alleen op uw telefoon."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Verbonden",
+   "d": "Op uw startscherm verschijnt de kaart van uw naaste."
+  }
+ ],
+ "daily_h": "Na het verbinden",
+ "daily_p": "Uw naaste hoeft verder niets te doen.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Eén keer per dag, vanzelf",
+   "d": "Rond de ingestelde tijd komt de check-in van uw naaste op uw telefoon binnen. De tijd wijzigt u op de telefoon van uw naaste onder <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Komt er geen check-in, dan laten we het weten",
+   "d": "Is er 2 uur na de ingestelde tijd nog geen check-in, dan krijgt u een melding. Bel uw naaste, en als alles goed is, tik dan op <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "Als het dringend is: [@subject_home_emergency_button]",
+   "d": "Tikt uw naaste hierop, dan krijgt u meteen een melding met de huidige locatie."
+  }
+ ],
+ "care_h": "De dienst ‘Check-in voor mij’",
+ "care_p": "Ook als u alleen woont, kunt u goed op uzelf letten. Niemand anders hoeft de app te gebruiken, en op gewone dagen wordt er niemand benaderd.",
+ "care_since": "Beschikbaar vanaf app-versie <b>2.0.0</b>.",
+ "care_flow_h": "Zo let de dienst op u",
+ "care_flow": [
+  {
+   "h": "Als alles is zoals altijd",
+   "d": "Als u uw telefoon gebruikt of beweegt, <b>wordt er niets verstuurd.</b>"
+  },
+  {
+   "h": "Na een hele dag zonder activiteit en zonder telefoongebruik",
+   "d": "<b>Uw eigen telefoon</b> vraagt elke dag of het goed met u gaat."
+  },
+  {
+   "h": "Voordat iemand anders wordt benaderd",
+   "d": "We vragen het u eerst ook <b>per e-mail</b>, voor het geval uw telefoon kapot of kwijt is."
+  },
+  {
+   "h": "Als er op de gekozen dag nog niets van u is gehoord",
+   "d": "De volgende dag om 9.00 uur mailen we uw bericht naar <b>de personen die u hebt gekozen</b>."
+  }
+ ],
+ "care_ok": "Tik in de melding of e-mail op <b>[@self_care_show_ok_button]</b> en het is meteen bevestigd. De telling van de dagen begint dan opnieuw.",
+ "care_steps_h": "Zo begint u",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Tik in de instellingen op [@self_care_title]",
+   "d": "Hebt u nog niemand toegevoegd, dan kunt u ook beginnen via de envelop op het startscherm."
+  },
+  {
+   "img": "s2",
+   "h": "Kies na hoeveel dagen we iemand benaderen",
+   "d": "Kies tussen 2 en 90 dagen. U kunt dit later wijzigen."
+  },
+  {
+   "img": "s3",
+   "h": "Vul uw e-mailadres en de te benaderen personen in",
+   "d": "Uw eigen e-mailadres bevestigt u met een code. Te benaderen personen kunnen familie, vrienden of buren zijn, maximaal 5."
+  },
+  {
+   "img": "s4",
+   "h": "Schrijf uw bijnaam en uw bericht",
+   "d": "Het bericht wordt precies zo verstuurd als u het schrijft. Handig is waar men u kan vinden of hoe men u kan bereiken."
+  },
+  {
+   "img": "s5",
+   "h": "Ga akkoord en tik op [@common_start]",
+   "d": "Via [@self_care_preview] ziet u wat de te benaderen personen zouden ontvangen. De dienst let vanaf vandaag op u."
+  }
+ ],
+ "care_notes_h": "Goed om te weten",
+ "care_notes": [
+  "De te benaderen personen krijgen <b>alleen een e-mail als het echt nodig is</b>. Bij het toevoegen wordt hun niets gestuurd.",
+  "Kunt u uw telefoon door een reis of ziekenhuisopname niet gebruiken, kies dan vooraf <b>[@self_care_pause_row]</b>.",
+  "3 maanden gratis, daarna $ 9,99 per jaar. Het is hetzelfde abonnement als voor de check-ins van uw naaste, dus er zijn geen extra kosten.",
+  "Uw e-mailadres, bijnaam en bericht worden versleuteld opgeslagen en meteen gewist als u stopt.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Dit zijn echte schermen uit de app. Code, namen en e-mailadressen zijn voorbeelden.",
+ "note": "Meer weten? Bekijk de <a href=\"/nl/faq.html\">veelgestelde vragen</a>.",
+ "footer_home": "Home",
+ "footer_faq": "Veelgestelde vragen",
+ "footer_privacy": "Privacybeleid",
+ "footer_terms": "Gebruiksvoorwaarden",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

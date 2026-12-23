@@ -1,164 +1,400 @@
 {
-  "lang_name": "Português",
-  "meta_title": "Quando o check-in não chega — Anbu",
-  "meta_desc": "O que verificar quando o check-in chega atrasado ou os passos e a localização não vêm junto.",
-  "page_eyebrow": "Perguntas frequentes",
-  "page_title": "Quando o check-in não chega",
-  "page_lead": "Às vezes o check-in chega atrasado, ou os passos e a localização não vêm junto. Na maioria dos casos, <strong>basta ativar uma permissão no celular de quem envia</strong>.",
-  "mockup_caption": "Para explicar, os três avisos aparecem juntos nesta tela. Na prática eles surgem um de cada vez, apenas quando se aplicam, e somem depois de resolvidos.",
-  "mockup_hint": "Ver onde fica na tela",
-  "back_to_answer": "Voltar à resposta",
-  "spot_all": "Tela inteira",
-  "spot_battery": "Check-in atrasado",
-  "spot_activity": "Sem passos",
-  "spot_location": "Sem localização",
-  "sections": [
+ "meta_title": "Perguntas frequentes — Anbu",
+ "meta_desc": "Respostas sobre check-in atrasado, notificações de Atenção e Alerta, passos, pedido de ajuda e localização, “Check-in para mim”, troca de celular, preço e viagens ao exterior.",
+ "eyebrow": "Perguntas frequentes",
+ "title": "O que você quer saber?",
+ "lead": "Toque em uma pergunta para ver a resposta. Para conectar pela primeira vez, veja o <a href=\"/pt-BR/guide.html\">guia de uso</a>, com vídeo.",
+ "who_h": "Primeiro, é assim que chamamos as duas pessoas",
+ "who_1_t": "Ente querido",
+ "who_1_d": "Quem <b>envia</b> o check-in. O celular do ente querido envia sozinho todos os dias. No guia de uso, é quem usa o “Celular do familiar”.",
+ "who_2_t": "Cuidador",
+ "who_2_d": "Quem <b>recebe</b> o check-in do ente querido. Não precisa ser da família. No guia de uso, é quem usa “Meu celular”.",
+ "who_note": "A mesma pessoa pode ser cuidador e ente querido ao mesmo tempo.",
+ "toc_h": "Assuntos",
+ "sections": [
+  {
+   "id": "late",
+   "h": "O check-in do ente querido atrasa ou não chega",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "O check-in chega atrasado",
-      "dialog": {
-        "lead": "Ao tocar no aviso amarelo, esta janela abre na hora.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Recebo com frequência a notificação “💗 Confirme que está tudo bem” no meu celular. Parece que o envio só acontece quando abro o aplicativo.",
-          "q2": "Minha família recebeu um alerta <b>“@notifications_level_caution”</b> dizendo <b>“@noti_caution_missing_body”</b>",
-          "a": [
-            "Para economizar bateria, o Android desacelera ou interrompe aplicativos pouco usados. O Anbu é executado por um instante uma vez por dia, por volta do horário definido, para enviar o check-in; com essa restrição ativa, <strong>o horário definido pode ser perdido e o check-in chegar com muito atraso.</strong> A notificação acima aparece nesses casos.",
-            "Se o check-in não chegar <strong>duas horas após o horário definido</strong>, a família recebe o alerta acima. Isso pode acontecer mesmo quando a pessoa está perfeitamente bem e apenas o envio atrasou.",
-            "No celular de quem envia, abra o aplicativo e veja se na parte de cima aparece o aviso amarelo <b>“@stability_battery_warning_short”</b>. Ao tocar nele você vai direto para as configurações; depois de liberar uma vez, o aviso some."
-          ]
-        },
-        {
-          "q": "Por que só este aviso é amarelo?",
-          "a": [
-            "Significa que os check-ins não pararam por completo — eles <strong>podem apenas atrasar</strong>. Avisos em vermelho indicam que um recurso está de fato bloqueado."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "O horário definido já passou, mas o check-in do ente querido não chegou.",
+     "a": [
+      "O celular do ente querido envia o check-in <b>por volta</b> do horário definido. Se ele estiver em economia de energia, pode demorar um pouco mais.",
+      "Se passarem <b>2 horas</b> do horário definido sem check-in, o celular do cuidador recebe uma notificação de <b>@notifications_level_caution</b>. Nesse caso, o cuidador deve ligar para o ente querido.",
+      "Se o celular do ente querido estiver desligado ou sem internet, ele não consegue enviar o check-in. Quando for ligado e voltar à internet, envia sozinho."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Os passos não aparecem",
-      "dialog": {
-        "lead": "Ao tocar no aviso vermelho aparece <strong>o pedido de permissão do próprio Android</strong>. Basta permitir ali.<br>Porém, se você já recusou várias vezes, o Android deixa de exibir esse pedido. Nesse caso aparece a janela abaixo.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "No cartão do meu familiar aparece <b>“@guardian_steps_private”</b> em vez dos passos, e as notificações também não mostram os passos.",
-          "a": [
-            "Isso significa que quem envia <strong>escolheu não mostrar os passos</strong>. Não é um problema de permissão, por isso nenhum aviso vermelho aparece. Em vez dos passos, a família vê apenas um nível de atividade, como <b>“@guardian_activity_active”</b>.",
-            "Ao começar a usar o aplicativo, os passos não são compartilhados. Para mostrá-los, no celular de quem envia, toque em <b>[@schedule_row_subtitle]</b> e ative <b>“@share_steps_title”</b>. Não é possível mudar pelo celular da família."
-          ]
-        },
-        {
-          "q": "Os passos do meu familiar não aparecem. A notificação “Hoje você caminhou N passos” nunca chega.",
-          "a": [
-            "O check-in de cada dia leva <strong>os passos do dia</strong>, para que a família veja o quanto a pessoa se movimentou. Se a permissão estiver desativada no celular de quem envia, <strong>o check-in continua chegando, mas os passos ficam de fora.</strong>",
-            "Nesse celular, abra o aplicativo e veja se abaixo do código de segurança aparece o aviso vermelho <b>“@gs_activity_permission_denied_warning”</b>. Ao tocar nele, a permissão é pedida de novo."
-          ]
-        },
-        {
-          "q": "Vocês olham algo além dos passos?",
-          "a": [
-            "Somente os passos são enviados. Não verificamos por onde a pessoa andou nem quais aplicativos usou."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "No celular do ente querido apareceu a notificação “@push_subject_safety_net_title”.",
+     "a": [
+      "Quer dizer que o check-in de hoje do ente querido ainda não chegou ao cuidador. <b>Se o ente querido tocar uma vez nessa notificação</b>, o celular dele envia o check-in na hora. O mesmo vale para a notificação “@offline_alarm_title”.",
+      "Se o celular do ente querido estava sem internet, conecte-o primeiro e depois toque na notificação."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "O pedido de ajuda veio sem localização",
-      "dialog": {
-        "lead": "Ao tocar no aviso vermelho aparece <strong>o pedido de permissão do próprio Android</strong>. Basta permitir ali.<br>Porém, se você já recusou várias vezes, o Android deixa de exibir esse pedido. Nesse caso aparece a janela abaixo.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Recebi um pedido de ajuda urgente, mas o alerta não tem o botão [@notifications_view_location].",
-          "a": [
-            "A permissão de localização é necessária <strong>para enviar a localização atual junto</strong> quando o botão de emergência é pressionado. Sem ela, o alerta de emergência continua chegando a toda a família, mas o local não vai junto.",
-            "No celular de quem envia, abra o aplicativo e veja se abaixo do botão [@subject_home_emergency_button] aparece um aviso vermelho. Ao tocar nele, a permissão é pedida de novo."
-          ]
-        },
-        {
-          "q": "Vocês acompanham minha localização o tempo todo?",
-          "a": [
-            "Não. No dia a dia não coletamos localização nenhuma. Apenas ao pressionar [@subject_home_emergency_button], ou ao tocar em uma notificação de check-in para enviá-la por conta própria, é feita <strong>uma única leitura naquele instante</strong>, repassada à família; essa localização é apagada do nosso servidor à meia-noite desse mesmo dia. Porém, se você usar o serviço “Check-in para mim”, a última localização fica guardada com criptografia por 30 dias para ser incluída no e-mail às pessoas escolhidas (enquanto os dias sem check-in estão sendo contados, até que elas tenham sido avisadas). Se a família tocar em [@saved_location_save_button] no mapa, só essa última localização fica salva no celular dela."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Outros casos",
-      "items": [
-        {
-          "q": "Toquei no aviso, mas a tela de configurações não abriu direito.",
-          "a": [
-            "O nome e o local da tela de configurações variam um pouco conforme o fabricante. Abra as Configurações, procure por <b>Anbu</b> e verifique diretamente a seção de permissões."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Quando você viaja para o exterior",
-    "items": [
+     "id": "late-close",
+     "q": "O ente querido precisa deixar o aplicativo Anbu aberto?",
+     "a": [
+      "Não. Mesmo com o aplicativo Anbu fechado, o celular do ente querido envia o check-in sozinho todos os dias. O ente querido não precisa tocar em nenhum botão.",
+      "Nestes dois casos, porém, o celular do ente querido não consegue enviar o check-in sozinho.",
       {
-        "q": "Depois que cheguei ao exterior, minha família recebeu um alerta de “@notifications_level_caution”.",
-        "a": [
-          "O check-in é enviado de acordo com o <strong>horário local</strong> mostrado no seu celular. Mas, no primeiro ou nos dois primeiros dias depois de chegar a outro país, o novo horário ainda não foi repassado, então o check-in continua sendo esperado no horário do país de onde você saiu. Por causa do fuso horário, <strong>parece que o check-in não chegou</strong>: sua família pode receber um alerta, e o seu próprio celular pode mostrar um lembrete de madrugada.",
-          "Você está bem; só o horário está desencontrado. Assim que o primeiro check-in é enviado no horário local, tudo volta ao normal sozinho."
-        ]
-      },
-      {
-        "q": "Posso evitar isso antes?",
-        "a": [
-          "Ao chegar, <strong>abra o app Anbu uma vez.</strong> No momento em que você abre, o novo horário é repassado e, daí em diante, o check-in segue o horário local. Abra também uma vez quando voltar.",
-          "Se você configurou o horário de “Não perturbe”, abra o app uma vez também ao chegar. Assim, o período em que você escolheu não receber alertas (por exemplo, das 22:00 às 7:00) se ajusta ao horário local. Se não abrir, continua valendo o horário do país de partida, e os alertas podem tocar de madrugada ou ficar em silêncio durante o dia."
-        ]
-      },
-      {
-        "q": "Preciso mudar o horário do check-in durante a viagem?",
-        "a": [
-          "Não. O horário definido vale <strong>para o lugar onde você está agora</strong>. Se você definiu 18:00, durante a viagem o check-in também é enviado por volta das 18:00 no horário local."
-        ]
+       "ul": [
+        "<b>Celular Android</b>: o ente querido forçou a parada do aplicativo Anbu nas configurações do celular. O envio volta quando ele abre o aplicativo Anbu de novo.",
+        "<b>iPhone</b>: o ente querido desligou as notificações do aplicativo Anbu. O envio volta quando ele liga as notificações de novo."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "No celular Android do ente querido aparece “@stability_battery_warning_short”.",
+     "img": "battery",
+     "a": [
+      "No celular do ente querido, toque nesse aviso, toque em [@permission_hibernation_go_to_settings] na janela que se abre e mude as configurações como está escrito. Depois disso, o aviso desaparece.",
+      "Assim, o celular do ente querido envia o check-in com mais regularidade mesmo em economia de energia. Os nomes das configurações mudam um pouco de um celular para outro."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Como mudo o horário em que o check-in é enviado?",
+     "a": [
+      "Só dá para mudar no <b>celular do ente querido</b>. Nesse celular, abra <b>@nav_settings → @gs_safety_code_button</b> e toque em <b>[@schedule_row_subtitle]</b>. Pode ser qualquer horário antes das 22h.",
+      "Pelo celular do cuidador não é possível mudar o horário do ente querido."
+     ]
+    }
+   ]
   },
-  "footer_home": "Início",
-  "footer_privacy": "Política de Privacidade",
-  "footer_terms": "Termos de Serviço",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Notificações de Atenção, Alerta e Urgente que o cuidador recebe",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Qual é a diferença entre Atenção, Alerta e Urgente?",
+     "a": [
+      "Se o check-in do ente querido não chega, ou chega mas sem registro de atividade, e isso se repete por vários dias, a notificação no celular do cuidador sobe um nível por dia.",
+      {
+       "ul": [
+        "Primeiro dia: <b>@notifications_level_caution</b>",
+        "Segundo dia: <b>@notifications_level_warning</b>",
+        "A partir do terceiro dia: <b>@notifications_level_urgent</b>. O cuidador é avisado todos os dias até que se confirme que o ente querido está bem."
+       ]
+      },
+      "Se o próprio ente querido tocar em [@subject_home_emergency_button], o cuidador recebe na hora uma notificação urgente, seja qual for o dia."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "O check-in do ente querido chegou, mas diz que não há atividade.",
+     "a": [
+      "O celular do ente querido enviou o check-in, mas nesse dia não há registro de que ele tenha andado ou usado o celular. Isso também pode acontecer se ele saiu e deixou o celular em casa. O cuidador deve entrar em contato com o ente querido."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "O ente querido está bem, mas o celular do cuidador continua mostrando Atenção, Alerta ou Urgente. Como tirar?",
+     "a": [
+      "Há três formas de fazer o cartão do ente querido voltar ao normal no celular do cuidador. Basta <b>uma delas</b>.",
+      {
+       "ul": [
+        "<b>O ente querido</b> abre uma vez o aplicativo Anbu no próprio celular.",
+        "<b>O cuidador</b> liga ou visita o ente querido para ver se está tudo bem e depois toca em <b>[@guardian_confirm_safety]</b> no cartão do ente querido, no celular do cuidador. Se houver mais de um cuidador, os outros também ficam sabendo.",
+        "<b>Também dá para deixar como está.</b> Mesmo que apareça Atenção, Alerta ou Urgente, se no dia seguinte o check-in do ente querido chegar normalmente, tudo volta ao normal sozinho."
+       ]
+      },
+      "É diferente quando o ente querido tocou em [@subject_home_emergency_button]. Essa notificação urgente não some só porque ele abriu o aplicativo Anbu. Não espere o próximo check-in: o cuidador deve falar com o ente querido imediatamente, confirmar que ele está bem e só depois tocar em [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Quando chega o aviso de que a bateria do ente querido está fraca?",
+     "a": [
+      "O cuidador é avisado se a bateria estiver abaixo de 20% no momento em que o celular do ente querido envia o check-in.",
+      "Se depois os check-ins pararem, no primeiro dia o cuidador é informado de que o celular do ente querido provavelmente desligou por falta de bateria. Se no dia seguinte ainda não houver check-in, o cuidador recebe uma notificação de <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Sou cuidador e não quero notificações à noite.",
+     "a": [
+      "No celular do cuidador, abra <b>@nav_settings → @settings_notification</b> e ligue <b>[@notification_settings_dnd]</b>. Nesse período o celular do cuidador não toca, e o que chegou pode ser visto na tela [@nav_notification].",
+      "<b>Notificações urgentes tocam mesmo no horário de Não perturbe.</b>",
+      "A lista da tela [@nav_notification] no celular do cuidador é apagada todos os dias à meia-noite."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Os passos do ente querido",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "No celular do cuidador aparece “@guardian_steps_private” no lugar dos passos do ente querido.",
+     "a": [
+      "O ente querido não mostra os passos ao cuidador. No começo, eles ficam ocultos para todos, e o cuidador vê só o nível de atividade, como “Ativa”.",
+      "<b>Só o ente querido</b> pode decidir se os passos aparecem. No celular do ente querido, toque em <b>[@schedule_row_subtitle]</b> e ligue <b>“@share_steps_title”</b>; os passos passam a aparecer no celular do cuidador."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "O ente querido mostra os passos, mas eles não aparecem no celular do cuidador.",
+     "img": "steps",
+     "a": [
+      "A permissão de passos pode estar desligada no celular do ente querido. Nesse celular, abra <b>@nav_settings → @gs_safety_code_button</b>. Se houver um aviso vermelho abaixo do código de segurança, toque nele e permita o acesso aos passos.",
+      "Mesmo sem essa permissão, o check-in do ente querido chega ao cuidador."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "A notificação mostra menos passos do que o ente querido realmente deu.",
+     "a": [
+      "A notificação para o cuidador mostra os passos do ente querido desde a meia-noite <b>até o momento em que o celular dele enviou o check-in</b>. Os passos dados depois não entram nessa notificação."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "O que o cuidador pode ver sobre o ente querido?",
+     "a": [
+      "O cuidador vê o nível de atividade do ente querido, a bateria do celular dele e quando chegou o último check-in. Se o ente querido mostrar os passos, o cuidador também os vê.",
+      "O cuidador não vê quais aplicativos o ente querido usou, com quem falou nem por onde andou."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Pedido de ajuda e localização do ente querido",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "O que acontece quando o ente querido toca em [@subject_home_emergency_button]?",
+     "a": [
+      "O celular do ente querido pergunta mais uma vez se é para enviar mesmo. Se ele confirmar, <b>todos os cuidadores</b> em teste grátis ou com assinatura recebem uma notificação urgente com a localização atual do ente querido. Ele também pode escrever uma mensagem curta.",
+      "Se o ente querido também tiver adicionado pessoas a serem avisadas no “Check-in para mim”, ele pode escolher quem recebe: os cuidadores ou essas pessoas. Elas são avisadas por e-mail.",
+      "<b>O Anbu não é um serviço de emergência e não chama o socorro automaticamente.</b> Em uma emergência, o ente querido ou o cuidador deve ligar diretamente para o número de emergência local."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "O botão [@subject_home_emergency_button] no celular do ente querido não funciona ao tocar.",
+     "a": [
+      "Quer dizer que, neste momento, não há cuidador que possa receber o pedido de ajuda do ente querido. Ou ainda não há cuidador conectado, ou o teste grátis ou a assinatura de todos eles terminou.",
+      "Se o ente querido também usa o “Check-in para mim” e adicionou pessoas a serem avisadas, aparece nesse lugar o botão <b>[@self_care_send_button]</b>. Quando ele toca no botão, essas pessoas recebem um e-mail."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "A notificação urgente que o cuidador recebeu não tem o botão [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Se a permissão de localização do aplicativo Anbu estiver desligada no celular do ente querido, o cuidador recebe só a notificação urgente, sem a localização.",
+      "No celular do ente querido, veja abaixo do botão [@subject_home_emergency_button]. Se houver um aviso vermelho, toque nele e permita o acesso à localização."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Sou o ente querido. Não é urgente, mas quero mostrar ao meu cuidador onde estou agora.",
+     "a": [
+      "Quando o check-in do ente querido chega ao cuidador, aparece no <b>celular do ente querido</b> a notificação “@nse_delivered_title”. Se ele <b>tocar e segurar ou expandir</b> a notificação, aparece o botão <b>@nse_delivered_action</b>. Ao tocar nele, a localização atual do ente querido é enviada uma vez ao cuidador."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "O Anbu acompanha a localização do ente querido no resto do tempo?",
+     "a": [
+      "Não. O Anbu verifica a localização do ente querido uma única vez, e só quando ele pede ajuda ou envia a própria localização.",
+      "A localização enviada é apagada do servidor depois da meia-noite. Mas, se o cuidador tocar em [@saved_location_save_button] no mapa, a última localização do ente querido fica no celular desse cuidador.",
+      "Se o ente querido também usa o “Check-in para mim”, a última localização que ele enviou fica criptografada no servidor por 30 dias, para entrar no e-mail às pessoas a serem avisadas. Enquanto não houver notícias do ente querido, ela é mantida além dos 30 dias, até esse e-mail ser enviado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "O serviço “Check-in para mim”",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Qual é a diferença em relação a se conectar com um cuidador?",
+     "a": [
+      "Se você se conecta com um cuidador, ele recebe o seu check-in <b>todos os dias</b>. O cuidador também precisa instalar o aplicativo Anbu.",
+      "O “Check-in para mim” não avisa ninguém em dias normais. As pessoas a serem avisadas recebem um e-mail <b>só se chegar o dia que você escolheu e não houver notícias suas</b>. Você pode usar os dois juntos."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "As pessoas a serem avisadas também precisam instalar o Anbu?",
+     "a": [
+      "Não. Basta um endereço de e-mail. Nada é enviado quando você as adiciona.",
+      "Se alguém receber o e-mail e não quiser mais, pode informar isso no final do próprio e-mail. O seu aplicativo Anbu mostra isso a você; nesse caso, escolha outra pessoa."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Tenho medo de que um e-mail seja enviado às pessoas a serem avisadas mesmo eu estando bem.",
+     "a": [
+      "Antes de escrever para as pessoas a serem avisadas, o Anbu pergunta <b>primeiro a você</b>: todos os dias com uma notificação no seu celular e também por e-mail. Se você usar o celular como sempre ou tocar em [@self_care_show_ok_button] na notificação, nenhum e-mail é enviado e a contagem dos dias começa de novo.",
+      "Se uma viagem ou internação impedir você de usar o celular, escolha antes <b>[@self_care_pause_row]</b>. No seu celular, fica na tela <b>@nav_connection</b>, no botão de editar do seu próprio cartão."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Quero conferir se o e-mail para as pessoas a serem avisadas funciona.",
+     "a": [
+      "No seu celular, na tela <b>@nav_connection</b>, toque no botão de editar do seu próprio cartão e depois em <b>[@self_care_test_row]</b>. O mesmo e-mail que essas pessoas receberiam chega ao <b>seu próprio e-mail</b>. Para elas, nada é enviado.",
+      "Se não aparecer na caixa de entrada, veja também a pasta de spam."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Ajuda se eu tiver uma emergência repentina?",
+     "a": [
+      "Não. O “Check-in para mim” avisa as pessoas escolhidas quando não há notícias suas por vários dias, por isso não serve para emergências. Não é um serviço de emergência e não chama o socorro automaticamente. Em uma emergência, ligue diretamente para o número de emergência local."
+     ]
+    }
+   ],
+   "p": "Aqui, <b>você</b> é a pessoa que usa o serviço. <b>As pessoas a serem avisadas</b> são as que você escolheu antes para receber um e-mail se não houver notícias suas.",
+   "since": "Disponível a partir da versão <b>2.0.0</b> do aplicativo."
+  },
+  {
+   "id": "phone",
+   "h": "Conexão entre ente querido e cuidador e troca de celular",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Digitei o código de segurança do ente querido no celular do cuidador, mas não conecta.",
+     "a": [
+      "O cuidador deve verificar o seguinte.",
+      {
+       "ul": [
+        "Se o ente querido apagou o código de segurança e criou outro, o cuidador precisa digitar o <b>código novo</b>.",
+        "Um código que o cuidador criou no próprio celular não funciona.",
+        "Um cuidador pode conectar até <b>5</b> entes queridos. Se ele usa o “Check-in para mim”, conta como um deles."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Se eu apagar o Anbu e instalar de novo, preciso recomeçar do zero?",
+     "a": [
+      "Não. Se instalar de novo no mesmo celular, tudo volta a ser como antes.",
+      {
+       "ul": [
+        "<b>Celular do ente querido</b>: voltam o código de segurança e a conexão com os cuidadores.",
+        "<b>Celular do cuidador</b>: voltam os entes queridos conectados e a assinatura. Mas o cuidador precisa digitar de novo os nomes e telefones deles na tela <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Troquei de celular.",
+     "a": [
+      {
+       "ul": [
+        "<b>Se foi o ente querido</b>: ele cria um novo código de segurança no celular novo, e o cuidador digita esse código no próprio celular. Depois, o cuidador deve desfazer a conexão antiga na tela <b>@nav_connection</b>. Senão, continua recebendo notificações de que o check-in do ente querido não chegou.",
+        "<b>Se foi o cuidador</b>: ele digita de novo o código de segurança do ente querido no celular novo. A assinatura continua se ele tocar ali em [@subscription_restore] com a mesma conta da loja de antes. Não é possível passar uma assinatura entre Android e iPhone.",
+        "<b>Se foi alguém que usa o “Check-in para mim”</b>: pare primeiro o serviço no celular antigo e depois configure de novo no celular novo. Se ele continuar ativo no antigo, as pessoas a serem avisadas podem receber um e-mail."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Quero encerrar a conexão entre o ente querido e o cuidador.",
+     "a": [
+      {
+       "ul": [
+        "<b>Se for o cuidador</b>: no celular do cuidador, abra a tela <b>@nav_connection</b> e desconecte só esse ente querido.",
+        "<b>Se for o ente querido</b>: no celular do ente querido, abra <b>@nav_settings → @gs_safety_code_button</b> e toque em [@gs_delete_button]. A conexão com todos os cuidadores é encerrada, e eles são avisados."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Preço e exclusão da conta",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Quem paga?",
+     "a": [
+      {
+       "ul": [
+        "<b>Ente querido</b>: grátis. Enviar check-ins a um cuidador não custa nada.",
+        "<b>Cuidadores</b> e <b>quem usa o “Check-in para mim”</b>: 3 meses grátis e depois US$ 9,99 por ano. Quem usa os dois precisa de uma só assinatura. O preço exato aparece na loja."
+       ]
+      },
+      "Quando o teste grátis termina, <b>nada é cobrado automaticamente.</b> Quem quiser continuar precisa assinar no aplicativo Anbu."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "O que acontece quando o teste grátis ou a assinatura do cuidador termina?",
+     "a": [
+      "O celular desse cuidador deixa de receber notificações sobre os check-ins do ente querido. <b>Mesmo que o ente querido toque em [@subject_home_emergency_button], esse cuidador não é avisado.</b> Se ele também usava o “Check-in para mim”, esse serviço também para. Tudo volta quando ele assina de novo.",
+      "O celular do ente querido continua enviando check-ins todos os dias, independentemente da assinatura do cuidador."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Quero cancelar a assinatura ou excluir minha conta.",
+     "a": [
+      "<b>Cancelar a assinatura</b>: quem assinou toca em <b>@nav_settings → @settings_manage_subscription</b> no próprio celular, e a loja se abre. O cancelamento é feito na loja. Apagar o aplicativo ou a conta <b>não cancela a assinatura</b>, então cancele-a primeiro.",
+      "<b>Excluir a conta</b>: isso é feito no próprio celular, na tela <b>@nav_settings</b>. A conta e todos os dados dessa pessoa são apagados, e um novo cadastro não dá direito a outro teste grátis."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "É preciso informar nome ou telefone no Anbu?",
+     "a": [
+      "Não. Nem o ente querido nem o cuidador fazem cadastro; eles se conectam só com o código de segurança.",
+      "O nome que o cuidador dá ao ente querido também é guardado no servidor, para aparecer nas notificações. O telefone do ente querido informado pelo cuidador não é enviado ao servidor; fica só no celular do cuidador.",
+      "Quem usa o “Check-in para mim” informa um e-mail, um apelido e uma mensagem para as pessoas a serem avisadas. Isso é guardado no servidor com criptografia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Em viagens ao exterior",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "O que o ente querido deve fazer no exterior?",
+     "a": [
+      "Ao chegar, o ente querido deve <b>abrir uma vez o aplicativo Anbu no próprio celular.</b> Assim, o check-in segue o horário local. Ao voltar para casa, deve abrir mais uma vez do mesmo jeito.",
+      "Se ele não abrir, nos primeiros um ou dois dias o check-in ainda é esperado no horário do país de origem. Por isso, o cuidador pode receber uma notificação de <b>@notifications_level_caution</b> mesmo com o ente querido bem. Tudo volta ao normal sozinho quando o celular do ente querido envia o primeiro check-in no horário local."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "O ente querido precisa definir o horário de novo na viagem?",
+     "a": [
+      "Não. Se o check-in está definido para as 18h, o celular do ente querido também envia no destino por volta das 18h, no horário local."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "O que o cuidador deve fazer no exterior?",
+     "a": [
+      "Se tiver definido um horário de Não perturbe, ao chegar o cuidador deve <b>abrir uma vez o aplicativo Anbu no próprio celular.</b> Assim, esse horário segue o horário local. Se não abrir, o celular dele pode tocar no meio da noite."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Não encontrou a resposta?",
+ "end_p": "Veja o <a href=\"/pt-BR/guide.html\">guia de uso</a> ou <a href=\"/pt-BR/#contactForm\">fale com a gente</a>.",
+ "footer_home": "Início",
+ "footer_guide": "Guia de uso",
+ "footer_privacy": "Política de Privacidade",
+ "footer_terms": "Termos de Serviço",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

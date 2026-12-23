@@ -1,0 +1,217 @@
+# guide
+Zo gebruikt u Anbu — verbinden met de veiligheidscode en ‘Check-in voor mij’
+Bekijk hoe u met een veiligheidscode verbinding maakt met uw familie en hoe ‘Check-in voor mij’ op u let als u alleen woont, met video’s en echte schermen uit de app.
+Handleiding
+Zo gebruikt u Anbu
+Installeer de app op de telefoon van uw naaste en op die van uzelf, en koppel ze één keer met een <strong>veiligheidscode</strong>. Bekijk eerst de video van 1 minuut en volg daarna de stappen hieronder.
+Zo gebruikt u Anbu
+De dienst ‘Check-in voor mij’
+Verbinden met de veiligheidscode
+Maak de code op de telefoon van de naaste die de check-in gaat sturen en vul hem daarna in op uw eigen telefoon.
+Telefoon van mijn naaste
+Mijn telefoon
+Tik in de instellingen op [@gs_enable_button]
+U vindt dit helemaal bovenaan op het tabblad <b>@nav_settings</b> onder in het scherm.
+Tik op [@gs_enable_confirm]
+De veiligheidscode wordt meteen gemaakt.
+Stuur de code naar uw telefoon
+Met de linkerknop kopieert u de code, met de rechterknop deelt u hem. De code kan ook telefonisch worden doorgegeven.
+Kies of de stappen te zien zijn
+Open <b>[@schedule_row_subtitle]</b>; onderaan staat een schakelaar. Die staat eerst uit (verborgen) en kan altijd worden gewijzigd.
+Zo ziet het eruit op uw telefoon
+Verborgen
+In plaats van de stappen is alleen het activiteitsniveau te zien (zoals ‘Actief’ of ‘Weinig actief’).
+Zichtbaar
+Ook de dagelijkse stappen en de grafiek zijn te zien.
+Tik op het startscherm op [@add_subject_button]
+Hier komt de kaart van uw naaste te staan.
+Vul de ontvangen code in
+<b>Het streepje (-) wordt automatisch ingevoegd.</b> Kleine letters worden hoofdletters.
+Kies een naam
+Een naam die u herkent, zoals ‘Mama’. Die naam staat ook in de meldingen.
+Vul een telefoonnummer in en tik op [@add_subject_connect]
+Het telefoonnummer mag u leeg laten. Met een nummer kunt u als het nodig is meteen bellen; het blijft alleen op uw telefoon.
+Verbonden
+Op uw startscherm verschijnt de kaart van uw naaste.
+Na het verbinden
+Uw naaste hoeft verder niets te doen.
+Eén keer per dag, vanzelf
+Rond de ingestelde tijd komt de check-in van uw naaste op uw telefoon binnen. De tijd wijzigt u op de telefoon van uw naaste onder <b>[@schedule_row_subtitle]</b>.
+Komt er geen check-in, dan laten we het weten
+Is er 2 uur na de ingestelde tijd nog geen check-in, dan krijgt u een melding. Bel uw naaste, en als alles goed is, tik dan op <b>[@guardian_confirm_safety]</b>.
+Als het dringend is: [@subject_home_emergency_button]
+Tikt uw naaste hierop, dan krijgt u meteen een melding met de huidige locatie.
+De dienst ‘Check-in voor mij’
+Ook als u alleen woont, kunt u goed op uzelf letten. Niemand anders hoeft de app te gebruiken, en op gewone dagen wordt er niemand benaderd.
+Beschikbaar vanaf app-versie <b>2.0.0</b>.
+Zo let de dienst op u
+Als alles is zoals altijd
+Als u uw telefoon gebruikt of beweegt, <b>wordt er niets verstuurd.</b>
+Na een hele dag zonder activiteit en zonder telefoongebruik
+<b>Uw eigen telefoon</b> vraagt elke dag of het goed met u gaat.
+Voordat iemand anders wordt benaderd
+We vragen het u eerst ook <b>per e-mail</b>, voor het geval uw telefoon kapot of kwijt is.
+Als er op de gekozen dag nog niets van u is gehoord
+De volgende dag om 9.00 uur mailen we uw bericht naar <b>de personen die u hebt gekozen</b>.
+Tik in de melding of e-mail op <b>[@self_care_show_ok_button]</b> en het is meteen bevestigd. De telling van de dagen begint dan opnieuw.
+Zo begint u
+Tik in de instellingen op [@self_care_title]
+Hebt u nog niemand toegevoegd, dan kunt u ook beginnen via de envelop op het startscherm.
+Kies na hoeveel dagen we iemand benaderen
+Kies tussen 2 en 90 dagen. U kunt dit later wijzigen.
+Vul uw e-mailadres en de te benaderen personen in
+Uw eigen e-mailadres bevestigt u met een code. Te benaderen personen kunnen familie, vrienden of buren zijn, maximaal 5.
+Schrijf uw bijnaam en uw bericht
+Het bericht wordt precies zo verstuurd als u het schrijft. Handig is waar men u kan vinden of hoe men u kan bereiken.
+Ga akkoord en tik op [@common_start]
+Via [@self_care_preview] ziet u wat de te benaderen personen zouden ontvangen. De dienst let vanaf vandaag op u.
+Goed om te weten
+De te benaderen personen krijgen <b>alleen een e-mail als het echt nodig is</b>. Bij het toevoegen wordt hun niets gestuurd.
+Kunt u uw telefoon door een reis of ziekenhuisopname niet gebruiken, kies dan vooraf <b>[@self_care_pause_row]</b>.
+3 maanden gratis, daarna $ 9,99 per jaar. Het is hetzelfde abonnement als voor de check-ins van uw naaste, dus er zijn geen extra kosten.
+Uw e-mailadres, bijnaam en bericht worden versleuteld opgeslagen en meteen gewist als u stopt.
+@self_care_not_emergency
+Dit zijn echte schermen uit de app. Code, namen en e-mailadressen zijn voorbeelden.
+Meer weten? Bekijk de <a href="/ko/faq.html">veelgestelde vragen</a>.
+# faq
+Veelgestelde vragen — Anbu
+Antwoorden over late check-ins, de meldingen Let op en Waarschuwing, stappen, hulpverzoek en locatie, ‘Check-in voor mij’, een nieuwe telefoon, de prijs en reizen naar het buitenland.
+Veelgestelde vragen
+Wat wilt u weten?
+Tik op een vraag om het antwoord te zien. Hoe u voor het eerst verbinding maakt, ziet u in de <a href="/ko/guide.html">handleiding</a>, met video.
+Eerst dit: zo noemen we de twee personen
+Naaste
+De persoon die de check-in <b>stuurt</b>. De telefoon van de naaste stuurt die elke dag vanzelf. In de handleiding gebruikt deze persoon de ‘Telefoon van mijn naaste’.
+Contactpersoon
+De persoon die de check-in van de naaste <b>ontvangt</b>. Dat hoeft geen familie te zijn. In de handleiding gebruikt deze persoon ‘Mijn telefoon’.
+Iemand kan ook allebei zijn: contactpersoon én naaste.
+Onderwerpen
+De check-in van de naaste komt laat of helemaal niet
+De ingestelde tijd is voorbij, maar de check-in van de naaste is er nog niet.
+De telefoon van de naaste stuurt de check-in <b>rond</b> de ingestelde tijd. Staat die telefoon in de energiebesparende stand, dan kan het iets later worden.
+Is er <b>2 uur</b> na de ingestelde tijd nog geen check-in, dan krijgt de telefoon van de contactpersoon een melding <b>@notifications_level_caution</b>. De contactpersoon kan de naaste dan het beste bellen.
+Staat de telefoon van de naaste uit of heeft die geen internet, dan kan er geen check-in worden verstuurd. Zodra de telefoon weer aan en online is, stuurt die de check-in vanzelf.
+Op de telefoon van de naaste staat de melding ‘@push_subject_safety_net_title’.
+Dat betekent dat de check-in van de naaste vandaag nog niet bij de contactpersoon is aangekomen. <b>Tikt de naaste één keer op deze melding</b>, dan stuurt de telefoon de check-in meteen. Hetzelfde geldt voor de melding ‘@offline_alarm_title’.
+Had de telefoon van de naaste geen internet, maak dan eerst verbinding met internet en tik daarna op de melding.
+Moet de naaste de Anbu-app steeds open laten staan?
+Nee. Ook als de Anbu-app gesloten is, stuurt de telefoon van de naaste elke dag vanzelf een check-in. De naaste hoeft op geen enkele knop te drukken.
+In deze twee gevallen kan de telefoon van de naaste de check-in niet vanzelf sturen:
+<b>Android-telefoon</b>: de naaste heeft de Anbu-app in de telefooninstellingen gedwongen gestopt. Opent de naaste de Anbu-app weer, dan gaat het verder.
+<b>iPhone</b>: de naaste heeft de meldingen van de Anbu-app uitgezet. Zet de naaste de meldingen weer aan, dan gaat het verder.
+Op de Android-telefoon van de naaste staat ‘@stability_battery_warning_short’.
+Tik op de telefoon van de naaste op deze tekst, tik in het venster op [@permission_hibernation_go_to_settings] en wijzig de instellingen zoals daar staat. Daarna verdwijnt de tekst.
+Zo stuurt de telefoon van de naaste de check-in ook in de energiebesparende stand betrouwbaarder. De namen van de instellingen verschillen iets per telefoon.
+Hoe wijzig ik de tijd waarop de check-in wordt verstuurd?
+Dat kan alleen op de <b>telefoon van de naaste</b>. Open daar <b>@nav_settings → @gs_safety_code_button</b> en tik op <b>[@schedule_row_subtitle]</b>. Elke tijd vóór 22.00 uur is mogelijk.
+Op de telefoon van de contactpersoon kan de tijd van de naaste niet worden gewijzigd.
+Let op, Waarschuwing en Dringend: meldingen voor de contactpersoon
+Wat is het verschil tussen Let op, Waarschuwing en Dringend?
+Blijft de check-in van de naaste uit, of komt die wel maar zonder activiteit, en duurt dat meerdere dagen, dan gaat de melding op de telefoon van de contactpersoon elke dag één niveau omhoog.
+Eerste dag: <b>@notifications_level_caution</b>
+Tweede dag: <b>@notifications_level_warning</b>
+Vanaf de derde dag: <b>@notifications_level_urgent</b>. De contactpersoon krijgt elke dag een melding tot is bevestigd dat het goed gaat met de naaste.
+Tikt de naaste zelf op [@subject_home_emergency_button], dan krijgt de contactpersoon meteen een dringende melding, welke dag het ook is.
+De check-in van de naaste is binnen, maar er staat dat er geen activiteit is.
+De telefoon van de naaste heeft de check-in verstuurd, maar die dag zijn er geen stappen of telefoongebruik vastgelegd. Dat kan ook gebeuren als de naaste zonder telefoon de deur uit is gegaan. De contactpersoon kan het beste even contact opnemen met de naaste.
+Het gaat goed met de naaste, maar op de telefoon van de contactpersoon staat nog Let op, Waarschuwing of Dringend. Hoe krijg ik dat weg?
+Er zijn drie manieren om de kaart van de naaste op de telefoon van de contactpersoon weer op normaal te zetten. <b>Eén ervan</b> is genoeg.
+<b>De naaste</b> opent één keer de Anbu-app op de eigen telefoon.
+<b>De contactpersoon</b> belt of bezoekt de naaste om te zien of alles goed is en tikt daarna op de eigen telefoon, op de kaart van de naaste, op <b>[@guardian_confirm_safety]</b>. Zijn er meer contactpersonen, dan krijgen ook zij bericht dat het is nagegaan.
+<b>U kunt het ook gewoon zo laten.</b> Ook als er Let op, Waarschuwing of Dringend staat: komt de check-in van de naaste de volgende dag normaal binnen, dan wordt het vanzelf weer normaal.
+Een dringende melding die komt doordat de naaste op [@subject_home_emergency_button] heeft getikt, is anders. Die verdwijnt niet doordat de naaste alleen de Anbu-app opent. Wacht niet op de volgende check-in: de contactpersoon neemt meteen contact op met de naaste, gaat na of alles goed is en tikt daarna pas op [@guardian_confirm_safety].
+Wanneer komt er een melding dat de batterij van de naaste bijna leeg is?
+De contactpersoon krijgt bericht als de batterij onder de 20% is op het moment dat de telefoon van de naaste de check-in stuurt.
+Blijven de check-ins daarna uit, dan krijgt de contactpersoon de eerste dag bericht dat de telefoon van de naaste waarschijnlijk leeg en uitgevallen is. Is er de volgende dag nog steeds niets, dan volgt een melding <b>@notifications_level_caution</b>.
+Ik ben contactpersoon en wil ’s nachts geen meldingen.
+Open op de telefoon van de contactpersoon <b>@nav_settings → @settings_notification</b> en zet <b>[@notification_settings_dnd]</b> aan. In die uren blijft de telefoon van de contactpersoon stil; wat er is binnengekomen, staat op het scherm [@nav_notification].
+<b>Dringende meldingen gaan ook tijdens de Niet storen-tijden af.</b>
+De lijst op het scherm [@nav_notification] op de telefoon van de contactpersoon wordt elke dag om middernacht gewist.
+De stappen van de naaste
+Op de telefoon van de contactpersoon staat ‘@guardian_steps_private’ in plaats van de stappen van de naaste.
+De naaste laat de stappen niet zien aan de contactpersoon. In het begin zijn ze bij iedereen verborgen; de contactpersoon ziet dan alleen het activiteitsniveau, zoals ‘Actief’.
+<b>Alleen de naaste</b> bepaalt of de stappen te zien zijn. Tik op de telefoon van de naaste op <b>[@schedule_row_subtitle]</b> en zet <b>‘@share_steps_title’</b> aan; dan staan de stappen op de telefoon van de contactpersoon.
+De naaste laat de stappen zien, maar ze staan niet op de telefoon van de contactpersoon.
+Misschien staat op de telefoon van de naaste de toestemming voor stappen uit. Open daar <b>@nav_settings → @gs_safety_code_button</b>. Staat er onder de veiligheidscode een rode tekst, tik daar dan op en geef toegang tot de stappen.
+Ook zonder die toestemming komt de check-in van de naaste bij de contactpersoon aan.
+In de melding staan minder stappen dan de naaste echt heeft gezet.
+De melding aan de contactpersoon toont de stappen van de naaste vanaf middernacht <b>tot het moment waarop de telefoon van de naaste de check-in stuurde</b>. Stappen van daarna staan niet in die melding.
+Wat kan de contactpersoon over de naaste zien?
+De contactpersoon ziet het activiteitsniveau van de naaste, hoe vol de batterij van diens telefoon is en wanneer de laatste check-in binnenkwam. Laat de naaste de stappen zien, dan ziet de contactpersoon die ook.
+Welke apps de naaste heeft gebruikt, met wie er contact was en waar de naaste is geweest, ziet de contactpersoon niet.
+Hulpverzoek en locatie van de naaste
+Wat gebeurt er als de naaste op [@subject_home_emergency_button] tikt?
+De telefoon van de naaste vraagt nog een keer of het echt verstuurd moet worden. Bevestigt de naaste dat, dan krijgen <b>alle contactpersonen</b> met een proefperiode of abonnement een dringende melding met de huidige locatie van de naaste. De naaste kan ook een kort bericht meesturen.
+Heeft de naaste in ‘Check-in voor mij’ ook te benaderen personen toegevoegd, dan kan de naaste kiezen wie het hulpverzoek krijgt: de contactpersonen of de te benaderen personen. Die laatsten krijgen een e-mail.
+<b>Anbu is geen hulpdienst en waarschuwt niet automatisch het alarmnummer.</b> Bij nood moet de naaste of de contactpersoon zelf het alarmnummer bellen.
+De knop [@subject_home_emergency_button] op de telefoon van de naaste werkt niet.
+Dat betekent dat er nu geen contactpersoon is die het hulpverzoek van de naaste kan ontvangen. Er is nog geen contactpersoon verbonden, of bij alle contactpersonen is de proefperiode of het abonnement afgelopen.
+Gebruikt de naaste ook ‘Check-in voor mij’ en zijn daar te benaderen personen toegevoegd, dan staat op die plek de knop <b>[@self_care_send_button]</b>. Tikt de naaste daarop, dan krijgen die personen een e-mail.
+In de dringende melding aan de contactpersoon ontbreekt de knop [@notifications_view_location].
+Staat op de telefoon van de naaste de locatietoegang voor de Anbu-app uit, dan krijgt de contactpersoon alleen de dringende melding, zonder de locatie van de naaste.
+Kijk op de telefoon van de naaste onder de knop [@subject_home_emergency_button]. Staat daar een rode tekst, tik er dan op en geef toegang tot de locatie.
+Ik ben de naaste. Het is niet dringend, maar ik wil mijn contactpersoon laten weten waar ik nu ben.
+Is de check-in van de naaste bij de contactpersoon aangekomen, dan verschijnt op de <b>telefoon van de naaste</b> de melding ‘@nse_delivered_title’. Als de naaste die melding <b>ingedrukt houdt of uitklapt</b>, verschijnt de knop <b>@nse_delivered_action</b>. Daarmee wordt de huidige locatie van de naaste één keer naar de contactpersoon gestuurd.
+Volgt Anbu de locatie van de naaste ook op andere momenten?
+Nee. Anbu bepaalt de locatie van de naaste alleen één keer als de naaste om hulp vraagt of zelf de locatie stuurt.
+Een verstuurde locatie wordt na middernacht van de server gewist. Tikt de contactpersoon op de kaart op [@saved_location_save_button], dan blijft alleen de laatste locatie van de naaste op de telefoon van die contactpersoon staan.
+Gebruikt de naaste ook ‘Check-in voor mij’, dan wordt de laatst verstuurde locatie 30 dagen versleuteld op de server bewaard, zodat die in de e-mail aan de te benaderen personen kan staan. Zolang er niets van de naaste wordt gehoord, wordt die ook na 30 dagen niet gewist, tot de e-mail aan die personen is verstuurd.
+De dienst ‘Check-in voor mij’
+Wat is het verschil met een contactpersoon?
+Bent u verbonden met een contactpersoon, dan krijgt die <b>elke dag</b> uw check-in. De contactpersoon moet de Anbu-app ook installeren.
+‘Check-in voor mij’ laat op gewone dagen niemand iets weten. De te benaderen personen krijgen <b>alleen een e-mail als er op de door u gekozen dag nog niets van u is gehoord</b>. U kunt ook allebei gebruiken.
+Moeten de te benaderen personen Anbu ook installeren?
+Nee. Een e-mailadres is genoeg. Als u iemand toevoegt, wordt die persoon niets gestuurd.
+Wil iemand die later de e-mail krijgt dat niet meer, dan kan die onderaan de e-mail aangeven geen berichten meer te willen. Uw Anbu-app laat dat zien; kies dan iemand anders.
+Ik ben bang dat de te benaderen personen een e-mail krijgen terwijl het goed met me gaat.
+Voordat Anbu de te benaderen personen mailt, vraagt de app het <b>eerst aan u</b>: elke dag met een melding op uw telefoon en ook per e-mail. Gebruikt u uw telefoon zoals altijd of tikt u in de melding op [@self_care_show_ok_button], dan wordt er geen e-mail verstuurd en begint de telling van de dagen opnieuw.
+Kunt u uw telefoon door een reis of ziekenhuisopname niet gebruiken, kies dan vooraf <b>[@self_care_pause_row]</b>. U vindt dit op uw telefoon op het scherm <b>@nav_connection</b>, via de bewerkknop op uw eigen kaart.
+Ik wil nagaan of de e-mail aan de te benaderen personen goed werkt.
+Tik op uw telefoon op het scherm <b>@nav_connection</b> op de bewerkknop op uw eigen kaart en daarna op <b>[@self_care_test_row]</b>. Dezelfde e-mail als voor de te benaderen personen komt dan op <b>uw eigen e-mailadres</b>. Zij krijgen niets.
+Ziet u de e-mail niet, kijk dan ook in de map met ongewenste e-mail.
+Helpt het ook als ik plotseling in nood ben?
+Nee. ‘Check-in voor mij’ laat het de te benaderen personen weten als er dagenlang niets van u is gehoord. Voor noodsituaties is het niet geschikt. Het is geen hulpdienst en waarschuwt niet automatisch het alarmnummer. Bel bij nood zelf het alarmnummer.
+<b>U</b> bent hier degene die de dienst gebruikt. <b>Te benaderen personen</b> zijn mensen die u vooraf hebt gekozen om een e-mail te krijgen als er niets meer van u wordt gehoord.
+Beschikbaar vanaf app-versie <b>2.0.0</b>.
+Verbinden en van telefoon wisselen
+Ik heb de veiligheidscode van de naaste ingevuld op de telefoon van de contactpersoon, maar het lukt niet.
+De contactpersoon kan het volgende nagaan.
+Heeft de naaste de veiligheidscode verwijderd en een nieuwe gemaakt, dan moet de contactpersoon de <b>nieuwe code</b> invullen.
+Een code die de contactpersoon op de eigen telefoon heeft gemaakt, werkt niet.
+Eén contactpersoon kan maximaal <b>5</b> naasten toevoegen. Gebruikt de contactpersoon ‘Check-in voor mij’, dan telt die zelf ook als één.
+Moet ik opnieuw beginnen als ik Anbu verwijder en weer installeer?
+Nee. Op dezelfde telefoon is na opnieuw installeren alles weer zoals het was.
+<b>Telefoon van de naaste</b>: de veiligheidscode en de verbinding met de contactpersonen zijn er weer.
+<b>Telefoon van de contactpersoon</b>: de naasten en het abonnement zijn er weer. De namen en telefoonnummers van de naasten moet de contactpersoon wel opnieuw invullen op het scherm <b>@nav_connection</b>.
+Ik heb een nieuwe telefoon.
+<b>Als de naaste een nieuwe telefoon heeft</b>: de naaste maakt daarop een nieuwe veiligheidscode en de contactpersoon vult die in op de eigen telefoon. Daarna verbreekt de contactpersoon de oude verbinding op het scherm <b>@nav_connection</b>. Anders blijft de contactpersoon meldingen krijgen dat de check-in van de naaste uitblijft.
+<b>Als de contactpersoon een nieuwe telefoon heeft</b>: de contactpersoon vult de veiligheidscode van de naaste opnieuw in op de nieuwe telefoon. Het abonnement loopt door als de contactpersoon daar met hetzelfde store-account als voorheen op [@subscription_restore] tikt. Tussen Android en iPhone kan een abonnement niet worden overgezet.
+<b>Als iemand ‘Check-in voor mij’ gebruikt en een nieuwe telefoon heeft</b>: stop de dienst eerst op de oude telefoon en stel hem daarna in op de nieuwe. Blijft hij op de oude telefoon aanstaan, dan kunnen de te benaderen personen een e-mail krijgen.
+Ik wil de verbinding tussen de naaste en de contactpersoon verbreken.
+<b>Als de contactpersoon dat doet</b>: open op de telefoon van de contactpersoon het scherm <b>@nav_connection</b> en verbreek alleen de verbinding met die naaste.
+<b>Als de naaste dat doet</b>: open op de telefoon van de naaste <b>@nav_settings → @gs_safety_code_button</b> en tik op [@gs_delete_button]. De verbinding met alle contactpersonen wordt verbroken en zij krijgen daar bericht van.
+Prijs en account verwijderen
+Wie betaalt?
+<b>Naaste</b>: gratis. Check-ins sturen naar een contactpersoon kost niets.
+<b>Contactpersonen</b> en <b>gebruikers van ‘Check-in voor mij’</b>: 3 maanden gratis, daarna $ 9,99 per jaar. Wie allebei gebruikt, heeft maar één abonnement nodig. De precieze prijs staat in de store.
+Na de proefperiode wordt er <b>niets automatisch afgeschreven.</b> Wie wil doorgaan, moet zelf in de Anbu-app een abonnement nemen.
+Wat gebeurt er als de proefperiode of het abonnement van de contactpersoon afloopt?
+De telefoon van die contactpersoon krijgt geen meldingen meer over de check-ins van de naaste. <b>Ook als de naaste op [@subject_home_emergency_button] tikt, krijgt die contactpersoon geen melding.</b> Gebruikte die contactpersoon ook ‘Check-in voor mij’, dan stopt die dienst ook. Met een nieuw abonnement gaat alles weer verder.
+De telefoon van de naaste blijft elke dag check-ins sturen, los van het abonnement van de contactpersoon.
+Ik wil mijn abonnement opzeggen of mijn account verwijderen.
+<b>Abonnement opzeggen</b>: wie het abonnement heeft, tikt op de eigen telefoon op <b>@nav_settings → @settings_manage_subscription</b>; dan opent de store. Daar zegt u op. Door de app of het account te verwijderen wordt het abonnement <b>niet opgezegd</b>, dus zeg het eerst op.
+<b>Account verwijderen</b>: dat kan op de eigen telefoon op het scherm <b>@nav_settings</b>. Het account en alle gegevens van die persoon worden gewist. Bij opnieuw beginnen start er geen nieuwe proefperiode.
+Moet ik in Anbu een naam of telefoonnummer invullen?
+Nee. De naaste en de contactpersoon hoeven zich niet te registreren; ze verbinden alleen met de veiligheidscode.
+De naam die de contactpersoon aan de naaste geeft, wordt ook op de server opgeslagen om die in meldingen te tonen. Het telefoonnummer van de naaste gaat niet naar de server en staat alleen op de telefoon van de contactpersoon.
+Gebruikers van ‘Check-in voor mij’ vullen een e-mailadres, een bijnaam en een bericht voor de te benaderen personen in. Dat wordt versleuteld op de server opgeslagen.
+Op reis in het buitenland
+Wat moet de naaste doen in het buitenland?
+Na aankomst opent de naaste <b>één keer de Anbu-app op de eigen telefoon.</b> De check-in volgt dan de plaatselijke tijd. Na thuiskomst opent de naaste de app op dezelfde manier nog een keer.
+Opent de naaste de app niet, dan wordt de check-in de eerste een of twee dagen nog verwacht volgens de tijd thuis. De contactpersoon kan dan een melding <b>@notifications_level_caution</b> krijgen terwijl het goed gaat met de naaste. Zodra de telefoon van de naaste de eerste check-in volgens de plaatselijke tijd stuurt, wordt alles vanzelf weer normaal.
+Moet de naaste op reis de tijd opnieuw instellen?
+Nee. Staat de check-in op 18.00 uur, dan stuurt de telefoon van de naaste die ook op de bestemming rond 18.00 uur plaatselijke tijd.
+Wat moet de contactpersoon doen in het buitenland?
+Heeft de contactpersoon Niet storen-tijden ingesteld, dan opent die na aankomst <b>één keer de Anbu-app op de eigen telefoon.</b> De Niet storen-tijden volgen dan de plaatselijke tijd. Anders kan de telefoon van de contactpersoon daar midden in de nacht afgaan.
+Staat uw antwoord er niet bij?
+Bekijk de <a href="/ko/guide.html">handleiding</a> of <a href="/ko/#contactForm">neem contact met ons op</a>.

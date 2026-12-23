@@ -1,0 +1,217 @@
+# guide
+Anbu nasıl kullanılır — güvenlik koduyla bağlanma ve “İyiyim haberi”
+Güvenlik koduyla ailenize nasıl bağlanacağınızı ve yalnız yaşıyorsanız “İyiyim haberi” hizmetinin sizi nasıl kolladığını videolar ve gerçek uygulama ekranlarıyla görün.
+Kullanım kılavuzu
+Anbu nasıl kullanılır
+Uygulamayı yakınınızın telefonuna ve kendi telefonunuza yükleyin, sonra bir kez <strong>güvenlik koduyla</strong> bağlayın. Önce 1 dakikalık videoyu izleyin, ardından aşağıdaki adımları uygulayın.
+Anbu nasıl kullanılır
+“İyiyim haberi” hizmeti
+Güvenlik koduyla bağlanma
+Kodu, haber gönderecek yakınınızın telefonunda oluşturun ve kendi telefonunuza girin.
+Yakınımın telefonu
+Benim telefonum
+Ayarlarda [@gs_enable_button] düğmesine dokunun
+Ekranın altındaki <b>@nav_settings</b> sekmesinin en üstündedir.
+[@gs_enable_confirm] düğmesine dokunun
+Güvenlik kodu hemen oluşur.
+Kodu kendi telefonunuza gönderin
+Soldaki düğme kodu kopyalar, sağdaki paylaşır. Yakınınız kodu telefonda da söyleyebilir.
+Adımların gösterilip gösterilmeyeceğini seçin
+<b>[@schedule_row_subtitle]</b> bölümünü açınca alt tarafta bir anahtar vardır. Başta kapalıdır (adımlar gizli) ve istediğiniz zaman değiştirilebilir.
+Kendi telefonunuzda böyle görünür
+Gizli
+Adım sayısı yerine yalnızca hareket düzeyi görünür (“Hareketli”, “Az hareketli” gibi).
+Açık
+Günlük adımlar ve grafik de görünür.
+Ana ekranda [@add_subject_button] düğmesine dokunun
+Yakınınızın kartı burada yer alacak.
+Aldığınız kodu girin
+<b>Tire (-) kendiliğinden eklenir.</b> Küçük harfler büyük harfe çevrilir.
+Bir ad seçin
+“Anne” gibi tanıyacağınız bir ad. Bildirimlerde de bu ad görünür.
+Telefon numarasını girip [@add_subject_connect] düğmesine dokunun
+Numarayı boş bırakabilirsiniz. Girerseniz gerektiğinde hemen arayabilirsiniz; numara yalnızca sizin telefonunuzda kalır.
+Bağlandınız
+Ana ekranınızda yakınınızın kartı görünür.
+Bağlandıktan sonra
+Yakınınızın başka bir şey yapması gerekmez.
+Günde bir kez, kendiliğinden
+Belirlenen saat civarında yakınınızın haberi telefonunuza gelir. Saat, yakınınızın telefonunda <b>[@schedule_row_subtitle]</b> bölümünden değiştirilir.
+Haber gelmezse size bildiririz
+Belirlenen saatten 2 saat sonra hâlâ haber yoksa bildirim alırsınız. Yakınınızı arayın; her şey yolundaysa <b>[@guardian_confirm_safety]</b> düğmesine dokunun.
+Acil durumda: [@subject_home_emergency_button]
+Yakınınız buna dokununca, o anki konumuyla birlikte size hemen bildirim gelir.
+“İyiyim haberi” hizmeti
+Yalnız yaşasanız da kendinizi kollayabilirsiniz. Başka kimsenin uygulamayı kullanması gerekmez ve olağan günlerde kimseye haber gitmez.
+Uygulamanın <b>2.0.0</b> sürümünden itibaren kullanılabilir.
+Sizi böyle kollar
+Her şey her zamanki gibiyse
+Telefonunuzu kullanıyor veya hareket ediyorsanız <b>hiçbir bildirim gönderilmez.</b>
+Tam bir gün boyunca hareket de telefon kullanımı da yoksa
+<b>Kendi telefonunuz</b> her gün iyi olup olmadığınızı sorar.
+Başkasına haber vermeden önce
+Telefonunuz bozulmuş veya kaybolmuş olabilir diye önce size <b>e-postayla</b> da sorarız.
+Seçtiğiniz güne kadar sizden haber yoksa
+Ertesi gün saat 9.00’da yazdığınız mesajı <b>seçtiğiniz kişilere</b> e-postayla göndeririz.
+Bildirimdeki veya e-postadaki <b>[@self_care_show_ok_button]</b> düğmesine dokunduğunuz anda iyi olduğunuz onaylanır ve günler baştan sayılır.
+Nasıl başlanır
+Ayarlarda [@self_care_title] seçeneğine dokunun
+Henüz kimseyi bağlamadıysanız ana ekrandaki zarftan da başlayabilirsiniz.
+Kaç gün sonra haber verileceğini seçin
+2 ile 90 gün arasında. Sonradan değiştirebilirsiniz.
+E-postanızı ve haber verilecek kişileri girin
+Kendi e-postanız bir kodla doğrulanır. Haber verilecek kişiler aileniz, arkadaşlarınız veya komşularınız olabilir; en fazla 5 kişi.
+Takma adınızı ve mesajınızı yazın
+Yazdığınız gibi gönderilir. Sizi nerede bulabileceklerini veya size nasıl ulaşabileceklerini yazmanız iyi olur.
+Onaylayıp [@common_start] düğmesine dokunun
+[@self_care_preview] ile bu kişilere gidecek mesajı görebilirsiniz. Hizmet sizi bugünden itibaren kollar.
+Bilmeniz iyi olur
+Haber verilecek kişilere <b>yalnızca gerçekten gerektiği gün</b> e-posta gider. Onları eklediğinizde hiçbir şey gönderilmez.
+Seyahat veya hastane nedeniyle telefonunuzu kullanamayacaksanız önceden <b>[@self_care_pause_row]</b> seçeneğini kullanın.
+3 ay ücretsiz, sonra yılda 9,99 $. Yakınlarınızdan haber almakla aynı aboneliktir, ek ücret yoktur.
+E-postanız, takma adınız ve mesajınız şifreli saklanır; hizmeti bıraktığınızda hemen silinir.
+@self_care_not_emergency
+Bunlar gerçek uygulama ekranlarıdır. Kod, adlar ve e-postalar örnektir.
+Daha fazlası için <a href="/ko/faq.html">sık sorulan sorulara</a> bakın.
+# faq
+Sık sorulan sorular — Anbu
+Geciken haberler, Dikkat ve Uyarı bildirimleri, adımlar, yardım isteği ve konum, “İyiyim haberi”, telefon değiştirme, ücret ve yurt dışı seyahatleri hakkında yanıtlar.
+Sık sorulan sorular
+Ne öğrenmek istiyorsunuz?
+Yanıtı görmek için soruya dokunun. İlk bağlanma, videosuyla birlikte <a href="/ko/guide.html">kullanım kılavuzunda</a> anlatılıyor.
+Önce, iki kişiyi şöyle adlandırıyoruz
+Yakın
+Haberi <b>gönderen</b> kişi. Yakının telefonu her gün haberi kendiliğinden gönderir. Kullanım kılavuzunda “Yakınımın telefonu”nu kullanan kişidir.
+Koruyucu
+Yakının haberini <b>alan</b> kişi. Aileden olması gerekmez. Kullanım kılavuzunda “Benim telefonum”u kullanan kişidir.
+Bir kişi hem koruyucu hem yakın olabilir.
+Konular
+Yakının haberi geç geliyor veya hiç gelmiyor
+Belirlenen saat geçti ama yakının haberi gelmedi.
+Yakının telefonu haberi belirlenen saat <b>civarında</b> gönderir. Telefon güç tasarrufundaysa biraz gecikebilir.
+Belirlenen saatten <b>2 saat</b> sonra hâlâ haber yoksa koruyucunun telefonuna <b>@notifications_level_caution</b> bildirimi gelir. Bu durumda koruyucu yakını aramalıdır.
+Yakının telefonu kapalıysa veya interneti yoksa haber gönderemez. Telefon açılıp yeniden internete bağlanınca haberi kendiliğinden gönderir.
+Yakının telefonunda “@push_subject_safety_net_title” bildirimi çıktı.
+Yakının bugünkü haberinin koruyucuya henüz ulaşmadığı anlamına gelir. <b>Yakın bu bildirime bir kez dokunursa</b> telefonu haberi hemen gönderir. “@offline_alarm_title” bildirimi için de aynısı geçerlidir.
+Yakının telefonunda internet yoksa önce internete bağlayın, sonra bildirime dokunun.
+Yakının Anbu uygulamasını sürekli açık tutması gerekir mi?
+Hayır. Anbu uygulaması kapalıyken de yakının telefonu her gün haberi kendiliğinden gönderir. Yakının hiçbir düğmeye dokunması gerekmez.
+Ancak şu iki durumda yakının telefonu haberi kendiliğinden gönderemez.
+<b>Android telefon</b>: Yakın, telefon ayarlarından Anbu uygulamasını zorla durdurmuşsa. Yakın Anbu uygulamasını yeniden açınca gönderim sürer.
+<b>iPhone</b>: Yakın, Anbu uygulamasının bildirimlerini kapatmışsa. Bildirimleri yeniden açınca gönderim sürer.
+Yakının Android telefonunda “@stability_battery_warning_short” yazısı görünüyor.
+Yakının telefonunda bu yazıya, açılan pencerede de [@permission_hibernation_go_to_settings] düğmesine dokunun ve ayarları orada yazdığı gibi değiştirin. Sonra yazı kaybolur.
+Böylece yakının telefonu güç tasarrufundayken bile haberi daha düzenli gönderir. Ayar adları telefona göre biraz değişebilir.
+Haberin gönderildiği saati nasıl değiştirebilirim?
+Bu yalnızca <b>yakının telefonunda</b> yapılabilir. Yakının telefonunda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açıp <b>[@schedule_row_subtitle]</b> seçeneğine dokunun. 22.00’den önceki herhangi bir saat seçilebilir.
+Yakının haber saati koruyucunun telefonundan değiştirilemez.
+Koruyucuya gelen Dikkat, Uyarı ve Acil bildirimleri
+Dikkat, Uyarı ve Acil bildirimleri arasında ne fark var?
+Yakından haber gelmezse veya haber gelip de hareket kaydı bulunmazsa ve bu günlerce sürerse, koruyucunun telefonundaki bildirim her gün bir düzey yükselir.
+Birinci gün: <b>@notifications_level_caution</b>
+İkinci gün: <b>@notifications_level_warning</b>
+Üçüncü günden itibaren: <b>@notifications_level_urgent</b>. Yakının iyi olduğu onaylanana kadar koruyucuya her gün bildirim gider.
+Yakın [@subject_home_emergency_button] düğmesine dokunursa, hangi gün olursa olsun koruyucuya hemen acil bildirim gider.
+Yakının haberi geldi ama hareket kaydı olmadığı yazıyor.
+Yakının telefonu haberi gönderdi ama o gün yürüdüğüne veya telefonu kullandığına dair kayıt yok demektir. Yakın, telefonu evde bırakıp çıktığında da böyle olabilir. Koruyucu yakınla bir görüşmelidir.
+Yakın iyi ama koruyucunun telefonunda hâlâ Dikkat, Uyarı veya Acil görünüyor. Nasıl kaldırılır?
+Koruyucunun telefonunda yakının kartını normale döndürmenin üç yolu var. <b>Yalnızca biri</b> yeterlidir.
+<b>Yakın</b>, kendi telefonunda Anbu uygulamasını bir kez açar.
+<b>Koruyucu</b>, yakını arayarak veya ziyaret ederek iyi olduğunu görür, sonra koruyucunun telefonunda yakının kartındaki <b>[@guardian_confirm_safety]</b> düğmesine dokunur. Birden çok koruyucu varsa diğerlerine de bildirilir.
+<b>Olduğu gibi de bırakabilirsiniz.</b> Dikkat, Uyarı veya Acil görünse bile, ertesi gün yakının haberi normal şekilde gelirse kendiliğinden normale döner.
+Yakın [@subject_home_emergency_button] düğmesine dokunduğu için gelen acil bildirim farklıdır. Yakının Anbu uygulamasını açmasıyla kaybolmaz. Sonraki haberi beklemeyin: Koruyucu hemen yakınla görüşüp iyi olduğundan emin olmalı, ancak ondan sonra [@guardian_confirm_safety] düğmesine dokunmalıdır.
+Yakının telefonunda pilin azaldığı ne zaman bildirilir?
+Yakının telefonu haberi gönderirken pil %20’nin altındaysa koruyucuya bildirilir.
+Sonrasında haberler kesilirse, ilk gün koruyucuya yakının telefonunun büyük olasılıkla pili bitip kapandığı bildirilir. Ertesi gün de haber yoksa koruyucuya <b>@notifications_level_caution</b> bildirimi gider.
+Koruyucuyum ve gece bildirim almak istemiyorum.
+Koruyucunun telefonunda <b>@nav_settings → @settings_notification</b> bölümünü açıp <b>[@notification_settings_dnd]</b> seçeneğini açın. Bu saatlerde koruyucunun telefonu çalmaz; gelenler [@nav_notification] ekranında görülebilir.
+<b>Acil bildirimler Rahatsız Etmeyin saatlerinde de çalar.</b>
+Koruyucunun telefonundaki [@nav_notification] ekranının listesi her gün gece yarısı silinir.
+Yakının adımları
+Koruyucunun telefonunda yakının adımları yerine “@guardian_steps_private” yazıyor.
+Yakın, adımlarını koruyucuya göstermemeyi seçmiştir. Başta herkeste gizlidir ve koruyucu yalnızca “Hareketli” gibi hareket düzeyini görür.
+Adımların gösterilip gösterilmeyeceğine <b>yalnızca yakın</b> karar verebilir. Yakının telefonunda <b>[@schedule_row_subtitle]</b> seçeneğine dokunup <b>“@share_steps_title”</b> seçeneğini açın; adımlar koruyucunun telefonunda görünür.
+Yakın adımlarını gösteriyor ama koruyucunun telefonunda görünmüyor.
+Yakının telefonunda adım izni kapalı olabilir. O telefonda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açın. Güvenlik kodunun altında kırmızı bir yazı varsa ona dokunup adımlara izin verin.
+Bu izin kapalı olsa da yakının haberi koruyucuya ulaşır.
+Bildirimdeki adımlar, yakının gerçekte attığından az.
+Koruyucuya gelen bildirimde yakının gece yarısından <b>telefonu haberi gönderene kadar</b> attığı adımlar yer alır. Sonradan atılan adımlar o bildirimde bulunmaz.
+Koruyucu yakın hakkında neleri görebilir?
+Koruyucu; yakının hareket düzeyini, telefonunun pil durumunu ve son haberin ne zaman geldiğini görür. Yakın adımlarını gösteriyorsa onları da görür.
+Yakının hangi uygulamaları kullandığını, kiminle görüştüğünü ve nerelere gittiğini koruyucu göremez.
+Yakının yardım isteği ve konumu
+Yakın [@subject_home_emergency_button] düğmesine dokununca ne olur?
+Yakının telefonu gerçekten gönderilsin mi diye bir kez daha sorar. Yakın onaylarsa, ücretsiz denemede veya abone olan <b>tüm koruyuculara</b> yakının o anki konumuyla birlikte acil bildirim gider. Yakın kısa bir mesaj da ekleyebilir.
+Yakın, “İyiyim haberi” hizmetinde haber verilecek kişiler de eklediyse isteğin kime gideceğini seçebilir: koruyuculara mı, bu kişilere mi. Bu kişilere e-posta gider.
+<b>Anbu bir acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz.</b> Acil durumda yakın veya koruyucu, yerel acil yardım numarasını kendisi aramalıdır.
+Yakının telefonunda [@subject_home_emergency_button] düğmesine dokunulmuyor.
+Şu anda yakının yardım isteğini alabilecek bir koruyucu olmadığı anlamına gelir. Ya henüz bağlı bir koruyucu yoktur ya da bağlı koruyucuların hepsinin ücretsiz denemesi veya aboneliği bitmiştir.
+Yakın “İyiyim haberi” hizmetini de kullanıyor ve haber verilecek kişiler eklediyse orada <b>[@self_care_send_button]</b> düğmesi görünür. Yakın buna dokununca bu kişilere e-posta gider.
+Koruyucuya gelen acil bildirimde [@notifications_view_location] düğmesi yok.
+Yakının telefonunda Anbu uygulamasının konum izni kapalıysa koruyucuya yalnızca acil bildirim gider, yakının konumu yer almaz.
+Yakının telefonunda [@subject_home_emergency_button] düğmesinin altına bakın. Kırmızı bir yazı varsa ona dokunup konum izni verin.
+Ben yakınım. Acil bir şey yok ama koruyucuma şu an nerede olduğumu bildirmek istiyorum.
+Yakının haberi koruyucuya ulaşınca <b>yakının telefonunda</b> “@nse_delivered_title” bildirimi görünür. Yakın bu bildirimi <b>basılı tutar veya genişletirse</b> <b>@nse_delivered_action</b> düğmesi çıkar. Buna dokununca yakının o anki konumu koruyucuya bir kez gönderilir.
+Anbu diğer zamanlarda yakının konumunu izliyor mu?
+Hayır. Anbu yakının konumunu yalnızca yakın yardım istediğinde veya konumunu kendisi gönderdiğinde, bir kez alır.
+Gönderilen konum gece yarısından sonra sunucudan silinir. Ancak koruyucu haritada [@saved_location_save_button] düğmesine dokunursa, yakının yalnızca son konumu o koruyucunun telefonunda kalır.
+Yakın “İyiyim haberi” hizmetini de kullanıyorsa, haber verilecek kişilere gidecek e-postada yer alabilmesi için son gönderdiği konum sunucuda 30 gün şifreli saklanır. Yakından haber alınamadığı sürece, bu e-posta gönderilene kadar 30 günden sonra da silinmez.
+“İyiyim haberi” hizmeti
+Bir koruyucuya bağlanmaktan farkı ne?
+Bir koruyucuya bağlanırsanız haberiniz koruyucuya <b>her gün</b> gider. Koruyucunun da Anbu uygulamasını yüklemesi gerekir.
+“İyiyim haberi” olağan günlerde kimseye haber vermez. Haber verilecek kişilere <b>yalnızca seçtiğiniz güne kadar sizden haber alınamazsa</b> e-posta gider. İkisini birlikte de kullanabilirsiniz.
+Haber verilecek kişilerin de Anbu’yu yüklemesi gerekir mi?
+Hayır. Bir e-posta adresi yeterlidir. Onları eklediğinizde kendilerine hiçbir şey gönderilmez.
+E-postayı alan kişi artık almak istemezse bunu e-postanın en altında belirtebilir. Anbu uygulamanız bunu gösterir; o zaman başka birini seçin.
+İyi olduğum hâlde haber verilecek kişilere e-posta gitmesinden endişeleniyorum.
+Anbu, haber verilecek kişilere yazmadan önce <b>size sorar</b>: her gün telefonunuzda bir bildirimle, ayrıca e-postayla. Telefonunuzu her zamanki gibi kullanır veya bildirimdeki [@self_care_show_ok_button] düğmesine dokunursanız e-posta gitmez ve günler baştan sayılır.
+Seyahat veya hastane nedeniyle telefonunuzu kullanamayacaksanız önceden <b>[@self_care_pause_row]</b> seçeneğini kullanın. Telefonunuzda <b>@nav_connection</b> ekranında, kendi kartınızdaki düzenleme düğmesinin içindedir.
+Haber verilecek kişilere giden e-postanın çalıştığını görmek istiyorum.
+Telefonunuzda <b>@nav_connection</b> ekranında kendi kartınızdaki düzenleme düğmesine, sonra <b>[@self_care_test_row]</b> seçeneğine dokunun. Bu kişilere gidecek e-postanın aynısı <b>kendi e-postanıza</b> gelir. Onlara bir şey gitmez.
+Gelen kutunuzda görmüyorsanız istenmeyen posta klasörüne de bakın.
+Aniden acil bir durum yaşarsam da işe yarar mı?
+Hayır. “İyiyim haberi”, sizden günlerce haber alınamadığında seçtiğiniz kişilere haber verir; bu yüzden acil durumlara uygun değildir. Acil yardım hizmeti değildir ve acil servisleri kendiliğinden aramaz. Acil durumda yerel acil yardım numarasını kendiniz arayın.
+Buradaki <b>siz</b>, bu hizmeti kullanan kişidir. <b>Haber verilecek kişiler</b>, sizden haber alınamazsa e-posta almaları için önceden seçtiğiniz kişilerdir.
+Uygulamanın <b>2.0.0</b> sürümünden itibaren kullanılabilir.
+Yakın ile koruyucunun bağlanması ve telefon değiştirme
+Yakının güvenlik kodunu koruyucunun telefonuna girdim ama bağlanmıyor.
+Koruyucu şunları kontrol etmelidir.
+Yakın güvenlik kodunu silip yeniden oluşturduysa koruyucu <b>yeni kodu</b> girmelidir.
+Koruyucunun kendi telefonunda oluşturduğu kod girilirse bağlanmaz.
+Bir koruyucu en fazla <b>5</b> yakın bağlayabilir. Koruyucu “İyiyim haberi” hizmetini kullanıyorsa kendisi de bunlardan biri sayılır.
+Anbu’yu silip yeniden yüklersem baştan mı başlamam gerekir?
+Hayır. Aynı telefona yeniden yüklerseniz her şey eskisi gibi olur.
+<b>Yakının telefonu</b>: Güvenlik kodu ve koruyucularla bağlantı geri gelir.
+<b>Koruyucunun telefonu</b>: Yakınlarla bağlantı ve abonelik geri gelir. Ancak koruyucunun yakınların adlarını ve telefon numaralarını <b>@nav_connection</b> ekranında yeniden girmesi gerekir.
+Telefonumu değiştirdim.
+<b>Telefonu yakın değiştirdiyse</b>: Yakın yeni telefonda yeni bir güvenlik kodu oluşturur, koruyucu da bu kodu kendi telefonuna girer. Koruyucu sonra <b>@nav_connection</b> ekranında yakının eski bağlantısını kaldırmalıdır. Kaldırmazsa yakından haber gelmediğine dair bildirimler sürer.
+<b>Telefonu koruyucu değiştirdiyse</b>: Koruyucu, yakının güvenlik kodunu yeni telefona yeniden girer. Yeni telefonda eskisiyle aynı mağaza hesabıyla [@subscription_restore] düğmesine dokunursa abonelik sürer. Abonelik Android ile iPhone arasında taşınamaz.
+<b>Telefonu “İyiyim haberi” hizmetini kullanan kişi değiştirdiyse</b>: Hizmeti önce eski telefonda bırakın, sonra yeni telefonda yeniden kurun. Eski telefonda açık kalırsa haber verilecek kişilere e-posta gidebilir.
+Yakın ile koruyucu arasındaki bağlantıyı sonlandırmak istiyorum.
+<b>Koruyucu sonlandıracaksa</b>: Koruyucunun telefonunda <b>@nav_connection</b> ekranını açıp yalnızca o yakının bağlantısını kaldırın.
+<b>Yakın sonlandıracaksa</b>: Yakının telefonunda <b>@nav_settings → @gs_safety_code_button</b> bölümünü açıp [@gs_delete_button] düğmesine dokunun. Tüm koruyucularla bağlantı kesilir ve koruyuculara bildirilir.
+Ücret ve hesap silme
+Ücreti kim öder?
+<b>Yakın</b>: Ücretsiz. Koruyucuya haber göndermenin bir bedeli yoktur.
+<b>Koruyucular</b> ve <b>“İyiyim haberi” hizmetini kullananlar</b>: 3 ay ücretsiz, sonra yılda 9,99 $. İkisini de kullanan kişiye tek abonelik yeter. Kesin fiyat mağazada gösterilir.
+Ücretsiz deneme bitince <b>kendiliğinden ücret alınmaz.</b> Devam etmek isteyen kişinin Anbu uygulamasında kendisinin abone olması gerekir.
+Koruyucunun ücretsiz denemesi veya aboneliği bitince ne olur?
+O koruyucunun telefonuna yakının haberleriyle ilgili bildirim gelmez. <b>Yakın [@subject_home_emergency_button] düğmesine dokunsa bile o koruyucuya bildirim gitmez.</b> O koruyucu “İyiyim haberi” hizmetini de kullanıyorsa o hizmet de durur. Koruyucu yeniden abone olunca hepsi sürer.
+Yakının telefonu, koruyucunun aboneliğinden bağımsız olarak her gün haber göndermeyi sürdürür.
+Aboneliği iptal etmek veya hesabımı silmek istiyorum.
+<b>Abonelik iptali</b>: Abone olan kişi kendi telefonunda <b>@nav_settings → @settings_manage_subscription</b> seçeneğine dokununca mağaza açılır. İptal mağazada yapılır. Uygulamayı veya hesabı silmek <b>aboneliği iptal etmez</b>; bu yüzden önce aboneliği iptal edin.
+<b>Hesap silme</b>: Kişi bunu kendi telefonundaki <b>@nav_settings</b> ekranında yapar. O kişinin hesabı ve tüm verileri silinir; yeniden kaydolunca yeni bir ücretsiz deneme başlamaz.
+Anbu’ya ad veya telefon numarası girmek gerekir mi?
+Hayır. Ne yakın ne koruyucu üye olur; yalnızca güvenlik koduyla bağlanırlar.
+Koruyucunun yakına verdiği ad, bildirimlerde gösterilmek üzere sunucuda da saklanır. Koruyucunun girdiği yakının telefon numarası sunucuya gönderilmez, yalnızca koruyucunun telefonunda saklanır.
+“İyiyim haberi” hizmetini kullananlar e-posta, takma ad ve haber verilecek kişilere iletilecek mesajı girer. Bunlar sunucuda şifreli saklanır.
+Yurt dışına çıkarken
+Yakın yurt dışına çıkınca ne yapmalı?
+Yakın, vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece haber oranın saatine göre gelir. Eve dönünce de aynı şekilde bir kez açmalıdır.
+Yakın uygulamayı açmazsa ilk bir iki gün haber hâlâ ayrıldığı ülkenin saatine göre beklenir. Bu yüzden yakın iyi olduğu hâlde koruyucuya <b>@notifications_level_caution</b> bildirimi gidebilir. Yakının telefonu yerel saate göre ilk haberi gönderince kendiliğinden normale döner.
+Yakının seyahatte saati yeniden ayarlaması gerekir mi?
+Hayır. Haber saati 18.00 olarak ayarlıysa yakının telefonu gittiği yerde de oranın saatiyle 18.00 civarında gönderir.
+Koruyucu yurt dışına çıkınca ne yapmalı?
+Koruyucu Rahatsız Etmeyin saatleri belirlediyse vardığında <b>kendi telefonunda Anbu uygulamasını bir kez açmalıdır.</b> Böylece bu saatler oranın saatine uyar. Açmazsa telefonu orada gece yarısı çalabilir.
+Yanıtı bulamadınız mı?
+<a href="/ko/guide.html">Kullanım kılavuzuna</a> bakın veya <a href="/ko/#contactForm">bize yazın</a>.

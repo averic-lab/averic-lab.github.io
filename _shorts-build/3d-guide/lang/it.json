@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "adesso",
+ "alias": "Mamma",
+ "push": {
+  "ok": [
+   "✅ Check-in di oggi ricevuto",
+   "Mamma · Attività di oggi: Attiva"
+  ],
+  "caution": [
+   "⚠ Attenzione",
+   "Mamma · Il check-in previsto per oggi non è ancora arrivato. La invitiamo a verificare direttamente."
+  ],
+  "warning": [
+   "⚠ Allerta",
+   "Mamma · Il check-in manca da più giorni consecutivi. È necessario verificare direttamente."
+  ],
+  "urgent": [
+   "🚨 Urgente",
+   "Mamma · Nessun check-in da 3 giorni. Verifichi subito."
+  ],
+  "sos": [
+   "🚨 Richiesta di aiuto urgente",
+   "Mamma · La persona cara ha chiesto aiuto. Verifichi subito."
+  ]
+ },
+ "who": {
+  "family": "Telefono del familiare",
+  "mine": "Il mio telefono"
+ },
+ "cap": {
+  "t1": "Come si usa",
+  "t2": "Anbu",
+  "t3": "Installi l’app su entrambi i telefoni",
+  "c1": "Impostazioni del telefono del familiare",
+  "c3": "Con questo codice",
+  "c4": "siete collegati",
+  "d1": "Sul Suo telefono",
+  "d3": "Inserisca codice e nome",
+  "d5": "Collegati!",
+  "e1": "Poi, una volta al giorno,",
+  "e2": "arriva da solo",
+  "e3": "Al familiare non serve toccare nulla",
+  "f1": "Se il check-in non arriva,",
+  "f2": "La avvisiamo",
+  "f3": "Chiami e poi tocchi",
+  "g1": "In caso di urgenza",
+  "g3": "Con la posizione attuale,",
+  "g4": "l’avviso arriva subito",
+  "z1": "Nel Suo store",
+  "z2": "cerchi «Anbu»",
+  "k1": "Mostrare i passi?",
+  "k2": "Decide il familiare",
+  "k3": "All’inizio nascosti",
+  "k4": "Solo il livello di attività",
+  "k5": "Se si attiva,",
+  "k6": "vede anche i passi",
+  "c2": "[Crea il mio codice di sicurezza]",
+  "d2": "[Aggiungi una persona cara]",
+  "d4": "[Collega]",
+  "f4": "[Conferma sicurezza]",
+  "g2": "[Ho bisogno di aiuto]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Oggi sta bene?",
+  "ask2": "Giorno 2: in pensiero",
+  "ask3": "Giorno 3: La aspettiamo",
+  "family": "Famiglia",
+  "friend": "Amici",
+  "neighbor": "Vicini",
+  "used": "Telefono",
+  "steps": "@steps passi",
+  "todayOk": "Check-in di oggi",
+  "noPhone": "Telefono fermo",
+  "noSteps": "Nessun passo",
+  "noNews": "Senza notizie",
+  "confirmed": "Confermato",
+  "ok": "Sto bene",
+  "mailAsk": "Sta bene?",
+  "myNote": "Il mio testo",
+  "myMail": "La mia e-mail",
+  "time": "9:00",
+  "days": [
+   "1 giorno",
+   "2 giorni",
+   "3 giorni",
+   "4 giorni",
+   "5 giorni"
+  ],
+  "message": "Anna, se non hai mie notizie da giorni, chiamami. Se non rispondo, passa da casa.",
+  "cap": {
+   "a1": "Anche vivendo da soli,",
+   "a2": "penso io a me",
+   "a3": "Il servizio «Check-in per me»",
+   "e1": "Se ancora non risponde,",
+   "f1": "Nessuna notizia entro il giorno scelto?",
+   "f2": "Il Suo messaggio",
+   "f3": "va alle persone scelte",
+   "g1": "Come iniziare",
+   "g2": "Bastano 4 passaggi",
+   "h1": "Dopo quanti giorni?",
+   "i1": "Chi avvisiamo?",
+   "j1": "Che cosa diciamo?",
+   "k1": "Controlli e inizi!",
+   "b1": "Se tutto è come sempre,",
+   "b2": "non viene inviato alcun avviso",
+   "c1": "Dopo un giorno senza notizie,",
+   "c2": "chiediamo ogni giorno sul Suo telefono",
+   "d1": "Se tocca [Sto bene]",
+   "d2": "il conteggio dei giorni riparte da zero",
+   "e2": "Le chiediamo prima via e-mail",
+   "l1": "Da oggi ci prendiamo cura di Lei",
+   "h0": "Passaggio 1",
+   "i0": "Passaggio 2",
+   "j0": "Passaggio 3",
+   "k0": "Passaggio 4"
+  }
+ }
+}

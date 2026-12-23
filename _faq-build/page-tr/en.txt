@@ -1,0 +1,217 @@
+# guide
+How to use Anbu — connect with a safety code, and Wellness Check for Me
+See how to connect with your family using a safety code, and how Wellness Check for Me looks after you when you live alone, with videos and real app screens.
+User guide
+How to use Anbu
+Install the app on your loved one’s phone and on yours, then connect them once with a <strong>safety code</strong>. Watch the 1-minute video first, then follow the steps below.
+How to use Anbu
+Wellness Check for Me
+Connect with a safety code
+Create the code on the phone of the loved one who will send wellness checks, then enter it on your phone.
+Loved one’s phone
+My phone
+In Settings, tap [@gs_enable_button]
+It’s at the very top of the <b>@nav_settings</b> tab at the bottom of the screen.
+Tap [@gs_enable_confirm]
+The safety code is created right away.
+Send the code to your phone
+The left button copies it, and the right one shares it. Your loved one can also read it out over the phone.
+Choose whether to share steps
+Open <b>[@schedule_row_subtitle]</b> and you’ll find a switch near the bottom. It is off (private) at first and can be changed at any time.
+This is how it looks on your phone
+Private
+Only the activity level is shown instead of steps (such as “Active” or “Could move more”).
+Shared
+Daily steps and the chart are shown too.
+On the home screen, tap [@add_subject_button]
+This is where your loved one’s card will appear.
+Enter the code you received
+<b>The hyphen (-) is added automatically.</b> Lowercase letters are changed to capitals.
+Choose a nickname
+Use a name you’ll recognize, such as “Mom”. It also appears in notifications.
+Add a phone number and tap [@add_subject_connect]
+You can leave the phone number blank. If you add it, you can call right away when it matters, and the number stays only on your phone.
+You’re connected
+Your loved one’s card appears on your home screen.
+After you connect
+Your loved one doesn’t have to do anything else.
+Once a day, all by itself
+Around the set time, your loved one’s wellness check arrives on your phone. The time can be changed on your loved one’s phone under <b>[@schedule_row_subtitle]</b>.
+If no wellness check comes, we let you know
+If there is still no wellness check 2 hours after the set time, you get a notification. Call your loved one, and if everything is fine, tap <b>[@guardian_confirm_safety]</b>.
+In an emergency: [@subject_home_emergency_button]
+When your loved one taps it, you are notified right away with their current location.
+Wellness Check for Me
+Even if you live alone, you can look after yourself. Nobody else needs to use the app, and on ordinary days no one is contacted.
+Available from app version <b>2.0.0</b>.
+How it looks after you
+When you go about your day
+If you use your phone or move around, <b>no notifications are sent.</b>
+After a full day with no activity and no sign of phone use
+<b>Your own phone</b> asks every day whether you’re okay.
+Before anyone else is contacted
+We also ask you first <b>by email</b>, in case your phone is broken or lost.
+If there’s no news by the day you chose
+At 9 AM the next day, we email what you wrote to <b>the people you chose</b>.
+Tap <b>[@self_care_show_ok_button]</b> in the notification or email to confirm on the spot. The day count then starts over.
+How to get started
+In Settings, tap [@self_care_title]
+If you haven’t connected anyone yet, you can also start from the envelope on the home screen.
+Choose after how many days to contact someone
+Pick anywhere from 2 to 90 days. You can change it later.
+Add your email and the people to contact
+Your own email is verified with a code. The people to contact can be family, friends or neighbors, up to 5.
+Write your nickname and your message
+It is sent exactly as you write it. It helps to say where to find you or how to reach you.
+Agree and tap [@common_start]
+Tap [@self_care_preview] to see what the people to contact would receive. It starts looking after you today.
+Good to know
+The people to contact get an email <b>only on a day it’s truly needed</b>. Nothing is sent to them when you add them.
+If you won’t be able to use your phone because of a trip or a hospital stay, use <b>[@self_care_pause_row]</b> beforehand.
+Free for 3 months, then $9.99 per year. It’s the same subscription as watching over your family, so there is no extra charge.
+Your email, nickname and message are stored encrypted, and are deleted right away when you stop.
+@self_care_not_emergency
+These are real app screens. The code, names and emails are examples.
+For more, see the <a href="/ko/faq.html">FAQ</a>.
+# faq
+FAQ — Anbu
+Answers to common questions: late wellness checks, Caution and Warning alerts, steps, help requests and location, Wellness Check for Me, changing phones, pricing and traveling abroad.
+Frequently asked questions
+What would you like to know?
+Tap a question to see the answer. To connect for the first time, see the <a href="/ko/guide.html">User guide</a>, which includes a video.
+First, here is what we call the two people
+Loved one
+The person who <b>sends</b> the wellness check. The loved one’s phone sends it every day by itself. This is the person using the “Loved one’s phone” in the User guide.
+Guardian
+The person who <b>receives</b> the loved one’s wellness check. They don’t have to be family. This is the person using “My phone” in the User guide.
+One person can be both a guardian and a loved one.
+Topics
+The loved one’s wellness check is late or missing
+The set time has passed, but the loved one’s wellness check hasn’t arrived.
+The loved one’s phone sends the wellness check <b>around</b> the set time. If the loved one’s phone is in power-saving mode, it may be a little late.
+If there is still no wellness check <b>2 hours</b> after the set time, the guardian’s phone gets a <b>@notifications_level_caution</b> alert. When the guardian gets this alert, they should call the loved one.
+If the loved one’s phone is off or has no internet connection, it cannot send a wellness check. Once the phone is on and back online, it sends the wellness check by itself.
+The loved one’s phone shows the notification “@push_subject_safety_net_title”.
+It means today’s wellness check from the loved one hasn’t reached the guardian yet. <b>When the loved one taps this notification once</b>, their phone sends the wellness check right away. The “@offline_alarm_title” notification works the same way.
+If the loved one’s phone was offline, connect it to the internet first, then tap the notification.
+Does the loved one have to keep the Anbu app open?
+No. Even with the Anbu app closed, the loved one’s phone sends the wellness check by itself every day. There is no button for the loved one to press.
+In these two cases, however, the loved one’s phone cannot send the wellness check by itself.
+<b>Android phone</b>: the loved one used “Force stop” on the Anbu app in the phone’s settings. Sending resumes when the loved one opens the Anbu app again.
+<b>iPhone</b>: the loved one turned off notifications for the Anbu app. Sending resumes when the loved one turns notifications back on.
+The loved one’s Android phone shows the message “@stability_battery_warning_short”.
+On the loved one’s phone, tap this message, tap [@permission_hibernation_go_to_settings] in the window that opens, and change the settings as described there. The message then disappears.
+With this set, the loved one’s phone sends wellness checks more reliably even in power-saving mode. The names of the settings menus differ slightly from phone to phone.
+How do I change the time the wellness check is sent?
+It can only be changed on the <b>loved one’s phone</b>. On the loved one’s phone, open <b>@nav_settings → @gs_safety_code_button</b> and tap <b>[@schedule_row_subtitle]</b>. Any time before 10 PM can be set.
+The guardian’s phone cannot change the loved one’s wellness check time.
+Caution, Warning and Urgent alerts the guardian receives
+What is the difference between Caution, Warning and Urgent alerts?
+If the loved one’s wellness check doesn’t arrive, or it arrives but shows no activity, and this goes on day after day, the alerts on the guardian’s phone go up one level each day.
+Day 1: <b>@notifications_level_caution</b>
+Day 2: <b>@notifications_level_warning</b>
+From day 3: <b>@notifications_level_urgent</b>. The guardian is alerted every day until it is confirmed that the loved one is safe.
+If the loved one taps [@subject_home_emergency_button], the guardian gets an Urgent alert right away, whatever the day.
+The loved one’s wellness check arrived, but it says there is no activity.
+The loved one’s phone sent the wellness check, but there is no record of the loved one walking or using the phone that day. This can also happen when the loved one goes out and leaves the phone at home. The guardian should get in touch with the loved one.
+The loved one is safe, but the guardian’s phone still shows Caution, Warning or Urgent. How do I clear it?
+There are three ways to set the loved one’s card on the guardian’s phone back to normal. <b>Just one</b> of them is enough.
+<b>The loved one</b> opens the Anbu app once on their own phone.
+<b>The guardian</b> calls or visits the loved one to make sure they are safe, then taps <b>[@guardian_confirm_safety]</b> on the loved one’s card on the guardian’s phone. If there are several guardians, the others are told that it has been confirmed.
+<b>You can also leave it as it is.</b> Even if Caution, Warning or Urgent is showing, it returns to normal by itself when the loved one’s wellness check comes in as normal the next day.
+An Urgent alert sent because the loved one tapped [@subject_home_emergency_button] is different. It does not go away just because the loved one opens the Anbu app. Don’t wait for the next wellness check: the guardian should contact the loved one right away, make sure they are safe, and then tap [@guardian_confirm_safety].
+When does the guardian get an alert that the loved one’s phone battery is low?
+The guardian is told when the battery is below 20% at the moment the loved one’s phone sends the wellness check.
+If the loved one’s wellness checks then stop, on the first day the guardian is told that the loved one’s phone has probably run out of battery and turned off. If there is still no wellness check the next day, the guardian gets a <b>@notifications_level_caution</b> alert.
+I’m a guardian and don’t want alerts at night.
+On the guardian’s phone, open <b>@nav_settings → @settings_notification</b> and turn on <b>[@notification_settings_dnd]</b>. The guardian’s phone stays silent during those hours, and alerts that came in can be seen on the [@nav_notification] screen.
+<b>Urgent alerts still sound during Do Not Disturb hours.</b>
+The list on the [@nav_notification] screen of the guardian’s phone is cleared every day at midnight.
+The loved one’s steps
+The guardian’s phone shows “@guardian_steps_private” instead of the loved one’s steps.
+The loved one has chosen not to show their steps to the guardian. Steps are private for everyone at first, and the guardian only sees an activity level such as “Active”.
+<b>Only the loved one</b> can decide whether to show steps. On the loved one’s phone, tap <b>[@schedule_row_subtitle]</b> and turn on <b>“@share_steps_title”</b>; the steps then appear on the guardian’s phone.
+The loved one shares their steps, but they don’t appear on the guardian’s phone.
+The step permission may be off on the loved one’s phone. On the loved one’s phone, open <b>@nav_settings → @gs_safety_code_button</b>. If there is a red message below the safety code, tap it and allow access to steps.
+Even without the step permission, the loved one’s wellness check still reaches the guardian.
+The steps in the notification are lower than what the loved one actually walked.
+The notification to the guardian shows the steps the loved one took from midnight <b>until the loved one’s phone sent the wellness check</b>. Steps taken after that are not included in that notification.
+What can the guardian see about the loved one?
+The guardian sees the loved one’s activity level, the battery level of the loved one’s phone, and when the loved one’s last wellness check came in. If the loved one shares their steps, the guardian sees those too.
+The guardian cannot see which apps the loved one used, who they contacted or where they went.
+The loved one’s help request and location
+What happens when the loved one taps [@subject_home_emergency_button]?
+The loved one’s phone asks once more whether to really send it. If the loved one confirms, <b>every guardian</b> on a free trial or subscription gets an Urgent alert together with the loved one’s current location. The loved one can also add a short message.
+If the loved one has also added people to contact in Wellness Check for Me, the loved one can choose who gets it: the guardians or the people to contact. The people to contact are reached by email.
+<b>Anbu is not an emergency service and does not contact emergency services automatically.</b> In an emergency, the loved one or the guardian must call the local emergency number directly.
+The [@subject_home_emergency_button] button on the loved one’s phone can’t be tapped.
+It means there is currently no guardian to receive the loved one’s help request. Either no guardian is connected to the loved one yet, or the free trial or subscription of every connected guardian has ended.
+If the loved one also uses Wellness Check for Me and has added people to contact, a <b>[@self_care_send_button]</b> button appears there instead. When the loved one taps it, the people to contact get an email.
+The Urgent alert the guardian received has no [@notifications_view_location] button.
+If the location permission for the Anbu app is off on the loved one’s phone, the guardian gets only the Urgent alert, without the loved one’s location.
+On the loved one’s phone, look below the [@subject_home_emergency_button] button. If there is a red message, tap it and allow location access.
+I’m the loved one. It’s not an emergency, but I want to tell my guardian where I am now.
+When the loved one’s wellness check has reached the guardian, the notification “@nse_delivered_title” appears on the <b>loved one’s phone</b>. When the loved one <b>presses and holds or expands</b> it, the <b>@nse_delivered_action</b> button appears. Tapping it sends the loved one’s current location to the guardian once.
+Does Anbu track the loved one’s location the rest of the time?
+No. Anbu checks the loved one’s location once, and only when the loved one asks for help or sends their location themselves.
+A location the loved one sent is deleted from the server after midnight. However, if the guardian taps [@saved_location_save_button] on the map, the loved one’s single most recent location stays on that guardian’s phone.
+If the loved one also uses Wellness Check for Me, the last location they sent is kept encrypted on the server for 30 days so that it can be included in the email to the people to contact. While there is no news from the loved one, it is kept beyond 30 days, until the email to the people to contact has been sent.
+Wellness Check for Me
+How is this different from connecting with a guardian?
+When you connect with a guardian, your wellness check goes to the guardian <b>every day</b>. The guardian also has to install the Anbu app.
+Wellness Check for Me tells no one on ordinary days. It emails the people to contact <b>only if there has been no news from you by the day you chose</b>. You can use both together.
+Do the people to contact need to install Anbu too?
+No. All they need is an email address. Nothing is sent to them when you add them.
+If someone who later receives the email doesn’t want it, they can choose at the bottom of the email not to receive any more. Your Anbu app then shows this, so please choose someone else.
+I’m worried an email will go to the people to contact even though I’m fine.
+Before emailing the people to contact, Anbu asks <b>you first</b>. It asks every day with a notification on your phone, and also by email. If you use your phone as usual or tap [@self_care_show_ok_button] in the notification, no email goes to the people to contact and the day count starts over.
+If you won’t be able to use your phone because of a trip or a hospital stay, use <b>[@self_care_pause_row]</b> beforehand. You’ll find it on your phone’s <b>@nav_connection</b> screen by tapping the edit button on your own card.
+I want to check that the email to the people to contact works.
+On your phone’s <b>@nav_connection</b> screen, tap the edit button on your own card, then tap <b>[@self_care_test_row]</b>. The same email the people to contact would get is sent to <b>your own email</b>. Nothing is sent to them.
+If you don’t see it in your inbox, check your spam folder too.
+Does it help if I suddenly have an emergency?
+No. Wellness Check for Me lets the people to contact know when there has been no news from you for several days, so it isn’t suited to emergencies. It is not an emergency service and does not contact emergency services automatically. In an emergency, call the local emergency number directly.
+Here, <b>you</b> means the person using this service. <b>The people to contact</b> are those you chose in advance to get an email if there is no news from you.
+Available from app version <b>2.0.0</b>.
+Connecting loved ones and guardians, and changing phones
+I entered the loved one’s safety code on the guardian’s phone, but it won’t connect.
+The guardian should check the following.
+If the loved one deleted the safety code and created another, the guardian must enter the loved one’s <b>new code</b>.
+A code the guardian created on their own phone will not connect.
+One guardian can connect up to <b>5</b> loved ones. If the guardian uses Wellness Check for Me, the guardian counts as one of them.
+If I delete Anbu and install it again, do I have to start over?
+No. If you reinstall it on the same phone, everything returns to how it was.
+<b>Loved one’s phone</b>: the safety code and the connection with guardians come back.
+<b>Guardian’s phone</b>: the connections with loved ones and the subscription come back. However, the guardian needs to enter the loved ones’ nicknames and phone numbers again on the <b>@nav_connection</b> screen.
+I got a new phone.
+<b>If the loved one changed phones</b>: the loved one creates a new safety code on the new phone, and the guardian enters it on the guardian’s phone to connect again. The guardian should then remove the loved one’s old connection on the <b>@nav_connection</b> screen. Otherwise the guardian keeps getting alerts that the loved one’s wellness check hasn’t arrived.
+<b>If the guardian changed phones</b>: the guardian enters the loved one’s safety code again on the new phone. The subscription continues when the guardian taps [@subscription_restore] on the new phone with the same store account as before. A subscription cannot be moved between Android and iPhone.
+<b>If a person using Wellness Check for Me changed phones</b>: stop the service on the old phone first, then set it up again on the new phone. If it is left running on the old phone, the people to contact may get an email.
+I want to end the connection between a loved one and a guardian.
+<b>When the guardian ends it</b>: open the <b>@nav_connection</b> screen on the guardian’s phone and remove only that loved one.
+<b>When the loved one ends it</b>: open <b>@nav_settings → @gs_safety_code_button</b> on the loved one’s phone and tap [@gs_delete_button]. The connection with all guardians ends, and the guardians are told that they have been disconnected.
+Pricing and deleting an account
+Who pays?
+<b>Loved one</b>: free. Sending wellness checks to a guardian costs nothing.
+<b>Guardians</b> and <b>people using Wellness Check for Me</b>: free for 3 months, then $9.99 per year. One subscription covers both for the same person. The actual price is shown in the store.
+When the free trial ends, <b>you are not charged automatically.</b> Anyone who wants to continue has to subscribe in the Anbu app.
+What happens when the guardian’s free trial or subscription ends?
+That guardian’s phone no longer gets notifications about the loved one’s wellness checks. <b>Even if the loved one taps [@subject_home_emergency_button], that guardian is not notified.</b> If that guardian was also using Wellness Check for Me, that service stops too. Everything resumes when the guardian subscribes again.
+The loved one’s phone keeps sending wellness checks every day, regardless of the guardian’s subscription.
+I want to cancel my subscription or delete my account.
+<b>Cancel the subscription</b>: the subscriber taps <b>@nav_settings → @settings_manage_subscription</b> on their own phone, which opens the store. The cancellation is done in the store. Deleting the app or the account <b>does not cancel the subscription</b>, so please cancel it first.
+<b>Delete the account</b>: do this on the <b>@nav_settings</b> screen of your own phone. All of that person’s account and data are deleted, and signing up again does not start a new free trial.
+Do I have to enter a name or phone number in Anbu?
+No. Neither the loved one nor the guardian signs up; they connect only with the safety code.
+The nickname the guardian gives the loved one is also stored on the server so that it can appear in notifications. The loved one’s phone number entered by the guardian is not sent to the server and is stored only on the guardian’s phone.
+People using Wellness Check for Me enter an email, a nickname and a message for the people to contact. These are stored encrypted on the server.
+When traveling abroad
+What should the loved one do when going abroad?
+After arriving, the loved one should <b>open the Anbu app once on their own phone.</b> The loved one’s wellness check then follows the local time there. After coming home, the loved one should open it once again in the same way.
+If the loved one doesn’t open the app, for the first day or two the wellness check is still expected at the home country’s time. The guardian may therefore get a <b>@notifications_level_caution</b> alert even though the loved one is safe. It returns to normal by itself once the loved one’s phone sends its first wellness check on local time.
+Does the loved one have to set the time again while traveling?
+No. If the loved one’s wellness check is set to 6 PM, their phone sends it around 6 PM local time at the destination too.
+What should the guardian do when going abroad?
+If the guardian has set Do Not Disturb hours, after arriving they should <b>open the Anbu app once on the guardian’s phone.</b> The Do Not Disturb hours then follow the local time. Otherwise the guardian’s phone may ring in the middle of the night there.
+Didn’t find your answer?
+See the <a href="/ko/guide.html">User guide</a> or <a href="/ko/#contactForm">contact us</a>.

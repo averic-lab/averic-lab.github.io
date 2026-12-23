@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "maintenant",
+ "alias": "Maman",
+ "push": {
+  "ok": [
+   "✅ Nouvelles du jour reçues",
+   "Maman · Activité du jour : Active"
+  ],
+  "caution": [
+   "⚠ Attention",
+   "Maman · Les nouvelles prévues aujourd'hui ne sont pas encore arrivées. Merci de vérifier vous-même."
+  ],
+  "warning": [
+   "⚠ Alerte",
+   "Maman · Aucune nouvelle plusieurs jours de suite. Une vérification de votre part est nécessaire."
+  ],
+  "urgent": [
+   "🚨 Urgent",
+   "Maman · Aucune nouvelle depuis 3 jours. Veuillez vérifier immédiatement."
+  ],
+  "sos": [
+   "🚨 Demande d'aide urgente",
+   "Maman · Votre proche a demandé de l'aide. Veuillez vérifier immédiatement."
+  ]
+ },
+ "who": {
+  "family": "Téléphone du proche",
+  "mine": "Mon téléphone"
+ },
+ "cap": {
+  "t1": "Utiliser Anbu,",
+  "t2": "c’est simple",
+  "t3": "Installez l’app sur les deux téléphones",
+  "c1": "Réglages du téléphone du proche",
+  "c3": "Avec ce code,",
+  "c4": "vous êtes reliés",
+  "d1": "Sur votre téléphone",
+  "d3": "Entrez le code et un nom",
+  "d5": "C’est connecté !",
+  "e1": "Ensuite, une fois par jour,",
+  "e2": "tout est automatique",
+  "e3": "Votre proche n’a rien à toucher",
+  "f1": "Sans nouvelles,",
+  "f2": "nous vous prévenons",
+  "f3": "Appelez, puis touchez",
+  "g1": "En cas d’urgence",
+  "g3": "Avec la position,",
+  "g4": "l’alerte vous parvient aussitôt",
+  "z1": "Dans votre store,",
+  "z2": "cherchez « Anbu »",
+  "k1": "Afficher les pas ?",
+  "k2": "Votre proche décide",
+  "k3": "Masqués au départ",
+  "k4": "Seul le niveau d’activité",
+  "k5": "Une fois activé,",
+  "k6": "vous voyez aussi les pas",
+  "c2": "[Créer mon code de sécurité]",
+  "d2": "[Ajouter un proche]",
+  "d4": "[Connecter]",
+  "f4": "[Confirmer la sécurité]",
+  "g2": "[J'ai besoin d'aide]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Ça va aujourd’hui ?",
+  "ask2": "2e jour, on s’inquiète",
+  "ask3": "3e jour, on attend",
+  "family": "Famille",
+  "friend": "Amis",
+  "neighbor": "Voisins",
+  "used": "Téléphone",
+  "steps": "@steps pas",
+  "todayOk": "Nouvelles du jour",
+  "noPhone": "Pas de téléphone",
+  "noSteps": "Aucun pas",
+  "noNews": "Sans nouvelles",
+  "confirmed": "Confirmé",
+  "ok": "Je vais bien",
+  "mailAsk": "Tout va bien ?",
+  "myNote": "Mon message",
+  "myMail": "Mon e-mail",
+  "time": "9:00",
+  "days": [
+   "1 jour",
+   "2 jours",
+   "3 jours",
+   "4 jours",
+   "5 jours"
+  ],
+  "message": "Marie, si tu n’as pas de mes nouvelles depuis plusieurs jours, appelle-moi. Si je ne réponds pas, passe à la maison.",
+  "cap": {
+   "a1": "Même en vivant seul,",
+   "a2": "je veille sur moi",
+   "a3": "Le service « Prendre de mes nouvelles »",
+   "e1": "Si vous ne répondez toujours pas,",
+   "f1": "Sans nouvelles au jour choisi,",
+   "f2": "votre message part",
+   "f3": "aux personnes choisies",
+   "g1": "Comment commencer",
+   "g2": "4 étapes suffisent",
+   "h1": "Après combien de jours ?",
+   "i1": "Qui prévenir ?",
+   "j1": "Que leur dire ?",
+   "k1": "Vérifiez et démarrez !",
+   "b1": "Si tout est comme d’habitude,",
+   "b2": "aucune alerte n’est envoyée",
+   "c1": "Après un jour sans nouvelles,",
+   "c2": "votre téléphone vous demande si ça va",
+   "d1": "Si vous touchez [Je vais bien]",
+   "d2": "le décompte repart de zéro",
+   "e2": "nous vous écrivons d’abord par e-mail",
+   "l1": "Nous veillons sur vous dès aujourd’hui",
+   "h0": "Étape 1",
+   "i0": "Étape 2",
+   "j0": "Étape 3",
+   "k0": "Étape 4"
+  }
+ }
+}

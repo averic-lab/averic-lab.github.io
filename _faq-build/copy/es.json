@@ -1,164 +1,400 @@
 {
-  "lang_name": "Español",
-  "meta_title": "Cuando el aviso no llega — Anbu",
-  "meta_desc": "Qué comprobar cuando el aviso llega tarde o los pasos y la ubicación no llegan con él.",
-  "page_eyebrow": "Preguntas frecuentes",
-  "page_title": "Cuando el aviso no llega",
-  "page_lead": "A veces el aviso llega tarde, o los pasos y la ubicación no lo acompañan. En la mayoría de los casos, <strong>basta con activar un permiso en el teléfono de quien envía</strong>.",
-  "mockup_caption": "Para explicarlo, aquí se muestran los tres avisos en una misma pantalla. En realidad aparecen de uno en uno, solo cuando corresponde, y desaparecen una vez resuelto.",
-  "mockup_hint": "Ver dónde está en la pantalla",
-  "back_to_answer": "Volver a la respuesta",
-  "spot_all": "Pantalla completa",
-  "spot_battery": "El aviso llega tarde",
-  "spot_activity": "No hay pasos",
-  "spot_location": "No hay ubicación",
-  "sections": [
+ "meta_title": "Preguntas frecuentes — Anbu",
+ "meta_desc": "Respuestas sobre avisos que llegan tarde, notificaciones de Precaución y Alerta, pasos, petición de ayuda y ubicación, «Comprobar que estoy bien», cambio de teléfono, precio y viajes al extranjero.",
+ "eyebrow": "Preguntas frecuentes",
+ "title": "¿Qué quiere saber?",
+ "lead": "Toque una pregunta para ver la respuesta. Para conectarse por primera vez, consulte la <a href=\"/es/guide.html\">guía de uso</a>, que incluye un vídeo.",
+ "who_h": "Primero, así llamamos a las dos personas",
+ "who_1_t": "Ser querido",
+ "who_1_d": "La persona que <b>envía</b> el aviso. El teléfono del ser querido lo envía solo cada día. En la guía de uso es quien utiliza el «Teléfono de mi familiar».",
+ "who_2_t": "Cuidador",
+ "who_2_d": "La persona que <b>recibe</b> el aviso del ser querido. No hace falta que sea de la familia. En la guía de uso es quien utiliza «Mi teléfono».",
+ "who_note": "Una misma persona puede ser a la vez cuidador y ser querido.",
+ "toc_h": "Temas",
+ "sections": [
+  {
+   "id": "late",
+   "h": "El aviso del ser querido llega tarde o no llega",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "El aviso llega tarde",
-      "dialog": {
-        "lead": "Al tocar el aviso amarillo se abre esta ventana de inmediato.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Recibo con frecuencia la notificación «💗 Confirme que está bien» en mi teléfono. Parece que solo se envía cuando abro la aplicación.",
-          "q2": "Mi familia recibió un aviso <b>«@notifications_level_caution»</b> que decía <b>«@noti_caution_missing_body»</b>",
-          "a": [
-            "Para ahorrar batería, Android ralentiza o detiene las aplicaciones que se usan poco. Anbu se ejecuta brevemente una vez al día, en torno a la hora fijada, para enviar el aviso, así que si se aplica esta restricción, <strong>puede perderse esa hora y el aviso llegar con mucho retraso.</strong> La notificación anterior aparece en esos casos.",
-            "Si no llega ningún aviso <strong>pasadas dos horas de la hora fijada</strong>, la familia recibe la notificación anterior. Esto puede ocurrir incluso cuando la persona está perfectamente bien y solo se retrasó el envío.",
-            "En el teléfono de quien envía, abra la aplicación y compruebe si en la parte superior aparece el aviso amarillo <b>«@stability_battery_warning_short»</b>. Al tocarlo se va directamente a los ajustes y, una vez levantada la restricción, el aviso desaparece."
-          ]
-        },
-        {
-          "q": "¿Por qué solo este aviso es amarillo?",
-          "a": [
-            "Significa que los avisos no se han detenido del todo, sino que <strong>pueden retrasarse</strong>. Los avisos en rojo indican que una función está realmente bloqueada."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "Ha pasado la hora fijada y el aviso del ser querido no ha llegado.",
+     "a": [
+      "El teléfono del ser querido envía el aviso <b>hacia</b> la hora fijada. Si está en modo de ahorro de energía, puede tardar un poco más.",
+      "Si pasadas <b>2 horas</b> de la hora fijada no hay aviso, el teléfono del cuidador recibe una notificación de <b>@notifications_level_caution</b>. En ese caso, el cuidador debería llamar al ser querido.",
+      "Si el teléfono del ser querido está apagado o sin internet, no puede enviar el aviso. Cuando se enciende y vuelve a tener conexión, lo envía solo."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "No se ven los pasos",
-      "dialog": {
-        "lead": "Al tocar el aviso rojo aparece <strong>la solicitud de permiso propia de Android</strong>. Con aceptarla allí es suficiente.<br>Sin embargo, si ya se ha rechazado varias veces, Android deja de mostrarla. En ese caso aparece la ventana de abajo.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "En la tarjeta de mi familiar aparece <b>«@guardian_steps_private»</b> en lugar de los pasos, y las notificaciones tampoco muestran los pasos.",
-          "a": [
-            "Significa que quien envía ha <strong>decidido no mostrar sus pasos</strong>. No es un problema de permisos, por eso tampoco aparece ningún aviso rojo. En lugar de los pasos, la familia solo ve un nivel de actividad como <b>«@guardian_activity_active»</b>.",
-            "Al empezar a usar la aplicación, los pasos no se comparten. Para mostrarlos, en el teléfono de quien envía, pulse <b>[@schedule_row_subtitle]</b> y active <b>«@share_steps_title»</b>. No se puede cambiar desde el teléfono de la familia."
-          ]
-        },
-        {
-          "q": "No se ven los pasos de mi familiar. La notificación «Hoy ha caminado N pasos» nunca llega.",
-          "a": [
-            "El aviso diario lleva <strong>los pasos de ese día</strong>, para que la familia vea cuánto se ha movido. Si el permiso está desactivado en el teléfono de quien envía, <strong>el aviso sigue llegando, pero faltan los pasos.</strong>",
-            "En ese teléfono, abra la aplicación y compruebe si debajo del código de seguridad aparece el aviso rojo <b>«@gs_activity_permission_denied_warning»</b>. Al tocarlo se vuelve a solicitar el permiso."
-          ]
-        },
-        {
-          "q": "¿Se consulta algo más aparte de los pasos?",
-          "a": [
-            "Solo se envían los pasos. No comprobamos dónde ha estado ni qué aplicaciones ha utilizado."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "En el teléfono del ser querido aparece la notificación «@push_subject_safety_net_title».",
+     "a": [
+      "Significa que el aviso de hoy del ser querido aún no ha llegado al cuidador. <b>Si el ser querido toca una vez esta notificación</b>, su teléfono envía el aviso al momento. Lo mismo ocurre con la notificación «@offline_alarm_title».",
+      "Si el teléfono del ser querido no tenía internet, conéctelo primero y toque después la notificación."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "La petición de ayuda llegó sin ubicación",
-      "dialog": {
-        "lead": "Al tocar el aviso rojo aparece <strong>la solicitud de permiso propia de Android</strong>. Con aceptarla allí es suficiente.<br>Sin embargo, si ya se ha rechazado varias veces, Android deja de mostrarla. En ese caso aparece la ventana de abajo.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Recibí una petición de ayuda urgente, pero el aviso no tiene el botón [@notifications_view_location].",
-          "a": [
-            "Se necesita el permiso de ubicación <strong>para enviar la ubicación actual</strong> al pulsar el botón de emergencia. Sin él, el aviso de emergencia sigue llegando a toda la familia, pero no se adjunta dónde se encuentra la persona.",
-            "En el teléfono de quien envía, abra la aplicación y compruebe si debajo del botón [@subject_home_emergency_button] aparece un aviso rojo. Al tocarlo se vuelve a solicitar el permiso."
-          ]
-        },
-        {
-          "q": "¿Se está siguiendo mi ubicación en todo momento?",
-          "a": [
-            "No. En condiciones normales no recopilamos ninguna ubicación. Solo al pulsar [@subject_home_emergency_button], o al tocar una notificación de aviso para enviarla uno mismo, se toma <strong>una única lectura de ese momento</strong> y se transmite a la familia; esa ubicación se borra de nuestro servidor a medianoche de ese mismo día. No obstante, si usa el servicio «Comprobar que estoy bien», la última ubicación se guarda cifrada durante 30 días para incluirla en el correo a las personas elegidas (mientras se cuentan los días sin aviso, hasta que se les haya avisado). Si la familia toca [@saved_location_save_button] en el mapa, solo esa última ubicación queda guardada en su teléfono."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Otras cuestiones",
-      "items": [
-        {
-          "q": "He tocado el aviso, pero la pantalla de ajustes no se abre correctamente.",
-          "a": [
-            "El nombre y la ubicación de la pantalla de ajustes varían ligeramente según el fabricante. Abra la aplicación de Ajustes, busque <b>Anbu</b> y consulte directamente el apartado de permisos."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Cuando viaja al extranjero",
-    "items": [
+     "id": "late-close",
+     "q": "¿El ser querido tiene que dejar abierta la aplicación Anbu?",
+     "a": [
+      "No. Aunque la aplicación Anbu esté cerrada, el teléfono del ser querido envía el aviso solo cada día. El ser querido no tiene que tocar ningún botón.",
+      "Sin embargo, en estos dos casos el teléfono del ser querido no puede enviar el aviso solo.",
       {
-        "q": "Después de llegar al extranjero, mi familia recibió un aviso de «@notifications_level_caution».",
-        "a": [
-          "Los avisos se envían según la <strong>hora local</strong> que muestra su teléfono. Pero durante el primer o los dos primeros días tras llegar a otro país, la nueva hora aún no se ha transmitido, así que el aviso se sigue esperando con la hora del país del que salió. Por la diferencia horaria, <strong>parece que el aviso no ha llegado</strong>: su familia puede recibir una notificación y su propio teléfono puede mostrar un recordatorio de madrugada.",
-          "Usted está bien; solo la hora está desfasada. En cuanto se envía el primer aviso con la hora local, todo vuelve a la normalidad por sí solo."
-        ]
-      },
-      {
-        "q": "¿Puedo evitarlo de antemano?",
-        "a": [
-          "Al llegar, <strong>abra una vez la aplicación Anbu.</strong> En cuanto la abre, se transmite la nueva hora y a partir de ahí los avisos siguen la hora local. Ábrala también una vez cuando regrese.",
-          "Si tiene configurado un horario de «No molestar», abra también la aplicación una vez al llegar. Así, las horas en las que decidió no recibir notificaciones (por ejemplo, de 22:00 a 7:00) se ajustan a la hora local. Si no la abre, se sigue aplicando la hora del país de salida y las notificaciones pueden sonar en plena noche o quedar en silencio durante el día."
-        ]
-      },
-      {
-        "q": "¿Tengo que cambiar la hora del aviso durante el viaje?",
-        "a": [
-          "No. La hora que fijó se aplica <strong>al lugar donde se encuentra ahora</strong>. Si la fijó a las 18:00, durante el viaje el aviso también se envía en torno a las 18:00 hora local."
-        ]
+       "ul": [
+        "<b>Teléfono Android</b>: el ser querido ha forzado la detención de la aplicación Anbu en los ajustes del teléfono. El envío se reanuda cuando vuelve a abrir la aplicación Anbu.",
+        "<b>iPhone</b>: el ser querido ha desactivado las notificaciones de la aplicación Anbu. El envío se reanuda cuando las vuelve a activar."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "En el teléfono Android del ser querido aparece «@stability_battery_warning_short».",
+     "img": "battery",
+     "a": [
+      "En el teléfono del ser querido, toque este mensaje, toque [@permission_hibernation_go_to_settings] en la ventana que se abre y cambie los ajustes como se indica. Después el mensaje desaparece.",
+      "Así el teléfono del ser querido envía el aviso de forma más fiable, incluso en ahorro de energía. El nombre de los ajustes varía un poco según el teléfono."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "¿Cómo cambio la hora a la que se envía el aviso?",
+     "a": [
+      "Solo se puede cambiar en el <b>teléfono del ser querido</b>. En ese teléfono, abra <b>@nav_settings → @gs_safety_code_button</b> y toque <b>[@schedule_row_subtitle]</b>. Puede elegir cualquier hora antes de las 22:00.",
+      "Desde el teléfono del cuidador no se puede cambiar la hora del ser querido."
+     ]
+    }
+   ]
   },
-  "footer_home": "Inicio",
-  "footer_privacy": "Política de privacidad",
-  "footer_terms": "Términos del servicio",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Notificaciones de Precaución, Alerta y Urgente que recibe el cuidador",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "¿En qué se diferencian Precaución, Alerta y Urgente?",
+     "a": [
+      "Si el aviso del ser querido no llega, o llega pero sin actividad registrada, y esto se repite varios días seguidos, la notificación del teléfono del cuidador sube un nivel cada día.",
+      {
+       "ul": [
+        "Primer día: <b>@notifications_level_caution</b>",
+        "Segundo día: <b>@notifications_level_warning</b>",
+        "A partir del tercer día: <b>@notifications_level_urgent</b>. El cuidador recibe una notificación diaria hasta que se confirma que el ser querido está bien."
+       ]
+      },
+      "Si el propio ser querido toca [@subject_home_emergency_button], el cuidador recibe al momento una notificación urgente, sea el día que sea."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "El aviso del ser querido ha llegado, pero dice que no hay actividad.",
+     "a": [
+      "El teléfono del ser querido ha enviado el aviso, pero ese día no hay registro de que haya caminado ni usado el teléfono. También puede ocurrir si el ser querido ha salido y ha dejado el teléfono en casa. El cuidador debería ponerse en contacto con él."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "El ser querido está bien, pero el teléfono del cuidador sigue mostrando Precaución, Alerta o Urgente. ¿Cómo se quita?",
+     "a": [
+      "Hay tres formas de que la tarjeta del ser querido vuelva a la normalidad en el teléfono del cuidador. Basta con <b>una sola</b>.",
+      {
+       "ul": [
+        "<b>El ser querido</b> abre una vez la aplicación Anbu en su propio teléfono.",
+        "<b>El cuidador</b> llama o visita al ser querido para comprobar que está bien y después toca <b>[@guardian_confirm_safety]</b> en la tarjeta del ser querido, en el teléfono del cuidador. Si hay varios cuidadores, los demás también reciben la confirmación.",
+        "<b>También puede dejarlo como está.</b> Aunque aparezca Precaución, Alerta o Urgente, si al día siguiente el aviso del ser querido llega con normalidad, todo vuelve solo a la normalidad."
+       ]
+      },
+      "Es distinto cuando el ser querido ha tocado [@subject_home_emergency_button]. Esa notificación urgente no desaparece solo porque el ser querido abra la aplicación Anbu. No espere al siguiente aviso: el cuidador debe contactar enseguida con el ser querido, comprobar que está bien y, solo después, tocar [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "¿Cuándo se avisa de que el teléfono del ser querido tiene poca batería?",
+     "a": [
+      "Se avisa al cuidador si la batería está por debajo del 20 % cuando el teléfono del ser querido envía el aviso.",
+      "Si después dejan de llegar avisos, el primer día se informa al cuidador de que el teléfono del ser querido probablemente se ha apagado por falta de batería. Si al día siguiente tampoco hay aviso, el cuidador recibe una notificación de <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Soy cuidador y no quiero notificaciones por la noche.",
+     "a": [
+      "En el teléfono del cuidador, abra <b>@nav_settings → @settings_notification</b> y active <b>[@notification_settings_dnd]</b>. Durante esas horas el teléfono del cuidador no suena, y lo que haya llegado se puede ver en la pantalla [@nav_notification].",
+      "<b>Las notificaciones urgentes suenan también en el horario de No molestar.</b>",
+      "La lista de la pantalla [@nav_notification] del teléfono del cuidador se borra cada día a medianoche."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Los pasos del ser querido",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "En el teléfono del cuidador aparece «@guardian_steps_private» en lugar de los pasos del ser querido.",
+     "a": [
+      "El ser querido no muestra sus pasos al cuidador. Al principio están ocultos para todos, y el cuidador solo ve la actividad, por ejemplo «Activa».",
+      "<b>Solo el ser querido</b> puede decidir si se muestran. En el teléfono del ser querido, toque <b>[@schedule_row_subtitle]</b> y active <b>«@share_steps_title»</b>; así los pasos aparecen en el teléfono del cuidador."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "El ser querido muestra sus pasos, pero no aparecen en el teléfono del cuidador.",
+     "img": "steps",
+     "a": [
+      "Puede que el permiso de pasos esté desactivado en el teléfono del ser querido. En ese teléfono, abra <b>@nav_settings → @gs_safety_code_button</b>. Si hay un mensaje rojo debajo del código de seguridad, tóquelo y permita el acceso a los pasos.",
+      "Aunque ese permiso esté desactivado, el aviso del ser querido llega al cuidador."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "La notificación indica menos pasos de los que ha dado el ser querido.",
+     "a": [
+      "La notificación que recibe el cuidador indica los pasos del ser querido desde medianoche <b>hasta que su teléfono envió el aviso</b>. Los pasos posteriores no se incluyen en esa notificación."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "¿Qué puede ver el cuidador sobre el ser querido?",
+     "a": [
+      "El cuidador ve la actividad del ser querido, la batería de su teléfono y cuándo llegó su último aviso. Si el ser querido muestra sus pasos, el cuidador también los ve.",
+      "El cuidador no ve qué aplicaciones ha usado el ser querido, con quién ha hablado ni dónde ha estado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Petición de ayuda y ubicación del ser querido",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "¿Qué ocurre cuando el ser querido toca [@subject_home_emergency_button]?",
+     "a": [
+      "El teléfono del ser querido pregunta otra vez si de verdad quiere enviarlo. Si lo confirma, <b>todos los cuidadores</b> con prueba gratuita o suscripción reciben una notificación urgente con la ubicación actual del ser querido. El ser querido también puede añadir un mensaje corto.",
+      "Si el ser querido también ha añadido personas a las que avisar en «Comprobar que estoy bien», puede elegir quién lo recibe: los cuidadores o esas personas. A estas últimas les llega un correo.",
+      "<b>Anbu no es un servicio de emergencias ni llama automáticamente a emergencias.</b> En una emergencia, el ser querido o el cuidador debe llamar directamente al número de emergencias local."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "El botón [@subject_home_emergency_button] del teléfono del ser querido no se puede tocar.",
+     "a": [
+      "Significa que ahora mismo no hay ningún cuidador que pueda recibir la petición de ayuda del ser querido. O bien aún no hay ningún cuidador conectado, o bien ha terminado la prueba gratuita o la suscripción de todos.",
+      "Si el ser querido también usa «Comprobar que estoy bien» y ha añadido personas a las que avisar, en ese lugar aparece el botón <b>[@self_care_send_button]</b>. Cuando el ser querido lo toca, esas personas reciben un correo."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "La notificación urgente que recibió el cuidador no tiene el botón [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Si el permiso de ubicación de la aplicación Anbu está desactivado en el teléfono del ser querido, el cuidador recibe solo la notificación urgente, sin la ubicación.",
+      "En el teléfono del ser querido, mire debajo del botón [@subject_home_emergency_button]. Si hay un mensaje rojo, tóquelo y permita el acceso a la ubicación."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Soy el ser querido. No es una urgencia, pero quiero decirle a mi cuidador dónde estoy ahora.",
+     "a": [
+      "Cuando el aviso del ser querido ha llegado al cuidador, en el <b>teléfono del ser querido</b> aparece la notificación «@nse_delivered_title». Si el ser querido la <b>mantiene pulsada o la despliega</b>, aparece el botón <b>@nse_delivered_action</b>. Al tocarlo, su ubicación actual se envía una vez al cuidador."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "¿Anbu sigue la ubicación del ser querido el resto del tiempo?",
+     "a": [
+      "No. Anbu consulta la ubicación del ser querido una sola vez, y solo cuando pide ayuda o la envía él mismo.",
+      "La ubicación enviada se borra del servidor pasada la medianoche. No obstante, si el cuidador toca [@saved_location_save_button] en el mapa, la última ubicación del ser querido queda guardada en el teléfono de ese cuidador.",
+      "Si el ser querido también usa «Comprobar que estoy bien», la última ubicación que envió se guarda cifrada en el servidor durante 30 días para incluirla en el correo a las personas a las que avisar. Mientras no haya noticias del ser querido, se conserva más de 30 días, hasta que se envía ese correo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "El servicio «Comprobar que estoy bien»",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "¿En qué se diferencia de conectarse con un cuidador?",
+     "a": [
+      "Si se conecta con un cuidador, este recibe su aviso <b>cada día</b>. El cuidador también tiene que instalar la aplicación Anbu.",
+      "«Comprobar que estoy bien» no avisa a nadie en un día normal. Envía un correo a las personas a las que avisar <b>solo si llega el día que usted eligió y no hay noticias suyas</b>. Puede usar ambas cosas a la vez."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "¿Las personas a las que avisar también tienen que instalar Anbu?",
+     "a": [
+      "No. Basta con una dirección de correo. Al añadirlas no se les envía nada.",
+      "Si alguien recibe el correo y no quiere recibir más, puede indicarlo al final del propio correo. Su aplicación Anbu se lo mostrará; elija entonces a otra persona."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Me preocupa que se envíe un correo a las personas a las que avisar aunque yo esté bien.",
+     "a": [
+      "Antes de escribir a las personas a las que avisar, Anbu le pregunta <b>primero a usted</b>: cada día con una notificación en su teléfono y también por correo. Si usa el teléfono como siempre o toca [@self_care_show_ok_button] en la notificación, no se envía ningún correo y la cuenta de días vuelve a empezar.",
+      "Si no va a poder usar el teléfono por un viaje o un ingreso hospitalario, elija antes <b>[@self_care_pause_row]</b>. En su teléfono está en la pantalla <b>@nav_connection</b>, en el botón de editar de su propia tarjeta."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Quiero comprobar que el correo a las personas a las que avisar funciona.",
+     "a": [
+      "En su teléfono, en la pantalla <b>@nav_connection</b>, toque el botón de editar de su propia tarjeta y después <b>[@self_care_test_row]</b>. A <b>su propio correo</b> llega el mismo mensaje que recibirían esas personas. A ellas no se les envía nada.",
+      "Si no lo ve en la bandeja de entrada, mire también en la carpeta de spam."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "¿Me ayuda si tengo una emergencia repentina?",
+     "a": [
+      "No. «Comprobar que estoy bien» avisa a las personas elegidas cuando no hay noticias suyas durante varios días, así que no sirve para emergencias. No es un servicio de emergencias ni llama automáticamente a emergencias. En una emergencia, llame usted directamente al número de emergencias local."
+     ]
+    }
+   ],
+   "p": "Aquí, <b>usted</b> es la persona que usa el servicio. <b>Las personas a las que avisar</b> son las que usted eligió de antemano para que reciban un correo si no hay noticias suyas.",
+   "since": "Disponible desde la versión <b>2.0.0</b> de la aplicación."
+  },
+  {
+   "id": "phone",
+   "h": "Conexión entre ser querido y cuidador, y cambio de teléfono",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "He escrito el código de seguridad del ser querido en el teléfono del cuidador, pero no se conecta.",
+     "a": [
+      "El cuidador debe comprobar lo siguiente.",
+      {
+       "ul": [
+        "Si el ser querido borró su código de seguridad y creó otro, el cuidador debe escribir el <b>código nuevo</b>.",
+        "Un código que el cuidador haya creado en su propio teléfono no sirve.",
+        "Un cuidador puede conectar hasta <b>5</b> seres queridos. Si usa «Comprobar que estoy bien», él mismo cuenta como uno."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Si borro Anbu y la vuelvo a instalar, ¿tengo que empezar de cero?",
+     "a": [
+      "No. Si la reinstala en el mismo teléfono, todo vuelve a estar como antes.",
+      {
+       "ul": [
+        "<b>Teléfono del ser querido</b>: se recuperan el código de seguridad y la conexión con los cuidadores.",
+        "<b>Teléfono del cuidador</b>: se recuperan los seres queridos conectados y la suscripción. Eso sí, el cuidador debe volver a escribir sus nombres y teléfonos en la pantalla <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "He cambiado de teléfono.",
+     "a": [
+      {
+       "ul": [
+        "<b>Si lo ha cambiado el ser querido</b>: crea un código de seguridad nuevo en el teléfono nuevo y el cuidador lo escribe en el suyo. Después, el cuidador debe quitar la conexión antigua en la pantalla <b>@nav_connection</b>. Si no, seguirá recibiendo notificaciones de que no llega el aviso del ser querido.",
+        "<b>Si lo ha cambiado el cuidador</b>: vuelve a escribir el código de seguridad del ser querido en el teléfono nuevo. La suscripción continúa si toca allí [@subscription_restore] con la misma cuenta de la tienda que antes. Una suscripción no se puede pasar de Android a iPhone ni al revés.",
+        "<b>Si lo ha cambiado alguien que usa «Comprobar que estoy bien»</b>: primero deje el servicio en el teléfono antiguo y después configúrelo en el nuevo. Si sigue activo en el antiguo, las personas a las que avisar podrían recibir un correo."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Quiero terminar la conexión entre el ser querido y el cuidador.",
+     "a": [
+      {
+       "ul": [
+        "<b>Si la termina el cuidador</b>: en el teléfono del cuidador, abra la pantalla <b>@nav_connection</b> y desconecte solo a ese ser querido.",
+        "<b>Si la termina el ser querido</b>: en su teléfono, abra <b>@nav_settings → @gs_safety_code_button</b> y toque [@gs_delete_button]. Se termina la conexión con todos los cuidadores, y ellos reciben una notificación."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Precio y eliminación de la cuenta",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "¿Quién paga?",
+     "a": [
+      {
+       "ul": [
+        "<b>Ser querido</b>: gratis. Enviar avisos a un cuidador no cuesta nada.",
+        "<b>Cuidadores</b> y <b>quienes usan «Comprobar que estoy bien»</b>: 3 meses gratis y después 9,99 $ al año. Si una persona usa ambas cosas, le basta una suscripción. El precio exacto se muestra en la tienda."
+       ]
+      },
+      "Al terminar la prueba gratuita <b>no se cobra nada automáticamente.</b> Quien quiera seguir debe suscribirse en la aplicación Anbu."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "¿Qué pasa cuando termina la prueba o la suscripción del cuidador?",
+     "a": [
+      "El teléfono de ese cuidador deja de recibir notificaciones sobre los avisos del ser querido. <b>Aunque el ser querido toque [@subject_home_emergency_button], ese cuidador no recibe ninguna notificación.</b> Si además usaba «Comprobar que estoy bien», ese servicio también se detiene. Todo se reanuda cuando vuelve a suscribirse.",
+      "El teléfono del ser querido sigue enviando avisos cada día, con independencia de la suscripción del cuidador."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Quiero cancelar la suscripción o eliminar mi cuenta.",
+     "a": [
+      "<b>Cancelar la suscripción</b>: quien se suscribió toca <b>@nav_settings → @settings_manage_subscription</b> en su propio teléfono y se abre la tienda. La cancelación se hace en la tienda. Borrar la aplicación o la cuenta <b>no cancela la suscripción</b>, así que cancélela primero.",
+      "<b>Eliminar la cuenta</b>: se hace en el propio teléfono, en la pantalla <b>@nav_settings</b>. Se borran la cuenta y todos los datos de esa persona, y al volver a registrarse no empieza otra prueba gratuita."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "¿Hay que poner un nombre o un teléfono en Anbu?",
+     "a": [
+      "No. Ni el ser querido ni el cuidador se registran; se conectan solo con el código de seguridad.",
+      "El nombre que el cuidador pone al ser querido también se guarda en el servidor para mostrarlo en las notificaciones. El teléfono del ser querido que escribe el cuidador no se envía al servidor; se guarda solo en el teléfono del cuidador.",
+      "Quienes usan «Comprobar que estoy bien» escriben un correo, un apodo y un mensaje para las personas a las que avisar. Todo ello se guarda cifrado en el servidor."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Viajes al extranjero",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "¿Qué debe hacer el ser querido si viaja al extranjero?",
+     "a": [
+      "Al llegar, el ser querido debe <b>abrir una vez la aplicación Anbu en su propio teléfono.</b> Así su aviso sigue la hora local. Al volver a casa, debe abrirla otra vez del mismo modo.",
+      "Si no la abre, durante uno o dos días su aviso se sigue esperando a la hora del país de origen. Por eso el cuidador puede recibir una notificación de <b>@notifications_level_caution</b> aunque el ser querido esté bien. Todo vuelve solo a la normalidad cuando el teléfono del ser querido envía el primer aviso con la hora local."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "¿El ser querido tiene que volver a fijar la hora en el viaje?",
+     "a": [
+      "No. Si su aviso está fijado a las 18:00, su teléfono lo envía también en el destino hacia las 18:00, hora local."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "¿Qué debe hacer el cuidador si viaja al extranjero?",
+     "a": [
+      "Si tiene un horario de No molestar, al llegar el cuidador debe <b>abrir una vez la aplicación Anbu en su teléfono.</b> Así ese horario sigue la hora local. Si no la abre, su teléfono puede sonar allí en plena noche."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "¿No ha encontrado la respuesta?",
+ "end_p": "Consulte la <a href=\"/es/guide.html\">guía de uso</a> o <a href=\"/es/#contactForm\">escríbanos</a>.",
+ "footer_home": "Inicio",
+ "footer_guide": "Guía de uso",
+ "footer_privacy": "Política de privacidad",
+ "footer_terms": "Términos del servicio",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

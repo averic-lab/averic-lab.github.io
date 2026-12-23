@@ -1,164 +1,400 @@
 {
-  "lang_name": "Italiano",
-  "meta_title": "Quando il check-in non arriva — Anbu",
-  "meta_desc": "Cosa controllare quando il check-in arriva in ritardo, o passi e posizione non lo accompagnano.",
-  "page_eyebrow": "Domande frequenti",
-  "page_title": "Quando il check-in non arriva",
-  "page_lead": "A volte il check-in arriva in ritardo, oppure passi e posizione non lo accompagnano. Nella maggior parte dei casi <strong>basta attivare un'autorizzazione sul telefono di chi invia</strong>.",
-  "mockup_caption": "Per spiegarlo, qui i tre avvisi sono raccolti in un'unica schermata. In realtà compaiono uno alla volta, solo quando ricorrono, e scompaiono una volta risolti.",
-  "mockup_hint": "Vedi dov'è sullo schermo",
-  "back_to_answer": "Torna alla risposta",
-  "spot_all": "Schermata intera",
-  "spot_battery": "Check-in in ritardo",
-  "spot_activity": "Nessun passo",
-  "spot_location": "Nessuna posizione",
-  "sections": [
+ "meta_title": "Domande frequenti — Anbu",
+ "meta_desc": "Risposte su check-in in ritardo, notifiche di Attenzione e Allerta, passi, richiesta di aiuto e posizione, «Check-in per me», cambio di telefono, prezzo e viaggi all’estero.",
+ "eyebrow": "Domande frequenti",
+ "title": "Che cosa vuole sapere?",
+ "lead": "Tocchi una domanda per vedere la risposta. Per collegarsi la prima volta, consulti la <a href=\"/it/guide.html\">guida all’uso</a>, che include un video.",
+ "who_h": "Per prima cosa, ecco come chiamiamo le due persone",
+ "who_1_t": "Persona cara",
+ "who_1_d": "Chi <b>invia</b> il check-in. Il telefono della persona cara lo invia da solo ogni giorno. Nella guida all’uso è chi usa il «Telefono del familiare».",
+ "who_2_t": "Caregiver",
+ "who_2_d": "Chi <b>riceve</b> il check-in della persona cara. Non deve per forza essere un familiare. Nella guida all’uso è chi usa «Il mio telefono».",
+ "who_note": "Una stessa persona può essere sia caregiver sia persona cara.",
+ "toc_h": "Argomenti",
+ "sections": [
+  {
+   "id": "late",
+   "h": "Il check-in della persona cara arriva tardi o non arriva",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Il check-in arriva in ritardo",
-      "dialog": {
-        "lead": "Toccando l'avviso giallo si apre subito questa finestra.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Ricevo spesso la notifica «💗 Confermi che sta bene» sul mio telefono. Sembra che l'invio avvenga solo quando apro l'app.",
-          "q2": "La mia famiglia ha ricevuto un avviso <b>«@notifications_level_caution»</b> con il testo <b>«@noti_caution_missing_body»</b>",
-          "a": [
-            "Per risparmiare batteria, Android rallenta o ferma le app usate di rado. Anbu viene eseguita brevemente una volta al giorno, intorno all'ora impostata, per inviare il check-in: se scatta questa limitazione, <strong>l'ora impostata può essere mancata e il check-in arrivare con molto ritardo.</strong> La notifica qui sopra compare proprio in questi casi.",
-            "Se il check-in non arriva <strong>entro due ore dall'ora impostata</strong>, la famiglia riceve l'avviso qui sopra. Può accadere anche quando la persona sta benissimo e solo l'invio è stato ritardato.",
-            "Sul telefono di chi invia, apra l'app e controlli in alto se compare l'avviso giallo <b>«@stability_battery_warning_short»</b>. Toccandolo si passa direttamente alle impostazioni; una volta rimossa la limitazione l'avviso scompare."
-          ]
-        },
-        {
-          "q": "Perché solo questo avviso è giallo?",
-          "a": [
-            "Significa che i check-in non si sono fermati del tutto, ma <strong>possono subire ritardi</strong>. Gli avvisi in rosso indicano che una funzione è realmente bloccata."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "L’ora impostata è passata, ma il check-in della persona cara non è arrivato.",
+     "a": [
+      "Il telefono della persona cara invia il check-in <b>intorno</b> all’ora impostata. Se è in risparmio energetico, può arrivare un po’ più tardi.",
+      "Se <b>2 ore</b> dopo l’ora impostata non c’è ancora il check-in, il telefono del caregiver riceve una notifica di <b>@notifications_level_caution</b>. A quel punto il caregiver dovrebbe chiamare la persona cara.",
+      "Se il telefono della persona cara è spento o senza internet, non può inviare il check-in. Quando torna acceso e connesso, lo invia da solo."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "I passi non vengono visualizzati",
-      "dialog": {
-        "lead": "Toccando l'avviso rosso compare <strong>la richiesta di autorizzazione di Android</strong>. Basta acconsentire lì.<br>Tuttavia, se in passato è stata rifiutata più volte, Android smette di mostrarla. In quel caso compare invece la finestra qui sotto.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Sulla scheda del mio familiare compare <b>«@guardian_steps_private»</b> al posto dei passi, e anche le notifiche non riportano i passi.",
-          "a": [
-            "Significa che chi invia ha <strong>scelto di non mostrare i propri passi</strong>. Non è un problema di autorizzazioni, per questo non compare nessun avviso rosso. Al posto dei passi la famiglia vede solo un livello di attività, ad esempio <b>«@guardian_activity_active»</b>.",
-            "Al primo utilizzo dell'app la condivisione dei passi è disattivata. Per mostrarli, sul telefono di chi invia tocchi <b>[@schedule_row_subtitle]</b> e attivi <b>«@share_steps_title»</b>. Non si può cambiare dal telefono della famiglia."
-          ]
-        },
-        {
-          "q": "I passi del mio familiare non vengono visualizzati. La notifica «Oggi ha camminato N passi» non arriva mai.",
-          "a": [
-            "Il check-in di ogni giorno porta con sé <strong>i passi della giornata</strong>, perché la famiglia veda quanto ci si è mossi. Se sul telefono di chi invia l'autorizzazione è disattivata, <strong>il check-in continua ad arrivare, ma i passi mancano.</strong>",
-            "Su quel telefono apra l'app e controlli sotto il codice di sicurezza se compare l'avviso rosso <b>«@gs_activity_permission_denied_warning»</b>. Toccandolo l'autorizzazione viene richiesta di nuovo."
-          ]
-        },
-        {
-          "q": "Oltre ai passi viene rilevato altro?",
-          "a": [
-            "Vengono trasmessi solo i passi. Non verifichiamo dove si è stati né quali app sono state usate."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Sul telefono della persona cara compare la notifica «@push_subject_safety_net_title».",
+     "a": [
+      "Significa che il check-in di oggi della persona cara non è ancora arrivato al caregiver. <b>Se la persona cara tocca una volta questa notifica</b>, il suo telefono invia subito il check-in. Lo stesso vale per la notifica «@offline_alarm_title».",
+      "Se il telefono della persona cara era senza internet, lo ricolleghi prima alla rete e poi tocchi la notifica."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "La richiesta di aiuto è arrivata senza posizione",
-      "dialog": {
-        "lead": "Toccando l'avviso rosso compare <strong>la richiesta di autorizzazione di Android</strong>. Basta acconsentire lì.<br>Tuttavia, se in passato è stata rifiutata più volte, Android smette di mostrarla. In quel caso compare invece la finestra qui sotto.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Ho ricevuto una richiesta di aiuto urgente, ma nell'avviso non c'è il pulsante [@notifications_view_location].",
-          "a": [
-            "L'autorizzazione alla posizione serve <strong>per inviare anche la posizione attuale</strong> quando si preme il pulsante di emergenza. Senza di essa l'avviso di emergenza raggiunge comunque tutta la famiglia, ma il luogo non viene allegato.",
-            "Sul telefono di chi invia, apra l'app e controlli sotto il pulsante [@subject_home_emergency_button] se compare un avviso rosso. Toccandolo l'autorizzazione viene richiesta di nuovo."
-          ]
-        },
-        {
-          "q": "La mia posizione viene seguita sempre?",
-          "a": [
-            "No. In condizioni normali non raccogliamo alcuna posizione. Solo quando si preme [@subject_home_emergency_button], o si tocca una notifica di check-in per inviarla di persona, viene rilevata <strong>una sola volta la posizione di quel momento</strong> e trasmessa alla famiglia; quella posizione viene cancellata dal nostro server a mezzanotte dello stesso giorno. Tuttavia, se usa il servizio «Check-in per me», l’ultima posizione viene conservata cifrata per 30 giorni per inserirla nell’e-mail alle persone scelte (mentre si contano i giorni senza check-in, finché non sono state avvisate). Se la famiglia tocca [@saved_location_save_button] sulla mappa, sul suo telefono resta solo quest’ultima posizione."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Altro",
-      "items": [
-        {
-          "q": "Ho toccato l'avviso, ma la schermata delle impostazioni non si apre correttamente.",
-          "a": [
-            "Il nome e la posizione della schermata delle impostazioni variano leggermente da produttore a produttore. Apra le Impostazioni, cerchi <b>Anbu</b> e controlli direttamente la sezione delle autorizzazioni."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Quando viaggi all'estero",
-    "items": [
+     "id": "late-close",
+     "q": "La persona cara deve tenere sempre aperta l’app Anbu?",
+     "a": [
+      "No. Anche con l’app Anbu chiusa, il telefono della persona cara invia da solo il check-in ogni giorno. Alla persona cara non serve toccare alcun pulsante.",
+      "In questi due casi, però, il telefono della persona cara non può inviare il check-in da solo.",
       {
-        "q": "Dopo l'arrivo all'estero, la mia famiglia ha ricevuto un avviso «@notifications_level_caution».",
-        "a": [
-          "Il check-in viene inviato in base all'<strong>ora locale</strong> mostrata sul telefono. Nei primi uno o due giorni dopo l'arrivo in un altro Paese, però, la nuova ora non è ancora stata trasmessa, quindi il check-in è ancora atteso secondo l'ora del Paese da cui sei partito. A causa del fuso orario <strong>sembra che il check-in non sia arrivato</strong>: la famiglia può ricevere un avviso e anche il tuo telefono può mostrare un promemoria in piena notte.",
-          "Stai bene: è solo l'ora a non tornare. Appena parte il primo check-in in ora locale, tutto torna normale da solo."
-        ]
-      },
-      {
-        "q": "Posso evitarlo in anticipo?",
-        "a": [
-          "Appena arrivi, <strong>apri una volta l'app Anbu.</strong> Nel momento in cui la apri, la nuova ora viene trasmessa e da lì in poi il check-in segue l'ora locale. Aprila una volta anche al ritorno.",
-          "Se hai impostato gli orari «Non disturbare», apri l'app una volta anche all'arrivo. Così la fascia in cui hai scelto di non ricevere avvisi (per esempio dalle 22:00 alle 7:00) si adegua all'ora locale. Altrimenti resta valida l'ora del Paese di partenza e gli avvisi possono suonare in piena notte o restare muti di giorno."
-        ]
-      },
-      {
-        "q": "Devo cambiare l'ora del check-in durante il viaggio?",
-        "a": [
-          "No. L'ora impostata vale <strong>per il luogo in cui ti trovi adesso</strong>. Se hai scelto le 18:00, anche in viaggio il check-in parte intorno alle 18:00 ora locale."
-        ]
+       "ul": [
+        "<b>Telefono Android</b>: la persona cara ha forzato l’arresto dell’app Anbu nelle impostazioni del telefono. L’invio riprende quando riapre l’app Anbu.",
+        "<b>iPhone</b>: la persona cara ha disattivato le notifiche dell’app Anbu. L’invio riprende quando le riattiva."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Sul telefono Android della persona cara compare «@stability_battery_warning_short».",
+     "img": "battery",
+     "a": [
+      "Sul telefono della persona cara, tocchi questo messaggio, poi [@permission_hibernation_go_to_settings] nella finestra che si apre, e modifichi le impostazioni come indicato. Dopo, il messaggio scompare.",
+      "Così il telefono della persona cara invia il check-in in modo più affidabile anche in risparmio energetico. I nomi delle impostazioni variano un po’ da telefono a telefono."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Come si cambia l’ora di invio del check-in?",
+     "a": [
+      "Si può cambiare solo sul <b>telefono della persona cara</b>. Su quel telefono, apra <b>@nav_settings → @gs_safety_code_button</b> e tocchi <b>[@schedule_row_subtitle]</b>. Si può scegliere qualsiasi ora prima delle 22:00.",
+      "Dal telefono del caregiver non si può cambiare l’ora della persona cara."
+     ]
+    }
+   ]
   },
-  "footer_home": "Home",
-  "footer_privacy": "Informativa sulla privacy",
-  "footer_terms": "Termini di servizio",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Notifiche di Attenzione, Allerta e Urgente ricevute dal caregiver",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Che differenza c’è tra Attenzione, Allerta e Urgente?",
+     "a": [
+      "Se il check-in della persona cara non arriva, oppure arriva ma senza attività registrata, e questo si ripete per più giorni, la notifica sul telefono del caregiver sale di un livello al giorno.",
+      {
+       "ul": [
+        "Primo giorno: <b>@notifications_level_caution</b>",
+        "Secondo giorno: <b>@notifications_level_warning</b>",
+        "Dal terzo giorno: <b>@notifications_level_urgent</b>. Il caregiver viene avvisato ogni giorno finché non si conferma che la persona cara sta bene."
+       ]
+      },
+      "Se la persona cara tocca [@subject_home_emergency_button], il caregiver riceve subito una notifica urgente, qualunque sia il giorno."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "Il check-in della persona cara è arrivato, ma dice che non c’è attività.",
+     "a": [
+      "Il telefono della persona cara ha inviato il check-in, ma quel giorno non risulta che abbia camminato o usato il telefono. Può succedere anche se è uscita lasciando il telefono a casa. Il caregiver dovrebbe contattarla."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "La persona cara sta bene, ma sul telefono del caregiver compare ancora Attenzione, Allerta o Urgente. Come si toglie?",
+     "a": [
+      "Ci sono tre modi per riportare alla normalità la scheda della persona cara sul telefono del caregiver. Ne basta <b>uno solo</b>.",
+      {
+       "ul": [
+        "<b>La persona cara</b> apre una volta l’app Anbu sul proprio telefono.",
+        "<b>Il caregiver</b> chiama la persona cara o va a trovarla per accertarsi che stia bene, poi tocca <b>[@guardian_confirm_safety]</b> sulla scheda della persona cara, sul telefono del caregiver. Se ci sono più caregiver, anche gli altri ne vengono informati.",
+        "<b>Si può anche lasciare tutto com’è.</b> Anche se compare Attenzione, Allerta o Urgente, se il giorno dopo il check-in della persona cara arriva regolarmente, tutto torna normale da solo."
+       ]
+      },
+      "È diverso quando la persona cara ha toccato [@subject_home_emergency_button]. Quella notifica urgente non scompare solo perché la persona cara apre l’app Anbu. Non aspetti il check-in successivo: il caregiver deve contattare subito la persona cara, accertarsi che stia bene e solo dopo toccare [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Quando si viene avvisati che la batteria della persona cara è scarica?",
+     "a": [
+      "Il caregiver viene avvisato se la batteria è sotto il 20% nel momento in cui il telefono della persona cara invia il check-in.",
+      "Se poi i check-in si interrompono, il primo giorno il caregiver viene informato che il telefono della persona cara probabilmente si è spento perché scarico. Se anche il giorno dopo non arriva nulla, riceve una notifica di <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Sono un caregiver e non voglio notifiche di notte.",
+     "a": [
+      "Sul telefono del caregiver, apra <b>@nav_settings → @settings_notification</b> e attivi <b>[@notification_settings_dnd]</b>. In quelle ore il telefono del caregiver non suona e ciò che è arrivato si vede nella schermata [@nav_notification].",
+      "<b>Le notifiche urgenti suonano anche nella fascia «Non disturbare».</b>",
+      "L’elenco della schermata [@nav_notification] sul telefono del caregiver viene cancellato ogni giorno a mezzanotte."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "I passi della persona cara",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Sul telefono del caregiver compare «@guardian_steps_private» al posto dei passi della persona cara.",
+     "a": [
+      "La persona cara ha scelto di non mostrare i passi al caregiver. All’inizio sono nascosti per tutti e il caregiver vede solo il livello di attività, per esempio «Attiva».",
+      "<b>Solo la persona cara</b> può decidere se mostrarli. Sul telefono della persona cara, tocchi <b>[@schedule_row_subtitle]</b> e attivi <b>«@share_steps_title»</b>: i passi compaiono così sul telefono del caregiver."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "La persona cara mostra i passi, ma sul telefono del caregiver non compaiono.",
+     "img": "steps",
+     "a": [
+      "Forse sul telefono della persona cara è disattivato il permesso per i passi. Su quel telefono, apra <b>@nav_settings → @gs_safety_code_button</b>. Se sotto il codice di sicurezza c’è un messaggio rosso, lo tocchi e consenta l’accesso ai passi.",
+      "Anche senza quel permesso, il check-in della persona cara arriva al caregiver."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "Nella notifica ci sono meno passi di quelli fatti dalla persona cara.",
+     "a": [
+      "La notifica al caregiver riporta i passi della persona cara da mezzanotte <b>fino al momento in cui il suo telefono ha inviato il check-in</b>. I passi fatti dopo non sono compresi in quella notifica."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Che cosa può vedere il caregiver della persona cara?",
+     "a": [
+      "Il caregiver vede il livello di attività della persona cara, la batteria del suo telefono e quando è arrivato l’ultimo check-in. Se la persona cara mostra i passi, vede anche quelli.",
+      "Il caregiver non vede quali app ha usato la persona cara, con chi ha parlato né dove è stata."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Richiesta di aiuto e posizione della persona cara",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Che cosa succede quando la persona cara tocca [@subject_home_emergency_button]?",
+     "a": [
+      "Il telefono della persona cara chiede ancora una volta se inviare davvero. Se conferma, <b>tutti i caregiver</b> in prova gratuita o abbonati ricevono una notifica urgente con la posizione attuale della persona cara. La persona cara può anche aggiungere un breve messaggio.",
+      "Se la persona cara ha aggiunto anche persone da avvisare in «Check-in per me», può scegliere chi riceve la richiesta: i caregiver o le persone da avvisare. A queste ultime arriva un’e-mail.",
+      "<b>Anbu non è un servizio di emergenza e non chiama automaticamente i soccorsi.</b> In caso di emergenza, la persona cara o il caregiver deve chiamare direttamente il numero di emergenza locale."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "Il pulsante [@subject_home_emergency_button] sul telefono della persona cara non si può toccare.",
+     "a": [
+      "Significa che al momento non c’è alcun caregiver che possa ricevere la richiesta di aiuto. O non c’è ancora un caregiver collegato, oppure per tutti è terminata la prova gratuita o l’abbonamento.",
+      "Se la persona cara usa anche «Check-in per me» e ha aggiunto persone da avvisare, in quel punto compare il pulsante <b>[@self_care_send_button]</b>. Quando lo tocca, quelle persone ricevono un’e-mail."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "Nella notifica urgente ricevuta dal caregiver manca il pulsante [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Se sul telefono della persona cara è disattivato il permesso di posizione per l’app Anbu, il caregiver riceve solo la notifica urgente, senza la posizione.",
+      "Sul telefono della persona cara, guardi sotto il pulsante [@subject_home_emergency_button]. Se c’è un messaggio rosso, lo tocchi e consenta l’accesso alla posizione."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Sono la persona cara. Non è urgente, ma voglio far sapere al mio caregiver dove sono adesso.",
+     "a": [
+      "Quando il check-in della persona cara è arrivato al caregiver, sul <b>telefono della persona cara</b> compare la notifica «@nse_delivered_title». Se la persona cara la <b>tiene premuta o la espande</b>, compare il pulsante <b>@nse_delivered_action</b>. Toccandolo, la sua posizione attuale viene inviata una volta al caregiver."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Anbu segue la posizione della persona cara anche negli altri momenti?",
+     "a": [
+      "No. Anbu rileva la posizione della persona cara una sola volta, e solo quando chiede aiuto o la invia di persona.",
+      "Una posizione inviata viene cancellata dal server dopo mezzanotte. Se però il caregiver tocca [@saved_location_save_button] sulla mappa, l’ultima posizione della persona cara resta sul telefono di quel caregiver.",
+      "Se la persona cara usa anche «Check-in per me», l’ultima posizione inviata resta cifrata sul server per 30 giorni, per poterla inserire nell’e-mail alle persone da avvisare. Finché non ci sono notizie della persona cara, viene conservata anche oltre i 30 giorni, fino all’invio di quell’e-mail."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Il servizio «Check-in per me»",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Che differenza c’è rispetto al collegamento con un caregiver?",
+     "a": [
+      "Se si collega a un caregiver, lui riceve il Suo check-in <b>ogni giorno</b>. Anche il caregiver deve installare l’app Anbu.",
+      "«Check-in per me» nei giorni normali non avvisa nessuno. Le persone da avvisare ricevono un’e-mail <b>solo se arriva il giorno che ha scelto e non ci sono Sue notizie</b>. Può usare entrambe le cose insieme."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Anche le persone da avvisare devono installare Anbu?",
+     "a": [
+      "No. Basta un indirizzo e-mail. Quando le aggiunge, non viene inviato loro nulla.",
+      "Se chi riceve l’e-mail non ne vuole altre, può indicarlo in fondo all’e-mail stessa. La Sua app Anbu glielo segnala: in quel caso scelga un’altra persona."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Temo che parta un’e-mail alle persone da avvisare anche se sto bene.",
+     "a": [
+      "Prima di scrivere alle persone da avvisare, Anbu lo chiede <b>prima a Lei</b>: ogni giorno con una notifica sul telefono e anche via e-mail. Se usa il telefono come sempre o tocca [@self_care_show_ok_button] nella notifica, non parte alcuna e-mail e il conteggio dei giorni riparte da capo.",
+      "Se non potrà usare il telefono per un viaggio o un ricovero, scelga prima <b>[@self_care_pause_row]</b>. Sul Suo telefono si trova nella schermata <b>@nav_connection</b>, con il pulsante di modifica della Sua scheda."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Voglio verificare che l’e-mail alle persone da avvisare funzioni.",
+     "a": [
+      "Sul Suo telefono, nella schermata <b>@nav_connection</b>, tocchi il pulsante di modifica della Sua scheda e poi <b>[@self_care_test_row]</b>. Alla <b>Sua e-mail</b> arriva lo stesso messaggio che riceverebbero le persone da avvisare. A loro non viene inviato nulla.",
+      "Se non la vede nella posta in arrivo, controlli anche la cartella spam."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "È utile se ho un’emergenza improvvisa?",
+     "a": [
+      "No. «Check-in per me» avvisa le persone scelte quando non ci sono Sue notizie da diversi giorni, quindi non è adatto alle emergenze. Non è un servizio di emergenza e non chiama automaticamente i soccorsi. In caso di emergenza, chiami direttamente il numero di emergenza locale."
+     ]
+    }
+   ],
+   "p": "Qui <b>Lei</b> è la persona che usa il servizio. <b>Le persone da avvisare</b> sono quelle che ha scelto in anticipo perché ricevano un’e-mail se non ci sono Sue notizie.",
+   "since": "Disponibile dalla versione <b>2.0.0</b> dell’app."
+  },
+  {
+   "id": "phone",
+   "h": "Collegamento tra persona cara e caregiver, cambio di telefono",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Ho inserito il codice di sicurezza della persona cara sul telefono del caregiver, ma non si collega.",
+     "a": [
+      "Il caregiver controlli quanto segue.",
+      {
+       "ul": [
+        "Se la persona cara ha eliminato il codice di sicurezza e ne ha creato un altro, il caregiver deve inserire il <b>nuovo codice</b>.",
+        "Un codice creato dal caregiver sul proprio telefono non funziona.",
+        "Un caregiver può collegare fino a <b>5</b> persone care. Se usa «Check-in per me», conta anche lui come una di queste."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Se elimino Anbu e la reinstallo, devo ricominciare da capo?",
+     "a": [
+      "No. Se la reinstalla sullo stesso telefono, tutto torna come prima.",
+      {
+       "ul": [
+        "<b>Telefono della persona cara</b>: tornano il codice di sicurezza e il collegamento con i caregiver.",
+        "<b>Telefono del caregiver</b>: tornano le persone care collegate e l’abbonamento. Il caregiver deve però reinserirne nomi e numeri di telefono nella schermata <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Ho cambiato telefono.",
+     "a": [
+      {
+       "ul": [
+        "<b>Se l’ha cambiato la persona cara</b>: crea un nuovo codice di sicurezza sul telefono nuovo e il caregiver lo inserisce sul proprio. Poi il caregiver scolleghi la vecchia voce nella schermata <b>@nav_connection</b>. Altrimenti continuerà a ricevere notifiche che il check-in della persona cara non arriva.",
+        "<b>Se l’ha cambiato il caregiver</b>: inserisce di nuovo il codice di sicurezza della persona cara sul telefono nuovo. L’abbonamento continua se lì tocca [@subscription_restore] con lo stesso account dello store di prima. Un abbonamento non si può trasferire tra Android e iPhone.",
+        "<b>Se l’ha cambiato chi usa «Check-in per me»</b>: interrompa prima il servizio sul vecchio telefono, poi lo configuri di nuovo su quello nuovo. Se resta attivo sul vecchio, alle persone da avvisare potrebbe arrivare un’e-mail."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Voglio interrompere il collegamento tra la persona cara e il caregiver.",
+     "a": [
+      {
+       "ul": [
+        "<b>Se lo interrompe il caregiver</b>: sul telefono del caregiver, apra la schermata <b>@nav_connection</b> e scolleghi solo quella persona cara.",
+        "<b>Se lo interrompe la persona cara</b>: sul telefono della persona cara, apra <b>@nav_settings → @gs_safety_code_button</b> e tocchi [@gs_delete_button]. Si interrompe il collegamento con tutti i caregiver, che ne vengono informati."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Prezzo ed eliminazione dell’account",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Chi paga?",
+     "a": [
+      {
+       "ul": [
+        "<b>Persona cara</b>: gratis. Inviare il check-in a un caregiver non costa nulla.",
+        "<b>Caregiver</b> e <b>chi usa «Check-in per me»</b>: 3 mesi gratis, poi 9,99 $ all’anno. Chi usa entrambe le cose ha bisogno di un solo abbonamento. Il prezzo esatto è indicato nello store."
+       ]
+      },
+      "Alla fine della prova gratuita <b>non viene addebitato nulla automaticamente.</b> Chi vuole continuare deve abbonarsi nell’app Anbu."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Che cosa succede quando finisce la prova o l’abbonamento del caregiver?",
+     "a": [
+      "Il telefono di quel caregiver non riceve più notifiche sui check-in della persona cara. <b>Anche se la persona cara tocca [@subject_home_emergency_button], quel caregiver non viene avvisato.</b> Se usava anche «Check-in per me», si ferma anche quel servizio. Tutto riprende quando si abbona di nuovo.",
+      "Il telefono della persona cara continua a inviare il check-in ogni giorno, a prescindere dall’abbonamento del caregiver."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Voglio disdire l’abbonamento o eliminare l’account.",
+     "a": [
+      "<b>Disdire l’abbonamento</b>: chi si è abbonato tocca <b>@nav_settings → @settings_manage_subscription</b> sul proprio telefono e si apre lo store. La disdetta si fa nello store. Eliminare l’app o l’account <b>non disdice l’abbonamento</b>, quindi lo disdica prima.",
+      "<b>Eliminare l’account</b>: si fa sul proprio telefono, nella schermata <b>@nav_settings</b>. L’account e tutti i dati di quella persona vengono cancellati e, iscrivendosi di nuovo, non parte un’altra prova gratuita."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Bisogna inserire un nome o un numero di telefono in Anbu?",
+     "a": [
+      "No. Né la persona cara né il caregiver si registrano: si collegano solo con il codice di sicurezza.",
+      "Il nome che il caregiver dà alla persona cara viene salvato anche sul server per mostrarlo nelle notifiche. Il numero della persona cara inserito dal caregiver non viene inviato al server e resta solo sul telefono del caregiver.",
+      "Chi usa «Check-in per me» inserisce un’e-mail, un soprannome e un messaggio per le persone da avvisare. Tutto viene salvato sul server in forma cifrata."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "In viaggio all’estero",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Che cosa deve fare la persona cara all’estero?",
+     "a": [
+      "All’arrivo, la persona cara deve <b>aprire una volta l’app Anbu sul proprio telefono.</b> Il check-in segue così l’ora locale. Al ritorno a casa, la apra di nuovo allo stesso modo.",
+      "Se non la apre, per il primo o i primi due giorni il check-in viene ancora atteso secondo l’ora del Paese di partenza. Il caregiver può quindi ricevere una notifica di <b>@notifications_level_caution</b> anche se la persona cara sta bene. Tutto torna normale da solo quando il suo telefono invia il primo check-in con l’ora locale."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "La persona cara deve reimpostare l’ora in viaggio?",
+     "a": [
+      "No. Se il check-in è impostato alle 18:00, il telefono della persona cara lo invia anche a destinazione intorno alle 18:00, ora locale."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Che cosa deve fare il caregiver all’estero?",
+     "a": [
+      "Se ha impostato la fascia «Non disturbare», all’arrivo il caregiver deve <b>aprire una volta l’app Anbu sul proprio telefono.</b> La fascia segue così l’ora locale. Altrimenti il suo telefono potrebbe suonare lì in piena notte."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Non ha trovato la risposta?",
+ "end_p": "Consulti la <a href=\"/it/guide.html\">guida all’uso</a> oppure <a href=\"/it/#contactForm\">ci scriva</a>.",
+ "footer_home": "Home",
+ "footer_guide": "Guida all’uso",
+ "footer_privacy": "Informativa sulla privacy",
+ "footer_terms": "Termini di servizio",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

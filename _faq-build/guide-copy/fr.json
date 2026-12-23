@@ -1,69 +1,167 @@
 {
-  "lang_name": "Français",
-  "meta_title": "Se relier à sa famille avec le code de sécurité — Anbu",
-  "meta_desc": "Suivez pas à pas, sur les vrais écrans de l’application, la création d’un code de sécurité, sa transmission à votre famille et la connexion avec ce code.",
-  "page_eyebrow": "Mode d'emploi",
-  "page_title": "Se relier à sa famille avec le code de sécurité",
-  "page_lead": "Anbu relie les personnes par un seul <strong>code de sécurité</strong>. Vous créez le code sur votre téléphone et le transmettez ; votre famille le saisit sur le sien.",
-  "phone_me": "Mon téléphone — celui qui crée le code",
-  "phone_family": "Le téléphone de la famille — celui qui veille sur moi",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Maman",
-    "alias2": "Papa",
-    "phone": "0612345678"
+ "meta_title": "Utiliser Anbu — se connecter avec le code de sécurité et le service « Prendre de mes nouvelles »",
+ "meta_desc": "Comment vous connecter à vos proches avec un code de sécurité, et comment « Prendre de mes nouvelles » veille sur vous si vous vivez seul(e), en vidéo et avec les vrais écrans de l’application.",
+ "eyebrow": "Mode d’emploi",
+ "title": "Utiliser Anbu",
+ "lead": "Installez l’application sur le téléphone de votre proche et sur le vôtre, puis reliez-les une seule fois avec un <strong>code de sécurité</strong>. Regardez d’abord la vidéo d’une minute, puis suivez les étapes ci-dessous.",
+ "video_howto": "Utiliser Anbu",
+ "video_care": "Le service « Prendre de mes nouvelles »",
+ "connect_h": "Se connecter avec le code de sécurité",
+ "connect_p": "Créez le code sur le téléphone du proche qui enverra ses nouvelles, puis saisissez-le sur votre téléphone.",
+ "who_family": "Téléphone du proche",
+ "who_mine": "Mon téléphone",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Dans les réglages, touchez [@gs_enable_button]",
+   "d": "C’est tout en haut de l’onglet <b>@nav_settings</b>, en bas de l’écran."
   },
-  "ctrl_prev": "Précédent",
-  "ctrl_next": "Suivant",
-  "ctrl_replay": "Depuis le début",
-  "mockup_caption": "Les écrans réels de l'application, reproduits à l'identique. Le code, le surnom et le numéro sont des exemples.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Touchez [@gs_enable_confirm]",
+   "d": "Le code de sécurité est créé aussitôt."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Envoyez le code vers votre téléphone",
+   "d": "Le bouton de gauche copie le code, celui de droite le partage. Votre proche peut aussi vous le dicter par téléphone."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Choisissez d’afficher ou non les pas",
+   "d": "Dans <b>[@schedule_row_subtitle]</b>, un interrupteur se trouve vers le bas. Il est désactivé au départ (pas masqués) et peut être changé à tout moment.",
+   "compare_h": "Voici ce que vous voyez sur votre téléphone",
+   "compare": [
     {
-      "h": "Dans les réglages, appuyez sur [@gs_enable_button]",
-      "d": "Ouvrez l’onglet <b>@nav_settings</b> en bas de l’écran de l’aidant : le bouton se trouve tout en haut. Jusqu’ici, vous veilliez seulement sur votre famille ; désormais, <b>vous donnez aussi de vos nouvelles</b>."
+     "img": "h2",
+     "h": "Masqués",
+     "d": "Seul le niveau d’activité s’affiche à la place des pas (« Active », « Peu active », etc.)."
     },
     {
-      "h": "Dans la fenêtre de confirmation, appuyez sur [@gs_enable_confirm]",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Le code de sécurité est créé",
-      "d": "L'emplacement vide se remplit d'un <b>code à 7 caractères</b>. Un seul code par appareil, et il revient identique même après désinstallation et réinstallation."
-    },
-    {
-      "h": "Copiez ou partagez le code pour le transmettre",
-      "d": "Le bouton de gauche copie, celui de droite partage. La copie affiche <b>@subject_home_code_copied</b>. Envoyez-le par SMS ou messagerie — 7 caractères, cela se dicte aussi très bien au téléphone."
-    },
-    {
-      "h": "À partir d'ici, c'est le téléphone de la famille",
-      "d": "La personne qui a reçu le code ouvre l'onglet <b>@nav_connection</b> dans sa propre application et appuie sur [<b>@add_subject_button</b>]. Trois champs à remplir."
-    },
-    {
-      "h": "Saisissez le code reçu",
-      "d": "@add_subject_code_info Les minuscules deviennent des majuscules. <b>Gardez le trait d'union (-) au milieu</b> — sans lui entre les 3 et les 4 caractères, le code n'est pas reconnu."
-    },
-    {
-      "h": "Choisissez un surnom",
-      "d": "C'est ainsi que cette personne apparaîtra sur l'écran de la famille. Contrairement au numéro ci-dessous, <b>ce champ ne peut pas rester vide.</b>"
-    },
-    {
-      "h": "Ajoutez un numéro (facultatif)",
-      "d": "Voici la fiche de cette personne sur l'écran d'accueil de la famille. Le numéro est <b>facultatif</b> : même renseigné, il n'arrive jamais sur notre serveur et reste <b>uniquement sur le téléphone de la famille</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Le graphique des pas n’apparaît que si la personne qui donne de ses nouvelles a choisi de partager ses pas. Ce partage est désactivé au départ : seul le niveau d’activité s’affiche alors à la place du graphique. Vous pouvez le modifier à tout moment avec le bouton <b>[@schedule_row_subtitle]</b> de votre téléphone.",
-        "Après avoir appelé et constaté que tout va bien, appuyez sur <b>[@guardian_confirm_safety]</b>. L’alerte est levée, l’affichage revient à la normale, et <b>les autres aidants qui veillent avec vous</b> reçoivent une notification de confirmation."
-      ]
-    },
-    {
-      "h": "Appuyez sur [@add_subject_connect], c'est terminé",
-      "d": "Le bouton s'active dès que le code et le surnom sont remplis. Une pression relie les deux appareils, et la fiche vue plus haut apparaît sur l'écran d'accueil de la famille."
+     "img": "h3",
+     "h": "Affichés",
+     "d": "Les pas de chaque jour et le graphique s’affichent aussi."
     }
-  ],
-  "note": "Une fois la connexion établie, il n’y a plus rien à faire. Les nouvelles partent <strong>d’elles-mêmes chaque jour, vers l’heure définie</strong>, et si elles ne sont pas arrivées deux heures après cette heure, la famille est prévenue. Si les nouvelles tardent ou si le nombre de pas reste vide, consultez la <a href=\"faq.html\">FAQ</a>.",
-  "footer_home": "Accueil",
-  "footer_faq": "Questions fréquentes",
-  "footer_privacy": "Politique de confidentialité",
-  "footer_terms": "Conditions d'utilisation",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Sur l’accueil, touchez [@add_subject_button]",
+   "d": "C’est là que s’affichera la fiche de votre proche."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Saisissez le code reçu",
+   "d": "<b>Le tiret (-) s’ajoute automatiquement.</b> Les minuscules deviennent des majuscules."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Choisissez un nom",
+   "d": "Un nom que vous reconnaîtrez, comme « Maman ». Il apparaît aussi dans les notifications."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Ajoutez un numéro et touchez [@add_subject_connect]",
+   "d": "Le numéro est facultatif. Il vous permet d’appeler tout de suite en cas de besoin et reste uniquement sur votre téléphone."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "C’est connecté",
+   "d": "La fiche de votre proche apparaît sur votre écran d’accueil."
+  }
+ ],
+ "daily_h": "Une fois connectés",
+ "daily_p": "Votre proche n’a rien d’autre à faire.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Une fois par jour, tout seul",
+   "d": "Vers l’heure choisie, les nouvelles de votre proche arrivent sur votre téléphone. L’heure se change sur le téléphone du proche, dans <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Sans nouvelles, nous vous prévenons",
+   "d": "Si aucune nouvelle n’est arrivée 2 heures après l’heure choisie, vous recevez une notification. Appelez votre proche et, si tout va bien, touchez <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "En cas d’urgence : [@subject_home_emergency_button]",
+   "d": "Quand votre proche touche ce bouton, vous recevez aussitôt une notification avec sa position actuelle."
+  }
+ ],
+ "care_h": "Le service « Prendre de mes nouvelles »",
+ "care_p": "Même en vivant seul(e), vous pouvez veiller sur vous. Personne d’autre n’a besoin d’utiliser l’application et, en temps normal, personne n’est contacté.",
+ "care_since": "Disponible à partir de la version <b>2.0.0</b> de l’application.",
+ "care_flow_h": "Comment le service veille sur vous",
+ "care_flow": [
+  {
+   "h": "Si tout est comme d’habitude",
+   "d": "Si vous utilisez votre téléphone ou si vous bougez, <b>aucune notification n’est envoyée.</b>"
+  },
+  {
+   "h": "Après une journée entière sans activité ni utilisation du téléphone",
+   "d": "<b>Votre propre téléphone</b> vous demande chaque jour si tout va bien."
+  },
+  {
+   "h": "Avant de contacter quelqu’un d’autre",
+   "d": "Nous vous posons d’abord la question <b>par e-mail</b> aussi, au cas où votre téléphone serait en panne ou perdu."
+  },
+  {
+   "h": "Sans nouvelles de vous au jour choisi",
+   "d": "Le lendemain à 9 h, nous envoyons votre message par e-mail aux <b>personnes que vous avez choisies</b>."
+  }
+ ],
+ "care_ok": "Touchez <b>[@self_care_show_ok_button]</b> dans la notification ou l’e-mail : c’est confirmé aussitôt et le décompte des jours repart de zéro.",
+ "care_steps_h": "Pour commencer",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Dans les réglages, touchez [@self_care_title]",
+   "d": "Si vous n’avez encore connecté personne, vous pouvez aussi commencer depuis l’enveloppe de l’écran d’accueil."
+  },
+  {
+   "img": "s2",
+   "h": "Choisissez au bout de combien de jours prévenir quelqu’un",
+   "d": "Entre 2 et 90 jours. Vous pourrez changer plus tard."
+  },
+  {
+   "img": "s3",
+   "h": "Ajoutez votre e-mail et les personnes à prévenir",
+   "d": "Votre propre e-mail est vérifié avec un code. Les personnes à prévenir peuvent être de la famille, des amis ou des voisins, 5 au maximum."
+  },
+  {
+   "img": "s4",
+   "h": "Écrivez votre surnom et votre message",
+   "d": "Il est envoyé tel que vous l’écrivez. Indiquez par exemple où vous trouver ou comment vous joindre."
+  },
+  {
+   "img": "s5",
+   "h": "Acceptez et touchez [@common_start]",
+   "d": "[@self_care_preview] vous montre ce que recevraient ces personnes. Le service veille sur vous dès aujourd’hui."
+  }
+ ],
+ "care_notes_h": "Bon à savoir",
+ "care_notes": [
+  "Les personnes à prévenir ne reçoivent un e-mail <b>que le jour où c’est vraiment nécessaire</b>. Rien ne leur est envoyé quand vous les ajoutez.",
+  "Si un voyage ou une hospitalisation vous empêche d’utiliser votre téléphone, choisissez <b>[@self_care_pause_row]</b> avant.",
+  "3 mois d’essai gratuit, puis 9,99 $ par an. C’est le même abonnement que pour recevoir les nouvelles de vos proches, sans supplément.",
+  "Votre e-mail, votre surnom et votre message sont chiffrés, puis supprimés dès que vous arrêtez le service.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Ce sont de vrais écrans de l’application. Le code, les noms et les adresses e-mail sont des exemples.",
+ "note": "Pour en savoir plus, consultez les <a href=\"/fr/faq.html\">questions fréquentes</a>.",
+ "footer_home": "Accueil",
+ "footer_faq": "Questions fréquentes",
+ "footer_privacy": "Politique de confidentialité",
+ "footer_terms": "Conditions d'utilisation",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

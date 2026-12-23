@@ -1,164 +1,400 @@
 {
-  "lang_name": "Nederlands",
-  "meta_title": "Als de check-in niet aankomt — Anbu",
-  "meta_desc": "Wat u kunt nagaan als de check-in te laat binnenkomt of stappen en locatie ontbreken.",
-  "page_eyebrow": "Veelgestelde vragen",
-  "page_title": "Als de check-in niet aankomt",
-  "page_lead": "Soms komt de check-in te laat binnen, of ontbreken de stappen en de locatie. Meestal is het opgelost door <strong>op de telefoon van de verzender één toestemming aan te zetten</strong>.",
-  "mockup_caption": "Ter uitleg staan de drie meldingen hier samen op één scherm. In werkelijkheid verschijnen ze één voor één, alleen wanneer ze van toepassing zijn, en verdwijnen ze zodra het is opgelost.",
-  "mockup_hint": "Laat zien waar dit staat",
-  "back_to_answer": "Terug naar het antwoord",
-  "spot_all": "Hele scherm",
-  "spot_battery": "Check-in komt laat",
-  "spot_activity": "Geen stappen",
-  "spot_location": "Geen locatie",
-  "sections": [
+ "meta_title": "Veelgestelde vragen — Anbu",
+ "meta_desc": "Antwoorden over late check-ins, de meldingen Let op en Waarschuwing, stappen, hulpverzoek en locatie, ‘Check-in voor mij’, een nieuwe telefoon, de prijs en reizen naar het buitenland.",
+ "eyebrow": "Veelgestelde vragen",
+ "title": "Wat wilt u weten?",
+ "lead": "Tik op een vraag om het antwoord te zien. Hoe u voor het eerst verbinding maakt, ziet u in de <a href=\"/nl/guide.html\">handleiding</a>, met video.",
+ "who_h": "Eerst dit: zo noemen we de twee personen",
+ "who_1_t": "Naaste",
+ "who_1_d": "De persoon die de check-in <b>stuurt</b>. De telefoon van de naaste stuurt die elke dag vanzelf. In de handleiding gebruikt deze persoon de ‘Telefoon van mijn naaste’.",
+ "who_2_t": "Contactpersoon",
+ "who_2_d": "De persoon die de check-in van de naaste <b>ontvangt</b>. Dat hoeft geen familie te zijn. In de handleiding gebruikt deze persoon ‘Mijn telefoon’.",
+ "who_note": "Iemand kan ook allebei zijn: contactpersoon én naaste.",
+ "toc_h": "Onderwerpen",
+ "sections": [
+  {
+   "id": "late",
+   "h": "De check-in van de naaste komt laat of helemaal niet",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "De check-in komt te laat aan",
-      "dialog": {
-        "lead": "Op de gele melding tikken opent dit venster meteen.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "Ik krijg vaak de melding “💗 Gaat alles goed?” op mijn telefoon. Het lijkt of er pas verzonden wordt als ik de app open.",
-          "q2": "Mijn familie kreeg een melding <b>“@notifications_level_caution”</b> met de tekst <b>“@noti_caution_missing_body”</b>",
-          "a": [
-            "Om accu te sparen vertraagt of stopt Android apps die weinig gebruikt worden. Anbu wordt eenmaal per dag rond het ingestelde tijdstip even uitgevoerd om de check-in te versturen; geldt die beperking, dan <strong>kan dat tijdstip gemist worden en komt de check-in veel te laat aan.</strong> De melding hierboven verschijnt in zulke gevallen.",
-            "Komt er <strong>twee uur na het ingestelde tijdstip</strong> nog geen check-in binnen, dan krijgt de familie bovenstaande melding. Dat kan ook gebeuren terwijl het met de verzender prima gaat en alleen de verzending vertraagd was.",
-            "Open op de telefoon van de verzender de app en kijk bovenaan of daar de gele melding <b>“@stability_battery_warning_short”</b> staat. Tikken brengt u direct naar de instellingen; zodra de beperking eenmaal is opgeheven, verdwijnt de melding."
-          ]
-        },
-        {
-          "q": "Waarom is alleen deze melding geel?",
-          "a": [
-            "Het betekent dat de check-ins niet helemaal gestopt zijn, maar <strong>vertraging kunnen oplopen</strong>. Meldingen in rood betekenen dat een functie werkelijk geblokkeerd is."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "De ingestelde tijd is voorbij, maar de check-in van de naaste is er nog niet.",
+     "a": [
+      "De telefoon van de naaste stuurt de check-in <b>rond</b> de ingestelde tijd. Staat die telefoon in de energiebesparende stand, dan kan het iets later worden.",
+      "Is er <b>2 uur</b> na de ingestelde tijd nog geen check-in, dan krijgt de telefoon van de contactpersoon een melding <b>@notifications_level_caution</b>. De contactpersoon kan de naaste dan het beste bellen.",
+      "Staat de telefoon van de naaste uit of heeft die geen internet, dan kan er geen check-in worden verstuurd. Zodra de telefoon weer aan en online is, stuurt die de check-in vanzelf."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Het aantal stappen wordt niet getoond",
-      "dialog": {
-        "lead": "Op de rode melding tikken roept <strong>het toestemmingsverzoek van Android zelf</strong> op. Daar toestaan is genoeg.<br>Hebt u echter al meerdere keren geweigerd, dan toont Android dat verzoek niet meer. Dan verschijnt in plaats daarvan het venster hieronder.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Op de kaart van mijn familielid staat <b>“@guardian_steps_private”</b> in plaats van het aantal stappen, en ook in de meldingen staan geen stappen.",
-          "a": [
-            "De verzender heeft dan <strong>gekozen de stappen niet te tonen</strong>. Dit is geen probleem met toestemmingen, daarom verschijnt er ook geen rode melding. In plaats van de stappen ziet de familie alleen een activiteitsniveau, zoals <b>“@guardian_activity_active”</b>.",
-            "Wie de app voor het eerst gebruikt, begint zonder dat de stappen gedeeld worden. Om de stappen te tonen, tikt u op de telefoon van de verzender op <b>[@schedule_row_subtitle]</b> en zet u <b>“@share_steps_title”</b> aan. Vanaf de telefoon van de familie kan dit niet worden gewijzigd."
-          ]
-        },
-        {
-          "q": "De stappen van mijn familielid worden niet getoond. De melding “Vandaag N stappen gelopen” komt nooit binnen.",
-          "a": [
-            "De dagelijkse check-in brengt <strong>het aantal stappen van die dag</strong> mee, zodat de familie ziet hoeveel er bewogen is. Staat de toestemming uit op de telefoon van de verzender, dan <strong>komt de check-in nog steeds aan, maar ontbreken de stappen.</strong>",
-            "Open op die telefoon de app en kijk onder de veiligheidscode of daar de rode melding <b>“@gs_activity_permission_denied_warning”</b> staat. Tikken vraagt de toestemming opnieuw aan."
-          ]
-        },
-        {
-          "q": "Wordt er behalve stappen nog iets bekeken?",
-          "a": [
-            "Alleen het aantal stappen wordt doorgegeven. We kijken niet waar iemand is geweest of welke apps zijn gebruikt."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "Op de telefoon van de naaste staat de melding ‘@push_subject_safety_net_title’.",
+     "a": [
+      "Dat betekent dat de check-in van de naaste vandaag nog niet bij de contactpersoon is aangekomen. <b>Tikt de naaste één keer op deze melding</b>, dan stuurt de telefoon de check-in meteen. Hetzelfde geldt voor de melding ‘@offline_alarm_title’.",
+      "Had de telefoon van de naaste geen internet, maak dan eerst verbinding met internet en tik daarna op de melding."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "Het noodverzoek kwam zonder locatie",
-      "dialog": {
-        "lead": "Op de rode melding tikken roept <strong>het toestemmingsverzoek van Android zelf</strong> op. Daar toestaan is genoeg.<br>Hebt u echter al meerdere keren geweigerd, dan toont Android dat verzoek niet meer. Dan verschijnt in plaats daarvan het venster hieronder.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "Ik kreeg een dringend hulpverzoek, maar er staat geen knop [@notifications_view_location] bij de melding.",
-          "a": [
-            "Locatietoestemming is nodig <strong>om de huidige locatie mee te sturen</strong> wanneer op de noodknop wordt gedrukt. Zonder die toestemming bereikt de noodmelding nog steeds de hele familie, maar gaat de verblijfplaats niet mee.",
-            "Open op de telefoon van de verzender de app en kijk onder de knop [@subject_home_emergency_button] of daar een rode melding staat. Tikken vraagt de toestemming opnieuw aan."
-          ]
-        },
-        {
-          "q": "Wordt mijn locatie voortdurend gevolgd?",
-          "a": [
-            "Nee. In gewone omstandigheden verzamelen we helemaal geen locatie. Alleen bij het indrukken van [@subject_home_emergency_button], of als iemand op een check-inmelding tikt om de locatie zelf te sturen, wordt <strong>eenmalig de locatie van dat moment</strong> opgehaald en aan de familie doorgegeven; die locatie wordt om middernacht van diezelfde dag van onze server gewist. Gebruikt u echter de dienst ‘Check-in voor mij’, dan bewaren we de laatste locatie 30 dagen versleuteld om die op te nemen in de e-mail aan de gekozen personen (zolang dagen zonder check-in worden geteld, tot zij zijn benaderd). Tikt de familie op de kaart op [@saved_location_save_button], dan blijft alleen die laatste locatie op hun telefoon bewaard."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Overige",
-      "items": [
-        {
-          "q": "Ik heb op de melding getikt, maar het instellingenscherm opent niet goed.",
-          "a": [
-            "Naam en plaats van het instellingenscherm verschillen iets per fabrikant. Open Instellingen, zoek <b>Anbu</b> op en bekijk het onderdeel toestemmingen rechtstreeks."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "Als u naar het buitenland reist",
-    "items": [
+     "id": "late-close",
+     "q": "Moet de naaste de Anbu-app steeds open laten staan?",
+     "a": [
+      "Nee. Ook als de Anbu-app gesloten is, stuurt de telefoon van de naaste elke dag vanzelf een check-in. De naaste hoeft op geen enkele knop te drukken.",
+      "In deze twee gevallen kan de telefoon van de naaste de check-in niet vanzelf sturen:",
       {
-        "q": "Na aankomst in het buitenland kreeg mijn familie een melding ‘@notifications_level_caution’.",
-        "a": [
-          "De check-in wordt verstuurd volgens de <strong>lokale tijd</strong> op uw telefoon. Maar de eerste dag of twee na aankomst in een ander land is de nieuwe tijd nog niet doorgegeven, dus wordt de check-in nog verwacht volgens de tijd van het land dat u verliet. Door het tijdsverschil <strong>lijkt het alsof de check-in niet is aangekomen</strong>: uw familie kan een melding krijgen en ook uw eigen telefoon kan midden in de nacht een herinnering tonen.",
-          "Met u is alles in orde, alleen de tijd klopt niet. Zodra de eerste check-in op lokale tijd wordt verstuurd, is alles vanzelf weer normaal."
-        ]
-      },
-      {
-        "q": "Kan ik dit vooraf voorkomen?",
-        "a": [
-          "Open na aankomst <strong>de Anbu-app één keer.</strong> Zodra u de app opent, wordt de nieuwe tijd doorgegeven en volgt de check-in vanaf dan de lokale tijd. Open de app ook één keer als u terug bent.",
-          "Hebt u ‘Niet storen’-tijden ingesteld, open de app dan ook één keer bij aankomst. Zo schuiven de uren waarin u geen meldingen wilt krijgen (bijvoorbeeld 22:00 tot 7:00) mee naar de lokale tijd. Doet u dat niet, dan blijft de tijd van het vertrekland gelden en kunnen meldingen midden in de nacht klinken of overdag stil blijven."
-        ]
-      },
-      {
-        "q": "Moet ik de tijd van de check-in op reis aanpassen?",
-        "a": [
-          "Nee. De ingestelde tijd geldt <strong>voor de plek waar u nu bent</strong>. Hebt u 18:00 ingesteld, dan wordt de check-in op reis ook rond 18:00 lokale tijd verstuurd."
-        ]
+       "ul": [
+        "<b>Android-telefoon</b>: de naaste heeft de Anbu-app in de telefooninstellingen gedwongen gestopt. Opent de naaste de Anbu-app weer, dan gaat het verder.",
+        "<b>iPhone</b>: de naaste heeft de meldingen van de Anbu-app uitgezet. Zet de naaste de meldingen weer aan, dan gaat het verder."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "Op de Android-telefoon van de naaste staat ‘@stability_battery_warning_short’.",
+     "img": "battery",
+     "a": [
+      "Tik op de telefoon van de naaste op deze tekst, tik in het venster op [@permission_hibernation_go_to_settings] en wijzig de instellingen zoals daar staat. Daarna verdwijnt de tekst.",
+      "Zo stuurt de telefoon van de naaste de check-in ook in de energiebesparende stand betrouwbaarder. De namen van de instellingen verschillen iets per telefoon."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "Hoe wijzig ik de tijd waarop de check-in wordt verstuurd?",
+     "a": [
+      "Dat kan alleen op de <b>telefoon van de naaste</b>. Open daar <b>@nav_settings → @gs_safety_code_button</b> en tik op <b>[@schedule_row_subtitle]</b>. Elke tijd vóór 22.00 uur is mogelijk.",
+      "Op de telefoon van de contactpersoon kan de tijd van de naaste niet worden gewijzigd."
+     ]
+    }
+   ]
   },
-  "footer_home": "Home",
-  "footer_privacy": "Privacybeleid",
-  "footer_terms": "Gebruiksvoorwaarden",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Let op, Waarschuwing en Dringend: meldingen voor de contactpersoon",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "Wat is het verschil tussen Let op, Waarschuwing en Dringend?",
+     "a": [
+      "Blijft de check-in van de naaste uit, of komt die wel maar zonder activiteit, en duurt dat meerdere dagen, dan gaat de melding op de telefoon van de contactpersoon elke dag één niveau omhoog.",
+      {
+       "ul": [
+        "Eerste dag: <b>@notifications_level_caution</b>",
+        "Tweede dag: <b>@notifications_level_warning</b>",
+        "Vanaf de derde dag: <b>@notifications_level_urgent</b>. De contactpersoon krijgt elke dag een melding tot is bevestigd dat het goed gaat met de naaste."
+       ]
+      },
+      "Tikt de naaste zelf op [@subject_home_emergency_button], dan krijgt de contactpersoon meteen een dringende melding, welke dag het ook is."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "De check-in van de naaste is binnen, maar er staat dat er geen activiteit is.",
+     "a": [
+      "De telefoon van de naaste heeft de check-in verstuurd, maar die dag zijn er geen stappen of telefoongebruik vastgelegd. Dat kan ook gebeuren als de naaste zonder telefoon de deur uit is gegaan. De contactpersoon kan het beste even contact opnemen met de naaste."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "Het gaat goed met de naaste, maar op de telefoon van de contactpersoon staat nog Let op, Waarschuwing of Dringend. Hoe krijg ik dat weg?",
+     "a": [
+      "Er zijn drie manieren om de kaart van de naaste op de telefoon van de contactpersoon weer op normaal te zetten. <b>Eén ervan</b> is genoeg.",
+      {
+       "ul": [
+        "<b>De naaste</b> opent één keer de Anbu-app op de eigen telefoon.",
+        "<b>De contactpersoon</b> belt of bezoekt de naaste om te zien of alles goed is en tikt daarna op de eigen telefoon, op de kaart van de naaste, op <b>[@guardian_confirm_safety]</b>. Zijn er meer contactpersonen, dan krijgen ook zij bericht dat het is nagegaan.",
+        "<b>U kunt het ook gewoon zo laten.</b> Ook als er Let op, Waarschuwing of Dringend staat: komt de check-in van de naaste de volgende dag normaal binnen, dan wordt het vanzelf weer normaal."
+       ]
+      },
+      "Een dringende melding die komt doordat de naaste op [@subject_home_emergency_button] heeft getikt, is anders. Die verdwijnt niet doordat de naaste alleen de Anbu-app opent. Wacht niet op de volgende check-in: de contactpersoon neemt meteen contact op met de naaste, gaat na of alles goed is en tikt daarna pas op [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "Wanneer komt er een melding dat de batterij van de naaste bijna leeg is?",
+     "a": [
+      "De contactpersoon krijgt bericht als de batterij onder de 20% is op het moment dat de telefoon van de naaste de check-in stuurt.",
+      "Blijven de check-ins daarna uit, dan krijgt de contactpersoon de eerste dag bericht dat de telefoon van de naaste waarschijnlijk leeg en uitgevallen is. Is er de volgende dag nog steeds niets, dan volgt een melding <b>@notifications_level_caution</b>."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "Ik ben contactpersoon en wil ’s nachts geen meldingen.",
+     "a": [
+      "Open op de telefoon van de contactpersoon <b>@nav_settings → @settings_notification</b> en zet <b>[@notification_settings_dnd]</b> aan. In die uren blijft de telefoon van de contactpersoon stil; wat er is binnengekomen, staat op het scherm [@nav_notification].",
+      "<b>Dringende meldingen gaan ook tijdens de Niet storen-tijden af.</b>",
+      "De lijst op het scherm [@nav_notification] op de telefoon van de contactpersoon wordt elke dag om middernacht gewist."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "De stappen van de naaste",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "Op de telefoon van de contactpersoon staat ‘@guardian_steps_private’ in plaats van de stappen van de naaste.",
+     "a": [
+      "De naaste laat de stappen niet zien aan de contactpersoon. In het begin zijn ze bij iedereen verborgen; de contactpersoon ziet dan alleen het activiteitsniveau, zoals ‘Actief’.",
+      "<b>Alleen de naaste</b> bepaalt of de stappen te zien zijn. Tik op de telefoon van de naaste op <b>[@schedule_row_subtitle]</b> en zet <b>‘@share_steps_title’</b> aan; dan staan de stappen op de telefoon van de contactpersoon."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "De naaste laat de stappen zien, maar ze staan niet op de telefoon van de contactpersoon.",
+     "img": "steps",
+     "a": [
+      "Misschien staat op de telefoon van de naaste de toestemming voor stappen uit. Open daar <b>@nav_settings → @gs_safety_code_button</b>. Staat er onder de veiligheidscode een rode tekst, tik daar dan op en geef toegang tot de stappen.",
+      "Ook zonder die toestemming komt de check-in van de naaste bij de contactpersoon aan."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "In de melding staan minder stappen dan de naaste echt heeft gezet.",
+     "a": [
+      "De melding aan de contactpersoon toont de stappen van de naaste vanaf middernacht <b>tot het moment waarop de telefoon van de naaste de check-in stuurde</b>. Stappen van daarna staan niet in die melding."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "Wat kan de contactpersoon over de naaste zien?",
+     "a": [
+      "De contactpersoon ziet het activiteitsniveau van de naaste, hoe vol de batterij van diens telefoon is en wanneer de laatste check-in binnenkwam. Laat de naaste de stappen zien, dan ziet de contactpersoon die ook.",
+      "Welke apps de naaste heeft gebruikt, met wie er contact was en waar de naaste is geweest, ziet de contactpersoon niet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Hulpverzoek en locatie van de naaste",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "Wat gebeurt er als de naaste op [@subject_home_emergency_button] tikt?",
+     "a": [
+      "De telefoon van de naaste vraagt nog een keer of het echt verstuurd moet worden. Bevestigt de naaste dat, dan krijgen <b>alle contactpersonen</b> met een proefperiode of abonnement een dringende melding met de huidige locatie van de naaste. De naaste kan ook een kort bericht meesturen.",
+      "Heeft de naaste in ‘Check-in voor mij’ ook te benaderen personen toegevoegd, dan kan de naaste kiezen wie het hulpverzoek krijgt: de contactpersonen of de te benaderen personen. Die laatsten krijgen een e-mail.",
+      "<b>Anbu is geen hulpdienst en waarschuwt niet automatisch het alarmnummer.</b> Bij nood moet de naaste of de contactpersoon zelf het alarmnummer bellen."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "De knop [@subject_home_emergency_button] op de telefoon van de naaste werkt niet.",
+     "a": [
+      "Dat betekent dat er nu geen contactpersoon is die het hulpverzoek van de naaste kan ontvangen. Er is nog geen contactpersoon verbonden, of bij alle contactpersonen is de proefperiode of het abonnement afgelopen.",
+      "Gebruikt de naaste ook ‘Check-in voor mij’ en zijn daar te benaderen personen toegevoegd, dan staat op die plek de knop <b>[@self_care_send_button]</b>. Tikt de naaste daarop, dan krijgen die personen een e-mail."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "In de dringende melding aan de contactpersoon ontbreekt de knop [@notifications_view_location].",
+     "img": "location",
+     "a": [
+      "Staat op de telefoon van de naaste de locatietoegang voor de Anbu-app uit, dan krijgt de contactpersoon alleen de dringende melding, zonder de locatie van de naaste.",
+      "Kijk op de telefoon van de naaste onder de knop [@subject_home_emergency_button]. Staat daar een rode tekst, tik er dan op en geef toegang tot de locatie."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "Ik ben de naaste. Het is niet dringend, maar ik wil mijn contactpersoon laten weten waar ik nu ben.",
+     "a": [
+      "Is de check-in van de naaste bij de contactpersoon aangekomen, dan verschijnt op de <b>telefoon van de naaste</b> de melding ‘@nse_delivered_title’. Als de naaste die melding <b>ingedrukt houdt of uitklapt</b>, verschijnt de knop <b>@nse_delivered_action</b>. Daarmee wordt de huidige locatie van de naaste één keer naar de contactpersoon gestuurd."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Volgt Anbu de locatie van de naaste ook op andere momenten?",
+     "a": [
+      "Nee. Anbu bepaalt de locatie van de naaste alleen één keer als de naaste om hulp vraagt of zelf de locatie stuurt.",
+      "Een verstuurde locatie wordt na middernacht van de server gewist. Tikt de contactpersoon op de kaart op [@saved_location_save_button], dan blijft alleen de laatste locatie van de naaste op de telefoon van die contactpersoon staan.",
+      "Gebruikt de naaste ook ‘Check-in voor mij’, dan wordt de laatst verstuurde locatie 30 dagen versleuteld op de server bewaard, zodat die in de e-mail aan de te benaderen personen kan staan. Zolang er niets van de naaste wordt gehoord, wordt die ook na 30 dagen niet gewist, tot de e-mail aan die personen is verstuurd."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "De dienst ‘Check-in voor mij’",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "Wat is het verschil met een contactpersoon?",
+     "a": [
+      "Bent u verbonden met een contactpersoon, dan krijgt die <b>elke dag</b> uw check-in. De contactpersoon moet de Anbu-app ook installeren.",
+      "‘Check-in voor mij’ laat op gewone dagen niemand iets weten. De te benaderen personen krijgen <b>alleen een e-mail als er op de door u gekozen dag nog niets van u is gehoord</b>. U kunt ook allebei gebruiken."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Moeten de te benaderen personen Anbu ook installeren?",
+     "a": [
+      "Nee. Een e-mailadres is genoeg. Als u iemand toevoegt, wordt die persoon niets gestuurd.",
+      "Wil iemand die later de e-mail krijgt dat niet meer, dan kan die onderaan de e-mail aangeven geen berichten meer te willen. Uw Anbu-app laat dat zien; kies dan iemand anders."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "Ik ben bang dat de te benaderen personen een e-mail krijgen terwijl het goed met me gaat.",
+     "a": [
+      "Voordat Anbu de te benaderen personen mailt, vraagt de app het <b>eerst aan u</b>: elke dag met een melding op uw telefoon en ook per e-mail. Gebruikt u uw telefoon zoals altijd of tikt u in de melding op [@self_care_show_ok_button], dan wordt er geen e-mail verstuurd en begint de telling van de dagen opnieuw.",
+      "Kunt u uw telefoon door een reis of ziekenhuisopname niet gebruiken, kies dan vooraf <b>[@self_care_pause_row]</b>. U vindt dit op uw telefoon op het scherm <b>@nav_connection</b>, via de bewerkknop op uw eigen kaart."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "Ik wil nagaan of de e-mail aan de te benaderen personen goed werkt.",
+     "a": [
+      "Tik op uw telefoon op het scherm <b>@nav_connection</b> op de bewerkknop op uw eigen kaart en daarna op <b>[@self_care_test_row]</b>. Dezelfde e-mail als voor de te benaderen personen komt dan op <b>uw eigen e-mailadres</b>. Zij krijgen niets.",
+      "Ziet u de e-mail niet, kijk dan ook in de map met ongewenste e-mail."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Helpt het ook als ik plotseling in nood ben?",
+     "a": [
+      "Nee. ‘Check-in voor mij’ laat het de te benaderen personen weten als er dagenlang niets van u is gehoord. Voor noodsituaties is het niet geschikt. Het is geen hulpdienst en waarschuwt niet automatisch het alarmnummer. Bel bij nood zelf het alarmnummer."
+     ]
+    }
+   ],
+   "p": "<b>U</b> bent hier degene die de dienst gebruikt. <b>Te benaderen personen</b> zijn mensen die u vooraf hebt gekozen om een e-mail te krijgen als er niets meer van u wordt gehoord.",
+   "since": "Beschikbaar vanaf app-versie <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Verbinden en van telefoon wisselen",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "Ik heb de veiligheidscode van de naaste ingevuld op de telefoon van de contactpersoon, maar het lukt niet.",
+     "a": [
+      "De contactpersoon kan het volgende nagaan.",
+      {
+       "ul": [
+        "Heeft de naaste de veiligheidscode verwijderd en een nieuwe gemaakt, dan moet de contactpersoon de <b>nieuwe code</b> invullen.",
+        "Een code die de contactpersoon op de eigen telefoon heeft gemaakt, werkt niet.",
+        "Eén contactpersoon kan maximaal <b>5</b> naasten toevoegen. Gebruikt de contactpersoon ‘Check-in voor mij’, dan telt die zelf ook als één."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "Moet ik opnieuw beginnen als ik Anbu verwijder en weer installeer?",
+     "a": [
+      "Nee. Op dezelfde telefoon is na opnieuw installeren alles weer zoals het was.",
+      {
+       "ul": [
+        "<b>Telefoon van de naaste</b>: de veiligheidscode en de verbinding met de contactpersonen zijn er weer.",
+        "<b>Telefoon van de contactpersoon</b>: de naasten en het abonnement zijn er weer. De namen en telefoonnummers van de naasten moet de contactpersoon wel opnieuw invullen op het scherm <b>@nav_connection</b>."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "Ik heb een nieuwe telefoon.",
+     "a": [
+      {
+       "ul": [
+        "<b>Als de naaste een nieuwe telefoon heeft</b>: de naaste maakt daarop een nieuwe veiligheidscode en de contactpersoon vult die in op de eigen telefoon. Daarna verbreekt de contactpersoon de oude verbinding op het scherm <b>@nav_connection</b>. Anders blijft de contactpersoon meldingen krijgen dat de check-in van de naaste uitblijft.",
+        "<b>Als de contactpersoon een nieuwe telefoon heeft</b>: de contactpersoon vult de veiligheidscode van de naaste opnieuw in op de nieuwe telefoon. Het abonnement loopt door als de contactpersoon daar met hetzelfde store-account als voorheen op [@subscription_restore] tikt. Tussen Android en iPhone kan een abonnement niet worden overgezet.",
+        "<b>Als iemand ‘Check-in voor mij’ gebruikt en een nieuwe telefoon heeft</b>: stop de dienst eerst op de oude telefoon en stel hem daarna in op de nieuwe. Blijft hij op de oude telefoon aanstaan, dan kunnen de te benaderen personen een e-mail krijgen."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "Ik wil de verbinding tussen de naaste en de contactpersoon verbreken.",
+     "a": [
+      {
+       "ul": [
+        "<b>Als de contactpersoon dat doet</b>: open op de telefoon van de contactpersoon het scherm <b>@nav_connection</b> en verbreek alleen de verbinding met die naaste.",
+        "<b>Als de naaste dat doet</b>: open op de telefoon van de naaste <b>@nav_settings → @gs_safety_code_button</b> en tik op [@gs_delete_button]. De verbinding met alle contactpersonen wordt verbroken en zij krijgen daar bericht van."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Prijs en account verwijderen",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Wie betaalt?",
+     "a": [
+      {
+       "ul": [
+        "<b>Naaste</b>: gratis. Check-ins sturen naar een contactpersoon kost niets.",
+        "<b>Contactpersonen</b> en <b>gebruikers van ‘Check-in voor mij’</b>: 3 maanden gratis, daarna $ 9,99 per jaar. Wie allebei gebruikt, heeft maar één abonnement nodig. De precieze prijs staat in de store."
+       ]
+      },
+      "Na de proefperiode wordt er <b>niets automatisch afgeschreven.</b> Wie wil doorgaan, moet zelf in de Anbu-app een abonnement nemen."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "Wat gebeurt er als de proefperiode of het abonnement van de contactpersoon afloopt?",
+     "a": [
+      "De telefoon van die contactpersoon krijgt geen meldingen meer over de check-ins van de naaste. <b>Ook als de naaste op [@subject_home_emergency_button] tikt, krijgt die contactpersoon geen melding.</b> Gebruikte die contactpersoon ook ‘Check-in voor mij’, dan stopt die dienst ook. Met een nieuw abonnement gaat alles weer verder.",
+      "De telefoon van de naaste blijft elke dag check-ins sturen, los van het abonnement van de contactpersoon."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "Ik wil mijn abonnement opzeggen of mijn account verwijderen.",
+     "a": [
+      "<b>Abonnement opzeggen</b>: wie het abonnement heeft, tikt op de eigen telefoon op <b>@nav_settings → @settings_manage_subscription</b>; dan opent de store. Daar zegt u op. Door de app of het account te verwijderen wordt het abonnement <b>niet opgezegd</b>, dus zeg het eerst op.",
+      "<b>Account verwijderen</b>: dat kan op de eigen telefoon op het scherm <b>@nav_settings</b>. Het account en alle gegevens van die persoon worden gewist. Bij opnieuw beginnen start er geen nieuwe proefperiode."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Moet ik in Anbu een naam of telefoonnummer invullen?",
+     "a": [
+      "Nee. De naaste en de contactpersoon hoeven zich niet te registreren; ze verbinden alleen met de veiligheidscode.",
+      "De naam die de contactpersoon aan de naaste geeft, wordt ook op de server opgeslagen om die in meldingen te tonen. Het telefoonnummer van de naaste gaat niet naar de server en staat alleen op de telefoon van de contactpersoon.",
+      "Gebruikers van ‘Check-in voor mij’ vullen een e-mailadres, een bijnaam en een bericht voor de te benaderen personen in. Dat wordt versleuteld op de server opgeslagen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "Op reis in het buitenland",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "Wat moet de naaste doen in het buitenland?",
+     "a": [
+      "Na aankomst opent de naaste <b>één keer de Anbu-app op de eigen telefoon.</b> De check-in volgt dan de plaatselijke tijd. Na thuiskomst opent de naaste de app op dezelfde manier nog een keer.",
+      "Opent de naaste de app niet, dan wordt de check-in de eerste een of twee dagen nog verwacht volgens de tijd thuis. De contactpersoon kan dan een melding <b>@notifications_level_caution</b> krijgen terwijl het goed gaat met de naaste. Zodra de telefoon van de naaste de eerste check-in volgens de plaatselijke tijd stuurt, wordt alles vanzelf weer normaal."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Moet de naaste op reis de tijd opnieuw instellen?",
+     "a": [
+      "Nee. Staat de check-in op 18.00 uur, dan stuurt de telefoon van de naaste die ook op de bestemming rond 18.00 uur plaatselijke tijd."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "Wat moet de contactpersoon doen in het buitenland?",
+     "a": [
+      "Heeft de contactpersoon Niet storen-tijden ingesteld, dan opent die na aankomst <b>één keer de Anbu-app op de eigen telefoon.</b> De Niet storen-tijden volgen dan de plaatselijke tijd. Anders kan de telefoon van de contactpersoon daar midden in de nacht afgaan."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Staat uw antwoord er niet bij?",
+ "end_p": "Bekijk de <a href=\"/nl/guide.html\">handleiding</a> of <a href=\"/nl/#contactForm\">neem contact met ons op</a>.",
+ "footer_home": "Home",
+ "footer_guide": "Handleiding",
+ "footer_privacy": "Privacybeleid",
+ "footer_terms": "Gebruiksvoorwaarden",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

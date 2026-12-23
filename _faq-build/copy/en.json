@@ -1,164 +1,400 @@
 {
-  "lang_name": "English",
-  "meta_title": "When wellness checks aren't getting through — Anbu",
-  "meta_desc": "What to check when a wellness check arrives late, or steps and location don't come with it.",
-  "page_eyebrow": "Frequently asked",
-  "page_title": "When wellness checks aren't getting through",
-  "page_lead": "Sometimes a wellness check arrives late, or steps and location don't come with it. In most cases, <strong>turning on one permission on the sender's phone</strong> fixes it.",
-  "mockup_caption": "All three notices are shown together here for explanation. In reality they appear one at a time, only when they apply, and disappear once resolved.",
-  "mockup_hint": "See where this is on screen",
-  "back_to_answer": "Back to the answer",
-  "spot_all": "Whole screen",
-  "spot_battery": "Wellness check is late",
-  "spot_activity": "No step count",
-  "spot_location": "No location",
-  "sections": [
+ "meta_title": "FAQ — Anbu",
+ "meta_desc": "Answers to common questions: late wellness checks, Caution and Warning alerts, steps, help requests and location, Wellness Check for Me, changing phones, pricing and traveling abroad.",
+ "eyebrow": "Frequently asked questions",
+ "title": "What would you like to know?",
+ "lead": "Tap a question to see the answer. To connect for the first time, see the <a href=\"/en/guide.html\">User guide</a>, which includes a video.",
+ "who_h": "First, here is what we call the two people",
+ "who_1_t": "Loved one",
+ "who_1_d": "The person who <b>sends</b> the wellness check. The loved one’s phone sends it every day by itself. This is the person using the “Loved one’s phone” in the User guide.",
+ "who_2_t": "Guardian",
+ "who_2_d": "The person who <b>receives</b> the loved one’s wellness check. They don’t have to be family. This is the person using “My phone” in the User guide.",
+ "who_note": "One person can be both a guardian and a loved one.",
+ "toc_h": "Topics",
+ "sections": [
+  {
+   "id": "late",
+   "h": "The loved one’s wellness check is late or missing",
+   "items": [
     {
-      "id": "battery",
-      "spot": "battery",
-      "heading": "Wellness checks arrive late",
-      "dialog": {
-        "lead": "Tapping the yellow notice opens this window right away.",
-        "title": "@stability_battery_dialog_title",
-        "body": "@stability_battery_dialog_message",
-        "buttons": [
-          "@common_later",
-          "@permission_hibernation_go_to_settings"
-        ]
-      },
-      "items": [
-        {
-          "q": "I keep getting a “💗 Wellness check needed” notification on my phone. It seems my wellness check only goes out when I open the app.",
-          "q2": "My family got a <b>“@notifications_level_caution”</b> alert saying <b>“@noti_caution_missing_body”</b>",
-          "a": [
-            "To save battery, Android slows down or stops apps you don't use often. Anbu runs briefly once a day around the set time to send the wellness check, so when this restriction applies, <strong>it can miss the set time and arrive much later.</strong> That is when the notification above appears.",
-            "If no wellness check arrives within <strong>two hours past the set time</strong>, your family receives the alert above. This can happen even when the sender is perfectly fine and only the delivery was delayed.",
-            "On the sender's phone, open the app and look near the top for a yellow notice saying <b>“@stability_battery_warning_short”</b>. Tapping it goes straight to the settings screen, and once you lift the restriction the notice disappears."
-          ]
-        },
-        {
-          "q": "Why is this the only notice in yellow?",
-          "a": [
-            "It means wellness checks are not stopped altogether — they <strong>may just be delayed</strong>. Notices shown in red mean a feature is actually blocked."
-          ]
-        }
-      ]
+     "id": "late-why",
+     "q": "The set time has passed, but the loved one’s wellness check hasn’t arrived.",
+     "a": [
+      "The loved one’s phone sends the wellness check <b>around</b> the set time. If the loved one’s phone is in power-saving mode, it may be a little late.",
+      "If there is still no wellness check <b>2 hours</b> after the set time, the guardian’s phone gets a <b>@notifications_level_caution</b> alert. When the guardian gets this alert, they should call the loved one.",
+      "If the loved one’s phone is off or has no internet connection, it cannot send a wellness check. Once the phone is on and back online, it sends the wellness check by itself."
+     ]
     },
     {
-      "id": "activity",
-      "spot": "activity",
-      "heading": "Step count isn't showing",
-      "dialog": {
-        "lead": "Tapping the red notice brings up <strong>Android's own permission request</strong>. Allowing it there is all you need.<br>However, if you have already declined several times, Android stops showing that request. The window below appears instead.",
-        "title": "@gs_activity_permission_settings_title",
-        "body": "@gs_activity_permission_settings_body",
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "My family member's card shows <b>“@guardian_steps_private”</b> instead of a step count, and the notifications don't include steps either.",
-          "a": [
-            "This means the sender has <strong>chosen not to show their step count</strong>. It is not a permission problem, so no red notice appears. Instead of steps, family sees only an activity level such as <b>“@guardian_activity_active”</b>.",
-            "When someone starts using the app for the first time, step sharing is off. To show steps, open the app on the sender's phone, tap <b>[@schedule_row_subtitle]</b> and turn on <b>“@share_steps_title”</b>. It can't be changed from the family's phone."
-          ]
-        },
-        {
-          "q": "My family member's step count isn't showing. The “They walked N steps today” notification never arrives.",
-          "a": [
-            "Each day's wellness check carries <strong>that day's step count</strong>, so family can see how much they moved. If the step permission is off on the sender's phone, <strong>the wellness check still goes through, but the step count is left out.</strong>",
-            "On that phone, open the app and look below the safety code for a red notice saying <b>“@gs_activity_permission_denied_warning”</b>. Tapping it asks for the permission again."
-          ]
-        },
-        {
-          "q": "Do you look at anything besides steps?",
-          "a": [
-            "Only the step count is sent. We do not check where you have been or which apps you have used."
-          ]
-        }
-      ]
+     "id": "late-tap",
+     "q": "The loved one’s phone shows the notification “@push_subject_safety_net_title”.",
+     "a": [
+      "It means today’s wellness check from the loved one hasn’t reached the guardian yet. <b>When the loved one taps this notification once</b>, their phone sends the wellness check right away. The “@offline_alarm_title” notification works the same way.",
+      "If the loved one’s phone was offline, connect it to the internet first, then tap the notification."
+     ]
     },
     {
-      "id": "location",
-      "spot": "location",
-      "heading": "An emergency request came without a location",
-      "dialog": {
-        "lead": "Tapping the red notice brings up <strong>Android's own permission request</strong>. Allowing it there is all you need.<br>However, if you have already declined several times, Android stops showing that request. The window below appears instead.",
-        "title": "@location_permission_settings_title",
-        "variants": [
-          {
-            "label": "Android",
-            "body": "@location_permission_settings_body_android"
-          },
-          {
-            "label": "iPhone",
-            "body": "@location_permission_settings_body_ios"
-          }
-        ],
-        "buttons": [
-          "@common_cancel",
-          "@gs_activity_permission_settings_go"
-        ]
-      },
-      "items": [
-        {
-          "q": "I received an emergency request, but there is no [@notifications_view_location] button on the alert.",
-          "a": [
-            "Location permission is required <strong>to send the current location along</strong> when the emergency button is pressed. Without it, the emergency alert still reaches everyone in the family, but where they are does not go with it.",
-            "On the sender's phone, open the app and look below the [@subject_home_emergency_button] button for a red notice. Tapping it asks for the permission again."
-          ]
-        },
-        {
-          "q": "Are you tracking my location all the time?",
-          "a": [
-            "No. We collect no location at all under normal circumstances. Only when [@subject_home_emergency_button] is pressed, or when they tap a wellness check notification to send it themselves, do we take <strong>a single reading at that moment</strong> and pass it to family; that location is erased from our server at midnight that day. However, if you use the Wellness Check for Me service, we keep the last location, encrypted, for 30 days so it can go in the email to the people you chose (while days without a wellness check are being counted, until they have been contacted). If family taps [@saved_location_save_button] on the map, only that last location stays on the family member’s phone."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "etc",
-      "spot": null,
-      "heading": "Anything else",
-      "items": [
-        {
-          "q": "I tapped the notice, but the settings screen didn't open properly.",
-          "a": [
-            "The name and location of the settings screen differ slightly by manufacturer. Please open your Settings app, find <b>Anbu</b>, and check the permissions section directly."
-          ]
-        }
-      ]
-    }
-  ],
-  "travel": {
-    "heading": "When you travel abroad",
-    "items": [
+     "id": "late-close",
+     "q": "Does the loved one have to keep the Anbu app open?",
+     "a": [
+      "No. Even with the Anbu app closed, the loved one’s phone sends the wellness check by itself every day. There is no button for the loved one to press.",
+      "In these two cases, however, the loved one’s phone cannot send the wellness check by itself.",
       {
-        "q": "After I arrived abroad, my family got a “@notifications_level_caution” alert.",
-        "a": [
-          "Anbu sends wellness checks by the <strong>local time</strong> shown on your phone. But for the first day or two after you arrive in another country, the new time hasn't been passed on yet, so the wellness check is still expected on the time of the country you left. Because of the time difference, <strong>it looks as if the wellness check hasn't arrived</strong>, so your family may get an alert, and your own phone may show a wellness check reminder in the middle of the night.",
-          "You are fine — only the time is off. Once the first wellness check goes out on local time, everything returns to normal on its own."
-        ]
-      },
-      {
-        "q": "Can I prevent this?",
-        "a": [
-          "After you arrive, <strong>please open the Anbu app once.</strong> The moment you open it, the new time is passed on, and from then on wellness checks follow local time. Please open it once again when you come back, too.",
-          "If you have set Do Not Disturb hours, please also open the app once when you arrive. That way the hours you chose not to get alerts (for example, 10 PM to 7 AM) move to local time. If you don't, the time of the country you left stays in effect, so alerts may ring in the middle of the night or stay silent during the day."
-        ]
-      },
-      {
-        "q": "Do I need to change the wellness check time while traveling?",
-        "a": [
-          "No. The time you set applies to <strong>wherever you are now</strong>. If you set 6 PM, the wellness check goes out around 6 PM local time while you travel, too."
-        ]
+       "ul": [
+        "<b>Android phone</b>: the loved one used “Force stop” on the Anbu app in the phone’s settings. Sending resumes when the loved one opens the Anbu app again.",
+        "<b>iPhone</b>: the loved one turned off notifications for the Anbu app. Sending resumes when the loved one turns notifications back on."
+       ]
       }
-    ]
+     ]
+    },
+    {
+     "id": "late-battery",
+     "q": "The loved one’s Android phone shows the message “@stability_battery_warning_short”.",
+     "img": "battery",
+     "a": [
+      "On the loved one’s phone, tap this message, tap [@permission_hibernation_go_to_settings] in the window that opens, and change the settings as described there. The message then disappears.",
+      "With this set, the loved one’s phone sends wellness checks more reliably even in power-saving mode. The names of the settings menus differ slightly from phone to phone."
+     ]
+    },
+    {
+     "id": "late-time",
+     "q": "How do I change the time the wellness check is sent?",
+     "a": [
+      "It can only be changed on the <b>loved one’s phone</b>. On the loved one’s phone, open <b>@nav_settings → @gs_safety_code_button</b> and tap <b>[@schedule_row_subtitle]</b>. Any time before 10 PM can be set.",
+      "The guardian’s phone cannot change the loved one’s wellness check time."
+     ]
+    }
+   ]
   },
-  "footer_home": "Home",
-  "footer_privacy": "Privacy Policy",
-  "footer_terms": "Terms of Service",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+  {
+   "id": "alerts",
+   "h": "Caution, Warning and Urgent alerts the guardian receives",
+   "items": [
+    {
+     "id": "alert-levels",
+     "q": "What is the difference between Caution, Warning and Urgent alerts?",
+     "a": [
+      "If the loved one’s wellness check doesn’t arrive, or it arrives but shows no activity, and this goes on day after day, the alerts on the guardian’s phone go up one level each day.",
+      {
+       "ul": [
+        "Day 1: <b>@notifications_level_caution</b>",
+        "Day 2: <b>@notifications_level_warning</b>",
+        "From day 3: <b>@notifications_level_urgent</b>. The guardian is alerted every day until it is confirmed that the loved one is safe."
+       ]
+      },
+      "If the loved one taps [@subject_home_emergency_button], the guardian gets an Urgent alert right away, whatever the day."
+     ]
+    },
+    {
+     "id": "alert-inactive",
+     "q": "The loved one’s wellness check arrived, but it says there is no activity.",
+     "a": [
+      "The loved one’s phone sent the wellness check, but there is no record of the loved one walking or using the phone that day. This can also happen when the loved one goes out and leaves the phone at home. The guardian should get in touch with the loved one."
+     ]
+    },
+    {
+     "id": "alert-clear",
+     "q": "The loved one is safe, but the guardian’s phone still shows Caution, Warning or Urgent. How do I clear it?",
+     "a": [
+      "There are three ways to set the loved one’s card on the guardian’s phone back to normal. <b>Just one</b> of them is enough.",
+      {
+       "ul": [
+        "<b>The loved one</b> opens the Anbu app once on their own phone.",
+        "<b>The guardian</b> calls or visits the loved one to make sure they are safe, then taps <b>[@guardian_confirm_safety]</b> on the loved one’s card on the guardian’s phone. If there are several guardians, the others are told that it has been confirmed.",
+        "<b>You can also leave it as it is.</b> Even if Caution, Warning or Urgent is showing, it returns to normal by itself when the loved one’s wellness check comes in as normal the next day."
+       ]
+      },
+      "An Urgent alert sent because the loved one tapped [@subject_home_emergency_button] is different. It does not go away just because the loved one opens the Anbu app. Don’t wait for the next wellness check: the guardian should contact the loved one right away, make sure they are safe, and then tap [@guardian_confirm_safety]."
+     ]
+    },
+    {
+     "id": "alert-battery",
+     "q": "When does the guardian get an alert that the loved one’s phone battery is low?",
+     "a": [
+      "The guardian is told when the battery is below 20% at the moment the loved one’s phone sends the wellness check.",
+      "If the loved one’s wellness checks then stop, on the first day the guardian is told that the loved one’s phone has probably run out of battery and turned off. If there is still no wellness check the next day, the guardian gets a <b>@notifications_level_caution</b> alert."
+     ]
+    },
+    {
+     "id": "alert-dnd",
+     "q": "I’m a guardian and don’t want alerts at night.",
+     "a": [
+      "On the guardian’s phone, open <b>@nav_settings → @settings_notification</b> and turn on <b>[@notification_settings_dnd]</b>. The guardian’s phone stays silent during those hours, and alerts that came in can be seen on the [@nav_notification] screen.",
+      "<b>Urgent alerts still sound during Do Not Disturb hours.</b>",
+      "The list on the [@nav_notification] screen of the guardian’s phone is cleared every day at midnight."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "The loved one’s steps",
+   "items": [
+    {
+     "id": "steps-private",
+     "q": "The guardian’s phone shows “@guardian_steps_private” instead of the loved one’s steps.",
+     "a": [
+      "The loved one has chosen not to show their steps to the guardian. Steps are private for everyone at first, and the guardian only sees an activity level such as “Active”.",
+      "<b>Only the loved one</b> can decide whether to show steps. On the loved one’s phone, tap <b>[@schedule_row_subtitle]</b> and turn on <b>“@share_steps_title”</b>; the steps then appear on the guardian’s phone."
+     ]
+    },
+    {
+     "id": "steps-missing",
+     "q": "The loved one shares their steps, but they don’t appear on the guardian’s phone.",
+     "img": "steps",
+     "a": [
+      "The step permission may be off on the loved one’s phone. On the loved one’s phone, open <b>@nav_settings → @gs_safety_code_button</b>. If there is a red message below the safety code, tap it and allow access to steps.",
+      "Even without the step permission, the loved one’s wellness check still reaches the guardian."
+     ]
+    },
+    {
+     "id": "steps-less",
+     "q": "The steps in the notification are lower than what the loved one actually walked.",
+     "a": [
+      "The notification to the guardian shows the steps the loved one took from midnight <b>until the loved one’s phone sent the wellness check</b>. Steps taken after that are not included in that notification."
+     ]
+    },
+    {
+     "id": "steps-what",
+     "q": "What can the guardian see about the loved one?",
+     "a": [
+      "The guardian sees the loved one’s activity level, the battery level of the loved one’s phone, and when the loved one’s last wellness check came in. If the loved one shares their steps, the guardian sees those too.",
+      "The guardian cannot see which apps the loved one used, who they contacted or where they went."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "h": "The loved one’s help request and location",
+   "items": [
+    {
+     "id": "help-press",
+     "q": "What happens when the loved one taps [@subject_home_emergency_button]?",
+     "a": [
+      "The loved one’s phone asks once more whether to really send it. If the loved one confirms, <b>every guardian</b> on a free trial or subscription gets an Urgent alert together with the loved one’s current location. The loved one can also add a short message.",
+      "If the loved one has also added people to contact in Wellness Check for Me, the loved one can choose who gets it: the guardians or the people to contact. The people to contact are reached by email.",
+      "<b>Anbu is not an emergency service and does not contact emergency services automatically.</b> In an emergency, the loved one or the guardian must call the local emergency number directly."
+     ]
+    },
+    {
+     "id": "help-off",
+     "q": "The [@subject_home_emergency_button] button on the loved one’s phone can’t be tapped.",
+     "a": [
+      "It means there is currently no guardian to receive the loved one’s help request. Either no guardian is connected to the loved one yet, or the free trial or subscription of every connected guardian has ended.",
+      "If the loved one also uses Wellness Check for Me and has added people to contact, a <b>[@self_care_send_button]</b> button appears there instead. When the loved one taps it, the people to contact get an email."
+     ]
+    },
+    {
+     "id": "help-noloc",
+     "q": "The Urgent alert the guardian received has no [@notifications_view_location] button.",
+     "img": "location",
+     "a": [
+      "If the location permission for the Anbu app is off on the loved one’s phone, the guardian gets only the Urgent alert, without the loved one’s location.",
+      "On the loved one’s phone, look below the [@subject_home_emergency_button] button. If there is a red message, tap it and allow location access."
+     ]
+    },
+    {
+     "id": "help-share",
+     "q": "I’m the loved one. It’s not an emergency, but I want to tell my guardian where I am now.",
+     "a": [
+      "When the loved one’s wellness check has reached the guardian, the notification “@nse_delivered_title” appears on the <b>loved one’s phone</b>. When the loved one <b>presses and holds or expands</b> it, the <b>@nse_delivered_action</b> button appears. Tapping it sends the loved one’s current location to the guardian once."
+     ]
+    },
+    {
+     "id": "help-always",
+     "q": "Does Anbu track the loved one’s location the rest of the time?",
+     "a": [
+      "No. Anbu checks the loved one’s location once, and only when the loved one asks for help or sends their location themselves.",
+      "A location the loved one sent is deleted from the server after midnight. However, if the guardian taps [@saved_location_save_button] on the map, the loved one’s single most recent location stays on that guardian’s phone.",
+      "If the loved one also uses Wellness Check for Me, the last location they sent is kept encrypted on the server for 30 days so that it can be included in the email to the people to contact. While there is no news from the loved one, it is kept beyond 30 days, until the email to the people to contact has been sent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcare",
+   "h": "Wellness Check for Me",
+   "items": [
+    {
+     "id": "care-diff",
+     "q": "How is this different from connecting with a guardian?",
+     "a": [
+      "When you connect with a guardian, your wellness check goes to the guardian <b>every day</b>. The guardian also has to install the Anbu app.",
+      "Wellness Check for Me tells no one on ordinary days. It emails the people to contact <b>only if there has been no news from you by the day you chose</b>. You can use both together."
+     ]
+    },
+    {
+     "id": "care-contact",
+     "q": "Do the people to contact need to install Anbu too?",
+     "a": [
+      "No. All they need is an email address. Nothing is sent to them when you add them.",
+      "If someone who later receives the email doesn’t want it, they can choose at the bottom of the email not to receive any more. Your Anbu app then shows this, so please choose someone else."
+     ]
+    },
+    {
+     "id": "care-false",
+     "q": "I’m worried an email will go to the people to contact even though I’m fine.",
+     "a": [
+      "Before emailing the people to contact, Anbu asks <b>you first</b>. It asks every day with a notification on your phone, and also by email. If you use your phone as usual or tap [@self_care_show_ok_button] in the notification, no email goes to the people to contact and the day count starts over.",
+      "If you won’t be able to use your phone because of a trip or a hospital stay, use <b>[@self_care_pause_row]</b> beforehand. You’ll find it on your phone’s <b>@nav_connection</b> screen by tapping the edit button on your own card."
+     ]
+    },
+    {
+     "id": "care-mail",
+     "q": "I want to check that the email to the people to contact works.",
+     "a": [
+      "On your phone’s <b>@nav_connection</b> screen, tap the edit button on your own card, then tap <b>[@self_care_test_row]</b>. The same email the people to contact would get is sent to <b>your own email</b>. Nothing is sent to them.",
+      "If you don’t see it in your inbox, check your spam folder too."
+     ]
+    },
+    {
+     "id": "care-emergency",
+     "q": "Does it help if I suddenly have an emergency?",
+     "a": [
+      "No. Wellness Check for Me lets the people to contact know when there has been no news from you for several days, so it isn’t suited to emergencies. It is not an emergency service and does not contact emergency services automatically. In an emergency, call the local emergency number directly."
+     ]
+    }
+   ],
+   "p": "Here, <b>you</b> means the person using this service. <b>The people to contact</b> are those you chose in advance to get an email if there is no news from you.",
+   "since": "Available from app version <b>2.0.0</b>."
+  },
+  {
+   "id": "phone",
+   "h": "Connecting loved ones and guardians, and changing phones",
+   "items": [
+    {
+     "id": "phone-code",
+     "q": "I entered the loved one’s safety code on the guardian’s phone, but it won’t connect.",
+     "a": [
+      "The guardian should check the following.",
+      {
+       "ul": [
+        "If the loved one deleted the safety code and created another, the guardian must enter the loved one’s <b>new code</b>.",
+        "A code the guardian created on their own phone will not connect.",
+        "One guardian can connect up to <b>5</b> loved ones. If the guardian uses Wellness Check for Me, the guardian counts as one of them."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-re",
+     "q": "If I delete Anbu and install it again, do I have to start over?",
+     "a": [
+      "No. If you reinstall it on the same phone, everything returns to how it was.",
+      {
+       "ul": [
+        "<b>Loved one’s phone</b>: the safety code and the connection with guardians come back.",
+        "<b>Guardian’s phone</b>: the connections with loved ones and the subscription come back. However, the guardian needs to enter the loved ones’ nicknames and phone numbers again on the <b>@nav_connection</b> screen."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-new",
+     "q": "I got a new phone.",
+     "a": [
+      {
+       "ul": [
+        "<b>If the loved one changed phones</b>: the loved one creates a new safety code on the new phone, and the guardian enters it on the guardian’s phone to connect again. The guardian should then remove the loved one’s old connection on the <b>@nav_connection</b> screen. Otherwise the guardian keeps getting alerts that the loved one’s wellness check hasn’t arrived.",
+        "<b>If the guardian changed phones</b>: the guardian enters the loved one’s safety code again on the new phone. The subscription continues when the guardian taps [@subscription_restore] on the new phone with the same store account as before. A subscription cannot be moved between Android and iPhone.",
+        "<b>If a person using Wellness Check for Me changed phones</b>: stop the service on the old phone first, then set it up again on the new phone. If it is left running on the old phone, the people to contact may get an email."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phone-unlink",
+     "q": "I want to end the connection between a loved one and a guardian.",
+     "a": [
+      {
+       "ul": [
+        "<b>When the guardian ends it</b>: open the <b>@nav_connection</b> screen on the guardian’s phone and remove only that loved one.",
+        "<b>When the loved one ends it</b>: open <b>@nav_settings → @gs_safety_code_button</b> on the loved one’s phone and tap [@gs_delete_button]. The connection with all guardians ends, and the guardians are told that they have been disconnected."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "h": "Pricing and deleting an account",
+   "items": [
+    {
+     "id": "fee-how",
+     "q": "Who pays?",
+     "a": [
+      {
+       "ul": [
+        "<b>Loved one</b>: free. Sending wellness checks to a guardian costs nothing.",
+        "<b>Guardians</b> and <b>people using Wellness Check for Me</b>: free for 3 months, then $9.99 per year. One subscription covers both for the same person. The actual price is shown in the store."
+       ]
+      },
+      "When the free trial ends, <b>you are not charged automatically.</b> Anyone who wants to continue has to subscribe in the Anbu app."
+     ]
+    },
+    {
+     "id": "fee-end",
+     "q": "What happens when the guardian’s free trial or subscription ends?",
+     "a": [
+      "That guardian’s phone no longer gets notifications about the loved one’s wellness checks. <b>Even if the loved one taps [@subject_home_emergency_button], that guardian is not notified.</b> If that guardian was also using Wellness Check for Me, that service stops too. Everything resumes when the guardian subscribes again.",
+      "The loved one’s phone keeps sending wellness checks every day, regardless of the guardian’s subscription."
+     ]
+    },
+    {
+     "id": "fee-stop",
+     "q": "I want to cancel my subscription or delete my account.",
+     "a": [
+      "<b>Cancel the subscription</b>: the subscriber taps <b>@nav_settings → @settings_manage_subscription</b> on their own phone, which opens the store. The cancellation is done in the store. Deleting the app or the account <b>does not cancel the subscription</b>, so please cancel it first.",
+      "<b>Delete the account</b>: do this on the <b>@nav_settings</b> screen of your own phone. All of that person’s account and data are deleted, and signing up again does not start a new free trial."
+     ]
+    },
+    {
+     "id": "fee-info",
+     "q": "Do I have to enter a name or phone number in Anbu?",
+     "a": [
+      "No. Neither the loved one nor the guardian signs up; they connect only with the safety code.",
+      "The nickname the guardian gives the loved one is also stored on the server so that it can appear in notifications. The loved one’s phone number entered by the guardian is not sent to the server and is stored only on the guardian’s phone.",
+      "People using Wellness Check for Me enter an email, a nickname and a message for the people to contact. These are stored encrypted on the server."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "h": "When traveling abroad",
+   "items": [
+    {
+     "id": "travel-arrive",
+     "q": "What should the loved one do when going abroad?",
+     "a": [
+      "After arriving, the loved one should <b>open the Anbu app once on their own phone.</b> The loved one’s wellness check then follows the local time there. After coming home, the loved one should open it once again in the same way.",
+      "If the loved one doesn’t open the app, for the first day or two the wellness check is still expected at the home country’s time. The guardian may therefore get a <b>@notifications_level_caution</b> alert even though the loved one is safe. It returns to normal by itself once the loved one’s phone sends its first wellness check on local time."
+     ]
+    },
+    {
+     "id": "travel-time",
+     "q": "Does the loved one have to set the time again while traveling?",
+     "a": [
+      "No. If the loved one’s wellness check is set to 6 PM, their phone sends it around 6 PM local time at the destination too."
+     ]
+    },
+    {
+     "id": "travel-dnd",
+     "q": "What should the guardian do when going abroad?",
+     "a": [
+      "If the guardian has set Do Not Disturb hours, after arriving they should <b>open the Anbu app once on the guardian’s phone.</b> The Do Not Disturb hours then follow the local time. Otherwise the guardian’s phone may ring in the middle of the night there."
+     ]
+    }
+   ]
+  }
+ ],
+ "end_h": "Didn’t find your answer?",
+ "end_p": "See the <a href=\"/en/guide.html\">User guide</a> or <a href=\"/en/#contactForm\">contact us</a>.",
+ "footer_home": "Home",
+ "footer_guide": "User guide",
+ "footer_privacy": "Privacy Policy",
+ "footer_terms": "Terms of Service",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

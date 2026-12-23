@@ -1,0 +1,217 @@
+# guide
+Come usare Anbu — collegarsi con il codice di sicurezza e «Check-in per me»
+Come collegarsi alla famiglia con un codice di sicurezza e come «Check-in per me» si prende cura di Lei se vive da solo, con video e schermate reali dell’app.
+Guida all’uso
+Come usare Anbu
+Installi l’app sul telefono del familiare e sul Suo, poi li colleghi una sola volta con un <strong>codice di sicurezza</strong>. Guardi prima il video di 1 minuto, poi segua i passaggi qui sotto.
+Come usare Anbu
+Il servizio «Check-in per me»
+Collegarsi con il codice di sicurezza
+Crei il codice sul telefono del familiare che invierà il check-in, poi lo inserisca sul Suo telefono.
+Telefono del familiare
+Il mio telefono
+Nelle impostazioni, tocchi [@gs_enable_button]
+Si trova in cima alla scheda <b>@nav_settings</b>, nella parte bassa dello schermo.
+Tocchi [@gs_enable_confirm]
+Il codice di sicurezza viene creato subito.
+Invii il codice al Suo telefono
+Il pulsante a sinistra lo copia, quello a destra lo condivide. Il familiare può anche dettarlo al telefono.
+Scelga se mostrare i passi
+In <b>[@schedule_row_subtitle]</b> c’è un interruttore verso il basso. All’inizio è spento (passi nascosti) e si può cambiare in qualsiasi momento.
+Ecco come appare sul Suo telefono
+Nascosti
+Al posto dei passi si vede solo il livello di attività (per esempio «Attiva» o «Poca attività»).
+Visibili
+Si vedono anche i passi di ogni giorno e il grafico.
+Nella schermata iniziale, tocchi [@add_subject_button]
+Qui comparirà la scheda del familiare.
+Inserisca il codice ricevuto
+<b>Il trattino (-) viene aggiunto automaticamente.</b> Le minuscole diventano maiuscole.
+Scelga un nome
+Un nome che riconosce, come «Mamma». Compare anche nelle notifiche.
+Aggiunga un numero e tocchi [@add_subject_connect]
+Il numero si può lasciare vuoto. Se lo inserisce, può chiamare subito in caso di bisogno; resta solo sul Suo telefono.
+Siete collegati
+Nella Sua schermata iniziale compare la scheda del familiare.
+Dopo il collegamento
+Il familiare non ha altro da fare.
+Una volta al giorno, da solo
+Intorno all’ora impostata, il check-in del familiare arriva sul Suo telefono. L’ora si cambia sul telefono del familiare, in <b>[@schedule_row_subtitle]</b>.
+Se il check-in non arriva, La avvisiamo
+Se 2 ore dopo l’ora impostata non c’è ancora il check-in, riceve una notifica. Chiami il familiare e, se va tutto bene, tocchi <b>[@guardian_confirm_safety]</b>.
+In caso di urgenza: [@subject_home_emergency_button]
+Quando il familiare lo tocca, Lei riceve subito una notifica con la sua posizione attuale.
+Il servizio «Check-in per me»
+Anche se vive da solo, può prendersi cura di sé. Non serve che altri usino l’app e, nei giorni normali, nessuno viene contattato.
+Disponibile dalla versione <b>2.0.0</b> dell’app.
+Come si prende cura di Lei
+Se è tutto come sempre
+Se usa il telefono o si muove, <b>non viene inviata alcuna notifica.</b>
+Dopo un giorno intero senza attività né uso del telefono
+<b>Il Suo telefono</b> Le chiede ogni giorno se va tutto bene.
+Prima di contattare altre persone
+Lo chiediamo prima a Lei anche <b>via e-mail</b>, nel caso il telefono sia guasto o smarrito.
+Se arriva il giorno scelto e non ci sono Sue notizie
+Il giorno dopo, alle 9:00, inviamo via e-mail ciò che ha scritto alle <b>persone che ha scelto</b>.
+Tocchi <b>[@self_care_show_ok_button]</b> nella notifica o nell’e-mail: la conferma è immediata e il conteggio dei giorni riparte da capo.
+Come iniziare
+Nelle impostazioni, tocchi [@self_care_title]
+Se non ha ancora collegato nessuno, può iniziare anche dalla busta nella schermata iniziale.
+Scelga dopo quanti giorni avvisare qualcuno
+Da 2 a 90 giorni. Potrà cambiarlo in seguito.
+Inserisca la Sua e-mail e le persone da avvisare
+La Sua e-mail viene verificata con un codice. Le persone da avvisare possono essere familiari, amici o vicini, fino a 5.
+Scriva il Suo soprannome e il messaggio
+Viene inviato esattamente come lo scrive. È utile indicare dove trovarLa o come contattarLa.
+Accetti e tocchi [@common_start]
+Con [@self_care_preview] vede ciò che riceverebbero quelle persone. Il servizio si prende cura di Lei già da oggi.
+Buono a sapersi
+Le persone da avvisare ricevono un’e-mail <b>solo il giorno in cui serve davvero</b>. Quando le aggiunge non viene inviato loro nulla.
+Se non potrà usare il telefono per un viaggio o un ricovero, scelga prima <b>[@self_care_pause_row]</b>.
+3 mesi gratis, poi 9,99 $ all’anno. È lo stesso abbonamento che serve per ricevere i check-in dei familiari, senza costi aggiuntivi.
+E-mail, soprannome e messaggio vengono salvati in forma cifrata e cancellati subito quando interrompe il servizio.
+@self_care_not_emergency
+Sono schermate reali dell’app. Codice, nomi ed e-mail sono esempi.
+Per saperne di più, consulti le <a href="/ko/faq.html">domande frequenti</a>.
+# faq
+Domande frequenti — Anbu
+Risposte su check-in in ritardo, notifiche di Attenzione e Allerta, passi, richiesta di aiuto e posizione, «Check-in per me», cambio di telefono, prezzo e viaggi all’estero.
+Domande frequenti
+Che cosa vuole sapere?
+Tocchi una domanda per vedere la risposta. Per collegarsi la prima volta, consulti la <a href="/ko/guide.html">guida all’uso</a>, che include un video.
+Per prima cosa, ecco come chiamiamo le due persone
+Persona cara
+Chi <b>invia</b> il check-in. Il telefono della persona cara lo invia da solo ogni giorno. Nella guida all’uso è chi usa il «Telefono del familiare».
+Caregiver
+Chi <b>riceve</b> il check-in della persona cara. Non deve per forza essere un familiare. Nella guida all’uso è chi usa «Il mio telefono».
+Una stessa persona può essere sia caregiver sia persona cara.
+Argomenti
+Il check-in della persona cara arriva tardi o non arriva
+L’ora impostata è passata, ma il check-in della persona cara non è arrivato.
+Il telefono della persona cara invia il check-in <b>intorno</b> all’ora impostata. Se è in risparmio energetico, può arrivare un po’ più tardi.
+Se <b>2 ore</b> dopo l’ora impostata non c’è ancora il check-in, il telefono del caregiver riceve una notifica di <b>@notifications_level_caution</b>. A quel punto il caregiver dovrebbe chiamare la persona cara.
+Se il telefono della persona cara è spento o senza internet, non può inviare il check-in. Quando torna acceso e connesso, lo invia da solo.
+Sul telefono della persona cara compare la notifica «@push_subject_safety_net_title».
+Significa che il check-in di oggi della persona cara non è ancora arrivato al caregiver. <b>Se la persona cara tocca una volta questa notifica</b>, il suo telefono invia subito il check-in. Lo stesso vale per la notifica «@offline_alarm_title».
+Se il telefono della persona cara era senza internet, lo ricolleghi prima alla rete e poi tocchi la notifica.
+La persona cara deve tenere sempre aperta l’app Anbu?
+No. Anche con l’app Anbu chiusa, il telefono della persona cara invia da solo il check-in ogni giorno. Alla persona cara non serve toccare alcun pulsante.
+In questi due casi, però, il telefono della persona cara non può inviare il check-in da solo.
+<b>Telefono Android</b>: la persona cara ha forzato l’arresto dell’app Anbu nelle impostazioni del telefono. L’invio riprende quando riapre l’app Anbu.
+<b>iPhone</b>: la persona cara ha disattivato le notifiche dell’app Anbu. L’invio riprende quando le riattiva.
+Sul telefono Android della persona cara compare «@stability_battery_warning_short».
+Sul telefono della persona cara, tocchi questo messaggio, poi [@permission_hibernation_go_to_settings] nella finestra che si apre, e modifichi le impostazioni come indicato. Dopo, il messaggio scompare.
+Così il telefono della persona cara invia il check-in in modo più affidabile anche in risparmio energetico. I nomi delle impostazioni variano un po’ da telefono a telefono.
+Come si cambia l’ora di invio del check-in?
+Si può cambiare solo sul <b>telefono della persona cara</b>. Su quel telefono, apra <b>@nav_settings → @gs_safety_code_button</b> e tocchi <b>[@schedule_row_subtitle]</b>. Si può scegliere qualsiasi ora prima delle 22:00.
+Dal telefono del caregiver non si può cambiare l’ora della persona cara.
+Notifiche di Attenzione, Allerta e Urgente ricevute dal caregiver
+Che differenza c’è tra Attenzione, Allerta e Urgente?
+Se il check-in della persona cara non arriva, oppure arriva ma senza attività registrata, e questo si ripete per più giorni, la notifica sul telefono del caregiver sale di un livello al giorno.
+Primo giorno: <b>@notifications_level_caution</b>
+Secondo giorno: <b>@notifications_level_warning</b>
+Dal terzo giorno: <b>@notifications_level_urgent</b>. Il caregiver viene avvisato ogni giorno finché non si conferma che la persona cara sta bene.
+Se la persona cara tocca [@subject_home_emergency_button], il caregiver riceve subito una notifica urgente, qualunque sia il giorno.
+Il check-in della persona cara è arrivato, ma dice che non c’è attività.
+Il telefono della persona cara ha inviato il check-in, ma quel giorno non risulta che abbia camminato o usato il telefono. Può succedere anche se è uscita lasciando il telefono a casa. Il caregiver dovrebbe contattarla.
+La persona cara sta bene, ma sul telefono del caregiver compare ancora Attenzione, Allerta o Urgente. Come si toglie?
+Ci sono tre modi per riportare alla normalità la scheda della persona cara sul telefono del caregiver. Ne basta <b>uno solo</b>.
+<b>La persona cara</b> apre una volta l’app Anbu sul proprio telefono.
+<b>Il caregiver</b> chiama la persona cara o va a trovarla per accertarsi che stia bene, poi tocca <b>[@guardian_confirm_safety]</b> sulla scheda della persona cara, sul telefono del caregiver. Se ci sono più caregiver, anche gli altri ne vengono informati.
+<b>Si può anche lasciare tutto com’è.</b> Anche se compare Attenzione, Allerta o Urgente, se il giorno dopo il check-in della persona cara arriva regolarmente, tutto torna normale da solo.
+È diverso quando la persona cara ha toccato [@subject_home_emergency_button]. Quella notifica urgente non scompare solo perché la persona cara apre l’app Anbu. Non aspetti il check-in successivo: il caregiver deve contattare subito la persona cara, accertarsi che stia bene e solo dopo toccare [@guardian_confirm_safety].
+Quando si viene avvisati che la batteria della persona cara è scarica?
+Il caregiver viene avvisato se la batteria è sotto il 20% nel momento in cui il telefono della persona cara invia il check-in.
+Se poi i check-in si interrompono, il primo giorno il caregiver viene informato che il telefono della persona cara probabilmente si è spento perché scarico. Se anche il giorno dopo non arriva nulla, riceve una notifica di <b>@notifications_level_caution</b>.
+Sono un caregiver e non voglio notifiche di notte.
+Sul telefono del caregiver, apra <b>@nav_settings → @settings_notification</b> e attivi <b>[@notification_settings_dnd]</b>. In quelle ore il telefono del caregiver non suona e ciò che è arrivato si vede nella schermata [@nav_notification].
+<b>Le notifiche urgenti suonano anche nella fascia «Non disturbare».</b>
+L’elenco della schermata [@nav_notification] sul telefono del caregiver viene cancellato ogni giorno a mezzanotte.
+I passi della persona cara
+Sul telefono del caregiver compare «@guardian_steps_private» al posto dei passi della persona cara.
+La persona cara ha scelto di non mostrare i passi al caregiver. All’inizio sono nascosti per tutti e il caregiver vede solo il livello di attività, per esempio «Attiva».
+<b>Solo la persona cara</b> può decidere se mostrarli. Sul telefono della persona cara, tocchi <b>[@schedule_row_subtitle]</b> e attivi <b>«@share_steps_title»</b>: i passi compaiono così sul telefono del caregiver.
+La persona cara mostra i passi, ma sul telefono del caregiver non compaiono.
+Forse sul telefono della persona cara è disattivato il permesso per i passi. Su quel telefono, apra <b>@nav_settings → @gs_safety_code_button</b>. Se sotto il codice di sicurezza c’è un messaggio rosso, lo tocchi e consenta l’accesso ai passi.
+Anche senza quel permesso, il check-in della persona cara arriva al caregiver.
+Nella notifica ci sono meno passi di quelli fatti dalla persona cara.
+La notifica al caregiver riporta i passi della persona cara da mezzanotte <b>fino al momento in cui il suo telefono ha inviato il check-in</b>. I passi fatti dopo non sono compresi in quella notifica.
+Che cosa può vedere il caregiver della persona cara?
+Il caregiver vede il livello di attività della persona cara, la batteria del suo telefono e quando è arrivato l’ultimo check-in. Se la persona cara mostra i passi, vede anche quelli.
+Il caregiver non vede quali app ha usato la persona cara, con chi ha parlato né dove è stata.
+Richiesta di aiuto e posizione della persona cara
+Che cosa succede quando la persona cara tocca [@subject_home_emergency_button]?
+Il telefono della persona cara chiede ancora una volta se inviare davvero. Se conferma, <b>tutti i caregiver</b> in prova gratuita o abbonati ricevono una notifica urgente con la posizione attuale della persona cara. La persona cara può anche aggiungere un breve messaggio.
+Se la persona cara ha aggiunto anche persone da avvisare in «Check-in per me», può scegliere chi riceve la richiesta: i caregiver o le persone da avvisare. A queste ultime arriva un’e-mail.
+<b>Anbu non è un servizio di emergenza e non chiama automaticamente i soccorsi.</b> In caso di emergenza, la persona cara o il caregiver deve chiamare direttamente il numero di emergenza locale.
+Il pulsante [@subject_home_emergency_button] sul telefono della persona cara non si può toccare.
+Significa che al momento non c’è alcun caregiver che possa ricevere la richiesta di aiuto. O non c’è ancora un caregiver collegato, oppure per tutti è terminata la prova gratuita o l’abbonamento.
+Se la persona cara usa anche «Check-in per me» e ha aggiunto persone da avvisare, in quel punto compare il pulsante <b>[@self_care_send_button]</b>. Quando lo tocca, quelle persone ricevono un’e-mail.
+Nella notifica urgente ricevuta dal caregiver manca il pulsante [@notifications_view_location].
+Se sul telefono della persona cara è disattivato il permesso di posizione per l’app Anbu, il caregiver riceve solo la notifica urgente, senza la posizione.
+Sul telefono della persona cara, guardi sotto il pulsante [@subject_home_emergency_button]. Se c’è un messaggio rosso, lo tocchi e consenta l’accesso alla posizione.
+Sono la persona cara. Non è urgente, ma voglio far sapere al mio caregiver dove sono adesso.
+Quando il check-in della persona cara è arrivato al caregiver, sul <b>telefono della persona cara</b> compare la notifica «@nse_delivered_title». Se la persona cara la <b>tiene premuta o la espande</b>, compare il pulsante <b>@nse_delivered_action</b>. Toccandolo, la sua posizione attuale viene inviata una volta al caregiver.
+Anbu segue la posizione della persona cara anche negli altri momenti?
+No. Anbu rileva la posizione della persona cara una sola volta, e solo quando chiede aiuto o la invia di persona.
+Una posizione inviata viene cancellata dal server dopo mezzanotte. Se però il caregiver tocca [@saved_location_save_button] sulla mappa, l’ultima posizione della persona cara resta sul telefono di quel caregiver.
+Se la persona cara usa anche «Check-in per me», l’ultima posizione inviata resta cifrata sul server per 30 giorni, per poterla inserire nell’e-mail alle persone da avvisare. Finché non ci sono notizie della persona cara, viene conservata anche oltre i 30 giorni, fino all’invio di quell’e-mail.
+Il servizio «Check-in per me»
+Che differenza c’è rispetto al collegamento con un caregiver?
+Se si collega a un caregiver, lui riceve il Suo check-in <b>ogni giorno</b>. Anche il caregiver deve installare l’app Anbu.
+«Check-in per me» nei giorni normali non avvisa nessuno. Le persone da avvisare ricevono un’e-mail <b>solo se arriva il giorno che ha scelto e non ci sono Sue notizie</b>. Può usare entrambe le cose insieme.
+Anche le persone da avvisare devono installare Anbu?
+No. Basta un indirizzo e-mail. Quando le aggiunge, non viene inviato loro nulla.
+Se chi riceve l’e-mail non ne vuole altre, può indicarlo in fondo all’e-mail stessa. La Sua app Anbu glielo segnala: in quel caso scelga un’altra persona.
+Temo che parta un’e-mail alle persone da avvisare anche se sto bene.
+Prima di scrivere alle persone da avvisare, Anbu lo chiede <b>prima a Lei</b>: ogni giorno con una notifica sul telefono e anche via e-mail. Se usa il telefono come sempre o tocca [@self_care_show_ok_button] nella notifica, non parte alcuna e-mail e il conteggio dei giorni riparte da capo.
+Se non potrà usare il telefono per un viaggio o un ricovero, scelga prima <b>[@self_care_pause_row]</b>. Sul Suo telefono si trova nella schermata <b>@nav_connection</b>, con il pulsante di modifica della Sua scheda.
+Voglio verificare che l’e-mail alle persone da avvisare funzioni.
+Sul Suo telefono, nella schermata <b>@nav_connection</b>, tocchi il pulsante di modifica della Sua scheda e poi <b>[@self_care_test_row]</b>. Alla <b>Sua e-mail</b> arriva lo stesso messaggio che riceverebbero le persone da avvisare. A loro non viene inviato nulla.
+Se non la vede nella posta in arrivo, controlli anche la cartella spam.
+È utile se ho un’emergenza improvvisa?
+No. «Check-in per me» avvisa le persone scelte quando non ci sono Sue notizie da diversi giorni, quindi non è adatto alle emergenze. Non è un servizio di emergenza e non chiama automaticamente i soccorsi. In caso di emergenza, chiami direttamente il numero di emergenza locale.
+Qui <b>Lei</b> è la persona che usa il servizio. <b>Le persone da avvisare</b> sono quelle che ha scelto in anticipo perché ricevano un’e-mail se non ci sono Sue notizie.
+Disponibile dalla versione <b>2.0.0</b> dell’app.
+Collegamento tra persona cara e caregiver, cambio di telefono
+Ho inserito il codice di sicurezza della persona cara sul telefono del caregiver, ma non si collega.
+Il caregiver controlli quanto segue.
+Se la persona cara ha eliminato il codice di sicurezza e ne ha creato un altro, il caregiver deve inserire il <b>nuovo codice</b>.
+Un codice creato dal caregiver sul proprio telefono non funziona.
+Un caregiver può collegare fino a <b>5</b> persone care. Se usa «Check-in per me», conta anche lui come una di queste.
+Se elimino Anbu e la reinstallo, devo ricominciare da capo?
+No. Se la reinstalla sullo stesso telefono, tutto torna come prima.
+<b>Telefono della persona cara</b>: tornano il codice di sicurezza e il collegamento con i caregiver.
+<b>Telefono del caregiver</b>: tornano le persone care collegate e l’abbonamento. Il caregiver deve però reinserirne nomi e numeri di telefono nella schermata <b>@nav_connection</b>.
+Ho cambiato telefono.
+<b>Se l’ha cambiato la persona cara</b>: crea un nuovo codice di sicurezza sul telefono nuovo e il caregiver lo inserisce sul proprio. Poi il caregiver scolleghi la vecchia voce nella schermata <b>@nav_connection</b>. Altrimenti continuerà a ricevere notifiche che il check-in della persona cara non arriva.
+<b>Se l’ha cambiato il caregiver</b>: inserisce di nuovo il codice di sicurezza della persona cara sul telefono nuovo. L’abbonamento continua se lì tocca [@subscription_restore] con lo stesso account dello store di prima. Un abbonamento non si può trasferire tra Android e iPhone.
+<b>Se l’ha cambiato chi usa «Check-in per me»</b>: interrompa prima il servizio sul vecchio telefono, poi lo configuri di nuovo su quello nuovo. Se resta attivo sul vecchio, alle persone da avvisare potrebbe arrivare un’e-mail.
+Voglio interrompere il collegamento tra la persona cara e il caregiver.
+<b>Se lo interrompe il caregiver</b>: sul telefono del caregiver, apra la schermata <b>@nav_connection</b> e scolleghi solo quella persona cara.
+<b>Se lo interrompe la persona cara</b>: sul telefono della persona cara, apra <b>@nav_settings → @gs_safety_code_button</b> e tocchi [@gs_delete_button]. Si interrompe il collegamento con tutti i caregiver, che ne vengono informati.
+Prezzo ed eliminazione dell’account
+Chi paga?
+<b>Persona cara</b>: gratis. Inviare il check-in a un caregiver non costa nulla.
+<b>Caregiver</b> e <b>chi usa «Check-in per me»</b>: 3 mesi gratis, poi 9,99 $ all’anno. Chi usa entrambe le cose ha bisogno di un solo abbonamento. Il prezzo esatto è indicato nello store.
+Alla fine della prova gratuita <b>non viene addebitato nulla automaticamente.</b> Chi vuole continuare deve abbonarsi nell’app Anbu.
+Che cosa succede quando finisce la prova o l’abbonamento del caregiver?
+Il telefono di quel caregiver non riceve più notifiche sui check-in della persona cara. <b>Anche se la persona cara tocca [@subject_home_emergency_button], quel caregiver non viene avvisato.</b> Se usava anche «Check-in per me», si ferma anche quel servizio. Tutto riprende quando si abbona di nuovo.
+Il telefono della persona cara continua a inviare il check-in ogni giorno, a prescindere dall’abbonamento del caregiver.
+Voglio disdire l’abbonamento o eliminare l’account.
+<b>Disdire l’abbonamento</b>: chi si è abbonato tocca <b>@nav_settings → @settings_manage_subscription</b> sul proprio telefono e si apre lo store. La disdetta si fa nello store. Eliminare l’app o l’account <b>non disdice l’abbonamento</b>, quindi lo disdica prima.
+<b>Eliminare l’account</b>: si fa sul proprio telefono, nella schermata <b>@nav_settings</b>. L’account e tutti i dati di quella persona vengono cancellati e, iscrivendosi di nuovo, non parte un’altra prova gratuita.
+Bisogna inserire un nome o un numero di telefono in Anbu?
+No. Né la persona cara né il caregiver si registrano: si collegano solo con il codice di sicurezza.
+Il nome che il caregiver dà alla persona cara viene salvato anche sul server per mostrarlo nelle notifiche. Il numero della persona cara inserito dal caregiver non viene inviato al server e resta solo sul telefono del caregiver.
+Chi usa «Check-in per me» inserisce un’e-mail, un soprannome e un messaggio per le persone da avvisare. Tutto viene salvato sul server in forma cifrata.
+In viaggio all’estero
+Che cosa deve fare la persona cara all’estero?
+All’arrivo, la persona cara deve <b>aprire una volta l’app Anbu sul proprio telefono.</b> Il check-in segue così l’ora locale. Al ritorno a casa, la apra di nuovo allo stesso modo.
+Se non la apre, per il primo o i primi due giorni il check-in viene ancora atteso secondo l’ora del Paese di partenza. Il caregiver può quindi ricevere una notifica di <b>@notifications_level_caution</b> anche se la persona cara sta bene. Tutto torna normale da solo quando il suo telefono invia il primo check-in con l’ora locale.
+La persona cara deve reimpostare l’ora in viaggio?
+No. Se il check-in è impostato alle 18:00, il telefono della persona cara lo invia anche a destinazione intorno alle 18:00, ora locale.
+Che cosa deve fare il caregiver all’estero?
+Se ha impostato la fascia «Non disturbare», all’arrivo il caregiver deve <b>aprire una volta l’app Anbu sul proprio telefono.</b> La fascia segue così l’ora locale. Altrimenti il suo telefono potrebbe suonare lì in piena notte.
+Non ha trovato la risposta?
+Consulti la <a href="/ko/guide.html">guida all’uso</a> oppure <a href="/ko/#contactForm">ci scriva</a>.

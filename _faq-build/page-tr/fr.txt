@@ -1,0 +1,217 @@
+# guide
+Utiliser Anbu — se connecter avec le code de sécurité et le service « Prendre de mes nouvelles »
+Comment vous connecter à vos proches avec un code de sécurité, et comment « Prendre de mes nouvelles » veille sur vous si vous vivez seul(e), en vidéo et avec les vrais écrans de l’application.
+Mode d’emploi
+Utiliser Anbu
+Installez l’application sur le téléphone de votre proche et sur le vôtre, puis reliez-les une seule fois avec un <strong>code de sécurité</strong>. Regardez d’abord la vidéo d’une minute, puis suivez les étapes ci-dessous.
+Utiliser Anbu
+Le service « Prendre de mes nouvelles »
+Se connecter avec le code de sécurité
+Créez le code sur le téléphone du proche qui enverra ses nouvelles, puis saisissez-le sur votre téléphone.
+Téléphone du proche
+Mon téléphone
+Dans les réglages, touchez [@gs_enable_button]
+C’est tout en haut de l’onglet <b>@nav_settings</b>, en bas de l’écran.
+Touchez [@gs_enable_confirm]
+Le code de sécurité est créé aussitôt.
+Envoyez le code vers votre téléphone
+Le bouton de gauche copie le code, celui de droite le partage. Votre proche peut aussi vous le dicter par téléphone.
+Choisissez d’afficher ou non les pas
+Dans <b>[@schedule_row_subtitle]</b>, un interrupteur se trouve vers le bas. Il est désactivé au départ (pas masqués) et peut être changé à tout moment.
+Voici ce que vous voyez sur votre téléphone
+Masqués
+Seul le niveau d’activité s’affiche à la place des pas (« Active », « Peu active », etc.).
+Affichés
+Les pas de chaque jour et le graphique s’affichent aussi.
+Sur l’accueil, touchez [@add_subject_button]
+C’est là que s’affichera la fiche de votre proche.
+Saisissez le code reçu
+<b>Le tiret (-) s’ajoute automatiquement.</b> Les minuscules deviennent des majuscules.
+Choisissez un nom
+Un nom que vous reconnaîtrez, comme « Maman ». Il apparaît aussi dans les notifications.
+Ajoutez un numéro et touchez [@add_subject_connect]
+Le numéro est facultatif. Il vous permet d’appeler tout de suite en cas de besoin et reste uniquement sur votre téléphone.
+C’est connecté
+La fiche de votre proche apparaît sur votre écran d’accueil.
+Une fois connectés
+Votre proche n’a rien d’autre à faire.
+Une fois par jour, tout seul
+Vers l’heure choisie, les nouvelles de votre proche arrivent sur votre téléphone. L’heure se change sur le téléphone du proche, dans <b>[@schedule_row_subtitle]</b>.
+Sans nouvelles, nous vous prévenons
+Si aucune nouvelle n’est arrivée 2 heures après l’heure choisie, vous recevez une notification. Appelez votre proche et, si tout va bien, touchez <b>[@guardian_confirm_safety]</b>.
+En cas d’urgence : [@subject_home_emergency_button]
+Quand votre proche touche ce bouton, vous recevez aussitôt une notification avec sa position actuelle.
+Le service « Prendre de mes nouvelles »
+Même en vivant seul(e), vous pouvez veiller sur vous. Personne d’autre n’a besoin d’utiliser l’application et, en temps normal, personne n’est contacté.
+Disponible à partir de la version <b>2.0.0</b> de l’application.
+Comment le service veille sur vous
+Si tout est comme d’habitude
+Si vous utilisez votre téléphone ou si vous bougez, <b>aucune notification n’est envoyée.</b>
+Après une journée entière sans activité ni utilisation du téléphone
+<b>Votre propre téléphone</b> vous demande chaque jour si tout va bien.
+Avant de contacter quelqu’un d’autre
+Nous vous posons d’abord la question <b>par e-mail</b> aussi, au cas où votre téléphone serait en panne ou perdu.
+Sans nouvelles de vous au jour choisi
+Le lendemain à 9 h, nous envoyons votre message par e-mail aux <b>personnes que vous avez choisies</b>.
+Touchez <b>[@self_care_show_ok_button]</b> dans la notification ou l’e-mail : c’est confirmé aussitôt et le décompte des jours repart de zéro.
+Pour commencer
+Dans les réglages, touchez [@self_care_title]
+Si vous n’avez encore connecté personne, vous pouvez aussi commencer depuis l’enveloppe de l’écran d’accueil.
+Choisissez au bout de combien de jours prévenir quelqu’un
+Entre 2 et 90 jours. Vous pourrez changer plus tard.
+Ajoutez votre e-mail et les personnes à prévenir
+Votre propre e-mail est vérifié avec un code. Les personnes à prévenir peuvent être de la famille, des amis ou des voisins, 5 au maximum.
+Écrivez votre surnom et votre message
+Il est envoyé tel que vous l’écrivez. Indiquez par exemple où vous trouver ou comment vous joindre.
+Acceptez et touchez [@common_start]
+[@self_care_preview] vous montre ce que recevraient ces personnes. Le service veille sur vous dès aujourd’hui.
+Bon à savoir
+Les personnes à prévenir ne reçoivent un e-mail <b>que le jour où c’est vraiment nécessaire</b>. Rien ne leur est envoyé quand vous les ajoutez.
+Si un voyage ou une hospitalisation vous empêche d’utiliser votre téléphone, choisissez <b>[@self_care_pause_row]</b> avant.
+3 mois d’essai gratuit, puis 9,99 $ par an. C’est le même abonnement que pour recevoir les nouvelles de vos proches, sans supplément.
+Votre e-mail, votre surnom et votre message sont chiffrés, puis supprimés dès que vous arrêtez le service.
+@self_care_not_emergency
+Ce sont de vrais écrans de l’application. Le code, les noms et les adresses e-mail sont des exemples.
+Pour en savoir plus, consultez les <a href="/ko/faq.html">questions fréquentes</a>.
+# faq
+Questions fréquentes — Anbu
+Nouvelles en retard, alertes Attention et Alerte, pas, demande d’aide et position, « Prendre de mes nouvelles », changement de téléphone, tarif et voyages à l’étranger : nos réponses.
+Questions fréquentes
+Que voulez-vous savoir ?
+Touchez une question pour voir la réponse. Pour une première connexion, consultez le <a href="/ko/guide.html">mode d’emploi</a>, avec une vidéo.
+D’abord, voici comment nous appelons les deux personnes
+Proche
+La personne qui <b>envoie</b> ses nouvelles. Le téléphone du proche les envoie chaque jour tout seul. Dans le mode d’emploi, c’est la personne qui utilise le « Téléphone du proche ».
+Aidant
+La personne qui <b>reçoit</b> les nouvelles du proche. Elle n’est pas forcément de la famille. Dans le mode d’emploi, c’est la personne qui utilise « Mon téléphone ».
+Une même personne peut être à la fois aidant et proche.
+Sujets
+Les nouvelles du proche arrivent en retard ou n’arrivent pas
+L’heure choisie est passée, mais les nouvelles du proche ne sont pas arrivées.
+Le téléphone du proche envoie les nouvelles <b>vers</b> l’heure choisie. S’il est en mode économie d’énergie, elles peuvent arriver un peu plus tard.
+Si rien n’est arrivé <b>2 heures</b> après l’heure choisie, le téléphone de l’aidant reçoit une notification <b>@notifications_level_caution</b>. L’aidant devrait alors appeler le proche.
+Si le téléphone du proche est éteint ou sans Internet, il ne peut pas envoyer de nouvelles. Dès qu’il est rallumé et reconnecté, il les envoie tout seul.
+Le téléphone du proche affiche la notification « @push_subject_safety_net_title ».
+Cela veut dire que les nouvelles du proche ne sont pas encore parvenues à l’aidant aujourd’hui. <b>Si le proche touche une fois cette notification</b>, son téléphone envoie les nouvelles aussitôt. C’est pareil pour la notification « @offline_alarm_title ».
+Si le téléphone du proche n’avait pas Internet, reconnectez-le d’abord, puis touchez la notification.
+Le proche doit-il laisser l’application Anbu ouverte ?
+Non. Même quand l’application Anbu est fermée, le téléphone du proche envoie les nouvelles tout seul chaque jour. Le proche n’a aucun bouton à toucher.
+Dans ces deux cas, toutefois, le téléphone du proche ne peut pas envoyer les nouvelles tout seul.
+<b>Téléphone Android</b> : le proche a forcé l’arrêt de l’application Anbu dans les réglages du téléphone. L’envoi reprend quand le proche rouvre l’application Anbu.
+<b>iPhone</b> : le proche a désactivé les notifications de l’application Anbu. L’envoi reprend quand le proche les réactive.
+Le téléphone Android du proche affiche « @stability_battery_warning_short ».
+Sur le téléphone du proche, touchez ce message, puis [@permission_hibernation_go_to_settings] dans la fenêtre qui s’ouvre, et modifiez les réglages comme indiqué. Le message disparaît ensuite.
+Ainsi, le téléphone du proche envoie les nouvelles de façon plus fiable, même en économie d’énergie. Le nom des réglages varie un peu selon les téléphones.
+Comment changer l’heure d’envoi des nouvelles ?
+C’est possible uniquement sur le <b>téléphone du proche</b>. Sur ce téléphone, ouvrez <b>@nav_settings → @gs_safety_code_button</b>, puis touchez <b>[@schedule_row_subtitle]</b>. L’heure doit être avant 22 h.
+Le téléphone de l’aidant ne permet pas de changer l’heure du proche.
+Notifications Attention, Alerte et Urgent reçues par l’aidant
+Quelle est la différence entre Attention, Alerte et Urgent ?
+Si les nouvelles du proche n’arrivent pas, ou si elles arrivent sans trace d’activité, et que cela dure plusieurs jours de suite, la notification reçue par l’aidant monte d’un niveau chaque jour.
+Premier jour : <b>@notifications_level_caution</b>
+Deuxième jour : <b>@notifications_level_warning</b>
+À partir du troisième jour : <b>@notifications_level_urgent</b>. L’aidant est prévenu chaque jour jusqu’à ce qu’il soit confirmé que le proche va bien.
+Si le proche touche lui-même [@subject_home_emergency_button], l’aidant reçoit aussitôt une notification urgente, quel que soit le jour.
+Les nouvelles du proche sont arrivées, mais sans trace d’activité.
+Le téléphone du proche a bien envoyé les nouvelles, mais ce jour-là il n’y a aucune trace de marche ni d’utilisation du téléphone. Cela peut aussi arriver si le proche est sorti en laissant son téléphone à la maison. L’aidant devrait prendre contact avec le proche.
+Le proche va bien, mais le téléphone de l’aidant affiche toujours Attention, Alerte ou Urgent. Comment l’enlever ?
+Il y a trois façons de ramener à la normale la fiche du proche sur le téléphone de l’aidant. <b>Une seule</b> suffit.
+<b>Le proche</b> ouvre une fois l’application Anbu sur son propre téléphone.
+<b>L’aidant</b> appelle le proche ou lui rend visite pour s’assurer qu’il va bien, puis touche <b>[@guardian_confirm_safety]</b> sur la fiche du proche, sur le téléphone de l’aidant. S’il y a plusieurs aidants, les autres en sont informés.
+<b>Vous pouvez aussi laisser tel quel.</b> Même si Attention, Alerte ou Urgent est affiché, tout revient à la normale de soi-même si les nouvelles du proche arrivent normalement le lendemain.
+C’est différent quand le proche a touché [@subject_home_emergency_button]. Cette notification urgente ne disparaît pas simplement parce que le proche ouvre l’application Anbu. N’attendez pas les prochaines nouvelles : l’aidant doit contacter le proche tout de suite, s’assurer qu’il va bien, puis toucher [@guardian_confirm_safety].
+Quand l’aidant est-il prévenu que la batterie du proche est faible ?
+L’aidant est prévenu si la batterie est en dessous de 20 % au moment où le téléphone du proche envoie les nouvelles.
+Si les nouvelles s’arrêtent ensuite, l’aidant apprend le premier jour que le téléphone du proche s’est sans doute éteint faute de batterie. Si rien n’arrive non plus le lendemain, il reçoit une notification <b>@notifications_level_caution</b>.
+Je suis aidant et je ne veux pas de notifications la nuit.
+Sur le téléphone de l’aidant, ouvrez <b>@nav_settings → @settings_notification</b> et activez <b>[@notification_settings_dnd]</b>. Le téléphone de l’aidant ne sonne pas pendant ces heures ; ce qui est arrivé reste visible dans l’écran [@nav_notification].
+<b>Les notifications urgentes sonnent même pendant ces heures.</b>
+La liste de l’écran [@nav_notification], sur le téléphone de l’aidant, est effacée chaque jour à minuit.
+Les pas du proche
+Le téléphone de l’aidant affiche « @guardian_steps_private » à la place des pas du proche.
+Le proche a choisi de ne pas montrer ses pas à l’aidant. Au départ, ils sont masqués pour tout le monde, et l’aidant ne voit que le niveau d’activité, par exemple « Active ».
+<b>Seul le proche</b> peut décider de montrer ses pas. Sur le téléphone du proche, touchez <b>[@schedule_row_subtitle]</b> et activez <b>« @share_steps_title »</b> : les pas s’affichent alors sur le téléphone de l’aidant.
+Le proche montre ses pas, mais ils n’apparaissent pas sur le téléphone de l’aidant.
+L’accès aux pas est peut-être désactivé sur le téléphone du proche. Sur ce téléphone, ouvrez <b>@nav_settings → @gs_safety_code_button</b>. Si un message rouge s’affiche sous le code de sécurité, touchez-le et autorisez l’accès aux pas.
+Même sans cet accès, les nouvelles du proche parviennent à l’aidant.
+La notification indique moins de pas que le proche n’en a fait.
+La notification envoyée à l’aidant indique les pas du proche depuis minuit <b>jusqu’au moment où son téléphone a envoyé les nouvelles</b>. Les pas faits ensuite n’y figurent pas.
+Que voit l’aidant à propos du proche ?
+L’aidant voit le niveau d’activité du proche, la batterie de son téléphone et le moment de ses dernières nouvelles. Si le proche montre ses pas, l’aidant les voit aussi.
+L’aidant ne voit pas quelles applications le proche a utilisées, avec qui il a échangé ni où il est allé.
+Demande d’aide et position du proche
+Que se passe-t-il quand le proche touche [@subject_home_emergency_button] ?
+Le téléphone du proche demande une nouvelle fois s’il faut vraiment envoyer. Si le proche confirme, <b>tous les aidants</b> en période d’essai ou abonnés reçoivent une notification urgente avec la position actuelle du proche. Le proche peut aussi ajouter un petit message.
+Si le proche a aussi ajouté des personnes à prévenir dans « Prendre de mes nouvelles », il peut choisir qui reçoit la demande : les aidants ou les personnes à prévenir. Ces dernières reçoivent un e-mail.
+<b>Anbu n’est pas un service d’urgence et n’appelle pas automatiquement les secours.</b> En cas d’urgence, le proche ou l’aidant doit appeler lui-même le numéro d’urgence local.
+Le bouton [@subject_home_emergency_button] ne répond pas sur le téléphone du proche.
+Cela veut dire qu’aucun aidant ne peut recevoir la demande d’aide du proche en ce moment : soit aucun aidant n’est encore connecté, soit l’essai ou l’abonnement de tous les aidants connectés est terminé.
+Si le proche utilise aussi « Prendre de mes nouvelles » et y a ajouté des personnes à prévenir, un bouton <b>[@self_care_send_button]</b> s’affiche à cet endroit. Quand le proche le touche, ces personnes reçoivent un e-mail.
+La notification urgente reçue par l’aidant n’a pas de bouton [@notifications_view_location].
+Si l’accès à la position est désactivé pour l’application Anbu sur le téléphone du proche, l’aidant reçoit seulement la notification urgente, sans la position du proche.
+Sur le téléphone du proche, regardez sous le bouton [@subject_home_emergency_button]. Si un message rouge s’affiche, touchez-le et autorisez l’accès à la position.
+Je suis le proche. Ce n’est pas urgent, mais je veux indiquer à mon aidant où je suis.
+Quand les nouvelles du proche sont parvenues à l’aidant, la notification « @nse_delivered_title » s’affiche sur le <b>téléphone du proche</b>. Si le proche <b>appuie longuement dessus ou la déroule</b>, le bouton <b>@nse_delivered_action</b> apparaît. Il envoie une seule fois la position actuelle du proche à l’aidant.
+Anbu suit-elle la position du proche le reste du temps ?
+Non. Anbu relève la position du proche une seule fois, uniquement quand le proche demande de l’aide ou envoie lui-même sa position.
+Une position envoyée est supprimée du serveur après minuit. Toutefois, si l’aidant touche [@saved_location_save_button] sur la carte, la dernière position du proche reste sur le téléphone de cet aidant.
+Si le proche utilise aussi « Prendre de mes nouvelles », la dernière position qu’il a envoyée est conservée chiffrée pendant 30 jours sur le serveur, pour figurer dans l’e-mail aux personnes à prévenir. Tant qu’on est sans nouvelles du proche, elle est conservée au-delà de 30 jours, jusqu’à l’envoi de cet e-mail.
+Le service « Prendre de mes nouvelles »
+Quelle est la différence avec la connexion à un aidant ?
+Si vous êtes connecté(e) à un aidant, il reçoit vos nouvelles <b>chaque jour</b>. L’aidant doit lui aussi installer l’application Anbu.
+« Prendre de mes nouvelles » ne prévient personne en temps normal. Un e-mail part aux personnes à prévenir <b>uniquement si l’on est sans nouvelles de vous au jour que vous avez choisi</b>. Vous pouvez utiliser les deux.
+Les personnes à prévenir doivent-elles aussi installer Anbu ?
+Non. Une adresse e-mail suffit. Rien ne leur est envoyé quand vous les ajoutez.
+Si une personne qui a reçu l’e-mail n’en veut plus, elle peut l’indiquer tout en bas de l’e-mail. Votre application Anbu vous le signale : choisissez alors quelqu’un d’autre.
+J’ai peur qu’un e-mail parte aux personnes à prévenir alors que je vais bien.
+Avant d’écrire aux personnes à prévenir, Anbu vous pose la question <b>à vous d’abord</b> : chaque jour par une notification sur votre téléphone, et aussi par e-mail. Si vous utilisez votre téléphone comme d’habitude ou touchez [@self_care_show_ok_button] dans la notification, aucun e-mail ne part et le décompte des jours repart de zéro.
+Si un voyage ou une hospitalisation vous empêche d’utiliser votre téléphone, choisissez <b>[@self_care_pause_row]</b> avant. Sur votre téléphone, c’est dans l’écran <b>@nav_connection</b>, avec le bouton de modification de votre propre fiche.
+Je veux vérifier que l’e-mail aux personnes à prévenir fonctionne.
+Sur votre téléphone, dans l’écran <b>@nav_connection</b>, touchez le bouton de modification de votre propre fiche, puis <b>[@self_care_test_row]</b>. Le même e-mail que celui destiné aux personnes à prévenir arrive à <b>votre propre adresse</b>. Elles ne reçoivent rien.
+Si vous ne le voyez pas, regardez aussi dans les courriers indésirables.
+Est-ce utile si j’ai soudain une urgence ?
+Non. « Prendre de mes nouvelles » prévient les personnes choisies quand on est sans nouvelles de vous depuis plusieurs jours ; ce n’est pas adapté aux urgences. Ce n’est pas un service d’urgence et il n’appelle pas automatiquement les secours. En cas d’urgence, appelez vous-même le numéro d’urgence local.
+Ici, <b>vous</b> désigne la personne qui utilise ce service. <b>Les personnes à prévenir</b> sont celles que vous avez choisies à l’avance pour recevoir un e-mail si l’on est sans nouvelles de vous.
+Disponible à partir de la version <b>2.0.0</b> de l’application.
+Connexion entre proche et aidant, changement de téléphone
+J’ai saisi le code de sécurité du proche sur le téléphone de l’aidant, mais la connexion échoue.
+L’aidant peut vérifier les points suivants.
+Si le proche a supprimé son code de sécurité et en a créé un autre, l’aidant doit saisir le <b>nouveau code</b>.
+Un code que l’aidant a créé sur son propre téléphone ne fonctionne pas.
+Un aidant peut connecter jusqu’à <b>5</b> proches. S’il utilise « Prendre de mes nouvelles », il compte lui-même pour un.
+Si je supprime Anbu puis la réinstalle, faut-il tout recommencer ?
+Non. Sur le même téléphone, tout redevient comme avant après la réinstallation.
+<b>Téléphone du proche</b> : le code de sécurité et la connexion avec les aidants reviennent.
+<b>Téléphone de l’aidant</b> : les proches connectés et l’abonnement reviennent. L’aidant doit toutefois saisir de nouveau le nom et le numéro des proches dans l’écran <b>@nav_connection</b>.
+J’ai changé de téléphone.
+<b>Si c’est le proche</b> : il crée un nouveau code de sécurité sur son nouveau téléphone, et l’aidant le saisit sur le sien. L’aidant supprime ensuite l’ancienne connexion du proche dans l’écran <b>@nav_connection</b>. Sinon, il continue à recevoir des notifications disant que les nouvelles du proche n’arrivent pas.
+<b>Si c’est l’aidant</b> : il saisit de nouveau le code de sécurité du proche sur son nouveau téléphone. L’abonnement se poursuit s’il y touche [@subscription_restore] avec le même compte du store qu’avant. Un abonnement ne peut pas passer d’Android à iPhone, ni l’inverse.
+<b>Si c’est une personne qui utilise « Prendre de mes nouvelles »</b> : arrêtez d’abord le service sur l’ancien téléphone, puis configurez-le de nouveau sur le nouveau. S’il reste actif sur l’ancien, un e-mail peut partir aux personnes à prévenir.
+Je veux mettre fin à la connexion entre le proche et l’aidant.
+<b>Si l’aidant y met fin</b> : sur le téléphone de l’aidant, ouvrez l’écran <b>@nav_connection</b> et déconnectez seulement ce proche.
+<b>Si le proche y met fin</b> : sur le téléphone du proche, ouvrez <b>@nav_settings → @gs_safety_code_button</b> et touchez [@gs_delete_button]. La connexion avec tous les aidants prend fin, et ils en sont informés.
+Tarif et suppression du compte
+Qui paie ?
+<b>Proche</b> : gratuit. Envoyer ses nouvelles à un aidant ne coûte rien.
+<b>Aidants</b> et <b>personnes qui utilisent « Prendre de mes nouvelles »</b> : 3 mois d’essai gratuit, puis 9,99 $ par an. Un seul abonnement suffit pour les deux. Le prix exact est indiqué dans le store.
+À la fin de l’essai, <b>aucun paiement n’est prélevé automatiquement.</b> Pour continuer, il faut s’abonner soi-même dans l’application Anbu.
+Que se passe-t-il à la fin de l’essai ou de l’abonnement de l’aidant ?
+Le téléphone de cet aidant ne reçoit plus de notifications sur les nouvelles du proche. <b>Même si le proche touche [@subject_home_emergency_button], cet aidant n’est pas prévenu.</b> S’il utilisait aussi « Prendre de mes nouvelles », ce service s’arrête également. Tout reprend quand l’aidant s’abonne de nouveau.
+Le téléphone du proche continue d’envoyer les nouvelles chaque jour, quel que soit l’abonnement de l’aidant.
+Je veux résilier l’abonnement ou supprimer mon compte.
+<b>Résilier l’abonnement</b> : la personne abonnée touche <b>@nav_settings → @settings_manage_subscription</b> sur son propre téléphone, ce qui ouvre le store. La résiliation se fait dans le store. Supprimer l’application ou le compte <b>ne résilie pas l’abonnement</b> : résiliez-le d’abord.
+<b>Supprimer le compte</b> : cela se fait sur son propre téléphone, dans l’écran <b>@nav_settings</b>. Le compte et toutes les données de cette personne sont supprimés, et une nouvelle inscription ne donne pas droit à un nouvel essai gratuit.
+Faut-il indiquer un nom ou un numéro de téléphone dans Anbu ?
+Non. Ni le proche ni l’aidant ne crée de compte ; ils se connectent uniquement avec le code de sécurité.
+Le nom que l’aidant donne au proche est aussi enregistré sur le serveur pour s’afficher dans les notifications. Le numéro du proche saisi par l’aidant n’est pas envoyé au serveur ; il reste uniquement sur le téléphone de l’aidant.
+Les personnes qui utilisent « Prendre de mes nouvelles » saisissent un e-mail, un surnom et un message pour les personnes à prévenir. Ces informations sont chiffrées sur le serveur.
+En voyage à l’étranger
+Que doit faire le proche à l’étranger ?
+À l’arrivée, le proche doit <b>ouvrir une fois l’application Anbu sur son propre téléphone.</b> Ses nouvelles suivent alors l’heure locale. Au retour, il l’ouvre de nouveau de la même façon.
+Si le proche n’ouvre pas l’application, ses nouvelles sont encore attendues à l’heure du pays de départ pendant un ou deux jours. L’aidant peut donc recevoir une notification <b>@notifications_level_caution</b> alors que le proche va bien. Tout revient à la normale de soi-même dès que le téléphone du proche envoie ses premières nouvelles à l’heure locale.
+Le proche doit-il régler de nouveau l’heure en voyage ?
+Non. Si l’heure est réglée sur 18 h, le téléphone du proche envoie les nouvelles vers 18 h, heure locale, sur place aussi.
+Que doit faire l’aidant à l’étranger ?
+S’il a défini une plage « Ne pas déranger », l’aidant doit, à l’arrivée, <b>ouvrir une fois l’application Anbu sur son téléphone.</b> La plage suit alors l’heure locale. Sinon, son téléphone peut sonner en pleine nuit sur place.
+Vous n’avez pas trouvé la réponse ?
+Consultez le <a href="/ko/guide.html">mode d’emploi</a> ou <a href="/ko/#contactForm">contactez-nous</a>.

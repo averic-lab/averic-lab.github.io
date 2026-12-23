@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "sekarang",
+ "alias": "Ibu",
+ "push": {
+  "ok": [
+   "✅ Kabar hari ini diterima",
+   "Ibu · Aktivitas hari ini: Aktif"
+  ],
+  "caution": [
+   "⚠ Perhatian",
+   "Ibu · Kabar yang dijadwalkan hari ini belum diterima. Silakan periksa sendiri."
+  ],
+  "warning": [
+   "⚠ Peringatan",
+   "Ibu · Kabar tidak diterima beberapa hari berturut-turut. Anda perlu memeriksanya sendiri."
+  ],
+  "urgent": [
+   "🚨 Mendesak",
+   "Ibu · Sudah 3 hari tanpa kabar. Segera periksa."
+  ],
+  "sos": [
+   "🚨 Minta bantuan darurat",
+   "Ibu · Orang tersayang Anda meminta bantuan. Segera periksa."
+  ]
+ },
+ "who": {
+  "family": "Ponsel orang tersayang",
+  "mine": "Ponsel saya"
+ },
+ "cap": {
+  "t1": "Cara memakai",
+  "t2": "Anbu",
+  "t3": "Pasang di kedua ponsel, lalu mulai",
+  "c1": "Di pengaturan ponsel orang tersayang",
+  "c3": "Dengan kode ini",
+  "c4": "Anda terhubung",
+  "d1": "Di ponsel Anda sendiri",
+  "d3": "Masukkan kode dan nama",
+  "d5": "Terhubung!",
+  "e1": "Lalu sekali sehari",
+  "e2": "kabar datang sendiri",
+  "e3": "Orang tersayang tidak perlu menekan apa pun",
+  "f1": "Jika kabar tidak datang",
+  "f2": "kami beri tahu Anda",
+  "f3": "Telepon, lalu tekan",
+  "g1": "Saat darurat",
+  "g3": "Beserta lokasi saat ini",
+  "g4": "pemberitahuan langsung tiba",
+  "z1": "Di toko aplikasi",
+  "z2": "cari “Anbu”",
+  "k1": "Langkah ditampilkan?",
+  "k2": "Orang tersayang yang memutuskan",
+  "k3": "Awalnya disembunyikan",
+  "k4": "Hanya tingkat aktivitas",
+  "k5": "Jika diaktifkan",
+  "k6": "langkah juga terlihat",
+  "c2": "[Buat kode keamanan saya]",
+  "d2": "[Tambah orang tersayang]",
+  "d4": "[Hubungkan]",
+  "f4": "[Konfirmasi aman]",
+  "g2": "[Saya butuh bantuan]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "Hari ini baik-baik saja?",
+  "ask2": "Hari ke-2, kami khawatir",
+  "ask3": "Hari ke-3, masih menunggu",
+  "family": "Keluarga",
+  "friend": "Teman",
+  "neighbor": "Tetangga",
+  "used": "Ponsel",
+  "steps": "@steps langkah",
+  "todayOk": "Kabar hari ini",
+  "noPhone": "Tidak dipakai",
+  "noSteps": "Tanpa langkah",
+  "noNews": "Tanpa kabar",
+  "confirmed": "Terkonfirmasi",
+  "ok": "Saya baik-baik saja",
+  "mailAsk": "Baik-baik saja?",
+  "myNote": "Pesan saya",
+  "myMail": "Email saya",
+  "time": "9.00 pagi",
+  "days": [
+   "1 hari",
+   "2 hari",
+   "3 hari",
+   "4 hari",
+   "5 hari"
+  ],
+  "message": "Sari, kalau beberapa hari tidak ada kabar dariku, telepon aku, ya. Kalau tidak diangkat, tolong mampir ke rumah.",
+  "cap": {
+   "a1": "Walau tinggal sendiri",
+   "a2": "saya menjaga diri",
+   "a3": "Layanan “Cek kabar saya”",
+   "e1": "Jika masih belum dijawab",
+   "f1": "Tanpa kabar sampai hari pilihan Anda",
+   "f2": "pesan yang Anda tulis",
+   "f3": "dikirim ke orang pilihan Anda",
+   "g1": "Cara memulai",
+   "g2": "Cukup 4 langkah",
+   "h1": "Setelah berapa hari?",
+   "i1": "Siapa yang dihubungi?",
+   "j1": "Apa pesannya?",
+   "k1": "Periksa dan mulai!",
+   "b1": "Jika beraktivitas seperti biasa",
+   "b2": "tidak ada pemberitahuan yang dikirim",
+   "c1": "Setelah sehari tanpa kabar",
+   "c2": "kami bertanya setiap hari di ponsel Anda",
+   "d1": "Jika Anda ketuk [Saya baik-baik saja]",
+   "d2": "hitungan hari dimulai lagi dari awal",
+   "e2": "kami tanya Anda dulu lewat email",
+   "l1": "Mulai hari ini kami menanyakan kabar Anda",
+   "h0": "Langkah 1",
+   "i0": "Langkah 2",
+   "j0": "Langkah 3",
+   "k0": "Langkah 4"
+  }
+ }
+}

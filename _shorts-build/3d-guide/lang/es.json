@@ -1,0 +1,120 @@
+{
+ "app": "Anbu",
+ "now": "ahora",
+ "alias": "Mamá",
+ "push": {
+  "ok": [
+   "✅ Aviso de hoy recibido",
+   "Mamá · Actividad de hoy: Activa"
+  ],
+  "caution": [
+   "⚠ Precaución",
+   "Mamá · Aún no se ha recibido el aviso previsto para hoy. Le recomendamos comprobarlo directamente."
+  ],
+  "warning": [
+   "⚠ Alerta",
+   "Mamá · No se ha recibido el aviso varios días seguidos. Es necesario que lo compruebe directamente."
+  ],
+  "urgent": [
+   "🚨 Urgente",
+   "Mamá · Sin aviso desde hace 3 días. Compruébelo de inmediato."
+  ],
+  "sos": [
+   "🚨 Petición de ayuda urgente",
+   "Mamá · Su ser querido ha pedido ayuda. Compruébelo de inmediato."
+  ]
+ },
+ "who": {
+  "family": "Teléfono de mi familiar",
+  "mine": "Mi teléfono"
+ },
+ "cap": {
+  "t1": "Así se usa",
+  "t2": "Anbu",
+  "t3": "Instale la app en los dos teléfonos y listo",
+  "c1": "En los ajustes del teléfono de su familiar",
+  "c3": "Con este código",
+  "c4": "quedan conectados",
+  "d1": "En su teléfono",
+  "d3": "Escriba el código y un nombre",
+  "d5": "¡Conectados!",
+  "e1": "Desde ahora, una vez al día",
+  "e2": "el aviso llega solo",
+  "e3": "Su familiar no tiene que tocar nada",
+  "f1": "Si no llega el aviso,",
+  "f2": "se lo decimos",
+  "f3": "Llame y luego toque",
+  "g1": "Si es urgente",
+  "g3": "Con la ubicación actual,",
+  "g4": "recibe la alerta al momento",
+  "z1": "En su tienda de apps",
+  "z2": "busque «Anbu»",
+  "k1": "¿Mostrar los pasos?",
+  "k2": "Lo decide su familiar",
+  "k3": "Al principio, ocultos",
+  "k4": "Solo el nivel de actividad",
+  "k5": "Si lo activa,",
+  "k6": "también ve los pasos",
+  "c2": "[Crear mi código de seguridad]",
+  "d2": "[Añadir un ser querido]",
+  "d4": "[Conectar]",
+  "f4": "[Confirmar seguridad]",
+  "g2": "[Necesito ayuda]"
+ },
+ "care": {
+  "app": "Anbu",
+  "ask1": "¿Está bien hoy?",
+  "ask2": "Día 2: nos preocupa",
+  "ask3": "Día 3: le esperamos",
+  "family": "Familia",
+  "friend": "Amigos",
+  "neighbor": "Vecinos",
+  "used": "Teléfono",
+  "steps": "@steps pasos",
+  "todayOk": "Aviso de hoy",
+  "noPhone": "Teléfono sin uso",
+  "noSteps": "Sin pasos",
+  "noNews": "Sin noticias",
+  "confirmed": "Confirmado",
+  "ok": "Estoy bien",
+  "mailAsk": "¿Está bien?",
+  "myNote": "Mi mensaje",
+  "myMail": "Mi correo",
+  "time": "9:00",
+  "days": [
+   "1 día",
+   "2 días",
+   "3 días",
+   "4 días",
+   "5 días"
+  ],
+  "message": "Ana, si llevas días sin saber de mí, llámame. Si no contesto, pásate por casa.",
+  "cap": {
+   "a1": "Aunque viva solo,",
+   "a2": "yo cuido de mí",
+   "a3": "Servicio «Comprobar que estoy bien»",
+   "e1": "Si sigue sin responder,",
+   "f1": "Si no hay noticias el día elegido,",
+   "f2": "lo que usted escribió",
+   "f3": "llega a quien eligió",
+   "g1": "Cómo empezar",
+   "g2": "Solo 4 pasos",
+   "h1": "¿Después de cuántos días?",
+   "i1": "¿A quién avisamos?",
+   "j1": "¿Qué les decimos?",
+   "k1": "¡Revise y empiece!",
+   "b1": "Si lleva su vida de siempre,",
+   "b2": "no se envía ningún aviso",
+   "c1": "Tras un día sin noticias,",
+   "c2": "preguntamos cada día en su teléfono",
+   "d1": "Si toca [Estoy bien]",
+   "d2": "la cuenta de días empieza de nuevo",
+   "e2": "le preguntamos primero por correo",
+   "l1": "Estamos pendientes de usted desde hoy",
+   "h0": "Paso 1",
+   "i0": "Paso 2",
+   "j0": "Paso 3",
+   "k0": "Paso 4"
+  }
+ }
+}

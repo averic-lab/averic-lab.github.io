@@ -1,69 +1,167 @@
 {
-  "lang_name": "Español",
-  "meta_title": "Conectar con la familia mediante el código de seguridad — Anbu",
-  "meta_desc": "Paso a paso por las pantallas reales: crear el código de seguridad, compartirlo y que la familia se conecte con él.",
-  "page_eyebrow": "Cómo se usa",
-  "page_title": "Conectar con la familia mediante el código de seguridad",
-  "page_lead": "Anbu une a las personas con un solo <strong>código de seguridad</strong>. Usted crea el código en su teléfono y lo comparte; su familia lo introduce en el suyo.",
-  "phone_me": "Mi teléfono — donde se crea el código",
-  "phone_family": "El teléfono de la familia — quien vela por mí",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mamá",
-    "alias2": "Papá",
-    "phone": "612345678"
+ "meta_title": "Cómo usar Anbu — conectarse con el código de seguridad y «Comprobar que estoy bien»",
+ "meta_desc": "Vea cómo conectarse con su familia mediante un código de seguridad y cómo «Comprobar que estoy bien» cuida de usted si vive solo, con vídeos y pantallas reales de la aplicación.",
+ "eyebrow": "Guía de uso",
+ "title": "Cómo usar Anbu",
+ "lead": "Instale la aplicación en el teléfono de su familiar y en el suyo, y conéctelos una sola vez con un <strong>código de seguridad</strong>. Vea primero el vídeo de 1 minuto y luego siga los pasos de abajo.",
+ "video_howto": "Cómo usar Anbu",
+ "video_care": "El servicio «Comprobar que estoy bien»",
+ "connect_h": "Conectarse con el código de seguridad",
+ "connect_p": "Cree el código en el teléfono del familiar que enviará el aviso y escríbalo después en su teléfono.",
+ "who_family": "Teléfono de mi familiar",
+ "who_mine": "Mi teléfono",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "En los ajustes, toque [@gs_enable_button]",
+   "d": "Está arriba del todo en la pestaña <b>@nav_settings</b>, en la parte inferior de la pantalla."
   },
-  "ctrl_prev": "Atrás",
-  "ctrl_next": "Siguiente",
-  "ctrl_replay": "Desde el principio",
-  "mockup_caption": "Son las pantallas reales de la aplicación, recreadas. El código, el alias y el teléfono son valores de ejemplo.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Toque [@gs_enable_confirm]",
+   "d": "El código de seguridad se crea al momento."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Envíe el código a su teléfono",
+   "d": "El botón de la izquierda lo copia y el de la derecha lo comparte. Su familiar también puede dictárselo por teléfono."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Elija si se muestran los pasos",
+   "d": "En <b>[@schedule_row_subtitle]</b> hay un interruptor en la parte de abajo. Al principio está desactivado (ocultos) y se puede cambiar cuando se quiera.",
+   "compare_h": "Así se ve en su teléfono",
+   "compare": [
     {
-      "h": "En ajustes, pulse [@gs_enable_button]",
-      "d": "Abra la pestaña <b>@nav_settings</b> en la parte inferior: el botón está arriba del todo. Pasará de solo vigilar a su familia a <b>enviar también su propio aviso</b>."
+     "img": "h2",
+     "h": "Ocultos",
+     "d": "En lugar de los pasos solo se ve la actividad (por ejemplo, «Activa» o «Poca actividad»)."
     },
     {
-      "h": "Pulse [@gs_enable_confirm] en la ventana de confirmación",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Se crea el código de seguridad",
-      "d": "El hueco vacío se rellena con un <b>código de 7 caracteres</b>. Se emite uno por dispositivo y, aunque desinstale y vuelva a instalar, regresa el mismo código."
-    },
-    {
-      "h": "Copie o comparta el código con su familia",
-      "d": "El botón de la izquierda copia; el de la derecha comparte. Al copiar aparece <b>@subject_home_code_copied</b>. Envíelo por mensaje — son 7 caracteres, también puede dictarlo por teléfono."
-    },
-    {
-      "h": "A partir de aquí es el teléfono de la familia",
-      "d": "Quien recibe el código abre la pestaña <b>@nav_connection</b> en su aplicación y pulsa [<b>@add_subject_button</b>]. Hay tres campos que rellenar."
-    },
-    {
-      "h": "Introduzca el código recibido",
-      "d": "@add_subject_code_info Las minúsculas se convierten en mayúsculas. <b>Mantenga el guion (-) del medio</b> — sin él entre los 3 y los 4 caracteres el código no se reconoce."
-    },
-    {
-      "h": "Elija un alias",
-      "d": "Así se llamará a esta persona en la pantalla de la familia. A diferencia del teléfono de abajo, <b>no puede quedar vacío.</b>"
-    },
-    {
-      "h": "Añada un teléfono (opcional)",
-      "d": "Así se ve la tarjeta de esta persona en la pantalla de inicio de la familia. El número es <b>opcional</b> y, aunque se rellene, no llega a nuestro servidor: se queda <b>solo en el teléfono de la familia</b>.",
-      "illus": "cards",
-      "d_after": [
-        "El gráfico de pasos solo aparece si quien envía ha decidido compartir sus pasos. Al principio no se comparten, así que en lugar del gráfico solo se ve el nivel de actividad; puede cambiarlo en cualquier momento con el botón <b>[@schedule_row_subtitle]</b> de su teléfono.",
-        "Cuando haya llamado y comprobado en persona que todo está bien, pulse <b>[@guardian_confirm_safety]</b>. La alerta se retira, el estado vuelve a normal y <b>los demás cuidadores</b> reciben un aviso de confirmación."
-      ]
-    },
-    {
-      "h": "Pulse [@add_subject_connect] y listo",
-      "d": "El botón se ilumina cuando el código y el alias están rellenos. Al pulsarlo quedan conectados y la tarjeta que vio arriba aparece en la pantalla de inicio de la familia."
+     "img": "h3",
+     "h": "Visibles",
+     "d": "También se ven los pasos de cada día y el gráfico."
     }
-  ],
-  "note": "Una vez conectados no queda nada por hacer. Anbu envía el aviso <strong>por sí solo, cada día en torno a la hora fijada</strong>, y avisa a la familia si pasan dos horas desde esa hora sin que haya llegado. Si el aviso llega tarde o los pasos aparecen vacíos, consulte las <a href=\"faq.html\">preguntas frecuentes</a>.",
-  "footer_home": "Inicio",
-  "footer_faq": "Preguntas frecuentes",
-  "footer_privacy": "Política de privacidad",
-  "footer_terms": "Términos del servicio",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "En el inicio, toque [@add_subject_button]",
+   "d": "Aquí aparecerá la tarjeta de su familiar."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Escriba el código recibido",
+   "d": "<b>El guion (-) se añade automáticamente.</b> Las minúsculas se convierten en mayúsculas."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Elija un nombre",
+   "d": "Un nombre que usted reconozca, como «Mamá». También aparece en las notificaciones."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Añada un teléfono y toque [@add_subject_connect]",
+   "d": "Puede dejar el teléfono en blanco. Si lo pone, podrá llamar enseguida cuando haga falta; el número queda solo en su teléfono."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Ya están conectados",
+   "d": "En su pantalla de inicio aparece la tarjeta de su familiar."
+  }
+ ],
+ "daily_h": "Después de conectarse",
+ "daily_p": "Su familiar no tiene que hacer nada más.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Una vez al día, por sí solo",
+   "d": "Hacia la hora fijada, el aviso de su familiar llega a su teléfono. La hora se cambia en el teléfono de su familiar, en <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Si no llega el aviso, se lo decimos",
+   "d": "Si 2 horas después de la hora fijada no hay ningún aviso, usted recibe una notificación. Llame a su familiar y, si todo va bien, toque <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "En una urgencia: [@subject_home_emergency_button]",
+   "d": "Cuando su familiar lo toca, usted recibe al momento una notificación con su ubicación actual."
+  }
+ ],
+ "care_h": "El servicio «Comprobar que estoy bien»",
+ "care_p": "Aunque viva solo, puede cuidar de usted mismo. Nadie más tiene que usar la aplicación y, en un día normal, no se avisa a nadie.",
+ "care_since": "Disponible desde la versión <b>2.0.0</b> de la aplicación.",
+ "care_flow_h": "Así cuida de usted",
+ "care_flow": [
+  {
+   "h": "Si todo va como siempre",
+   "d": "Si usa el teléfono o se mueve, <b>no se envía ninguna notificación.</b>"
+  },
+  {
+   "h": "Tras un día entero sin actividad ni uso del teléfono",
+   "d": "<b>Su propio teléfono</b> le pregunta cada día si está bien."
+  },
+  {
+   "h": "Antes de avisar a otras personas",
+   "d": "También le preguntamos primero a usted <b>por correo</b>, por si su teléfono se ha estropeado o perdido."
+  },
+  {
+   "h": "Si llega el día que eligió y no hay noticias suyas",
+   "d": "Al día siguiente, a las 9:00, enviamos por correo lo que usted escribió a <b>las personas que eligió</b>."
+  }
+ ],
+ "care_ok": "Toque <b>[@self_care_show_ok_button]</b> en la notificación o en el correo y queda confirmado al momento. La cuenta de días vuelve a empezar.",
+ "care_steps_h": "Cómo empezar",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "En los ajustes, toque [@self_care_title]",
+   "d": "Si aún no ha conectado a nadie, también puede empezar desde el sobre de la pantalla de inicio."
+  },
+  {
+   "img": "s2",
+   "h": "Elija a los cuántos días avisar",
+   "d": "Entre 2 y 90 días. Puede cambiarlo más adelante."
+  },
+  {
+   "img": "s3",
+   "h": "Añada su correo y las personas a las que avisar",
+   "d": "Su propio correo se confirma con un código. Las personas a las que avisar pueden ser familiares, amigos o vecinos, hasta 5."
+  },
+  {
+   "img": "s4",
+   "h": "Escriba su apodo y su mensaje",
+   "d": "Se envía tal como usted lo escribe. Conviene indicar dónde encontrarle o cómo contactar con usted."
+  },
+  {
+   "img": "s5",
+   "h": "Acepte y toque [@common_start]",
+   "d": "En [@self_care_preview] puede ver lo que recibirían esas personas. El servicio cuida de usted desde hoy mismo."
+  }
+ ],
+ "care_notes_h": "Conviene saber",
+ "care_notes": [
+  "Las personas a las que avisar reciben un correo <b>solo el día en que hace falta de verdad</b>. Al añadirlas no se les envía nada.",
+  "Si no va a poder usar el teléfono por un viaje o un ingreso hospitalario, elija antes <b>[@self_care_pause_row]</b>.",
+  "3 meses gratis y después 9,99 $ al año. Es la misma suscripción que para recibir los avisos de su familia, sin coste adicional.",
+  "Su correo, su apodo y su mensaje se guardan cifrados y se borran en cuanto deja el servicio.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Son pantallas reales de la aplicación. El código, los nombres y los correos son ejemplos.",
+ "note": "Si tiene más dudas, consulte las <a href=\"/es/faq.html\">preguntas frecuentes</a>.",
+ "footer_home": "Inicio",
+ "footer_faq": "Preguntas frecuentes",
+ "footer_privacy": "Política de privacidad",
+ "footer_terms": "Términos del servicio",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

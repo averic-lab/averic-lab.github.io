@@ -1,69 +1,167 @@
 {
-  "lang_name": "Tiếng Việt",
-  "meta_title": "Kết nối với gia đình bằng mã an toàn — Anbu",
-  "meta_desc": "Đi qua từng màn hình thật của ứng dụng: tạo mã an toàn, gửi cho gia đình và để gia đình kết nối bằng mã đó.",
-  "page_eyebrow": "Hướng dẫn",
-  "page_title": "Kết nối với gia đình bằng mã an toàn",
-  "page_lead": "Anbu nối mọi người bằng một <strong>mã an toàn</strong> duy nhất. Bạn tạo mã trên máy mình rồi báo cho gia đình; gia đình nhập mã đó trên máy của họ.",
-  "phone_me": "Máy của tôi — nơi tạo mã",
-  "phone_family": "Máy của gia đình — người dõi theo tôi",
-  "demo": {
-    "code": "K7M-4PXR",
-    "alias": "Mẹ",
-    "alias2": "Bố",
-    "phone": "0912345678"
+ "meta_title": "Cách dùng Anbu — kết nối bằng mã an toàn và dịch vụ “Tự báo bình an”",
+ "meta_desc": "Xem cách kết nối với người thân bằng mã an toàn, và cách “Tự báo bình an” giúp bạn tự chăm lo cho mình khi sống một mình, qua video và màn hình thật của ứng dụng.",
+ "eyebrow": "Hướng dẫn sử dụng",
+ "title": "Cách dùng Anbu",
+ "lead": "Cài ứng dụng trên điện thoại của người thân và của bạn, rồi kết nối một lần bằng <strong>mã an toàn</strong> là xong. Hãy xem video 1 phút trước, sau đó làm theo từng bước bên dưới.",
+ "video_howto": "Cách dùng Anbu",
+ "video_care": "Dịch vụ “Tự báo bình an”",
+ "connect_h": "Kết nối bằng mã an toàn",
+ "connect_p": "Tạo mã trên điện thoại của người thân sẽ báo bình an, rồi nhập mã đó vào điện thoại của bạn.",
+ "who_family": "Điện thoại người thân",
+ "who_mine": "Điện thoại của tôi",
+ "connect": [
+  {
+   "img": "c1",
+   "who": "family",
+   "h": "Trong phần cài đặt, nhấn [@gs_enable_button]",
+   "d": "Nút này nằm trên cùng của thẻ <b>@nav_settings</b> ở cuối màn hình."
   },
-  "ctrl_prev": "Trước",
-  "ctrl_next": "Tiếp",
-  "ctrl_replay": "Từ đầu",
-  "mockup_caption": "Đây là các màn hình thật của ứng dụng, được dựng lại. Mã, tên gọi và số điện thoại chỉ là ví dụ.",
-  "steps": [
+  {
+   "img": "c2",
+   "who": "family",
+   "h": "Nhấn [@gs_enable_confirm]",
+   "d": "Mã an toàn được tạo ngay."
+  },
+  {
+   "img": "c3",
+   "who": "family",
+   "h": "Gửi mã sang điện thoại của bạn",
+   "d": "Nút bên trái để sao chép, nút bên phải để chia sẻ. Người thân cũng có thể đọc mã qua điện thoại."
+  },
+  {
+   "img": "h1",
+   "who": "family",
+   "h": "Chọn có cho xem số bước hay không",
+   "d": "Mở <b>[@schedule_row_subtitle]</b>, phía dưới có một công tắc. Lúc đầu công tắc tắt (ẩn số bước) và có thể đổi bất cứ lúc nào.",
+   "compare_h": "Trên điện thoại của bạn sẽ hiện như thế này",
+   "compare": [
     {
-      "h": "Trong cài đặt, chạm [@gs_enable_button]",
-      "d": "Mở thẻ <b>@nav_settings</b> ở dưới màn hình — nút nằm ngay trên cùng. Bạn chuyển từ chỉ dõi theo gia đình sang <b>gửi cả tin bình an của chính mình</b>."
+     "img": "h2",
+     "h": "Ẩn",
+     "d": "Chỉ hiện mức vận động thay cho số bước (như “Năng động”, “Nên vận động thêm”)."
     },
     {
-      "h": "Chạm [@gs_enable_confirm] trong cửa sổ xác nhận",
-      "d": "@gs_enable_dialog_body"
-    },
-    {
-      "h": "Mã an toàn được tạo",
-      "d": "Chỗ trống được điền bằng <b>mã 7 ký tự</b>. Mỗi máy được cấp một mã, và dù gỡ rồi cài lại thì vẫn là mã cũ."
-    },
-    {
-      "h": "Sao chép hoặc chia sẻ mã cho gia đình",
-      "d": "Nút bên trái để sao chép, nút bên phải để chia sẻ. Khi sao chép sẽ hiện <b>@subject_home_code_copied</b>. Gửi qua tin nhắn cũng được — chỉ 7 ký tự nên đọc qua điện thoại cũng xong."
-    },
-    {
-      "h": "Từ đây trở đi là máy của gia đình",
-      "d": "Người nhận mã mở thẻ <b>@nav_connection</b> trong ứng dụng của mình rồi chạm [<b>@add_subject_button</b>] sẽ thấy màn hình này. Có ba ô cần điền."
-    },
-    {
-      "h": "Nhập mã đã nhận",
-      "d": "@add_subject_code_info Chữ thường sẽ tự chuyển thành chữ hoa. <b>Hãy giữ dấu gạch nối (-) ở giữa</b> — thiếu dấu này giữa 3 và 4 ký tự thì mã không được nhận."
-    },
-    {
-      "h": "Đặt tên gọi",
-      "d": "Đây là cách gọi người này trên màn hình của gia đình. Khác với số điện thoại bên dưới, <b>ô này không được để trống.</b>"
-    },
-    {
-      "h": "Nhập số điện thoại (tùy chọn)",
-      "d": "Thẻ của người này trên màn hình chính của gia đình trông như thế này. Số điện thoại là <b>tùy chọn</b>, và dù có nhập thì nó cũng không được gửi lên máy chủ mà chỉ nằm <b>trong máy của gia đình</b>.",
-      "illus": "cards",
-      "d_after": [
-        "Biểu đồ số bước chỉ hiện khi người gửi chọn chia sẻ số bước. Ban đầu chế độ này tắt, nên thay cho biểu đồ chỉ thấy mức hoạt động; bạn có thể đổi bất cứ lúc nào bằng nút <b>[@schedule_row_subtitle]</b> trên điện thoại của mình.",
-        "Sau khi gọi và tự mình xác nhận mọi việc vẫn ổn, hãy chạm <b>[@guardian_confirm_safety]</b>. Cảnh báo được gỡ, trạng thái trở lại bình thường, và <b>những người chăm sóc khác</b> sẽ nhận được thông báo xác nhận."
-      ]
-    },
-    {
-      "h": "Chạm [@add_subject_connect] là xong",
-      "d": "Nút sẽ sáng lên khi mã và tên gọi đã điền đủ. Chạm vào là kết nối, và thẻ vừa xem ở trên sẽ hiện trên màn hình chính của gia đình."
+     "img": "h3",
+     "h": "Hiện",
+     "d": "Hiện cả số bước hằng ngày và biểu đồ."
     }
-  ],
-  "note": "Kết nối xong là không còn việc gì phải làm. Anbu <strong>tự gửi tin bình an mỗi ngày vào khoảng giờ đã đặt</strong>, và báo cho gia đình nếu quá hai giờ kể từ giờ đó mà tin vẫn chưa đến. Nếu tin đến muộn hoặc số bước trống, hãy xem <a href=\"faq.html\">câu hỏi thường gặp</a>.",
-  "footer_home": "Trang chủ",
-  "footer_faq": "Câu hỏi thường gặp",
-  "footer_privacy": "Chính sách bảo mật",
-  "footer_terms": "Điều khoản dịch vụ",
-  "footer_copyright": "© 2026 Averic Lab. All rights reserved."
+   ]
+  },
+  {
+   "img": "c4",
+   "who": "mine",
+   "h": "Ở màn hình chính, nhấn [@add_subject_button]",
+   "d": "Thẻ của người thân sẽ nằm ở đây."
+  },
+  {
+   "img": "c5",
+   "who": "mine",
+   "h": "Nhập mã đã nhận",
+   "d": "<b>Dấu gạch nối (-) được tự động thêm vào.</b> Chữ thường sẽ đổi thành chữ in hoa."
+  },
+  {
+   "img": "c6",
+   "who": "mine",
+   "h": "Đặt tên gọi",
+   "d": "Một tên bạn dễ nhận ra, như “Mẹ”. Tên này cũng hiện trong thông báo."
+  },
+  {
+   "img": "c7",
+   "who": "mine",
+   "h": "Nhập số điện thoại và nhấn [@add_subject_connect]",
+   "d": "Bạn có thể để trống số điện thoại. Nếu nhập, bạn có thể gọi ngay khi cần; số chỉ được lưu trên điện thoại của bạn."
+  },
+  {
+   "img": "c8",
+   "who": "mine",
+   "h": "Đã kết nối",
+   "d": "Thẻ của người thân hiện trên màn hình chính."
+  }
+ ],
+ "daily_h": "Sau khi kết nối",
+ "daily_p": "Người thân không cần làm gì thêm.",
+ "daily": [
+  {
+   "img": "d1",
+   "h": "Mỗi ngày một lần, tự động",
+   "d": "Khoảng giờ đã đặt, tin bình an của người thân sẽ đến điện thoại của bạn. Giờ được đổi trên điện thoại của người thân, trong <b>[@schedule_row_subtitle]</b>."
+  },
+  {
+   "img": "d2",
+   "h": "Không thấy tin bình an, chúng tôi sẽ báo cho bạn",
+   "d": "Nếu quá giờ đã đặt 2 tiếng mà vẫn chưa có tin bình an, bạn sẽ nhận được thông báo. Hãy gọi cho người thân, nếu mọi việc ổn thì nhấn <b>[@guardian_confirm_safety]</b>."
+  },
+  {
+   "img": "d3",
+   "h": "Khi khẩn cấp: [@subject_home_emergency_button]",
+   "d": "Khi người thân tự nhấn nút này, bạn nhận được thông báo ngay kèm vị trí hiện tại."
+  }
+ ],
+ "care_h": "Dịch vụ “Tự báo bình an”",
+ "care_p": "Dù sống một mình, bạn vẫn có thể tự chăm lo cho mình. Không cần ai khác dùng ứng dụng, và ngày thường không ai bị liên hệ.",
+ "care_since": "Dùng được từ phiên bản ứng dụng <b>2.0.0</b>.",
+ "care_flow_h": "Dịch vụ chăm lo cho bạn như thế này",
+ "care_flow": [
+  {
+   "h": "Khi bạn sinh hoạt như thường ngày",
+   "d": "Nếu bạn dùng điện thoại hoặc có vận động, <b>sẽ không có thông báo nào được gửi.</b>"
+  },
+  {
+   "h": "Khi suốt một ngày không vận động và không dùng điện thoại",
+   "d": "<b>Điện thoại của chính bạn</b> sẽ hỏi mỗi ngày xem bạn có ổn không."
+  },
+  {
+   "h": "Trước khi liên hệ người khác",
+   "d": "Chúng tôi cũng hỏi bạn trước <b>qua email</b>, phòng khi điện thoại bị hỏng hoặc bị mất."
+  },
+  {
+   "h": "Khi đến ngày bạn chọn mà vẫn không có tin của bạn",
+   "d": "9 giờ sáng hôm sau, lời nhắn bạn đã viết sẽ được gửi qua email đến <b>những người bạn đã chọn</b>."
+  }
+ ],
+ "care_ok": "Nhấn <b>[@self_care_show_ok_button]</b> trong thông báo hoặc email là được xác nhận ngay, và số ngày được đếm lại từ đầu.",
+ "care_steps_h": "Cách bắt đầu",
+ "care_steps": [
+  {
+   "img": "s1",
+   "h": "Trong phần cài đặt, nhấn [@self_care_title]",
+   "d": "Nếu chưa kết nối với ai, bạn cũng có thể bắt đầu từ phong thư trên màn hình chính."
+  },
+  {
+   "img": "s2",
+   "h": "Chọn sau bao nhiêu ngày thì liên hệ",
+   "d": "Từ 2 đến 90 ngày. Bạn có thể đổi sau."
+  },
+  {
+   "img": "s3",
+   "h": "Nhập email của bạn và người sẽ được liên hệ",
+   "d": "Email của bạn được xác nhận bằng mã. Người sẽ được liên hệ có thể là gia đình, bạn bè hay hàng xóm, tối đa 5 người."
+  },
+  {
+   "img": "s4",
+   "h": "Viết biệt danh và lời nhắn",
+   "d": "Lời nhắn được gửi đúng như bạn viết. Nên ghi nơi có thể tìm bạn hoặc cách liên lạc với bạn."
+  },
+  {
+   "img": "s5",
+   "h": "Đồng ý và nhấn [@common_start]",
+   "d": "Nhấn [@self_care_preview] để xem nội dung người sẽ được liên hệ nhận được. Dịch vụ bắt đầu chăm lo cho bạn ngay từ hôm nay."
+  }
+ ],
+ "care_notes_h": "Điều nên biết",
+ "care_notes": [
+  "Người sẽ được liên hệ <b>chỉ nhận email vào ngày thật sự cần</b>. Khi bạn thêm họ, không có gì được gửi đi.",
+  "Khi không dùng được điện thoại vì đi xa hoặc nằm viện, hãy chọn trước <b>[@self_care_pause_row]</b>.",
+  "Miễn phí 3 tháng, sau đó 9,99 USD mỗi năm. Đây là cùng một gói đăng ký với việc nhận tin bình an của người thân, không tốn thêm phí.",
+  "Email, biệt danh và lời nhắn được mã hóa khi lưu và bị xóa ngay khi bạn ngừng dịch vụ.",
+  "@self_care_not_emergency"
+ ],
+ "caption": "Đây là màn hình thật của ứng dụng. Mã, tên và email chỉ là ví dụ.",
+ "note": "Nếu còn thắc mắc, hãy xem <a href=\"/vi/faq.html\">câu hỏi thường gặp</a>.",
+ "footer_home": "Trang chủ",
+ "footer_faq": "Câu hỏi thường gặp",
+ "footer_privacy": "Chính sách bảo mật",
+ "footer_terms": "Điều khoản dịch vụ",
+ "footer_copyright": "© 2026 Averic Lab. All rights reserved."
 }

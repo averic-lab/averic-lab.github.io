@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quando o check-in não chega — Anbu</title>
-<meta name="description" content="O que verificar quando o check-in chega atrasado ou os passos e a localização não vêm junto.">
+<title>Perguntas frequentes — Anbu</title>
+<meta name="description" content="Respostas sobre check-in atrasado, notificações de Atenção e Alerta, passos, pedido de ajuda e localização, “Check-in para mim”, troca de celular, preço e viagens ao exterior.">
 <link rel="canonical" href="https://averic.co.kr/pt-BR/faq.html">
   <link rel="alternate" hreflang="en" href="https://averic.co.kr/en/faq.html">
   <link rel="alternate" hreflang="ko" href="https://averic.co.kr/ko/faq.html">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://averic.co.kr/en/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anbu">
-<meta property="og:title" content="Quando o check-in não chega — Anbu">
-<meta property="og:description" content="O que verificar quando o check-in chega atrasado ou os passos e a localização não vêm junto.">
+<meta property="og:title" content="Perguntas frequentes — Anbu">
+<meta property="og:description" content="Respostas sobre check-in atrasado, notificações de Atenção e Alerta, passos, pedido de ajuda e localização, “Check-in para mim”, troca de celular, preço e viagens ao exterior.">
 <meta property="og:url" content="https://averic.co.kr/pt-BR/faq.html">
 <meta property="og:image" content="https://averic.co.kr/og-image-2.png">
 <meta property="og:image:type" content="image/png">
@@ -39,8 +39,8 @@
 <meta property="og:image:alt" content="안부 · Anbu">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Quando o check-in não chega — Anbu">
-<meta name="twitter:description" content="O que verificar quando o check-in chega atrasado ou os passos e a localização não vêm junto.">
+<meta name="twitter:title" content="Perguntas frequentes — Anbu">
+<meta name="twitter:description" content="Respostas sobre check-in atrasado, notificações de Atenção e Alerta, passos, pedido de ajuda e localização, “Check-in para mim”, troca de celular, preço e viagens ao exterior.">
 <meta name="twitter:image" content="https://averic.co.kr/og-image-2.png">
 <meta name="twitter:image:alt" content="안부 · Anbu">
 <style>
@@ -187,188 +187,54 @@ a{color:inherit}
     padding:6px 12px;white-space:nowrap}
   .ctxbar #ctx-back .ctxtitle{-webkit-line-clamp:1}
 }
-
-/* 도입부 */
-.intro{padding:58px 0 34px}
-/* 한글은 uppercase가 적용되지 않으므로 크기·자간으로만 라벨임을 드러낸다.
-   자간은 키운 크기에 맞춰 조금 줄였다 — 그대로 두면 과하게 벌어진다. */
-.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--pink-deep);margin-bottom:15px}
-h1{font-family:var(--serif);font-size:clamp(29px,5vw,44px);line-height:1.22;
-  letter-spacing:-.01em;font-weight:600;text-wrap:balance;margin-bottom:17px}
-.lead{font-size:16.5px;color:var(--ink-soft);max-width:62ch}
-.lead strong{color:var(--ink);font-weight:600}
-
-/* 본문 2단 */
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 373px;gap:44px;
-  align-items:start;padding-bottom:76px}
-@media(max-width:920px){.cols{grid-template-columns:1fr;gap:34px}
-  .sticky{position:static!important}}
-
-.topic{padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
-.topic:first-child{border-top:0;padding-top:6px}
-.topic h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:13px}
-.qa+.qa{margin-top:22px}
-.q{font-size:15.5px;font-weight:600;line-height:1.6;margin-bottom:9px;
-  padding-left:20px;position:relative}
-.q::before{content:"Q";position:absolute;left:0;top:0;font-size:12.5px;
-  font-weight:700;color:var(--pink-deep);line-height:1.95}
-.q+.q{margin-top:-4px}
-.a{color:var(--ink-soft);font-size:15px;padding-left:20px}
-.a p+p{margin-top:11px}
-.a strong{color:var(--ink);font-weight:600}
-.a b{color:var(--ink);font-weight:600}
-/* 제목 바로 아래. 텍스트가 아니라 누르는 것임이 보이도록 — 돋보기 + 알약형 테두리 + 채움
-   (제목과 같은 선에 맞추므로 Q/A 들여쓰기 20px을 적용하지 않는다) */
-.show-me{display:inline-flex;align-items:center;gap:7px;margin:0 0 20px;
-  font:inherit;font-size:13.5px;font-weight:600;color:var(--teal);background:var(--paper);
-  border:1px solid rgba(0,104,94,.32);border-radius:999px;padding:8px 15px;cursor:pointer;
-  transition:background .15s ease,border-color .15s ease,transform .1s ease}
-.show-me:hover{background:#e6f2f0;border-color:var(--teal)}
-.show-me:active{transform:translateY(1px)}
-.show-me[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.show-me svg{width:15px;height:15px;fill:currentColor;flex:none}
-
-/* 경고를 탭했을 때 뜨는 다이얼로그 — 앱 모양 그대로. 문구만 나열하지 않는다. */
-.dlg-demo{margin-top:22px}
-.dlg-demo[hidden]{display:none}
-.dlg-lead{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
-.dlg-lead strong{color:var(--ink);font-weight:600}
-.dlg-demo .scrim{background:rgba(26,28,28,.5);border-radius:16px;padding:22px 18px}
-.dlg-demo .dlg{max-width:340px;margin:0 auto}
-/* 위치 다이얼로그만 본문이 플랫폼별로 다르다 — 한 번에 하나만 보여준다 */
-.pf-tabs{display:flex;gap:5px;margin-bottom:10px}
-.pf-tab{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.pf-tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.pf-tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pf-body[hidden]{display:none}
-
-/* 해외여행 — 그리드 밖 전폭 블록. 본문 열과 같은 읽기 폭으로 묶는다 */
-.travel{max-width:760px;border-top:1px solid var(--line);margin-top:-40px;
-  padding-bottom:76px}
-@media(max-width:920px){.travel{margin-top:0}}
-
-/* 목업 패널 */
-.sticky{position:sticky;top:20px}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}
-.chip{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);
-  border-radius:999px;background:var(--paper);color:var(--ink-mute);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);
-  border-color:var(--ink);font-weight:600}
-.chip:focus-visible,.show-me:focus-visible,
-.lang-toggle:focus-visible,.lang-option:focus-visible{
-  outline:2px solid var(--teal);outline-offset:2px}
-.caption{font-size:12.5px;color:var(--ink-mute);line-height:1.6;margin-top:13px}
-
-.stage{position:relative;width:373px;margin:0 auto}
-@media(max-width:420px){.stage,.device{width:100%!important}}
-
-/* ── 여기부터 앱 화면 복제. 값은 앱 소스와 동일 — 임의로 바꾸지 말 것 ── */
-.device{width:373px;box-sizing:border-box;margin:0 auto;border:1px solid var(--line);
-  border-radius:26px;background:#F9F9F9;overflow:hidden;
-  box-shadow:0 10px 30px rgba(80,50,40,.10)}
-.appbar{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
-  background:#F9F9F9;font-family:var(--device)}
-.appbar svg{width:22px;height:22px;fill:#1A1C1C}
-.appbar .brand{font-size:18px;font-weight:700;color:#1A1C1C}
-.screen{font-family:var(--device);padding:0 27px 26px;background:#F9F9F9;line-height:normal}
-.gap-lg{height:16px}
-/* 경고 여백은 페이지가 아니라 위젯 자신이 갖는다 (AppSpacing.md = 12)
-   배터리는 아래, 걸음수·위치는 위 — 방향이 다르다 */
-.pad-top{padding-top:12px}
-.pad-bottom{padding-bottom:12px}
-
-.spot{border-radius:14px;transition:opacity .3s ease,filter .3s ease}
-.dimmed .spot:not(.on){opacity:.26;filter:grayscale(.75)}
-.spot.on{position:relative;z-index:2}
-.dimmed .spot.on .ring{position:relative}
-.dimmed .spot.on .ring::after{content:"";position:absolute;inset:-7px;
-  border-radius:16px;border:2px solid #00685E;pointer-events:none;
-  animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
-@media(prefers-reduced-motion:reduce){.dimmed .spot.on .ring::after{animation:none}
-  .modal{animation:none}}
-
-.hdr{font-size:20px;font-weight:600;line-height:1.4;color:#00685E;margin:0 0 8px}
-.warn-row{width:100%;min-height:48px;box-sizing:border-box;display:flex;
-  align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid;
-  font-size:12px;font-weight:600;line-height:1.33}
-.warn-row svg{flex:none;width:20px;height:20px}
-.warn-row .txt{flex:1}
-.w-batt{background:#FFF8E1;border-color:rgba(249,168,37,.4);color:#B75A00}
-.w-batt .ico{fill:#E65100}.w-batt .chev{fill:#B75A00}
-.w-perm{background:#FFEBEE;border-color:rgba(183,28,28,.3);color:#B71C1C}
-.w-perm .ico{fill:#B71C1C}
-
-.hero{position:relative;border-radius:16px;overflow:hidden;padding:16px 22px 20px;
-  background:linear-gradient(135deg,#123C63,#1D6FA5)}
-.hero .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero .c1{width:132px;height:132px;right:-34px;top:-46px}
-.hero .c2{width:118px;height:118px;right:46px;bottom:-56px;background:rgba(255,255,255,.05)}
-.hero .top{position:relative;display:flex;align-items:center;gap:8px}
-.hero .kicker{flex:1;font-size:11px;font-weight:700;letter-spacing:1.4px;
-  color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero .cbtn{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);
-  border:1.2px solid rgba(255,255,255,.4);display:flex;align-items:center;
-  justify-content:center;flex:none}
-.hero .cbtn svg{width:20px;height:20px;fill:#fff}
-.hero .code{position:relative;margin-top:12px;font-size:42px;font-weight:800;
-  color:#fff;letter-spacing:3px;line-height:1.1;white-space:nowrap}
-
-.state{display:flex;border-radius:12px;overflow:hidden;background:#FFFFFF}
-.state .bar{width:5px;flex:none;background:#00685E}
-.state .in{flex:1;padding:16px;display:flex;align-items:center;gap:16px;min-width:0}
-.state .badge{width:28px;height:28px;border-radius:50%;background:#FDECEC;flex:none;
-  display:flex;align-items:center;justify-content:center}
-.state .badge svg{width:16px;height:16px;fill:#1A1C1C}
-.state .t{font-size:12px;line-height:1.33;color:#757575}
-.state .b{font-size:18px;line-height:1.44;font-weight:700;color:#00685E;margin-top:2px}
-
-.action{width:100%;box-sizing:border-box;min-height:68px;border-radius:12px;
-  display:flex;align-items:center;gap:12px;padding:12px;border:1px solid}
-.action .badge{width:40px;height:40px;border-radius:50%;flex:none;display:flex;
-  align-items:center;justify-content:center}
-.action .badge svg{width:24px;height:24px}
-.action .txt{flex:1;min-width:0}
-.action .lbl{font-size:18px;font-weight:700;line-height:1.44}
-.action .dsc{font-size:12px;font-weight:600;line-height:1.33;margin-top:2px}
-.action .chev{width:24px;height:24px;flex:none}
-.a-tonal{background:#E0F2F1;border-color:rgba(0,104,94,.28);color:#00685E}
-.a-tonal .badge{background:rgba(0,104,94,.12)}.a-tonal svg{fill:#00685E}
-.a-emg{background:linear-gradient(135deg,#6E2020,#C07878);border-color:#571818;color:#fff}
-.a-emg .badge{background:rgba(255,255,255,.9)}.a-emg .badge svg{fill:#8F3030}
-.a-emg .dsc{color:rgba(255,255,255,.85)}
-
-/* 휴면 다이얼로그 — 실제 앱처럼 화면 위에 겹친다.
-   배리어 rgba(0,0,0,.54) = Flutter 기본 Colors.black54
-   좌우 40 = AlertDialog 기본 insetPadding */
-.modal{position:absolute;inset:0;border-radius:26px;background:rgba(0,0,0,.54);
-  display:flex;align-items:center;justify-content:center;padding:24px 40px;
-  box-sizing:border-box;z-index:5;animation:fade .28s ease}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.modal[hidden]{display:none}
-.dlg{width:100%;background:#fff;border-radius:16px;padding:24px 24px 8px;
-  font-family:var(--device);box-shadow:0 8px 28px rgba(0,0,0,.2);line-height:normal}
-.dlg-title{font-size:18px;font-weight:700;color:#1A1C1C;line-height:1.35;margin:0 0 16px}
-.dlg-title mark{background:none;color:#B71C1C;font-weight:700}
-.dlg-body{font-size:14px;color:#3F4948;line-height:1.5}
-.dlg-body p{margin:0 0 14px}.dlg-body p:last-child{margin:0}
-.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin:16px -12px 0;
-  padding-bottom:8px}
-.dlg-btn{font:inherit;font-size:14px;font-weight:500;color:#00685E;background:none;
-  border:0;padding:10px 12px;border-radius:8px;cursor:default}
-.dlg-btn[disabled]{opacity:1}
-
-[dir="rtl"] .warn-row,[dir="rtl"] .action{flex-direction:row-reverse}
-[dir="rtl"] .state{flex-direction:row-reverse}
-[dir="rtl"] .screen,[dir="rtl"] .appbar{text-align:right}
-[dir="rtl"] .dlg-actions{justify-content:flex-start}
-[dir="rtl"] .q{padding-left:0;padding-right:20px}
-[dir="rtl"] .q::before{left:auto;right:0}
-[dir="rtl"] .a{padding-left:0;padding-right:20px}
-
+.eyebrow{font-size:13.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:15px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(31px,5vw,46px);margin-bottom:17px}
+h2{font-size:clamp(23px,3.2vw,29px);margin-bottom:14px}
+.lead{font-size:17px;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+.fq-main a:not(.fq-link){color:var(--teal);font-weight:600;text-underline-offset:3px}
+.fq-top{padding:44px 0 30px}
+/* 넓으면 주제 목록이 왼쪽에 붙어 따라오고, 좁으면 질문 위에 알약으로 놓인다 */
+.fq-body{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:60px}
+.fq-toc{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.fq-link{display:block;padding:11px 17px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;text-decoration:none;word-break:keep-all}
+.fq-link:hover{color:var(--pink-deep)}
+.fq-link:focus-visible,.fq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fq-who{margin-top:26px;padding:20px 24px;border-radius:18px;background:#e3f3f0;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-who-h{font-weight:700;font-size:17px;color:var(--ink);margin-bottom:12px}
+.fq-who dl{display:grid;gap:12px 36px;margin-bottom:12px}
+.fq-who dt{font-weight:700;font-size:18px;color:var(--teal)}
+.fq-who b,.fq-sec-p b{color:var(--ink)}
+.fq-since{display:inline-block;padding:6px 13px;border-radius:99px;background:#fff;border:1.5px solid #c7b98d;font-size:15px!important}
+.fq-sec-p{margin:-4px 0 16px;font-size:16px;color:var(--ink-soft);word-break:keep-all}
+.fq-sec{padding-top:46px}
+.fq{background:var(--paper);border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:10px;scroll-margin-top:14px}
+.fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:17px 20px;font-size:17px;font-weight:700;line-height:1.5;word-break:keep-all;border-radius:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:9px;height:9px;margin-top:6px;border:solid var(--ink-mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}
+.fq[open] summary::after{transform:translateY(5px) rotate(225deg);border-color:var(--teal)}
+.fq summary:hover{color:var(--teal)}
+.fq-a{padding:0 20px 20px;font-size:16.5px;color:var(--ink-soft);word-break:keep-all}
+.fq-a>*+*{margin-top:10px}
+.fq-a b{color:var(--ink)}
+.fq-a ul{padding-inline-start:20px}
+.fq-a li+li{margin-top:6px}
+.fq-shot{position:relative;display:block;max-width:393px;border-radius:14px;overflow:hidden;background:#fff8e4;box-shadow:0 0 0 1px var(--line)}
+.fq-a .fq-shot{margin-top:16px}
+.fq-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.fq-shot i{position:absolute;border:3px solid var(--pink-deep);border-radius:14px;box-shadow:0 0 0 4px rgba(229,75,94,.18)}
+.fq-end{margin-top:50px;padding:22px 24px;border-radius:18px;background:#e3f3f0;font-size:16.5px;word-break:keep-all}
+.fq-end p:first-child{font-weight:700;font-size:18px;margin-bottom:4px}
+@media(min-width:900px){
+  .fq-who dl{grid-template-columns:1fr 1fr}
+  .fq-top{padding:56px 0 20px}
+  .fq-body{grid-template-columns:230px minmax(0,1fr);column-gap:52px}
+  .fq-toc{flex-direction:column;gap:2px;position:sticky;top:28px;align-self:start;margin-top:40px}
+  .fq-link{background:none;box-shadow:none;padding:10px 14px;border-radius:10px;color:var(--ink-soft)}
+  .fq-link:hover{background:var(--paper)}
+  .fq-sec:first-child{padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fq summary::after{transition:none}}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;
   font-size:13px;color:var(--ink-mute)}
@@ -376,134 +242,102 @@ footer a{color:var(--ink-soft);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .copy{margin-left:auto}
 [dir="rtl"] footer .copy{margin-left:0;margin-right:auto}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 문장이 통째로 넘친다 — 보통 줄바꿈으로 돌리고, 일본어 제목만 어절 단위로 */
+:lang(ja) *,:lang(zh) *{word-break:normal!important;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,summary,.h,.d){word-break:auto-phrase!important}
 </style>
 </head>
 <body>
-
 <header class="site-head"><div class="wrap">
   <a class="site-logo" href="/pt-BR/">Anbu</a>
   <span class="lang-wrap"><button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-current">PT</span><svg class="caret" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4z"/></svg></button><div class="lang-menu" id="langMenu" role="menu" aria-hidden="true"><a href="/en/faq.html" class="lang-option" role="menuitem" data-lang="en"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">English</span></a><a href="/ko/faq.html" class="lang-option" role="menuitem" data-lang="ko"><span class="lang-flag" aria-hidden="true">🇰🇷</span><span class="lang-name">한국어</span></a><a href="/ja/faq.html" class="lang-option" role="menuitem" data-lang="ja"><span class="lang-flag" aria-hidden="true">🇯🇵</span><span class="lang-name">日本語</span></a><a href="/zh-CN/faq.html" class="lang-option" role="menuitem" data-lang="zh-CN"><span class="lang-flag" aria-hidden="true">🇨🇳</span><span class="lang-name">简体中文</span></a><a href="/zh-TW/faq.html" class="lang-option" role="menuitem" data-lang="zh-TW"><span class="lang-flag" aria-hidden="true">🇹🇼</span><span class="lang-name">繁體中文</span></a><a href="/de/faq.html" class="lang-option" role="menuitem" data-lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-name">Deutsch</span></a><a href="/fr/faq.html" class="lang-option" role="menuitem" data-lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span></a><a href="/es/faq.html" class="lang-option" role="menuitem" data-lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-name">Español</span></a><a href="/it/faq.html" class="lang-option" role="menuitem" data-lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span></a><a href="/pt-BR/faq.html" class="lang-option active" role="menuitem" data-lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span></a><a href="/ru/faq.html" class="lang-option" role="menuitem" data-lang="ru"><span class="lang-flag" aria-hidden="true">🇷🇺</span><span class="lang-name">Русский</span></a><a href="/nl/faq.html" class="lang-option" role="menuitem" data-lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-name">Nederlands</span></a><a href="/pl/faq.html" class="lang-option" role="menuitem" data-lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-name">Polski</span></a><a href="/tr/faq.html" class="lang-option" role="menuitem" data-lang="tr"><span class="lang-flag" aria-hidden="true">🇹🇷</span><span class="lang-name">Türkçe</span></a><a href="/vi/faq.html" class="lang-option" role="menuitem" data-lang="vi"><span class="lang-flag" aria-hidden="true">🇻🇳</span><span class="lang-name">Tiếng Việt</span></a><a href="/th/faq.html" class="lang-option" role="menuitem" data-lang="th"><span class="lang-flag" aria-hidden="true">🇹🇭</span><span class="lang-name">ไทย</span></a><a href="/id/faq.html" class="lang-option" role="menuitem" data-lang="id"><span class="lang-flag" aria-hidden="true">🇮🇩</span><span class="lang-name">Bahasa Indonesia</span></a><a href="/sv/faq.html" class="lang-option" role="menuitem" data-lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-name">Svenska</span></a><a href="/hi/faq.html" class="lang-option" role="menuitem" data-lang="hi"><span class="lang-flag" aria-hidden="true">🇮🇳</span><span class="lang-name">हिन्दी</span></a><a href="/ar/faq.html" class="lang-option" role="menuitem" data-lang="ar"><span class="lang-flag" aria-hidden="true">🌍</span><span class="lang-name">العربية</span></a></div></span>
 </div></header>
-
-<div class="wrap">
-  <div class="intro">
+<main class="wrap fq-main">
+  <div class="fq-top">
     <p class="eyebrow">Perguntas frequentes</p>
-    <h1>Quando o check-in não chega</h1>
-    <p class="lead">Às vezes o check-in chega atrasado, ou os passos e a localização não vêm junto. Na maioria dos casos, <strong>basta ativar uma permissão no celular de quem envia</strong>.</p>
+    <h1>O que você quer saber?</h1>
+    <p class="lead">Toque em uma pergunta para ver a resposta. Para conectar pela primeira vez, veja o <a href="/pt-BR/guide.html">guia de uso</a>, com vídeo.</p>
+    <div class="fq-who">
+      <p class="fq-who-h">Primeiro, é assim que chamamos as duas pessoas</p>
+      <dl><div><dt>Ente querido</dt><dd>Quem <b>envia</b> o check-in. O celular do ente querido envia sozinho todos os dias. No guia de uso, é quem usa o “Celular do familiar”.</dd></div><div><dt>Cuidador</dt><dd>Quem <b>recebe</b> o check-in do ente querido. Não precisa ser da família. No guia de uso, é quem usa “Meu celular”.</dd></div></dl>
+      <p>A mesma pessoa pode ser cuidador e ente querido ao mesmo tempo.</p>
+    </div>
   </div>
-
-  <div class="cols">
-    <main><section class="topic" id="battery" data-spot="battery"><h2>O check-in chega atrasado</h2><button class="show-me" type="button" data-show="battery" aria-expanded="false" data-open="Ver onde fica na tela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ver onde fica na tela</span></button><div class="qa"><p class="q">Recebo com frequência a notificação “💗 Confirme que está tudo bem” no meu celular. Parece que o envio só acontece quando abro o aplicativo.</p><p class="q">Minha família recebeu um alerta <b>“Atenção”</b> dizendo <b>“O check-in previsto para hoje ainda não chegou. Recomendamos verificar diretamente.”</b></p><div class="a"><p>Para economizar bateria, o Android desacelera ou interrompe aplicativos pouco usados. O Anbu é executado por um instante uma vez por dia, por volta do horário definido, para enviar o check-in; com essa restrição ativa, <strong>o horário definido pode ser perdido e o check-in chegar com muito atraso.</strong> A notificação acima aparece nesses casos.</p><p>Se o check-in não chegar <strong>duas horas após o horário definido</strong>, a família recebe o alerta acima. Isso pode acontecer mesmo quando a pessoa está perfeitamente bem e apenas o envio atrasou.</p><p>No celular de quem envia, abra o aplicativo e veja se na parte de cima aparece o aviso amarelo <b>“Remova a restrição de bateria”</b>. Ao tocar nele você vai direto para as configurações; depois de liberar uma vez, o aviso some.</p></div></div><div class="qa"><p class="q">Por que só este aviso é amarelo?</p><div class="a"><p>Significa que os check-ins não pararam por completo — eles <strong>podem apenas atrasar</strong>. Avisos em vermelho indicam que um recurso está de fato bloqueado.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Ao tocar no aviso amarelo, esta janela abre na hora.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Remover a restrição de bateria</p><div class="dlg-body"><p>Quando o celular entra em economia de energia, o check-in pode chegar atrasado aos cuidadores ou nem chegar.</p><p>Toque em [Abrir Ajustes] abaixo e deixe "Bateria" como "Sem restrições". Assim, o check-in chega todo dia de forma mais confiável, perto do horário marcado.</p><p>※ Os nomes podem variar um pouco conforme o fabricante do celular.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Depois</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Abrir Ajustes</button></div></div></div></div></section>
-<section class="topic" id="activity" data-spot="activity"><h2>Os passos não aparecem</h2><button class="show-me" type="button" data-show="activity" aria-expanded="false" data-open="Ver onde fica na tela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ver onde fica na tela</span></button><div class="qa"><p class="q">No cartão do meu familiar aparece <b>“Passos ocultos”</b> em vez dos passos, e as notificações também não mostram os passos.</p><div class="a"><p>Isso significa que quem envia <strong>escolheu não mostrar os passos</strong>. Não é um problema de permissão, por isso nenhum aviso vermelho aparece. Em vez dos passos, a família vê apenas um nível de atividade, como <b>“Ativa”</b>.</p><p>Ao começar a usar o aplicativo, os passos não são compartilhados. Para mostrá-los, no celular de quem envia, toque em <b>[Horário · Mostrar passos]</b> e ative <b>“Mostrar meus passos aos cuidadores”</b>. Não é possível mudar pelo celular da família.</p></div></div><div class="qa"><p class="q">Os passos do meu familiar não aparecem. A notificação “Hoje você caminhou N passos” nunca chega.</p><div class="a"><p>O check-in de cada dia leva <strong>os passos do dia</strong>, para que a família veja o quanto a pessoa se movimentou. Se a permissão estiver desativada no celular de quem envia, <strong>o check-in continua chegando, mas os passos ficam de fora.</strong></p><p>Nesse celular, abra o aplicativo e veja se abaixo do código de segurança aparece o aviso vermelho <b>“A permissão para contar passos está desativada. Toque aqui para permitir.”</b>. Ao tocar nele, a permissão é pedida de novo.</p></div></div><div class="qa"><p class="q">Vocês olham algo além dos passos?</p><div class="a"><p>Somente os passos são enviados. Não verificamos por onde a pessoa andou nem quais aplicativos usou.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Ao tocar no aviso vermelho aparece <strong>o pedido de permissão do próprio Android</strong>. Basta permitir ali.<br>Porém, se você já recusou várias vezes, o Android deixa de exibir esse pedido. Nesse caso aparece a janela abaixo.</p><div class="scrim"><div class="dlg"><p class="dlg-title">Permissão necessária</p><div class="dlg-body"><p>Permita "Atividade física" (Movimento e Atividade Física) nos ajustes do app.</p></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Cancelar</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Abrir Ajustes</button></div></div></div></div></section>
-<section class="topic" id="location" data-spot="location"><h2>O pedido de ajuda veio sem localização</h2><button class="show-me" type="button" data-show="location" aria-expanded="false" data-open="Ver onde fica na tela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><span>Ver onde fica na tela</span></button><div class="qa"><p class="q">Recebi um pedido de ajuda urgente, mas o alerta não tem o botão [🗺️ Ver localização].</p><div class="a"><p>A permissão de localização é necessária <strong>para enviar a localização atual junto</strong> quando o botão de emergência é pressionado. Sem ela, o alerta de emergência continua chegando a toda a família, mas o local não vai junto.</p><p>No celular de quem envia, abra o aplicativo e veja se abaixo do botão [Preciso de ajuda] aparece um aviso vermelho. Ao tocar nele, a permissão é pedida de novo.</p></div></div><div class="qa"><p class="q">Vocês acompanham minha localização o tempo todo?</p><div class="a"><p>Não. No dia a dia não coletamos localização nenhuma. Apenas ao pressionar [Preciso de ajuda], ou ao tocar em uma notificação de check-in para enviá-la por conta própria, é feita <strong>uma única leitura naquele instante</strong>, repassada à família; essa localização é apagada do nosso servidor à meia-noite desse mesmo dia. Porém, se você usar o serviço “Check-in para mim”, a última localização fica guardada com criptografia por 30 dias para ser incluída no e-mail às pessoas escolhidas (enquanto os dias sem check-in estão sendo contados, até que elas tenham sido avisadas). Se a família tocar em [Salvar esta localização] no mapa, só essa última localização fica salva no celular dela.</p></div></div><div class="dlg-demo" hidden><p class="dlg-lead">Ao tocar no aviso vermelho aparece <strong>o pedido de permissão do próprio Android</strong>. Basta permitir ali.<br>Porém, se você já recusou várias vezes, o Android deixa de exibir esse pedido. Nesse caso aparece a janela abaixo.</p><div class="pf-tabs"><button class="pf-tab" type="button" data-pf="0" aria-pressed="true">Android</button><button class="pf-tab" type="button" data-pf="1" aria-pressed="false">iPhone</button></div><div class="scrim"><div class="dlg"><p class="dlg-title">Permissão de localização necessária</p><div class="dlg-body"><div class="pf-body" data-pf="0"><p>Vá em "Permissões" → "Local" e escolha "Permitir somente ao usar o app".</p></div><div class="pf-body" data-pf="1" hidden><p>Encontre e selecione "Anbu" e, em "Localização", escolha "Ao Usar o App".</p></div></div><div class="dlg-actions"><button class="dlg-btn" type="button" tabindex="-1" disabled>Cancelar</button><button class="dlg-btn" type="button" tabindex="-1" disabled>Abrir Ajustes</button></div></div></div></div></section>
-<section class="topic" id="etc"><h2>Outros casos</h2><div class="qa"><p class="q">Toquei no aviso, mas a tela de configurações não abriu direito.</p><div class="a"><p>O nome e o local da tela de configurações variam um pouco conforme o fabricante. Abra as Configurações, procure por <b>Anbu</b> e verifique diretamente a seção de permissões.</p></div></div></section></main>
-
-    <aside class="sticky">
-      <div class="chips"><button class="chip" type="button" data-spot="all" aria-pressed="true">Tela inteira</button><button class="chip" type="button" data-spot="battery" aria-pressed="false">Check-in atrasado</button><button class="chip" type="button" data-spot="activity" aria-pressed="false">Sem passos</button><button class="chip" type="button" data-spot="location" aria-pressed="false">Sem localização</button></div>
-      <div class="stage">
-        <div class="device" id="device">
-          <div class="appbar">
-            <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            <span class="brand" data-key="app_name"></span>
-          </div>
-          <div class="screen">
-            <p class="hdr" data-key="subject_home_share_title"></p>
-
-            <div class="spot pad-bottom" data-spot="battery">
-              <div class="warn-row w-batt ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg>
-                <span class="txt" data-key="stability_battery_warning_short"></span>
-                <svg class="chev" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-              </div>
-            </div>
-
-            <div class="hero">
-              <div class="circ c1"></div><div class="circ c2"></div>
-              <div class="top">
-                <span class="kicker">SAFETY SHARE CODE</span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg></span>
-                <span class="cbtn"><svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 1 0-3-3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 1 0 0 6c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65a2.92 2.92 0 1 0 2.92-2.92z"/></svg></span>
-              </div>
-              <div class="code">K7M-4PXR</div>
-            </div>
-
-            <div class="spot pad-top" data-spot="activity">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="gs_activity_permission_denied_warning"></span>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="state">
-              <div class="bar"></div>
-              <div class="in">
-                <span class="badge"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
-                <div><div class="t" data-check-title></div><div class="b" data-check-body></div></div>
-              </div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></span>
-              <div class="txt"><div class="lbl" data-daily-time></div>
-                <div class="dsc" data-key="schedule_row_subtitle"></div></div>
-              <svg class="chev" viewBox="0 0 24 24" style="fill:#00685E"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-tonal">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_report_button"></div>
-                <div class="dsc" data-key="subject_home_report_desc"></div></div>
-            </div>
-            <div class="gap-lg"></div>
-
-            <div class="action a-emg">
-              <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
-              <div class="txt"><div class="lbl" data-key="subject_home_emergency_button"></div>
-                <div class="dsc" data-key="subject_home_emergency_desc"></div></div>
-            </div>
-
-            <div class="spot pad-top" data-spot="location">
-              <div class="warn-row w-perm ring">
-                <svg class="ico" viewBox="0 0 24 24"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/></svg>
-                <span class="txt" data-key="location_permission_warning"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="caption">Para explicar, os três avisos aparecem juntos nesta tela. Na prática eles surgem um de cada vez, apenas quando se aplicam, e somem depois de resolvidos.</p>
-    </aside>
+  <div class="fq-body">
+    <ul class="fq-toc" aria-label="Assuntos"><li><a class="fq-link" href="#late">O check-in do ente querido atrasa ou não chega</a></li><li><a class="fq-link" href="#alerts">Notificações de Atenção, Alerta e Urgente que o cuidador recebe</a></li><li><a class="fq-link" href="#steps">Os passos do ente querido</a></li><li><a class="fq-link" href="#help">Pedido de ajuda e localização do ente querido</a></li><li><a class="fq-link" href="#selfcare">O serviço “Check-in para mim”</a></li><li><a class="fq-link" href="#phone">Conexão entre ente querido e cuidador e troca de celular</a></li><li><a class="fq-link" href="#fee">Preço e exclusão da conta</a></li><li><a class="fq-link" href="#travel">Em viagens ao exterior</a></li></ul>
+    <div>
+      <section class="fq-sec" id="late">
+        <h2>O check-in do ente querido atrasa ou não chega</h2>
+        <details class="fq" id="late-why"><summary>O horário definido já passou, mas o check-in do ente querido não chegou.</summary><div class="fq-a"><p>O celular do ente querido envia o check-in <b>por volta</b> do horário definido. Se ele estiver em economia de energia, pode demorar um pouco mais.</p><p>Se passarem <b>2 horas</b> do horário definido sem check-in, o celular do cuidador recebe uma notificação de <b>Atenção</b>. Nesse caso, o cuidador deve ligar para o ente querido.</p><p>Se o celular do ente querido estiver desligado ou sem internet, ele não consegue enviar o check-in. Quando for ligado e voltar à internet, envia sozinho.</p></div></details>
+        <details class="fq" id="late-tap"><summary>No celular do ente querido apareceu a notificação “💗 Confirme que está tudo bem”.</summary><div class="fq-a"><p>Quer dizer que o check-in de hoje do ente querido ainda não chegou ao cuidador. <b>Se o ente querido tocar uma vez nessa notificação</b>, o celular dele envia o check-in na hora. O mesmo vale para a notificação “💗 Seu check-in ainda não foi enviado”.</p><p>Se o celular do ente querido estava sem internet, conecte-o primeiro e depois toque na notificação.</p></div></details>
+        <details class="fq" id="late-close"><summary>O ente querido precisa deixar o aplicativo Anbu aberto?</summary><div class="fq-a"><p>Não. Mesmo com o aplicativo Anbu fechado, o celular do ente querido envia o check-in sozinho todos os dias. O ente querido não precisa tocar em nenhum botão.</p><p>Nestes dois casos, porém, o celular do ente querido não consegue enviar o check-in sozinho.</p><ul><li><b>Celular Android</b>: o ente querido forçou a parada do aplicativo Anbu nas configurações do celular. O envio volta quando ele abre o aplicativo Anbu de novo.</li><li><b>iPhone</b>: o ente querido desligou as notificações do aplicativo Anbu. O envio volta quando ele liga as notificações de novo.</li></ul></div></details>
+        <details class="fq" id="late-battery"><summary>No celular Android do ente querido aparece “Remova a restrição de bateria”.</summary><div class="fq-a"><p>No celular do ente querido, toque nesse aviso, toque em [Abrir Ajustes] na janela que se abre e mude as configurações como está escrito. Depois disso, o aviso desaparece.</p><p>Assim, o celular do ente querido envia o check-in com mais regularidade mesmo em economia de energia. Os nomes das configurações mudam um pouco de um celular para outro.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/pt-BR/q-battery.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:22.1%;width:87.6%;height:27.3%"></i></span></div></details>
+        <details class="fq" id="late-time"><summary>Como mudo o horário em que o check-in é enviado?</summary><div class="fq-a"><p>Só dá para mudar no <b>celular do ente querido</b>. Nesse celular, abra <b>Ajustes → Ver meu código de segurança</b> e toque em <b>[Ajustar horário e exibição dos passos]</b>. Pode ser qualquer horário antes das 22h.</p><p>Pelo celular do cuidador não é possível mudar o horário do ente querido.</p></div></details>
+      </section>
+      <section class="fq-sec" id="alerts">
+        <h2>Notificações de Atenção, Alerta e Urgente que o cuidador recebe</h2>
+        <details class="fq" id="alert-levels"><summary>Qual é a diferença entre Atenção, Alerta e Urgente?</summary><div class="fq-a"><p>Se o check-in do ente querido não chega, ou chega mas sem registro de atividade, e isso se repete por vários dias, a notificação no celular do cuidador sobe um nível por dia.</p><ul><li>Primeiro dia: <b>Atenção</b></li><li>Segundo dia: <b>Alerta</b></li><li>A partir do terceiro dia: <b>Urgente</b>. O cuidador é avisado todos os dias até que se confirme que o ente querido está bem.</li></ul><p>Se o próprio ente querido tocar em [Preciso de ajuda], o cuidador recebe na hora uma notificação urgente, seja qual for o dia.</p></div></details>
+        <details class="fq" id="alert-inactive"><summary>O check-in do ente querido chegou, mas diz que não há atividade.</summary><div class="fq-a"><p>O celular do ente querido enviou o check-in, mas nesse dia não há registro de que ele tenha andado ou usado o celular. Isso também pode acontecer se ele saiu e deixou o celular em casa. O cuidador deve entrar em contato com o ente querido.</p></div></details>
+        <details class="fq" id="alert-clear"><summary>O ente querido está bem, mas o celular do cuidador continua mostrando Atenção, Alerta ou Urgente. Como tirar?</summary><div class="fq-a"><p>Há três formas de fazer o cartão do ente querido voltar ao normal no celular do cuidador. Basta <b>uma delas</b>.</p><ul><li><b>O ente querido</b> abre uma vez o aplicativo Anbu no próprio celular.</li><li><b>O cuidador</b> liga ou visita o ente querido para ver se está tudo bem e depois toca em <b>[Confirmar segurança]</b> no cartão do ente querido, no celular do cuidador. Se houver mais de um cuidador, os outros também ficam sabendo.</li><li><b>Também dá para deixar como está.</b> Mesmo que apareça Atenção, Alerta ou Urgente, se no dia seguinte o check-in do ente querido chegar normalmente, tudo volta ao normal sozinho.</li></ul><p>É diferente quando o ente querido tocou em [Preciso de ajuda]. Essa notificação urgente não some só porque ele abriu o aplicativo Anbu. Não espere o próximo check-in: o cuidador deve falar com o ente querido imediatamente, confirmar que ele está bem e só depois tocar em [Confirmar segurança].</p></div></details>
+        <details class="fq" id="alert-battery"><summary>Quando chega o aviso de que a bateria do ente querido está fraca?</summary><div class="fq-a"><p>O cuidador é avisado se a bateria estiver abaixo de 20% no momento em que o celular do ente querido envia o check-in.</p><p>Se depois os check-ins pararem, no primeiro dia o cuidador é informado de que o celular do ente querido provavelmente desligou por falta de bateria. Se no dia seguinte ainda não houver check-in, o cuidador recebe uma notificação de <b>Atenção</b>.</p></div></details>
+        <details class="fq" id="alert-dnd"><summary>Sou cuidador e não quero notificações à noite.</summary><div class="fq-a"><p>No celular do cuidador, abra <b>Ajustes → Notificações</b> e ligue <b>[Horário de Não perturbe]</b>. Nesse período o celular do cuidador não toca, e o que chegou pode ser visto na tela [Alertas].</p><p><b>Notificações urgentes tocam mesmo no horário de Não perturbe.</b></p><p>A lista da tela [Alertas] no celular do cuidador é apagada todos os dias à meia-noite.</p></div></details>
+      </section>
+      <section class="fq-sec" id="steps">
+        <h2>Os passos do ente querido</h2>
+        <details class="fq" id="steps-private"><summary>No celular do cuidador aparece “Passos ocultos” no lugar dos passos do ente querido.</summary><div class="fq-a"><p>O ente querido não mostra os passos ao cuidador. No começo, eles ficam ocultos para todos, e o cuidador vê só o nível de atividade, como “Ativa”.</p><p><b>Só o ente querido</b> pode decidir se os passos aparecem. No celular do ente querido, toque em <b>[Ajustar horário e exibição dos passos]</b> e ligue <b>“Mostrar meus passos aos cuidadores”</b>; os passos passam a aparecer no celular do cuidador.</p></div></details>
+        <details class="fq" id="steps-missing"><summary>O ente querido mostra os passos, mas eles não aparecem no celular do cuidador.</summary><div class="fq-a"><p>A permissão de passos pode estar desligada no celular do ente querido. Nesse celular, abra <b>Ajustes → Ver meu código de segurança</b>. Se houver um aviso vermelho abaixo do código de segurança, toque nele e permita o acesso aos passos.</p><p>Mesmo sem essa permissão, o check-in do ente querido chega ao cuidador.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/pt-BR/q-steps.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:39.2%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="steps-less"><summary>A notificação mostra menos passos do que o ente querido realmente deu.</summary><div class="fq-a"><p>A notificação para o cuidador mostra os passos do ente querido desde a meia-noite <b>até o momento em que o celular dele enviou o check-in</b>. Os passos dados depois não entram nessa notificação.</p></div></details>
+        <details class="fq" id="steps-what"><summary>O que o cuidador pode ver sobre o ente querido?</summary><div class="fq-a"><p>O cuidador vê o nível de atividade do ente querido, a bateria do celular dele e quando chegou o último check-in. Se o ente querido mostrar os passos, o cuidador também os vê.</p><p>O cuidador não vê quais aplicativos o ente querido usou, com quem falou nem por onde andou.</p></div></details>
+      </section>
+      <section class="fq-sec" id="help">
+        <h2>Pedido de ajuda e localização do ente querido</h2>
+        <details class="fq" id="help-press"><summary>O que acontece quando o ente querido toca em [Preciso de ajuda]?</summary><div class="fq-a"><p>O celular do ente querido pergunta mais uma vez se é para enviar mesmo. Se ele confirmar, <b>todos os cuidadores</b> em teste grátis ou com assinatura recebem uma notificação urgente com a localização atual do ente querido. Ele também pode escrever uma mensagem curta.</p><p>Se o ente querido também tiver adicionado pessoas a serem avisadas no “Check-in para mim”, ele pode escolher quem recebe: os cuidadores ou essas pessoas. Elas são avisadas por e-mail.</p><p><b>O Anbu não é um serviço de emergência e não chama o socorro automaticamente.</b> Em uma emergência, o ente querido ou o cuidador deve ligar diretamente para o número de emergência local.</p></div></details>
+        <details class="fq" id="help-off"><summary>O botão [Preciso de ajuda] no celular do ente querido não funciona ao tocar.</summary><div class="fq-a"><p>Quer dizer que, neste momento, não há cuidador que possa receber o pedido de ajuda do ente querido. Ou ainda não há cuidador conectado, ou o teste grátis ou a assinatura de todos eles terminou.</p><p>Se o ente querido também usa o “Check-in para mim” e adicionou pessoas a serem avisadas, aparece nesse lugar o botão <b>[Enviar mensagem salva]</b>. Quando ele toca no botão, essas pessoas recebem um e-mail.</p></div></details>
+        <details class="fq" id="help-noloc"><summary>A notificação urgente que o cuidador recebeu não tem o botão [🗺️ Ver localização].</summary><div class="fq-a"><p>Se a permissão de localização do aplicativo Anbu estiver desligada no celular do ente querido, o cuidador recebe só a notificação urgente, sem a localização.</p><p>No celular do ente querido, veja abaixo do botão [Preciso de ajuda]. Se houver um aviso vermelho, toque nele e permita o acesso à localização.</p><span class="fq-shot" style="aspect-ratio:393/168"><img src="/media/guide/pt-BR/q-location.webp" width="786" height="336" alt="" loading="lazy"><i style="left:6.2%;top:64.0%;width:87.6%;height:33.7%"></i></span></div></details>
+        <details class="fq" id="help-share"><summary>Sou o ente querido. Não é urgente, mas quero mostrar ao meu cuidador onde estou agora.</summary><div class="fq-a"><p>Quando o check-in do ente querido chega ao cuidador, aparece no <b>celular do ente querido</b> a notificação “✅ Check-in enviado”. Se ele <b>tocar e segurar ou expandir</b> a notificação, aparece o botão <b>[📍 Enviar localização]</b>. Ao tocar nele, a localização atual do ente querido é enviada uma vez ao cuidador.</p></div></details>
+        <details class="fq" id="help-always"><summary>O Anbu acompanha a localização do ente querido no resto do tempo?</summary><div class="fq-a"><p>Não. O Anbu verifica a localização do ente querido uma única vez, e só quando ele pede ajuda ou envia a própria localização.</p><p>A localização enviada é apagada do servidor depois da meia-noite. Mas, se o cuidador tocar em [Salvar esta localização] no mapa, a última localização do ente querido fica no celular desse cuidador.</p><p>Se o ente querido também usa o “Check-in para mim”, a última localização que ele enviou fica criptografada no servidor por 30 dias, para entrar no e-mail às pessoas a serem avisadas. Enquanto não houver notícias do ente querido, ela é mantida além dos 30 dias, até esse e-mail ser enviado.</p></div></details>
+      </section>
+      <section class="fq-sec" id="selfcare">
+        <h2>O serviço “Check-in para mim”</h2>
+        <p class="fq-sec-p">Aqui, <b>você</b> é a pessoa que usa o serviço. <b>As pessoas a serem avisadas</b> são as que você escolheu antes para receber um e-mail se não houver notícias suas.</p>
+        <p class="fq-sec-p fq-since">Disponível a partir da versão <b>2.0.0</b> do aplicativo.</p>
+        <details class="fq" id="care-diff"><summary>Qual é a diferença em relação a se conectar com um cuidador?</summary><div class="fq-a"><p>Se você se conecta com um cuidador, ele recebe o seu check-in <b>todos os dias</b>. O cuidador também precisa instalar o aplicativo Anbu.</p><p>O “Check-in para mim” não avisa ninguém em dias normais. As pessoas a serem avisadas recebem um e-mail <b>só se chegar o dia que você escolheu e não houver notícias suas</b>. Você pode usar os dois juntos.</p></div></details>
+        <details class="fq" id="care-contact"><summary>As pessoas a serem avisadas também precisam instalar o Anbu?</summary><div class="fq-a"><p>Não. Basta um endereço de e-mail. Nada é enviado quando você as adiciona.</p><p>Se alguém receber o e-mail e não quiser mais, pode informar isso no final do próprio e-mail. O seu aplicativo Anbu mostra isso a você; nesse caso, escolha outra pessoa.</p></div></details>
+        <details class="fq" id="care-false"><summary>Tenho medo de que um e-mail seja enviado às pessoas a serem avisadas mesmo eu estando bem.</summary><div class="fq-a"><p>Antes de escrever para as pessoas a serem avisadas, o Anbu pergunta <b>primeiro a você</b>: todos os dias com uma notificação no seu celular e também por e-mail. Se você usar o celular como sempre ou tocar em [Estou bem] na notificação, nenhum e-mail é enviado e a contagem dos dias começa de novo.</p><p>Se uma viagem ou internação impedir você de usar o celular, escolha antes <b>[Pausar]</b>. No seu celular, fica na tela <b>Conexões</b>, no botão de editar do seu próprio cartão.</p></div></details>
+        <details class="fq" id="care-mail"><summary>Quero conferir se o e-mail para as pessoas a serem avisadas funciona.</summary><div class="fq-a"><p>No seu celular, na tela <b>Conexões</b>, toque no botão de editar do seu próprio cartão e depois em <b>[Enviar um e-mail de teste para mim]</b>. O mesmo e-mail que essas pessoas receberiam chega ao <b>seu próprio e-mail</b>. Para elas, nada é enviado.</p><p>Se não aparecer na caixa de entrada, veja também a pasta de spam.</p></div></details>
+        <details class="fq" id="care-emergency"><summary>Ajuda se eu tiver uma emergência repentina?</summary><div class="fq-a"><p>Não. O “Check-in para mim” avisa as pessoas escolhidas quando não há notícias suas por vários dias, por isso não serve para emergências. Não é um serviço de emergência e não chama o socorro automaticamente. Em uma emergência, ligue diretamente para o número de emergência local.</p></div></details>
+      </section>
+      <section class="fq-sec" id="phone">
+        <h2>Conexão entre ente querido e cuidador e troca de celular</h2>
+        <details class="fq" id="phone-code"><summary>Digitei o código de segurança do ente querido no celular do cuidador, mas não conecta.</summary><div class="fq-a"><p>O cuidador deve verificar o seguinte.</p><ul><li>Se o ente querido apagou o código de segurança e criou outro, o cuidador precisa digitar o <b>código novo</b>.</li><li>Um código que o cuidador criou no próprio celular não funciona.</li><li>Um cuidador pode conectar até <b>5</b> entes queridos. Se ele usa o “Check-in para mim”, conta como um deles.</li></ul></div></details>
+        <details class="fq" id="phone-re"><summary>Se eu apagar o Anbu e instalar de novo, preciso recomeçar do zero?</summary><div class="fq-a"><p>Não. Se instalar de novo no mesmo celular, tudo volta a ser como antes.</p><ul><li><b>Celular do ente querido</b>: voltam o código de segurança e a conexão com os cuidadores.</li><li><b>Celular do cuidador</b>: voltam os entes queridos conectados e a assinatura. Mas o cuidador precisa digitar de novo os nomes e telefones deles na tela <b>Conexões</b>.</li></ul></div></details>
+        <details class="fq" id="phone-new"><summary>Troquei de celular.</summary><div class="fq-a"><ul><li><b>Se foi o ente querido</b>: ele cria um novo código de segurança no celular novo, e o cuidador digita esse código no próprio celular. Depois, o cuidador deve desfazer a conexão antiga na tela <b>Conexões</b>. Senão, continua recebendo notificações de que o check-in do ente querido não chegou.</li><li><b>Se foi o cuidador</b>: ele digita de novo o código de segurança do ente querido no celular novo. A assinatura continua se ele tocar ali em [Restaurar compra] com a mesma conta da loja de antes. Não é possível passar uma assinatura entre Android e iPhone.</li><li><b>Se foi alguém que usa o “Check-in para mim”</b>: pare primeiro o serviço no celular antigo e depois configure de novo no celular novo. Se ele continuar ativo no antigo, as pessoas a serem avisadas podem receber um e-mail.</li></ul></div></details>
+        <details class="fq" id="phone-unlink"><summary>Quero encerrar a conexão entre o ente querido e o cuidador.</summary><div class="fq-a"><ul><li><b>Se for o cuidador</b>: no celular do cuidador, abra a tela <b>Conexões</b> e desconecte só esse ente querido.</li><li><b>Se for o ente querido</b>: no celular do ente querido, abra <b>Ajustes → Ver meu código de segurança</b> e toque em [Excluir código de segurança]. A conexão com todos os cuidadores é encerrada, e eles são avisados.</li></ul></div></details>
+      </section>
+      <section class="fq-sec" id="fee">
+        <h2>Preço e exclusão da conta</h2>
+        <details class="fq" id="fee-how"><summary>Quem paga?</summary><div class="fq-a"><ul><li><b>Ente querido</b>: grátis. Enviar check-ins a um cuidador não custa nada.</li><li><b>Cuidadores</b> e <b>quem usa o “Check-in para mim”</b>: 3 meses grátis e depois US$ 9,99 por ano. Quem usa os dois precisa de uma só assinatura. O preço exato aparece na loja.</li></ul><p>Quando o teste grátis termina, <b>nada é cobrado automaticamente.</b> Quem quiser continuar precisa assinar no aplicativo Anbu.</p></div></details>
+        <details class="fq" id="fee-end"><summary>O que acontece quando o teste grátis ou a assinatura do cuidador termina?</summary><div class="fq-a"><p>O celular desse cuidador deixa de receber notificações sobre os check-ins do ente querido. <b>Mesmo que o ente querido toque em [Preciso de ajuda], esse cuidador não é avisado.</b> Se ele também usava o “Check-in para mim”, esse serviço também para. Tudo volta quando ele assina de novo.</p><p>O celular do ente querido continua enviando check-ins todos os dias, independentemente da assinatura do cuidador.</p></div></details>
+        <details class="fq" id="fee-stop"><summary>Quero cancelar a assinatura ou excluir minha conta.</summary><div class="fq-a"><p><b>Cancelar a assinatura</b>: quem assinou toca em <b>Ajustes → Gerenciar assinatura</b> no próprio celular, e a loja se abre. O cancelamento é feito na loja. Apagar o aplicativo ou a conta <b>não cancela a assinatura</b>, então cancele-a primeiro.</p><p><b>Excluir a conta</b>: isso é feito no próprio celular, na tela <b>Ajustes</b>. A conta e todos os dados dessa pessoa são apagados, e um novo cadastro não dá direito a outro teste grátis.</p></div></details>
+        <details class="fq" id="fee-info"><summary>É preciso informar nome ou telefone no Anbu?</summary><div class="fq-a"><p>Não. Nem o ente querido nem o cuidador fazem cadastro; eles se conectam só com o código de segurança.</p><p>O nome que o cuidador dá ao ente querido também é guardado no servidor, para aparecer nas notificações. O telefone do ente querido informado pelo cuidador não é enviado ao servidor; fica só no celular do cuidador.</p><p>Quem usa o “Check-in para mim” informa um e-mail, um apelido e uma mensagem para as pessoas a serem avisadas. Isso é guardado no servidor com criptografia.</p></div></details>
+      </section>
+      <section class="fq-sec" id="travel">
+        <h2>Em viagens ao exterior</h2>
+        <details class="fq" id="travel-arrive"><summary>O que o ente querido deve fazer no exterior?</summary><div class="fq-a"><p>Ao chegar, o ente querido deve <b>abrir uma vez o aplicativo Anbu no próprio celular.</b> Assim, o check-in segue o horário local. Ao voltar para casa, deve abrir mais uma vez do mesmo jeito.</p><p>Se ele não abrir, nos primeiros um ou dois dias o check-in ainda é esperado no horário do país de origem. Por isso, o cuidador pode receber uma notificação de <b>Atenção</b> mesmo com o ente querido bem. Tudo volta ao normal sozinho quando o celular do ente querido envia o primeiro check-in no horário local.</p></div></details>
+        <details class="fq" id="travel-time"><summary>O ente querido precisa definir o horário de novo na viagem?</summary><div class="fq-a"><p>Não. Se o check-in está definido para as 18h, o celular do ente querido também envia no destino por volta das 18h, no horário local.</p></div></details>
+        <details class="fq" id="travel-dnd"><summary>O que o cuidador deve fazer no exterior?</summary><div class="fq-a"><p>Se tiver definido um horário de Não perturbe, ao chegar o cuidador deve <b>abrir uma vez o aplicativo Anbu no próprio celular.</b> Assim, esse horário segue o horário local. Se não abrir, o celular dele pode tocar no meio da noite.</p></div></details>
+      </section>
+      <div class="fq-end"><p>Não encontrou a resposta?</p><p>Veja o <a href="/pt-BR/guide.html">guia de uso</a> ou <a href="/pt-BR/#contactForm">fale com a gente</a>.</p></div>
+    </div>
   </div>
-
-  <!-- 해외여행 — 안전 홈 화면과 무관한 주제라 2단 그리드(.cols) 밖에 둔다.
-       안에 두면 넓은 화면에서는 sticky 목업이 옆에 붙고, 좁은 화면에서는 목업이
-       이 섹션 뒤에 와서 "화면 어딘가에 여행 설정이 있다"로 읽힌다. PRD-FAQ §2 -->
-  <section class="topic travel" id="travel"><h2>Quando você viaja para o exterior</h2><div class="qa"><p class="q">Depois que cheguei ao exterior, minha família recebeu um alerta de “Atenção”.</p><div class="a"><p>O check-in é enviado de acordo com o <strong>horário local</strong> mostrado no seu celular. Mas, no primeiro ou nos dois primeiros dias depois de chegar a outro país, o novo horário ainda não foi repassado, então o check-in continua sendo esperado no horário do país de onde você saiu. Por causa do fuso horário, <strong>parece que o check-in não chegou</strong>: sua família pode receber um alerta, e o seu próprio celular pode mostrar um lembrete de madrugada.</p><p>Você está bem; só o horário está desencontrado. Assim que o primeiro check-in é enviado no horário local, tudo volta ao normal sozinho.</p></div></div><div class="qa"><p class="q">Posso evitar isso antes?</p><div class="a"><p>Ao chegar, <strong>abra o app Anbu uma vez.</strong> No momento em que você abre, o novo horário é repassado e, daí em diante, o check-in segue o horário local. Abra também uma vez quando voltar.</p><p>Se você configurou o horário de “Não perturbe”, abra o app uma vez também ao chegar. Assim, o período em que você escolheu não receber alertas (por exemplo, das 22:00 às 7:00) se ajusta ao horário local. Se não abrir, continua valendo o horário do país de partida, e os alertas podem tocar de madrugada ou ficar em silêncio durante o dia.</p></div></div><div class="qa"><p class="q">Preciso mudar o horário do check-in durante a viagem?</p><div class="a"><p>Não. O horário definido vale <strong>para o lugar onde você está agora</strong>. Se você definiu 18:00, durante a viagem o check-in também é enviado por volta das 18:00 no horário local.</p></div></div></section>
-</div>
-
+</main>
 <footer><div class="wrap">
   <a href="/pt-BR/">Início</a>
+  <a href="/pt-BR/guide.html">Guia de uso</a>
   <a href="/pt-BR/privacy-policy.html">Política de Privacidade</a>
   <a href="/pt-BR/terms-of-service.html">Termos de Serviço</a>
   <span class="copy">© 2026 Averic Lab. All rights reserved.</span>
 </div></footer>
-
-<!-- 모바일 문맥 바 — [화면에서 어디에 있는지 보기]로 목업까지 내려간 뒤에만
-     뜬다. 좁은 화면에서 목업은 문서 3,274px 지점이라(390×844 실측) 손으로
-     되돌아오기 어렵고, 어느 질문 때문에 내려왔는지도 잊는다.
-     스타일은 base.css 공용(사용설명과 같은 바). -->
-<div class="ctxbar" id="ctxbar" hidden>
-  <button class="ctxmain" type="button" id="ctx-back">
-    <svg class="ctxgo" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
-    <span class="ctxtitle" id="ctx-title"></span>
-    <span class="ctxback">Voltar à resposta</span>
-  </button>
-</div>
-
 <script>
 // ----- 언어 드롭다운 -----
 // 홈은 site.js 가 하지만 이 페이지들은 site.js 를 불러오지 않는다(인라인 전용).
@@ -546,160 +380,16 @@ footer .copy{margin-left:auto}
     });
   });
 })();
-
-// 앱 번역 파일에서 추출한 실제 문구 (extract_strings.py)
-var S = {"stability_battery_warning_short": "Remova a restrição de bateria", "gs_activity_permission_denied_warning": "A permissão para contar passos está desativada. Toque aqui para permitir.", "location_permission_warning": "Sua localização não será enviada no pedido de ajuda. Toque para permitir.", "permission_hibernation_title": "Desative a remoção automática de permissões", "permission_hibernation_highlight": "remoção automática de permissões", "permission_hibernation_message": "O Android remove automaticamente as permissões de aplicativos que você não usa há muito tempo. O Anbu geralmente funciona sem ser aberto, então esse recurso pode fazer com que as permissões desapareçam após algum tempo e o sinal de bem-estar pare de ser enviado.\n\nToque em [Abrir configurações] abaixo — a tela do interruptor correspondente aparecerá diretamente. Desative o interruptor.\n\n※ O texto exato pode variar conforme o fabricante do dispositivo.", "permission_hibernation_go_to_settings": "Abrir Ajustes", "common_later": "Depois", "app_name": "Anbu", "subject_home_share_title": "Compartilhe seu código de segurança", "subject_home_check_title_last": "Último check-in", "subject_home_check_body_reported": "Enviado às @time", "heartbeat_schedule_change": "Mudar horário", "heartbeat_daily_time": "Todo dia às @time", "schedule_row_subtitle": "Horário · Mostrar passos", "subject_home_report_button": "Avisar agora que estou bem", "subject_home_report_desc": "Diga aos seus cuidadores que está tudo bem", "subject_home_emergency_button": "Preciso de ajuda", "subject_home_emergency_desc": "Avisa seus cuidadores de uma emergência", "saved_location_save_button": "Salvar esta localização", "notifications_level_caution": "Atenção", "noti_caution_missing_body": "O check-in previsto para hoje ainda não chegou. Recomendamos verificar diretamente.", "notifications_view_location": "🗺️ Ver localização", "stability_battery_dialog_title": "Remover a restrição de bateria", "stability_battery_dialog_message": "Quando o celular entra em economia de energia, o check-in pode chegar atrasado aos cuidadores ou nem chegar.\n\nToque em [Abrir Ajustes] abaixo e deixe \"Bateria\" como \"Sem restrições\". Assim, o check-in chega todo dia de forma mais confiável, perto do horário marcado.\n\n※ Os nomes podem variar um pouco conforme o fabricante do celular.", "gs_activity_permission_settings_title": "Permissão necessária", "gs_activity_permission_settings_body": "Permita \"Atividade física\" (Movimento e Atividade Física) nos ajustes do app.", "gs_activity_permission_settings_go": "Abrir Ajustes", "location_permission_settings_title": "Permissão de localização necessária", "location_permission_settings_body_android": "Vá em \"Permissões\" → \"Local\" e escolha \"Permitir somente ao usar o app\".", "location_permission_settings_body_ios": "Encontre e selecione \"Anbu\" e, em \"Localização\", escolha \"Ao Usar o App\".", "common_cancel": "Cancelar", "settings_title": "Ajustes", "gs_enable_button": "Criar meu código de segurança", "gs_enable_button_desc": "Sua família também pode receber o seu check-in", "settings_subscription_service": "Assinatura e serviços", "settings_current_membership": "Plano atual", "settings_free_trial": "Teste grátis", "subscription_subscribe": "Assinar", "subscription_restore": "Restaurar compra", "settings_notification": "Notificações", "settings_terms_section": "Termos", "settings_privacy_policy": "Política de Privacidade", "settings_terms": "Termos de Uso", "gs_enable_dialog_title": "Criar meu código de segurança", "gs_enable_dialog_body": "Um código de segurança será criado. Passe o seu \"código de segurança\" para os outros cuidadores.", "gs_enable_confirm": "Criar", "gs_enable_dialog_ios_warning_title": "⚠ Como o seu sinal de bem-estar é enviado", "gs_enable_dialog_ios_warning_body": "Uma \"notificação push de bem-estar\" aparece todos os dias no horário programado. Você deve tocar na notificação ou abrir o aplicativo por conta própria nesse horário para que seu sinal de bem-estar seja enviado. Se não abrir o aplicativo, seus guardiões podem receber um alerta de verificação perdida.", "gs_enable_dialog_ios_confirm": "Entendi, ativar", "subject_home_code_copied": "Código copiado", "add_subject_title": "Adicionar ente querido", "add_subject_button": "Adicionar ente querido", "add_subject_guide_title": "Digite o código único e um apelido da pessoa que você quer conectar.", "add_subject_guide_subtitle": "Depois de conectar, você vê todo dia o check-in e a atividade dessa pessoa.", "add_subject_code_label": "Código único (7 caracteres)", "add_subject_code_info": "O código único aparece no app do seu ente querido.", "add_subject_alias_label": "Apelido", "add_subject_alias_hint": "Ex.: Mãe, Pai", "add_subject_phone_label": "Telefone (opcional)", "add_subject_phone_hint": "11961234567", "add_subject_phone_info": "Se você informar o número, o botão de ligar disca direto para ele. Se deixar em branco, você escolhe o contato na sua lista.", "add_subject_connect": "Conectar", "guardian_today_summary": "Resumo de hoje", "guardian_checking_subjects": "Pessoas que você\nacompanha agora: @count", "guardian_subject_list": "Entes queridos", "guardian_status_normal": "Tudo bem", "guardian_status_caution": "Atenção", "guardian_status_confirmed": "✅ Tudo bem", "guardian_safety_needed": "Confira se está tudo bem", "guardian_call_now": "Ligar agora", "guardian_confirm_safety": "Confirmar segurança", "guardian_last_check_hours": "Último check-in: há @hours h", "guardian_activity_prefix": "Atividade", "guardian_activity_active": "Ativa", "guardian_steps_private": "Passos ocultos", "share_steps_title": "Mostrar meus passos aos cuidadores", "guardian_chart_y_axis_steps": "Passos", "guardian_chart_x_axis_last_7_days": "Últimos 7 dias", "subject_home_emergency_confirm_title": "Pedido de ajuda urgente", "subject_home_emergency_confirm_body": "Um alerta de emergência será enviado a todos os seus cuidadores,\njunto com sua localização atual.\nQuer mesmo pedir ajuda?", "subject_home_emergency_confirm_send": "Enviar pedido de ajuda", "emergency_message_hint": "Adicionar uma mensagem (opcional)", "noti_emergency_body": "Seu ente querido pediu ajuda. Verifique imediatamente.", "emergency_map_title": "Local da emergência", "emergency_map_subject_label": "Ente querido", "emergency_map_accuracy_label": "Precisão", "emergency_map_open_external": "Abrir em um app de mapas", "notifications_title": "Notificações", "notifications_level_health": "Normal", "notifications_level_info": "Info", "notifications_level_warning": "Alerta", "notifications_level_urgent": "Urgente", "noti_auto_report_body": "O check-in do seu ente querido chegou normalmente.", "noti_warning_body": "O check-in não chega há vários dias seguidos. É preciso verificar diretamente.", "noti_urgent_body": "Sem check-in há @days dias. Verifique imediatamente.", "noti_steps_body": "Seu ente querido caminhou @steps passos hoje.", "connection_title": "Conexões", "connection_connected_subjects": "Entes queridos conectados", "connection_managed_count_value": "@current / @max", "connection_heartbeat_schedule": "Todo dia às @time", "nav_home": "Início", "nav_connection": "Conexões", "nav_notification": "Alertas", "nav_settings": "Ajustes"};
-
-document.querySelectorAll('[data-key]').forEach(function(el){
-  el.textContent = S[el.dataset.key] || '';
-});
-document.querySelector('[data-check-title]').textContent =
-  S.subject_home_check_title_last + ' : 2026-08-05';
-document.querySelector('[data-check-body]').textContent =
-  S.subject_home_check_body_reported.replace('@time','18:00');
-document.querySelector('[data-daily-time]').textContent =
-  S.heartbeat_daily_time.replace('@time','18:00');
-
-// 스포트라이트
-var device = document.getElementById('device');
-var chips = document.querySelectorAll('.chip');
-
-function show(spot){
-  device.classList.toggle('dimmed', spot !== 'all');
-  document.querySelectorAll('.spot').forEach(function(el){
-    el.classList.toggle('on', el.dataset.spot === spot);
-  });
-  chips.forEach(function(c){
-    c.setAttribute('aria-pressed', String(c.dataset.spot === spot));
-  });
-}
-
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-function scrollBehavior(){ return reduceMotion.matches ? 'auto' : 'smooth'; }
-
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    // 칩으로 위치를 바꾸면 펼쳐 둔 다이얼로그는 접는다 — 상태가 어긋나지 않도록
-    collapseAll(null);
-    setCtxTopic(null);   // 다른 주제로 옮겼으니 돌아갈 자리도 지운다
-    show(c.dataset.spot);
-
-    // 칩을 고르면 해당 FAQ 본문으로 함께 이동한다. 넓은 화면에서는 목업이
-    // sticky로 남아 밝아진 부분을 계속 보면서 설명을 읽을 수 있다.
-    // 좁은 화면에서는 칩이 목업 바로 위에 있어, 위로 스크롤하면 방금 밝힌
-    // 화면이 시야에서 사라지므로 이동하지 않는다.
-    if (window.matchMedia('(max-width:920px)').matches) return;
-    var target = c.dataset.spot === 'all'
-      ? document.querySelector('main')
-      : document.querySelector('.topic[data-spot="' + c.dataset.spot + '"]');
-    if (target) target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-  });
-});
-// 버튼 하나가 두 가지를 한다: 오른쪽 목업에서 위치를 밝히고,
-// 그 경고를 탭했을 때 뜨는 다이얼로그를 섹션 아래에 펼친다.
-function collapseAll(except){
-  document.querySelectorAll('.show-me').forEach(function(b){
-    if (b === except) return;
-    b.setAttribute('aria-expanded','false');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = true;
-  });
-}
-
-// 좁은 화면에서 목업으로 데려간다. 되돌아오는 길은 문맥 바가 맡는다.
-function goToStage(b){
-  document.querySelector('.stage')
-    .scrollIntoView({behavior: scrollBehavior(), block: 'center'});
-  setCtxTopic(b.closest('.topic'));   // 돌아올 자리를 기억해 둔다
-}
-
-// ⚠️ **이 버튼은 접기가 되지 않는다.** 라벨은 언제나 "화면에서 어디에 있는지
-// 보기"이고, 이미 펼쳐진 상태에서 다시 눌러도 접지 않고 위치를 다시 알린다
-// (좁은 화면에서는 목업으로 다시 스크롤). 접기를 없앤 이유:
-//   · 좁은 화면 — 문맥 바로 설명에 돌아온 뒤 "그 화면 다시 보고 싶다"가 가장
-//     흔한 다음 행동인데, [접기] → [보기] 두 번을 눌러야 했다.
-//   · 넓은 화면 — 목업이 sticky로 옆에 붙어 있어 접을 이유가 없다. 전체 화면으로
-//     되돌리는 것은 상단 [전체 화면] 칩이 이미 한다.
-// 펼쳐진 상태는 라벨이 아니라 **버튼이 teal로 채워지는 것**으로 드러난다
-// (`.show-me[aria-expanded="true"]`). 펼침 해제는 다른 주제를 열 때 collapseAll이 한다.
-document.querySelectorAll('.show-me').forEach(function(b){
-  b.addEventListener('click', function(){
-    var narrow = window.matchMedia('(max-width:920px)').matches;
-
-    if (b.getAttribute('aria-expanded') === 'true') {
-      show(b.dataset.show);
-      if (narrow) goToStage(b);
-      return;
-    }
-
-    collapseAll(b);
-    b.setAttribute('aria-expanded', 'true');
-    var d = b.closest('.topic').querySelector('.dlg-demo');
-    if (d) d.hidden = false;
-    show(b.dataset.show);
-    if (narrow) goToStage(b);
-    else setCtxTopic(null);
-  });
-});
-
-// ── 모바일 문맥 바 ─────────────────────────────────────────────────
-// 좁은 화면에서 목업은 문서 3,274px 지점이다(390×844 실측). [어디에 있는지
-// 보기]가 거기까지 데려다주지만 돌아올 방법이 없었고, 내려간 뒤에는 어느 질문
-// 때문에 왔는지도 잊는다. 목업을 보는 동안만 "질문 제목 + 돌아가기"를 띄운다.
-// 목업 자체는 클릭 대상으로 만들지 않는다(§6 "목업은 조작 불가").
-var ctxBar = document.getElementById('ctxbar');
-var ctxNarrow = window.matchMedia('(max-width:920px)');
-var ctxTopic = null, ctxStageVisible = false;
-
-function updateCtxBar(){
-  var on = !!ctxTopic && ctxStageVisible && ctxNarrow.matches;
-  if (ctxBar.hidden !== !on) {
-    ctxBar.hidden = !on;
-    document.body.classList.toggle('has-ctxbar', on);
+</script>
+<script>
+// 주소에 질문 이름이 있으면(예: faq.html#alert-clear) 그 답을 열어 보여 준다
+(function () {
+  function open() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
   }
-}
-
-function setCtxTopic(topic){
-  ctxTopic = topic || null;
-  if (ctxTopic) {
-    var h = ctxTopic.querySelector('h2');
-    document.getElementById('ctx-title').textContent = h ? h.textContent : '';
-  }
-  updateCtxBar();
-}
-
-document.getElementById('ctx-back').addEventListener('click', function(){
-  if (!ctxTopic) return;
-  var target = ctxTopic;
-  setCtxTopic(null);          // 먼저 감춰야 도착 지점을 바가 가리지 않는다
-  target.scrollIntoView({behavior: scrollBehavior(), block: 'start'});
-});
-
-if ('IntersectionObserver' in window) {
-  new IntersectionObserver(function(entries){
-    ctxStageVisible = entries[0].isIntersecting;
-    updateCtxBar();
-  }, {threshold: 0.12}).observe(document.querySelector('.stage'));
-}
-if (ctxNarrow.addEventListener) ctxNarrow.addEventListener('change', updateCtxBar);
-else if (ctxNarrow.addListener) ctxNarrow.addListener(updateCtxBar);
-
-// 플랫폼별 본문 전환 (위치 다이얼로그 전용)
-document.querySelectorAll('.pf-tabs').forEach(function(tabs){
-  var demo = tabs.closest('.dlg-demo');
-  tabs.addEventListener('click', function(e){
-    var t = e.target.closest('.pf-tab');
-    if (!t) return;
-    tabs.querySelectorAll('.pf-tab').forEach(function(x){
-      x.setAttribute('aria-pressed', String(x === t));
-    });
-    demo.querySelectorAll('.pf-body').forEach(function(b){
-      b.hidden = b.dataset.pf !== t.dataset.pf;
-    });
-  });
-});
-
-show('all');
+  addEventListener('hashchange', open); open();
+})();
 </script>
 </body>
 </html>
