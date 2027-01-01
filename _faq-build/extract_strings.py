@@ -207,7 +207,10 @@ _ESCAPES = {"n": "\n", "t": "\t", "'": "'", '"': '"', "\\": "\\"}
 def unescape(s):
     out, i = [], 0
     while i < len(s):
-        if s[i] == "\\" and i + 1 < len(s):
+        if re.match(r"\\u[0-9a-fA-F]{4}", s[i:i + 6]):  # 줄이 바뀌지 않는 빈칸(\\u00a0) 같은 표기
+            out.append(chr(int(s[i + 2:i + 6], 16)))
+            i += 6
+        elif s[i] == "\\" and i + 1 < len(s):
             out.append(_ESCAPES.get(s[i + 1], s[i + 1]))
             i += 2
         else:

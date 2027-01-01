@@ -35,6 +35,8 @@ Search Console 「적절한 표준 태그가 포함된 대체 페이지 12건」
 
 ## 사이트 구조
 
+> ⚠️ **홈은 2027-01-02에 새 디자인으로 바뀌었다.** 홈의 구조·빌드·함정은 `_home-build/README.md`가 권위다. 이 문서에서 옛 홈의 섹션(해질녘, 히어로 폰 목업, 지킨 여섯 가지, 최대 5명 등)을 설명하는 절은 `i18n/template.html`에 남아 있는 마크업의 기록이며 지금 홈에는 적용되지 않는다. SEO·언어 분기·FAQ·비공개 테스트 절은 그대로 유효하다.
+
 - `index.html` — 루트 스플래시(언어 자동 분기), `style.css`, `site.js`
   - ⚠️ 홈 20개 페이지는 `style.css?v=해시`·`site.js?v=해시`로 불러온다(`i18n/build.py`의 `asset_ver()`). GitHub Pages가 `max-age=600`이라 주소가 같으면 휴대폰이 새로고침해도 옛 CSS를 쓴다. **CSS·JS를 고치면 `python3 i18n/build.py`를 다시 돌려야** 해시가 바뀌어 즉시 반영된다.
 - `og-image-2.png` — 공유 미리보기(1200×630). 20개 언어가 이 한 장을 공유하므로 **번역할 글자가 없다**(안부 · Anbu / Android · iPhone · 지구본 20 / 도메인). 소스는 `_seo/og-image.html`, `python3 _seo/gen_og_image.py [파일명]`로 렌더. ⚠️ **바꿀 때는 파일명을 올리고**(`og-image-3.png` …) `i18n/build.py`의 `OG_IMAGE`를 고쳐 `i18n/build.py`·`_faq-build/build_faq.py`·`build_guide.py`를 다시 돌린다 — 카카오·메타가 이미지 주소 단위로 캐시한다. 옛 `og-image.png`는 이미 공유된 링크의 캐시용으로 남겨 둔다. og 태그는 `i18n/build.py`의 `og_tags()` 한 곳에서 만들고, 루트 `index.html`은 한국어 `og_*`로 자동 패치된다

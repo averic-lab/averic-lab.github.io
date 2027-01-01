@@ -1,0 +1,2 @@
+// 면 요리 상 굽기 → OUT 폴더의 table.webp(식탁) · tray.webp(상). 쓰는 법 → README.md
+import fs from 'fs'; export default async p => { await p.goto('file://' + new URL('meal.html', import.meta.url).pathname + '?w=1240&n=300'); if (await p.evaluate(() => self.ER)) return await p.evaluate(() => ER); const o = await p.evaluate(() => layers()), r = []; for (const k in o) { const b = Buffer.from(o[k].split(',')[1], 'base64'); fs.writeFileSync(`${process.env.OUT}/${k}.webp`, b); r.push(k + ' ' + (b.length >> 10) + 'KB') } return r.join(' · ') }

@@ -592,6 +592,9 @@ def patch_root_og(ko):
 
 
 def main():
+    # 홈은 2027-01-02 새 디자인부터 _home-build/ 가 만든다(틀·문장·글꼴·3D). 여기서는 언어 목록·메타·영상 주소를 넘긴다
+    sys.path.insert(0, os.path.join(ROOT, "_home-build"))
+    import home
     with open(os.path.join(I18N, "template.html"), encoding="utf-8") as f:
         template = f.read()
     with open(os.path.join(I18N, "shorts-template.html"), encoding="utf-8") as f:
@@ -607,14 +610,14 @@ def main():
         app_all = json.load(f)
 
     problems = []
-    for code in GENERATED:
+    for code in (sys.argv[1:] or GENERATED):
         t = translations.get(code)
         if not t:
             problems.append(f"{code}: missing translations")
             continue
         merged = dict(en)
         merged.update({k: v for k, v in t.items() if v})  # en fallback for blanks
-        page = build_page(code, merged, template, app_all)
+        page = home.render(code, merged, sys.modules[__name__])
         leftovers = re.findall(r"\{\{[A-Za-z0-9_]+\}\}", page)
         if leftovers:
             problems.append(f"{code}: unresolved tokens {set(leftovers)}")
