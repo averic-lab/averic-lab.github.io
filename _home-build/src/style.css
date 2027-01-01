@@ -162,3 +162,5 @@ html:not(:lang(ko)) .sw button{hyphens:auto}html:not(:lang(ko)) .row{grid-templa
 @media(max-width:820px) and (orientation:portrait){html:not(:lang(ko)) .ad dd{line-height:1.36;padding-bottom:5px;margin-bottom:6px}html:not(:lang(ko)) .ad .lead{line-height:1.4}html:not(:lang(ko)) .ad .lead+dl{margin-top:8px}}
 .ask{scroll-margin-top:0}
 @media(max-width:820px) and (max-height:700px) and (orientation:portrait){html:not(:lang(ko)) .gc{font-size:13.5px;line-height:1.36;padding:9px 13px}html:not(:lang(ko)) .gc div{margin-top:6px;gap:6px}html:not(:lang(ko)) .gc button{min-height:40px;padding:0 12px;font-size:13.5px}}
+/* 글이 긴 언어는 어두운 장면의 글이 밝은 하늘·벽까지 내려온다 — 글자 뒤에만 그늘을 깔아 읽히게 한다(자리는 그대로) */
+html:not(:lang(ko)) .t.lt>:is(p,small){text-shadow:0 0 2px #241019b3,0 1px 5px #241019b3,0 0 16px #241019cc}
