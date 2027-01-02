@@ -166,3 +166,9 @@ html:not(:lang(ko)) .sw button{hyphens:auto}html:not(:lang(ko)) .row{grid-templa
 html:not(:lang(ko)) .t.lt>:is(p,small){text-shadow:0 0 2px #241019b3,0 1px 5px #241019b3,0 0 16px #241019cc}
 /* 글 속에서 꼭 눈에 띄어야 하는 말 */
 .t p em{font-style:normal;font-weight:800;color:#ffd166;text-shadow:0 0 2px #241019cc,0 1px 6px #241019cc}
+/* 주의·경고·긴급: 등급 이름과 조건 세 줄. 색은 놀이 장면의 폰 화면(room.js)과 같다 */
+.lvs{display:grid;grid-template-columns:auto 1fr;gap:16px 16px;align-items:start;background:#fffdf8;color:#1f1a18;border-radius:22px;padding:20px 22px 21px 18px;margin-top:26px;max-width:560px;font-size:17px;line-height:1.5;box-shadow:0 14px 34px #3a241a2e}.lvs b{justify-self:start;border-radius:99px;padding:3px 13px;font-weight:750;font-size:16px;white-space:nowrap}.lvs span{padding-top:2px}.l1{background:#fff0c2;color:#8a5600}.l2{background:#ffdcbc;color:#a53f08}.l3{background:#ffd6d2;color:#b71d1d}
+@media(max-width:820px){.lvs{margin-top:15px;padding:14px 15px 15px 13px;gap:11px;font-size:15px;line-height:1.46}.lvs b{font-size:14.5px;padding:2px 10px}[data-s=lvl] .sm{opacity:1;margin-top:10px;padding:8px 13px 9px;border-radius:14px;background:#3b2831b8}}
+@media(max-width:560px){html:not(:lang(ko),:lang(ja),:lang(zh)) .lvs{grid-template-columns:1fr;gap:4px}html:not(:lang(ko),:lang(ja),:lang(zh)) .lvs b:not(:first-child){margin-top:8px}}
+/* 가로로 눕힌 휴대폰: 판을 넓게 펴고, 뒤의 긴급 버튼 장면에 있는 아래 한 줄은 뺀다 */
+@media(max-height:540px) and (min-width:560px){[data-s=lvl] .t{width:min(68vw,640px);right:auto}[data-s=lvl] .sm{display:none}[data-s=lvl] h2 br{display:none}.lvs{margin-top:10px;padding:10px 14px 11px 11px;gap:6px 11px;font-size:13.5px;line-height:1.4;max-width:none}.lvs b{font-size:13px;padding:1px 9px}}
