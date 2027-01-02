@@ -131,7 +131,7 @@ def data(code, tr, B):
     tok.update(ask_h=S.get("ask_h") or bare(tr["contact_title_html"]), ask_p=S.get("ask_p") or tr["contact_sub"], ask_file=S.get("ask_file") or tr["file_help"],
                HTML_LANG=B.META[code][0], DIR_ATTR=' dir="rtl"' if B.META[code][1] == "rtl" else "", HEAD=head, PATH=p, LANG_CURRENT=B.META[code][3],
                HERO_H=bare(tr["hero_h1_html"]), HERO_P=bare(tr["hero_sub_html"]), STORE=store, N_OK_T=T["ok_t"], N_OK_B=T["ok_b"], T604=at(18, 4), T800=at(20, 0),
-               N_WARN_T=T["al_t"][0], LV1=T["al_t"][0], LV2=T["al_t"][1], LV3=T["al_t"][2], N_WARN_B=T["al_miss"][0], APP_CONFIRMED=T["confirmed"], APP_SENT=app("nse_delivered_title"), APP_SENT_B=app("nse_delivered_action_hint_android"),
+               N_WARN_T=T["al_t"][0], LV1=T["al_t"][0], LV2=T["al_t"][1], LV3=T["al_t"][2], **{f"N_LV{i + 1}": f'{S["who_mom"][0]} · {b}' for i, b in enumerate(T["al_miss"])}, N_WARN_B=T["al_miss"][0], APP_CONFIRMED=T["confirmed"], APP_SENT=app("nse_delivered_title"), APP_SENT_B=app("nse_delivered_action_hint_android"),
                APP_SHARE=app("nse_delivered_action"), APP_SOS=q["sos"], APP_SOS_D=app("subject_home_emergency_desc"), APP_NICK=q["nick"], OK_BTN=q["ok"], APP_ACT=app("guardian_activity_prefix"),
                APP_ACTIVE=app("guardian_activity_active"), VIDEOS=vh, LANGS="".join(lang_link(c, 0) for c in sorted(B.ORDER, key=lambda c: c != code)), LANG_MENU="".join(lang_link(c, 1) for c in B.ORDER), FOOTER=foot, BIN_VER=T["v"])
     for k in ("nav_aria", "nav_guide", "nav_faq", "nav_privacy", "nav_terms", "brand", "form_subject", "form_from_name", "form_name_label", "form_email_label", "form_msg_label", "submit_sending", "submit_btn", "status_success", "status_error"):
