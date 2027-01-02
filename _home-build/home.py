@@ -102,7 +102,7 @@ def data(code, tr, B):
              months=[d.month_day(loc, datetime.date(2027, m, 28)).replace("28", "{d}") for m in range(1, 13)], opts=S["opts"].split("|"),
              push=dict(first=P("first_title"), first_b=P("first_body_missing"), last=P("last_title"), last_b=P("last_body"), notice=P("notice_title"), notice_b=P("notice_body"),
                        mid1=P("mid1_title"), mid1_two=P("mid1_title_two"), mid1_b=P("mid1_body"), mid2=P("mid2_title"), mid2_b=P("mid2_body")),
-             mail=dict(subj=M("contact_subject"), intro=M("contact_intro").split("\n")[-1], ask=M("ask_subject"), days=M("ask_days"), days_one=M("ask_days_one"), by=M("ask_by"), tom=M("ask_tomorrow"),
+             mail=dict(subj=M("contact_subject"), intro=M("contact_intro").split("\n")[-1], ask=M("ask_subject"), days=M("ask_days"), days_one=M("ask_days_one"), by=M("ask_by"), tom=M("ask_tomorrow"), btn=M("ask_button"), nbtn=app("self_care_ok_action"),
                        sp="" if code in ("ja", "zh-CN", "zh-TW") else " "),
              penName=f"'{PEN.get(code, 'Caveat')}'", pen1="".join(sorted(set(re.sub(r"<[^>]+>|\s", "", S["pen"])))),
              penUrl="https://fonts.googleapis.com/css2?family=" + PEN.get(code, "Caveat").replace(" ", "+") + ("" if code in PEN else ":wght@500") + "&display=swap",
