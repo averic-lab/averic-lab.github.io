@@ -1,5 +1,5 @@
 {
- "seo_t": "Anbu: kabar harian otomatis dari orang tersayang",
+ "seo_t": "Anbu: kabar otomatis tiap hari dari orang tersayang",
  "seo_d": "Setiap hari sekitar waktu yang ditentukan, kabar keluarga dan teman yang tinggal sendiri terkirim otomatis kepada Anda. Jika tidak datang, Anda diberi tahu.",
  "skip": "Langsung ke isi",
  "lang_aria": "Pilih bahasa. Saat ini: Bahasa Indonesia",
@@ -59,7 +59,7 @@
  "sw_idle": "Tanpa aktivitas",
  "sw_off": "Matikan",
  "loc_h": "Ingin memberi tahu Anda sedang di mana?",
- "loc_p": "Saat kabar harian Anda terkirim, notifikasi ini muncul di ponsel Anda.",
+ "loc_p": "Setiap hari saat kabar Anda terkirim, notifikasi ini muncul di ponsel Anda.",
  "loc_p2": "Cukup satu ketukan, pendamping menerima lokasi Anda. Saat bepergian pun tidak perlu membuka aplikasi.",
  "loc_done": "Lokasi Anda sudah dikirim ke pendamping.",
  "sos_h": "Dalam keadaan darurat, tekan tombol ini",

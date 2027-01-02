@@ -1,6 +1,6 @@
 {
  "meta_title": "Come usare Anbu — collegarsi con il codice di sicurezza e «Check-in per me»",
- "meta_desc": "Come collegarsi alla famiglia con un codice di sicurezza e come «Check-in per me» si prende cura di Lei se vive da solo, con video e schermate reali dell’app.",
+ "meta_desc": "Come collegarsi alla famiglia con un codice di sicurezza e come «Check-in per me» si prende cura di chi vive da solo, con video e schermate reali dell’app.",
  "eyebrow": "Guida all’uso",
  "title": "Come usare Anbu",
  "lead": "Installi l’app sul telefono del familiare e sul Suo, poi li colleghi una sola volta con un <strong>codice di sicurezza</strong>. Guardi prima il video di 1 minuto, poi segua i passaggi qui sotto.",
@@ -99,7 +99,7 @@
   }
  ],
  "care_h": "Il servizio «Check-in per me»",
- "care_p": "Anche se vive da solo, può prendersi cura di sé. Non serve che altri usino l’app e, nei giorni normali, nessuno viene contattato.",
+ "care_p": "Anche chi vive da solo può prendersi cura di sé. Non serve che altri usino l’app e, nei giorni normali, nessuno viene contattato.",
  "care_since": "Disponibile dalla versione <b>2.0.0</b> dell’app.",
  "care_flow_h": "Come si prende cura di Lei",
  "care_flow": [
