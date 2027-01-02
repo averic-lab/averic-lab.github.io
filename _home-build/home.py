@@ -6,14 +6,11 @@
   문장 속에서 인용할 때는 @이름@ 으로 쓴다(아래 QUOTE). 앱에서 버튼 이름이 바뀌면 다시 빌드만 하면 따라온다
 - 그림(3D 폰 화면·알림)과 놀이·체험이 쓰는 문장은 페이지 머리의 $T 에 JSON 으로 들어간다
 """
-import datetime, hashlib, html, importlib.util, json, os, re, sys
+import datetime, hashlib, html, importlib.util, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 SERVER = os.path.join(os.path.dirname(ROOT), "anbucheck-server")
 H12 = {"ko", "ja", "zh-CN", "zh-TW", "en", "hi", "ar"}
-VIDEOS = ["anbu-3d", "app-howto-3d", "self-care-3d", "before-departure-3d", "disaster-72h"]
-VIDEOS_KO = [("app-intro-3d", "안부 앱 소개"), ("app-howto-3d", "안부 앱 사용법"), ("self-care-3d", "나를 위한 안부"),
-             ("before-departure-3d", "떠나기 전 필수품"), ("disaster-72h", "72시간")]
 # 문장 안의 @이름@ → 앱 번역 파일의 키
 QUOTE = {"create": "gs_enable_button", "add": "add_subject_button", "connect": "add_subject_connect", "pause": "self_care_pause_row",
          "share": "nse_delivered_action", "ok": "self_care_ok_action", "contact": "self_care_contact", "care": "self_care_title",
@@ -65,6 +62,15 @@ def strings(code):
     return json.loads(_read(HERE, "strings", code + ".json"))
 
 
+def thumb(code, i, base):
+    """영상 줄의 작은 그림. 없으면 포스터를 너비 400 webp 로 줄여 만든다(포스터를 바꿨으면 thumbs.sh 로 전부 다시)."""
+    p = f"/home/v/{code}-{i}.webp"
+    if not os.path.exists(ROOT + p):
+        os.makedirs(ROOT + "/home/v", exist_ok=True)
+        subprocess.run(["cwebp", "-quiet", "-q", "74", "-resize", "400", "711", ROOT + base + ".jpg", "-o", ROOT + p], check=True)
+    return p
+
+
 def data(code, tr, B):
     """(페이지 토큰, $T). tr = i18n 의 합친 번역, B = i18n/build.py 모듈."""
     S = dict(strings(code)); lc = B.LANG_TO_STRINGS[code]; loc = lc[:2] + "_" + lc[3:].upper()
@@ -112,12 +118,12 @@ def data(code, tr, B):
     foot = (f'<nav aria-label="{e(S["foot_aria"])}"><a href="{p}guide.html">{tr["nav_guide"]}</a><a href="{p}faq.html">{tr["nav_faq"]}</a><a href="{p}shorts.html">{S["f_shorts"]}</a>'
             f'<a href="{p}privacy-policy.html">{tr["footer_privacy"]}</a><a href="{p}terms-of-service.html">{tr["footer_terms"]}</a></nav>'
             f'<p>{co}<a href="mailto:anbucheck1018@gmail.com" dir="ltr">anbucheck1018@gmail.com</a></p><p>{S.get("f_sos") or app("self_care_not_emergency")}</p><p dir="ltr">© 2027 Averic Lab</p>')
-    titles = {v["id"]: v["titles"].get(code) for v in json.loads(_read(ROOT, "_shorts-build", "shorts.json"))["youtube_only"]}
-    vids = VIDEOS_KO if code == "ko" else [(i, titles[i]) for i in VIDEOS]; vh = ""
-    for i, t in vids:
-        yt, img = B.YOUTUBE.get((i, code)), f"/home/v/{code}-{i}.webp"
-        if not (yt and t and os.path.exists(ROOT + img)): sys.exit(f"오류: 홈 영상 {code}/{i} — 유튜브 주소·제목·그림 중 없는 것이 있다")
-        vh += f'<a href="https://www.youtube.com/shorts/{yt}"><img src="{img}" alt="" width="400" height="711" loading="lazy"><span>{e(t)}</span></a>'
+    # 홈 영상 줄 = 영상 페이지(shorts.html)와 같은 목록·같은 순서(최신이 앞). 여기에 편을 적어 고정하지 말 것
+    if not B.YOUTUBE: sys.exit("오류: 홈 영상 — publish.json 을 읽지 못해 유튜브 주소가 없다")
+    vh = ""
+    for i, t in B.SHORTS[code]["all"]:
+        yt, base = B.YOUTUBE.get((i, code)), f"/media/shorts/{code}/{B.media_name(code, i)}"
+        vh += f'<a href="{f"https://www.youtube.com/shorts/{yt}" if yt else base + ".mp4"}"><img src="{thumb(code, i, base)}" alt="" width="400" height="711" loading="lazy"><span>{e(t)}</span></a>'
     og = B.META[code][2]
     head = "\n".join([f'<title>{e(S["seo_t"])}</title>', f'<meta name="description" content="{e(S["seo_d"])}">', '<meta name="theme-color" content="#ffe3c2">',
                       '<link rel="icon" href="/home/icon.webp">', B.head_links(code), B.og_tags(f"{B.SITE}/{code}/", tr["og_title"], tr["og_desc"], og, tr["brand"], tr["tw_desc"])])

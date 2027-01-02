@@ -11,7 +11,7 @@
 | 모양·간격 | `src/style.css` | `build.sh` → `i18n/build.py` |
 | 첫 화면 전에 도는 코드, 글자 크기 맞춤 | `src/inline.js` | `build.sh` → `i18n/build.py` |
 | 장면·3D·놀이·체험 | `src/app.js`, `play.js`(장면 차례), `room.js`, `village.js`, `porch.js`, `letter.js` | `build.sh` → `i18n/build.py` |
-| 쇼츠 다섯 편 | `home.py`의 `VIDEOS`·`VIDEOS_KO` | `thumbs.sh` → `i18n/build.py` |
+| 쇼츠 영상 줄 | 영상 페이지와 같은 목록(`_shorts-build/shorts.json`)을 최신순으로 전부 보여 준다 — 홈에 따로 적지 않는다 | 새 편: `fonts.py <그 언어>` → `i18n/build.py`(작은 그림은 자동). 포스터를 바꿨으면 `thumbs.sh` |
 | 메뉴·문의·회사 정보·공유 문구 | `i18n/translations.json` | `i18n/build.py` |
 
 ```bash

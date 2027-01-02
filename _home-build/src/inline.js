@@ -28,3 +28,6 @@ if (!/[?&]flat/.test(location.search)) { let y0 = null; const O = { passive: fal
   document.addEventListener('click', e => { const a = e.target.closest?.('#lm a,.langs a'); if (!a) return; try { localStorage.setItem('anbu.lang', JSON.stringify({ code: a.dataset.l, t: Date.now() })) } catch (x) { } if (a.dataset.l === me) e.preventDefault(); show(false) }, true);
   b.onclick = () => show(m.hidden);
   const out = e => { if (!m.hidden && !m.contains(e.target) && !b.contains(e.target)) show(false) }; addEventListener('pointerdown', out); addEventListener('wheel', out, { passive: true }); addEventListener('focusin', out); addEventListener('keydown', e => { if (e.key === 'Escape' && !m.hidden) { show(false); b.focus() } }) }
+// 영상 줄의 좌우 단추(컴퓨터): 보이는 만큼 넘기고, 끝에 닿으면 흐려진다
+{ const v = document.querySelector('.vids'), [p, n] = document.querySelectorAll('.vb button'), d = document.documentElement.dir === 'rtl' ? -1 : 1, f = () => { const x = Math.abs(v.scrollLeft); p.disabled = x < 4; n.disabled = x > v.scrollWidth - v.clientWidth - 4 }, go = k => v.scrollBy({ left: k * d * v.clientWidth * .8, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  p.onclick = () => go(-1); n.onclick = () => go(1); v.addEventListener('scroll', f, { passive: true }); addEventListener('resize', f); f() }
